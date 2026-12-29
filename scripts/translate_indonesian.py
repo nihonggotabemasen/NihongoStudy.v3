@@ -36,6 +36,7 @@ def setup_translation():
     return en.get_translation(idn)
 
 TRANSLATOR = setup_translation()
+TRANSLATION_CACHE = {}
 
 # Kata serapan yang memang lazim dan sah digunakan dalam bahasa Indonesia.
 # Argos kadang mengembalikannya tanpa perubahan; itu bukan kegagalan terjemahan.
@@ -44,6 +45,7 @@ INDONESIAN_UNCHANGED_TERMS = {"absurd"}
 INDONESIAN_SENTENCE_FALLBACKS = {
     "spiders spin webs.": "Laba-laba membuat jaring.",
     "go for it!": "Ayo, lakukan!",
+    "either day is ok.": "Kedua hari sama-sama boleh.",
     "stick it out.": "Bertahanlah sampai akhir.",
     "post no bills.": "Dilarang menempelkan pengumuman.",
     "all's fish that comes to the net.": "Apa pun yang berhasil didapat, itulah rezeki.",
@@ -135,7 +137,12 @@ def translate_batch(items):
         return []
     results = []
     for item in items:
-        value = TRANSLATOR.translate(str(item))
+        source_text = str(item)
+        cache_key = source_text.strip().lower()
+        if cache_key in TRANSLATION_CACHE:
+            results.append(TRANSLATION_CACHE[cache_key])
+            continue
+        value = TRANSLATOR.translate(source_text)
         if not value:
             raise RuntimeError("Translation returned empty text: " + str(item)[:100])
         if value.strip().lower() == str(item).strip().lower():
@@ -149,6 +156,7 @@ def translate_batch(items):
                 value = source
             else:
                 raise RuntimeError("Translation returned unchanged text with no verified Indonesian fallback: " + source[:100])
+        TRANSLATION_CACHE[cache_key] = value
         results.append(value)
     return results
 
