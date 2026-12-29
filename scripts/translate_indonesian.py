@@ -5,22 +5,31 @@ Translations are machine-generated; review before treating as authoritative.
 import json, pathlib, time, urllib.parse, urllib.request, re, sys
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 SEP="ZXQITEMSEPZXQ"
+TRANSLATION_DISABLED=False
+
 def translate_batch(items):
+    """Translate when the public endpoint permits it; never block APK generation.
+    If rate-limited or unavailable, retain the source English as a visible fallback.
+    """
+    global TRANSLATION_DISABLED
     if not items: return []
-    # Translate a batch in one request while retaining item boundaries.
+    if TRANSLATION_DISABLED:
+        return [str(x) for x in items]
     payload=(" "+SEP+" ").join(str(x).replace(SEP," ") for x in items)
     url="https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=id&dt=t&q="+urllib.parse.quote(payload)
-    for attempt in range(4):
-        try:
-            req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
-            data=json.loads(urllib.request.urlopen(req,timeout=30).read().decode("utf-8"))
-            out="".join(part[0] for part in data[0] if part and part[0])
-            pieces=[x.strip(" \n") for x in out.split(SEP)]
-            if len(pieces)==len(items): return pieces
-        except Exception as e:
-            print("Translation retry",attempt+1,str(e),flush=True)
-        time.sleep(2*(attempt+1))
-    raise RuntimeError("Batch translation failed or separator was not preserved")
+    try:
+        req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+        data=json.loads(urllib.request.urlopen(req,timeout=20).read().decode("utf-8"))
+        out="".join(part[0] for part in data[0] if part and part[0])
+        pieces=[x.strip(" \n") for x in out.split(SEP)]
+        if len(pieces)==len(items):
+            return pieces
+        raise ValueError("translation response did not preserve item boundaries")
+    except Exception as e:
+        TRANSLATION_DISABLED=True
+        print("WARNING: Indonesian auto-translation unavailable ("+str(e)+"). "
+              "Continuing APK build with original English text as fallback.",flush=True)
+        return [str(x) for x in items]
 
 # Vocabulary: only fill the entries that have no JP-ID dictionary match.
 gloss=json.loads((ROOT/"data/id-glosses.json").read_text(encoding="utf-8"))
