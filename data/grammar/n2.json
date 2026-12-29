@@ -28,7 +28,8 @@
       "time",
       "formal"
     ],
-    "notes": "Formal; for special, one-off occasions (ceremonies, departures, contracts). Near-synonym of 〜にあたって, which adds a sense of preparing for or facing the event; に際して simply marks the occasion."
+    "notes": "Formal; for special, one-off occasions (ceremonies, departures, contracts). Near-synonym of 〜にあたって, which adds a sense of preparing for or facing the event; に際して simply marks the occasion.",
+    "meaning_id": "pada saat; ketika; dalam kesempatan ..."
   },
   {
     "id": "ni-tomonatte",
@@ -60,7 +61,8 @@
       "simultaneity",
       "formal"
     ],
-    "notes": "〜に伴い is the more written form. Like 〜につれて it can describe gradual change, but it also covers one-off events that bring about another (e.g. a relocation)."
+    "notes": "〜に伴い is the more written form. Like 〜につれて it can describe gradual change, but it also covers one-off events that bring about another (e.g. a relocation).",
+    "meaning_id": "seiring dengan; bersamaan dengan; mengikuti perubahan ..."
   },
   {
     "id": "ni-oujite",
@@ -91,7 +93,8 @@
       "relation",
       "condition"
     ],
-    "notes": "B is adjusted to match A (ability, budget, season, requests). Compare 〜次第で, which stresses that the outcome is decided entirely by A."
+    "notes": "B is adjusted to match A (ability, budget, season, requests). Compare 〜次第で, which stresses that the outcome is decided entirely by A.",
+    "meaning_id": "sesuai dengan; bergantung pada; sebagai tanggapan terhadap"
   },
   {
     "id": "ni-hanshite",
@@ -122,7 +125,8 @@
       "contrast",
       "formal"
     ],
-    "notes": "Used with nouns like 予想, 期待, 意思, 規則. With a rule or law as the noun, it means 'in violation of'."
+    "notes": "Used with nouns like 予想, 期待, 意思, 規則. With a rule or law as the noun, it means 'in violation of'.",
+    "meaning_id": "bertentangan dengan; melawan; melanggar"
   },
   {
     "id": "ni-motozuite",
@@ -153,7 +157,8 @@
       "relation",
       "formal"
     ],
-    "notes": "The basis is a firm standard such as data, law, facts or experience, and B follows it closely. Compare 〜をもとに, used for material from which something new is created."
+    "notes": "The basis is a firm standard such as data, law, facts or experience, and B follows it closely. Compare 〜をもとに, used for material from which something new is created.",
+    "meaning_id": "berdasarkan; dengan berlandaskan"
   },
   {
     "id": "ni-watatte",
@@ -184,7 +189,8 @@
       "range",
       "formal"
     ],
-    "notes": "Stresses the full extent of a long period, a wide area or many items (多岐にわたる). Not used for short or small spans."
+    "notes": "Stresses the full extent of a long period, a wide area or many items (多岐にわたる). Not used for short or small spans.",
+    "meaning_id": "selama; sepanjang; mencakup seluruh rentang waktu atau wilayah"
   },
   {
     "id": "ni-sotte",
@@ -215,7 +221,8 @@
       "relation",
       "manner"
     ],
-    "notes": "Literal use: along a road, river or coast. Abstract use: following a plan, policy, or someone's wishes."
+    "notes": "Literal use: along a road, river or coast. Abstract use: following a plan, policy, or someone's wishes.",
+    "meaning_id": "sepanjang; sesuai dengan; mengikuti"
   },
   {
     "id": "ni-kuwaete",
@@ -241,7 +248,8 @@
       "addition",
       "formal"
     ],
-    "notes": "Somewhat formal; 〜に加え is the written form. The added item is often marked with も."
+    "notes": "Somewhat formal; 〜に加え is the written form. The added item is often marked with も.",
+    "meaning_id": "selain itu; ditambah dengan"
   },
   {
     "id": "o-megutte",
@@ -271,7 +279,8 @@
       "topic",
       "relation"
     ],
-    "notes": "The verb that follows is about debate, conflict or competition (議論する, 対立する, 争う). Unlike 〜について, it isn't used for simply explaining a topic."
+    "notes": "The verb that follows is about debate, conflict or competition (議論する, 対立する, 争う). Unlike 〜について, it isn't used for simply explaining a topic.",
+    "meaning_id": "mengenai; seputar (isu yang diperdebatkan)"
   },
   {
     "id": "o-tsuujite-o-tooshite",
@@ -302,7 +311,8 @@
       "means",
       "time"
     ],
-    "notes": "Largely interchangeable. 〜を通して tends to stress a deliberate process or experience; 〜を通じて is a little more formal and common with media, contacts and periods (一年を通じて)."
+    "notes": "Largely interchangeable. 〜を通して tends to stress a deliberate process or experience; 〜を通じて is a little more formal and common with media, contacts and periods (一年を通じて).",
+    "meaning_id": "melalui; lewat; sepanjang suatu periode"
   },
   {
     "id": "o-kikkake-ni",
@@ -327,7 +337,8 @@
       "reason",
       "change"
     ],
-    "notes": "Marks an event that led to a new start or change. The formal equivalent 〜を契機に is common in writing."
+    "notes": "Marks an event that led to a new start or change. The formal equivalent 〜を契機に is common in writing.",
+    "meaning_id": "berawal dari; dipicu oleh; dengan memanfaatkan kesempatan ..."
   },
   {
     "id": "o-nozoite",
@@ -358,7 +369,8 @@
       "exclusion",
       "formal"
     ],
-    "notes": "More formal than 〜以外. 〜を除き is the written form."
+    "notes": "More formal than 〜以外. 〜を除き is the written form.",
+    "meaning_id": "kecuali; selain; tidak termasuk"
   },
   {
     "id": "ka-no-you-da",
@@ -388,7 +400,8 @@
       "appearance",
       "written"
     ],
-    "notes": "More literary than 〜ようだ and clearly signals that the comparison is not literally true. Often paired with まるで. Also 〜かのように / 〜かのような."
+    "notes": "More literary than 〜ようだ and clearly signals that the comparison is not literally true. Often paired with まるで. Also 〜かのように / 〜かのような.",
+    "meaning_id": "seolah-olah; seakan-akan"
   },
   {
     "id": "kanenai",
@@ -418,7 +431,8 @@
       "possibility",
       "conjecture"
     ],
-    "notes": "Only for undesirable outcomes. Despite the ない, the meaning is positive: 'there's a real risk that ...'. Don't confuse with 〜かねる (cannot)."
+    "notes": "Only for undesirable outcomes. Despite the ない, the meaning is positive: 'there's a real risk that ...'. Don't confuse with 〜かねる (cannot).",
+    "meaning_id": "bisa saja terjadi; berpotensi mengakibatkan hal buruk"
   },
   {
     "id": "kaneru",
@@ -449,7 +463,8 @@
       "politeness",
       "formal"
     ],
-    "notes": "A soft, formal way to decline, very common in customer service. It expresses reluctance or difficulty for the speaker, not physical inability."
+    "notes": "A soft, formal way to decline, very common in customer service. It expresses reluctance or difficulty for the speaker, not physical inability.",
+    "meaning_id": "tidak dapat; sulit untuk (penolakan sopan)"
   },
   {
     "id": "zu-ni-wa-irarenai",
@@ -479,7 +494,8 @@
       "emotion",
       "emphasis"
     ],
-    "notes": "する becomes せずにはいられない. 〜ないではいられない is a slightly more conversational equivalent. An inner urge, unlike 〜ざるを得ない (forced by circumstances)."
+    "notes": "する becomes せずにはいられない. 〜ないではいられない is a slightly more conversational equivalent. An inner urge, unlike 〜ざるを得ない (forced by circumstances).",
+    "meaning_id": "tidak bisa menahan diri untuk tidak ..."
   },
   {
     "id": "zaru-o-enai",
@@ -510,7 +526,8 @@
       "obligation",
       "formal"
     ],
-    "notes": "Circumstances force an action the speaker doesn't really want to take. する becomes せざるを得ない. More formal than 〜しかない."
+    "notes": "Circumstances force an action the speaker doesn't really want to take. する becomes せざるを得ない. More formal than 〜しかない.",
+    "meaning_id": "tidak punya pilihan selain; terpaksa harus"
   },
   {
     "id": "te-wa-irarenai",
@@ -535,7 +552,8 @@
       "negation",
       "necessity"
     ],
-    "notes": "The situation doesn't allow one to stay in state A, so one feels pushed to act. Casual: 〜ちゃいられない / 〜てらんない."
+    "notes": "The situation doesn't allow one to stay in state A, so one feels pushed to act. Casual: 〜ちゃいられない / 〜てらんない.",
+    "meaning_id": "tidak bisa terus ...; tidak boleh membuang waktu untuk ..."
   },
   {
     "id": "mono-ka",
@@ -566,7 +584,8 @@
       "emphasis",
       "emotion"
     ],
-    "notes": "Strong emotional denial or refusal; not a real question. Conversational form: 〜もんか; polite/feminine: 〜ものですか."
+    "notes": "Strong emotional denial or refusal; not a real question. Conversational form: 〜もんか; polite/feminine: 〜ものですか.",
+    "meaning_id": "mana mungkin!; tidak akan pernah ..."
   },
   {
     "id": "mono-no",
@@ -596,7 +615,8 @@
       "concession",
       "written"
     ],
-    "notes": "Admits the first fact, then says things didn't go as it would suggest. More written than 〜けれども."
+    "notes": "Admits the first fact, then says things didn't go as it would suggest. More written than 〜けれども.",
+    "meaning_id": "meskipun; walaupun (hasilnya tidak sesuai harapan)"
   },
   {
     "id": "mono-nara",
@@ -626,7 +646,8 @@
       "condition",
       "wish"
     ],
-    "notes": "For something hard or impossible to do; the main clause is often 〜たい or a challenge. Don't confuse with N1 〜(よ)うものなら ('if one dared to ..., something bad would happen')."
+    "notes": "For something hard or impossible to do; the main clause is often 〜たい or a challenge. Don't confuse with N1 〜(よ)うものなら ('if one dared to ..., something bad would happen').",
+    "meaning_id": "jika memang bisa; seandainya memungkinkan"
   },
   {
     "id": "kurai-nara-gurai-nara",
@@ -651,7 +672,8 @@
       "comparison",
       "condition"
     ],
-    "notes": "A is something the speaker strongly dislikes; B is the lesser evil or better choice, often with 〜ほうがいい / 〜ほうがましだ."
+    "notes": "A is something the speaker strongly dislikes; B is the lesser evil or better choice, often with 〜ほうがいい / 〜ほうがましだ.",
+    "meaning_id": "daripada ... lebih baik ..."
   },
   {
     "id": "mono-ga-aru",
@@ -681,7 +703,8 @@
       "emotion",
       "emphasis"
     ],
-    "notes": "Expresses the speaker's strong impression of a quality sensed in something. It's an evaluation, not a statement about literal existence."
+    "notes": "Expresses the speaker's strong impression of a quality sensed in something. It's an evaluation, not a statement about literal existence.",
+    "meaning_id": "ada sesuatu yang ...; benar-benar terasa ..."
   },
   {
     "id": "koto-ka",
@@ -712,7 +735,8 @@
       "emotion",
       "emphasis"
     ],
-    "notes": "Usually paired with どんなに, どれほど, 何度, etc. Not a real question; it conveys deep feeling. Slightly written or dramatic in tone."
+    "notes": "Usually paired with どんなに, どれほど, 何度, etc. Not a real question; it conveys deep feeling. Slightly written or dramatic in tone.",
+    "meaning_id": "betapa ...!; sungguh ...!"
   },
   {
     "id": "koto-ni-wa",
@@ -742,7 +766,8 @@
       "emotion",
       "written"
     ],
-    "notes": "An emotion word (驚いた, 残念な, うれしい, 不思議な) states the speaker's feeling before giving the fact. Fairly written."
+    "notes": "An emotion word (驚いた, 残念な, うれしい, 不思議な) states the speaker's feeling before giving the fact. Fairly written.",
+    "meaning_id": "yang mengejutkan/menyedihkan/dll. adalah bahwa ..."
   },
   {
     "id": "koto-dakara",
@@ -767,7 +792,8 @@
       "reason",
       "conjecture"
     ],
-    "notes": "From what the speaker knows of a person's character, it leads to a guess about their behavior. Usually followed by だろう, きっと or に違いない."
+    "notes": "From what the speaker knows of a person's character, it leads to a guess about their behavior. Usually followed by だろう, きっと or に違いない.",
+    "meaning_id": "karena mengenal sifat ...; mengingat ... tentu ..."
   },
   {
     "id": "koto-naku",
@@ -793,7 +819,8 @@
       "manner",
       "written"
     ],
-    "notes": "A written equivalent of 〜ないで / 〜ずに, often implying that something one might expect to happen did not."
+    "notes": "A written equivalent of 〜ないで / 〜ずに, often implying that something one might expect to happen did not.",
+    "meaning_id": "tanpa melakukan; tanpa pernah ..."
   },
   {
     "id": "koto-kara",
@@ -818,7 +845,8 @@
       "reason",
       "written"
     ],
-    "notes": "Gives the evidence or origin behind a name, judgment or conclusion. Common in explanations of place names and in reports."
+    "notes": "Gives the evidence or origin behind a name, judgment or conclusion. Common in explanations of place names and in reports.",
+    "meaning_id": "berdasarkan fakta bahwa; karena; dilihat dari"
   },
   {
     "id": "nai-koto-ni-wa",
@@ -843,7 +871,8 @@
       "condition",
       "negation"
     ],
-    "notes": "The main clause is negative (分からない, できない, 始まらない): without A, B can't happen. More emphatic than 〜なければ."
+    "notes": "The main clause is negative (分からない, できない, 始まらない): without A, B can't happen. More emphatic than 〜なければ.",
+    "meaning_id": "jika tidak ... maka tidak bisa; kecuali ..."
   },
   {
     "id": "koto-wa-ga",
@@ -873,7 +902,8 @@
       "concession",
       "emphasis"
     ],
-    "notes": "The same word is repeated to admit something only partly before adding a reservation. けど replaces が in speech."
+    "notes": "The same word is repeated to admit something only partly before adding a reservation. けど replaces が in speech.",
+    "meaning_id": "memang benar ..., tetapi ...; melakukan ..., tetapi ..."
   },
   {
     "id": "ageku",
@@ -903,7 +933,8 @@
       "result",
       "sequence"
     ],
-    "notes": "The result is usually negative or disappointing. 〜末(に) is neutral and can end well; あげく stresses frustration. あげくの果てに is an intensified form."
+    "notes": "The result is usually negative or disappointing. 〜末(に) is neutral and can end well; あげく stresses frustration. あげくの果てに is an intensified form.",
+    "meaning_id": "setelah melalui proses panjang/rumit, akhirnya ..."
   },
   {
     "id": "amari-ni",
@@ -934,7 +965,8 @@
       "result",
       "emotion"
     ],
-    "notes": "An extreme degree of a feeling or state leads to an unusual, often unwanted result. Mostly with emotion nouns (緊張, 心配, 驚き, 悲しみ)."
+    "notes": "An extreme degree of a feeling or state leads to an unusual, often unwanted result. Mostly with emotion nouns (緊張, 心配, 驚き, 悲しみ).",
+    "meaning_id": "karena terlalu ...; begitu ... sehingga ..."
   },
   {
     "id": "ue-ni",
@@ -964,7 +996,8 @@
     "tags": [
       "addition"
     ],
-    "notes": "Adds a second point of the same kind (good + good, bad + bad). に may be dropped in writing. It isn't normally followed by a command or request."
+    "notes": "Adds a second point of the same kind (good + good, bad + bad). に may be dropped in writing. It isn't normally followed by a command or request.",
+    "meaning_id": "selain itu; terlebih lagi"
   },
   {
     "id": "ue-de",
@@ -995,7 +1028,8 @@
       "sequence",
       "standpoint"
     ],
-    "notes": "Verb-ta + 上で: do A first, then B on that basis. Verb-dict + 上で: 'in the process of / for the purpose of A'. Business writing often shortens it to ご確認の上."
+    "notes": "Verb-ta + 上で: do A first, then B on that basis. Verb-dict + 上で: 'in the process of / for the purpose of A'. Business writing often shortens it to ご確認の上.",
+    "meaning_id": "setelah melakukan; dalam hal; ketika melakukan"
   },
   {
     "id": "ijou-wa",
@@ -1026,7 +1060,8 @@
       "reason",
       "obligation"
     ],
-    "notes": "From a given situation, draws an obligation, resolve or firm judgment. Near-synonym of 〜からには; 以上は sounds more formal and logical, からには more like personal resolve."
+    "notes": "From a given situation, draws an obligation, resolve or firm judgment. Near-synonym of 〜からには; 以上は sounds more formal and logical, からには more like personal resolve.",
+    "meaning_id": "karena sudah ...; sekarang setelah ...; selama ..."
   },
   {
     "id": "kara-ni-wa",
@@ -1051,7 +1086,8 @@
       "reason",
       "intention"
     ],
-    "notes": "Expresses resolve: having reached this situation, one should see it through. Often ends with 〜たい, 〜つもりだ, 〜なければならない. Compare 〜以上(は), which is more formal and neutral."
+    "notes": "Expresses resolve: having reached this situation, one should see it through. Often ends with 〜たい, 〜つもりだ, 〜なければならない. Compare 〜以上(は), which is more formal and neutral.",
+    "meaning_id": "karena sudah ...; mengingat ..., maka harus ..."
   },
   {
     "id": "kara-koso",
@@ -1081,7 +1117,8 @@
       "reason",
       "emphasis"
     ],
-    "notes": "Stresses that this reason, and no other, is the real one, often a reason the listener wouldn't expect. Frequently ends with 〜のだ."
+    "notes": "Stresses that this reason, and no other, is the real one, often a reason the listener wouldn't expect. Frequently ends with 〜のだ.",
+    "meaning_id": "justru karena; tepat karena"
   },
   {
     "id": "kara-shite",
@@ -1111,7 +1148,8 @@
       "standpoint",
       "emphasis"
     ],
-    "notes": "Two uses: 'judging from X' (basis for a guess), and 'even X, let alone the rest', where one example stands for the whole, often critically."
+    "notes": "Two uses: 'judging from X' (basis for a guess), and 'even X, let alone the rest', where one example stands for the whole, often critically.",
+    "meaning_id": "bahkan dari; dilihat dari; mulai dari"
   },
   {
     "id": "kara-suru-to-kara-sureba",
@@ -1136,7 +1174,8 @@
       "standpoint",
       "conjecture"
     ],
-    "notes": "Gives either the evidence for a judgment or the viewpoint of a person. Close to 〜から見ると; unlike 〜からいうと, it can take a person."
+    "notes": "Gives either the evidence for a judgment or the viewpoint of a person. Close to 〜から見ると; unlike 〜からいうと, it can take a person.",
+    "meaning_id": "dilihat dari; menurut sudut pandang"
   },
   {
     "id": "kara-miru-to-kara-mireba",
@@ -1161,7 +1200,8 @@
     "tags": [
       "standpoint"
     ],
-    "notes": "Looks at something from a person's position or from given evidence. 〜から見て and 〜から見ても are also common."
+    "notes": "Looks at something from a person's position or from given evidence. 〜から見て and 〜から見ても are also common.",
+    "meaning_id": "jika dilihat dari; dari sudut pandang"
   },
   {
     "id": "kara-iu-to-kara-itte",
@@ -1185,7 +1225,8 @@
     "tags": [
       "standpoint"
     ],
-    "notes": "The noun is a criterion or viewpoint (立場, 経験, 値段), not a person: say 親からすると, not ×親からいうと. 〜からいえば is also used."
+    "notes": "The noun is a criterion or viewpoint (立場, 経験, 値段), not a person: say 親からすると, not ×親からいうと. 〜からいえば is also used.",
+    "meaning_id": "dari segi; jika ditinjau dari"
   },
   {
     "id": "sai-ni",
@@ -1216,7 +1257,8 @@
       "time",
       "formal"
     ],
-    "notes": "A formal version of 〜とき, common in announcements and instructions. Unlike 〜に際して, it's fine for everyday occasions."
+    "notes": "A formal version of 〜とき, common in announcements and instructions. Unlike 〜に際して, it's fine for everyday occasions.",
+    "meaning_id": "ketika; pada saat; dalam kesempatan"
   },
   {
     "id": "shidai",
@@ -1248,7 +1290,8 @@
       "sequence",
       "formal"
     ],
-    "notes": "Formal, for a planned future action that follows right after A (contacting, starting). Not used when the main clause is in the past. Compare 〜次第で (depending on)."
+    "notes": "Formal, for a planned future action that follows right after A (contacting, starting). Not used when the main clause is in the past. Compare 〜次第で (depending on).",
+    "meaning_id": "segera setelah; begitu ... maka langsung ..."
   },
   {
     "id": "shidai-da-shidai-de",
@@ -1279,7 +1322,8 @@
       "condition",
       "relation"
     ],
-    "notes": "The outcome is decided by A. 〜次第では points to one possible outcome among several."
+    "notes": "The outcome is decided by A. 〜次第では points to one possible outcome among several.",
+    "meaning_id": "bergantung pada; tergantung bagaimana ..."
   },
   {
     "id": "sue-ni",
@@ -1311,7 +1355,8 @@
       "sequence",
       "written"
     ],
-    "notes": "Neutral: the outcome may be good or bad and is often a decision or conclusion. Use 〜あげく when the result is negative or frustrating."
+    "notes": "Neutral: the outcome may be good or bad and is often a decision or conclusion. Use 〜あげく when the result is negative or frustrating.",
+    "meaning_id": "setelah melalui ...; akhirnya; pada akhir ..."
   },
   {
     "id": "ta-tokoro-de",
@@ -1341,7 +1386,8 @@
       "concession",
       "condition"
     ],
-    "notes": "The main clause says the effort is useless or the result wouldn't matter much. Often with いくら, どんなに, 今さら. Different from 〜たところ (when I did, I found)."
+    "notes": "The main clause says the effort is useless or the result wouldn't matter much. Often with いくら, どんなに, 今さら. Different from 〜たところ (when I did, I found).",
+    "meaning_id": "sekalipun ...; percuma meskipun ..."
   },
   {
     "id": "ta-tokoro",
@@ -1366,7 +1412,8 @@
       "sequence",
       "result"
     ],
-    "notes": "Reports what turned out after an action, often a discovery. The result is a past fact beyond the speaker's control. More formal than 〜たら."
+    "notes": "Reports what turned out after an action, often a discovery. The result is a past fact beyond the speaker's control. More formal than 〜たら.",
+    "meaning_id": "ketika selesai melakukan ..., ternyata ...; setelah melakukan ..."
   },
   {
     "id": "bakari-ka",
@@ -1396,7 +1443,8 @@
       "addition",
       "emphasis"
     ],
-    "notes": "Stronger than 〜だけでなく; the second item is often more surprising and marked by も, まで or さえ. Unlike 〜だけでなく, it isn't followed by commands or requests."
+    "notes": "Stronger than 〜だけでなく; the second item is often more surprising and marked by も, まで or さえ. Unlike 〜だけでなく, it isn't followed by commands or requests.",
+    "meaning_id": "bukan hanya ... tetapi juga ..."
   },
   {
     "id": "bakari-ni",
@@ -1427,7 +1475,8 @@
       "regret",
       "result"
     ],
-    "notes": "The main clause is an unwanted result, often with regret. The set form 〜たいばかりに ('just because one wanted to') explains a strong motive."
+    "notes": "The main clause is an unwanted result, often with regret. The set form 〜たいばかりに ('just because one wanted to') explains a strong motive.",
+    "meaning_id": "hanya karena ...; gara-gara ... (berakibat buruk)"
   },
   {
     "id": "bakari-da",
@@ -1452,7 +1501,8 @@
       "change",
       "tendency"
     ],
-    "notes": "Change continuing in one direction, almost always for the worse. 〜一方だ (N3) is similar but can also describe neutral or good trends."
+    "notes": "Change continuing in one direction, almost always for the worse. 〜一方だ (N3) is similar but can also describe neutral or good trends.",
+    "meaning_id": "terus semakin ...; hanya terus ..."
   },
   {
     "id": "wa-mochiron-wa-motoyori",
@@ -1482,7 +1532,8 @@
       "addition",
       "emphasis"
     ],
-    "notes": "A is the obvious case; B is added with も or まで. 〜はもとより is more formal and written than 〜はもちろん."
+    "notes": "A is the obvious case; B is added with も or まで. 〜はもとより is more formal and written than 〜はもちろん.",
+    "meaning_id": "tentu saja ...; belum lagi; tidak hanya ..."
   },
   {
     "id": "wa-tomokaku",
@@ -1507,7 +1558,8 @@
       "contrast",
       "topic"
     ],
-    "notes": "Sets A aside to focus on B, which the speaker sees as more important. Compare 〜はさておき, used more to shelve a topic for now and move on."
+    "notes": "Sets A aside to focus on B, which the speaker sees as more important. Compare 〜はさておき, used more to shelve a topic for now and move on.",
+    "meaning_id": "mengesampingkan; terlepas dari ..."
   },
   {
     "id": "wa-sateoki",
@@ -1532,7 +1584,8 @@
       "topic",
       "contrast"
     ],
-    "notes": "Often used to switch to the main point, as in 冗談はさておき or それはさておき. Slightly more formal than 〜はともかく."
+    "notes": "Often used to switch to the main point, as in 冗談はさておき or それはさておき. Slightly more formal than 〜はともかく.",
+    "meaning_id": "mengesampingkan dahulu; untuk sementara tidak membahas ..."
   },
   {
     "id": "hanmen",
@@ -1562,7 +1615,8 @@
     "tags": [
       "contrast"
     ],
-    "notes": "Presents two opposite sides of the same thing. 〜一方で (N3) is broader and can also contrast two different things."
+    "notes": "Presents two opposite sides of the same thing. 〜一方で (N3) is broader and can also contrast two different things.",
+    "meaning_id": "di sisi lain; sementara memiliki sifat yang berlawanan"
   },
   {
     "id": "nagara-mo",
@@ -1592,7 +1646,8 @@
       "concession",
       "written"
     ],
-    "notes": "Not the 'while doing' ながら: the subject is in state A, yet B is true. Set phrases: 残念ながら, 知りながら, 及ばずながら."
+    "notes": "Not the 'while doing' ながら: the subject is in state A, yet B is true. Set phrases: 残念ながら, 知りながら, 及ばずながら.",
+    "meaning_id": "meskipun; walaupun; sambil (berlawanan dengan dugaan)"
   },
   {
     "id": "tsutsu-tsutsu-mo",
@@ -1623,7 +1678,8 @@
       "concession",
       "written"
     ],
-    "notes": "つつ alone is a written 〜ながら (two actions at once). つつも means 'although', typically with verbs of knowing or thinking (思いつつ, 知りつつ)."
+    "notes": "つつ alone is a written 〜ながら (two actions at once). つつも means 'although', typically with verbs of knowing or thinking (思いつつ, 知りつつ).",
+    "meaning_id": "sambil melakukan; meskipun sedang ..."
   },
   {
     "id": "tsutsu-aru",
@@ -1648,7 +1704,8 @@
       "change",
       "written"
     ],
-    "notes": "Written style for change that is underway toward some result. Used with change verbs (増える, 回復する, 変わる), not with simple ongoing actions like 食べる."
+    "notes": "Written style for change that is underway toward some result. Used with change verbs (増える, 回復する, 変わる), not with simple ongoing actions like 食べる.",
+    "meaning_id": "sedang dalam proses; berangsur-angsur ..."
   },
   {
     "id": "ppanashi",
@@ -1679,7 +1736,8 @@
       "criticism",
       "casual"
     ],
-    "notes": "Either something left undone that should have been dealt with (often a complaint), or a state that goes on without a break. Conversational."
+    "notes": "Either something left undone that should have been dealt with (often a complaint), or a state that goes on without a break. Conversational.",
+    "meaning_id": "membiarkan tetap ...; terus melakukan tanpa henti"
   },
   {
     "id": "nuku",
@@ -1710,7 +1768,8 @@
       "completion",
       "emphasis"
     ],
-    "notes": "Stresses finishing something hard despite difficulty, or doing it to the fullest (考え抜く, 生き抜く)."
+    "notes": "Stresses finishing something hard despite difficulty, or doing it to the fullest (考え抜く, 生き抜く).",
+    "meaning_id": "melakukan sampai tuntas; menyelesaikan dengan sepenuh usaha"
   },
   {
     "id": "uru-enai",
@@ -1741,7 +1800,8 @@
       "possibility",
       "written"
     ],
-    "notes": "Logical possibility, not personal skill (not ×泳ぎ得る for 'can swim'). The positive is read うる or える; other forms use え- (えない, えた)."
+    "notes": "Logical possibility, not personal skill (not ×泳ぎ得る for 'can swim'). The positive is read うる or える; other forms use え- (えない, えた).",
+    "meaning_id": "dapat terjadi; mungkin / tidak mungkin; mustahil"
   },
   {
     "id": "gatai",
@@ -1772,7 +1832,8 @@
       "emotion",
       "written"
     ],
-    "notes": "Used with verbs of thinking and feeling (信じる, 理解する, 許す, 離れる). Unlike 〜にくい, not for physical difficulty (×この肉は食べがたい)."
+    "notes": "Used with verbs of thinking and feeling (信じる, 理解する, 許す, 離れる). Unlike 〜にくい, not for physical difficulty (×この肉は食べがたい).",
+    "meaning_id": "sangat sulit; hampir mustahil (secara perasaan atau penilaian)"
   },
   {
     "id": "you-ga-nai",
@@ -1803,7 +1864,8 @@
       "negation",
       "means"
     ],
-    "notes": "There's no method at all, even if one wanted to. 〜ようもない is more emphatic. With suru-nouns: 説明のしようがない."
+    "notes": "There's no method at all, even if one wanted to. 〜ようもない is more emphatic. With suru-nouns: 説明のしようがない.",
+    "meaning_id": "tidak ada cara untuk; tidak mungkin dilakukan"
   },
   {
     "id": "you-de-wa",
@@ -1828,7 +1890,8 @@
       "condition",
       "criticism"
     ],
-    "notes": "Criticizes an undesirable state and predicts a bad outcome; the main clause is negative (〜ない, 困る, だめだ)."
+    "notes": "Criticizes an undesirable state and predicts a bad outcome; the main clause is negative (〜ない, 困る, だめだ).",
+    "meaning_id": "jika terus dalam keadaan seperti ini, maka ... (peringatan)"
   },
   {
     "id": "te-naranai",
@@ -1858,7 +1921,8 @@
       "emotion",
       "degree"
     ],
-    "notes": "For feelings or impressions that arise on their own (気がする, 思われる, 心配だ, 残念だ). More formal and written than 〜てたまらない / 〜てしょうがない."
+    "notes": "For feelings or impressions that arise on their own (気がする, 思われる, 心配だ, 残念だ). More formal and written than 〜てたまらない / 〜てしょうがない.",
+    "meaning_id": "tidak bisa menahan perasaan; sangat ..."
   },
   {
     "id": "te-koso",
@@ -1883,7 +1947,8 @@
       "condition",
       "emphasis"
     ],
-    "notes": "Stresses that A is the essential condition for the real value or result in B. 〜てはじめて (N3) is more neutral, focusing on timing."
+    "notes": "Stresses that A is the essential condition for the real value or result in B. 〜てはじめて (N3) is more neutral, focusing on timing.",
+    "meaning_id": "justru dengan ...; hanya jika ..."
   },
   {
     "id": "te-kara-de-nai-to",
@@ -1908,7 +1973,8 @@
       "condition",
       "sequence"
     ],
-    "notes": "The main clause is negative or expresses difficulty: B can't happen unless A is done first."
+    "notes": "The main clause is negative or expresses difficulty: B can't happen unless A is done first.",
+    "meaning_id": "tidak bisa sampai sebelum ...; hanya setelah ..."
   },
   {
     "id": "te-irai",
@@ -1938,7 +2004,8 @@
     "tags": [
       "time"
     ],
-    "notes": "The main clause is a state or habit continuing from that past point up to now, not a single later event. More formal than 〜てから."
+    "notes": "The main clause is a state or habit continuing from that past point up to now, not a single later event. More formal than 〜てから.",
+    "meaning_id": "sejak; semenjak melakukan ..."
   },
   {
     "id": "ni-suginai",
@@ -1970,7 +2037,8 @@
       "emphasis",
       "formal"
     ],
-    "notes": "Downplays something as small or unimportant. Often with ただ or 単なる."
+    "notes": "Downplays something as small or unimportant. Often with ただ or 単なる.",
+    "meaning_id": "tidak lebih dari; hanya; semata-mata"
   },
   {
     "id": "ni-kagiru",
@@ -2001,7 +2069,8 @@
       "advice",
       "suggestion"
     ],
-    "notes": "The speaker's personal conviction that something is the best choice; conversational. For a more general 'it's best to', use 〜に越したことはない."
+    "notes": "The speaker's personal conviction that something is the best choice; conversational. For a more general 'it's best to', use 〜に越したことはない.",
+    "meaning_id": "tidak ada yang mengalahkan; yang terbaik adalah"
   },
   {
     "id": "ni-kagirazu",
@@ -2027,7 +2096,8 @@
       "range",
       "addition"
     ],
-    "notes": "Widens the scope beyond A; the second part usually has も. Close to 〜だけでなく but a bit more formal."
+    "notes": "Widens the scope beyond A; the second part usually has も. Close to 〜だけでなく but a bit more formal.",
+    "meaning_id": "tidak terbatas pada; bukan hanya"
   },
   {
     "id": "ni-kagitte",
@@ -2058,7 +2128,8 @@
       "limitation",
       "emphasis"
     ],
-    "notes": "Two uses: (1) 'just when', complaining that bad luck strikes at the worst time; (2) with はずがない / ない, firm trust that a particular person wouldn't do something."
+    "notes": "Two uses: (1) 'just when', complaining that bad luck strikes at the worst time; (2) with はずがない / ない, firm trust that a particular person wouldn't do something.",
+    "meaning_id": "justru pada saat; dari semua orang/waktu, ..."
   },
   {
     "id": "ni-kagiri",
@@ -2089,7 +2160,8 @@
       "limitation",
       "formal"
     ],
-    "notes": "Formal; typical of notices, ads and rules to state who or what a condition applies to."
+    "notes": "Formal; typical of notices, ads and rules to state who or what a condition applies to.",
+    "meaning_id": "khusus untuk; terbatas pada"
   },
   {
     "id": "kagiri",
@@ -2120,7 +2192,8 @@
       "limitation",
       "range"
     ],
-    "notes": "'As long as' a condition holds, or 'as far as' the limit of knowledge or ability (私の知るかぎり, できるかぎり). Also written 限り. Different from 〜に限り (limited to)."
+    "notes": "'As long as' a condition holds, or 'as far as' the limit of knowledge or ability (私の知るかぎり, できるかぎり). Also written 限り. Different from 〜に限り (limited to).",
+    "meaning_id": "selama; sejauh; sepanjang batas ..."
   },
   {
     "id": "nai-kagiri",
@@ -2145,7 +2218,8 @@
       "condition",
       "negation"
     ],
-    "notes": "B holds as long as A doesn't happen. More emphatic and formal than 〜なければ."
+    "notes": "B holds as long as A doesn't happen. More emphatic and formal than 〜なければ.",
+    "meaning_id": "selama tidak ...; kecuali jika ..."
   },
   {
     "id": "ni-kakete-wa",
@@ -2170,7 +2244,8 @@
       "topic",
       "ability"
     ],
-    "notes": "Praises someone's ability in a specific field; typically followed by 誰にも負けない, 一番だ, 自信がある."
+    "notes": "Praises someone's ability in a specific field; typically followed by 誰にも負けない, 一番だ, 自信がある.",
+    "meaning_id": "kalau soal ...; dalam hal kemampuan ..."
   },
   {
     "id": "ni-kotaete",
@@ -2200,7 +2275,8 @@
       "relation",
       "formal"
     ],
-    "notes": "Used with nouns like 期待, 要望, 声援, 要求. Also written 〜に応えて. Compare 〜に応じて, which means adjusting to a condition."
+    "notes": "Used with nouns like 期待, 要望, 声援, 要求. Also written 〜に応えて. Compare 〜に応じて, which means adjusting to a condition.",
+    "meaning_id": "sebagai tanggapan terhadap; memenuhi harapan atau permintaan"
   },
   {
     "id": "ni-sakidatte",
@@ -2227,7 +2303,8 @@
       "sequence",
       "formal"
     ],
-    "notes": "Formal; for preparations or events that come before an important occasion. 〜に先立ち is the written form."
+    "notes": "Formal; for preparations or events that come before an important occasion. 〜に先立ち is the written form.",
+    "meaning_id": "sebelum; mendahului"
   },
   {
     "id": "ni-shiro-ni-seyo",
@@ -2257,7 +2334,8 @@
       "concession",
       "formal"
     ],
-    "notes": "Same meaning as 〜にしても (N3) but more formal; にせよ is the most written. The paired form AにしろBにしろ means 'whether A or B'."
+    "notes": "Same meaning as 〜にしても (N3) but more formal; にせよ is the most written. The paired form AにしろBにしろ means 'whether A or B'.",
+    "meaning_id": "baik ... maupun ...; sekalipun; bagaimanapun juga"
   },
   {
     "id": "ni-sureba-ni-shitara",
@@ -2281,7 +2359,8 @@
     "tags": [
       "standpoint"
     ],
-    "notes": "Imagines how things feel from another person's position (usually not the speaker's). Unlike 〜にとって, it focuses on that person's feelings or opinion."
+    "notes": "Imagines how things feel from another person's position (usually not the speaker's). Unlike 〜にとって, it focuses on that person's feelings or opinion.",
+    "meaning_id": "dari sudut pandang ...; bagi ..."
   },
   {
     "id": "ni-soui-nai",
@@ -2308,7 +2387,8 @@
       "formal",
       "written"
     ],
-    "notes": "A written, formal equivalent of 〜に違いない (N3). Also seen on forms: 上記の通り相違ありません ('the above is correct')."
+    "notes": "A written, formal equivalent of 〜に違いない (N3). Also seen on forms: 上記の通り相違ありません ('the above is correct').",
+    "meaning_id": "tidak diragukan lagi; pasti"
   },
   {
     "id": "ni-koshita-koto-wa-nai",
@@ -2339,7 +2419,8 @@
       "advice",
       "suggestion"
     ],
-    "notes": "States a common-sense preference, often followed by が / けれど and a practical reservation. Compare 〜に限る, which is a more personal choice."
+    "notes": "States a common-sense preference, often followed by が / けれど and a practical reservation. Compare 〜に限る, which is a more personal choice.",
+    "meaning_id": "tidak ada yang lebih baik daripada; sebaiknya ..."
   },
   {
     "id": "ni-hoka-naranai",
@@ -2364,7 +2445,8 @@
       "emphasis",
       "written"
     ],
-    "notes": "Strongly asserts that this and nothing else is the case. 〜からにほかならない stresses a reason. Formal/written."
+    "notes": "Strongly asserts that this and nothing else is the case. 〜からにほかならない stresses a reason. Formal/written.",
+    "meaning_id": "tidak lain adalah; tepat merupakan"
   },
   {
     "id": "ni-mo-kakawarazu",
@@ -2389,7 +2471,8 @@
       "concession",
       "formal"
     ],
-    "notes": "A formal counterpart of 〜のに, common in news and writing; stresses that the result goes against what A would lead one to expect. Don't confuse with 〜にかかわらず (regardless of)."
+    "notes": "A formal counterpart of 〜のに, common in news and writing; stresses that the result goes against what A would lead one to expect. Don't confuse with 〜にかかわらず (regardless of).",
+    "meaning_id": "meskipun; terlepas dari"
   },
   {
     "id": "ni-atatte",
@@ -2419,7 +2502,8 @@
       "time",
       "formal"
     ],
-    "notes": "Formal; used when facing an important undertaking, often with a sense of preparation or resolve. 〜に際して is similar but simply marks the occasion. Written form: 〜にあたり."
+    "notes": "Formal; used when facing an important undertaking, often with a sense of preparation or resolve. 〜に際して is similar but simply marks the occasion. Written form: 〜にあたり.",
+    "meaning_id": "ketika memulai; pada kesempatan penting ..."
   },
   {
     "id": "ni-oite-ni-okeru",
@@ -2450,7 +2534,8 @@
       "formal",
       "written"
     ],
-    "notes": "A formal version of で for places, times, fields or situations. Before a noun, the form is 〜における."
+    "notes": "A formal version of で for places, times, fields or situations. Before a noun, the form is 〜における.",
+    "meaning_id": "di; pada; dalam bidang ... (ungkapan formal)"
   },
   {
     "id": "ni-kakawarazu",
@@ -2481,7 +2566,8 @@
       "range",
       "formal"
     ],
-    "notes": "Used with nouns implying a range or an opposite pair (年齢, 天候, 有無, 男女). Very close to 〜を問わず. Don't confuse with 〜にもかかわらず (despite)."
+    "notes": "Used with nouns implying a range or an opposite pair (年齢, 天候, 有無, 男女). Very close to 〜を問わず. Don't confuse with 〜にもかかわらず (despite).",
+    "meaning_id": "tanpa memandang; terlepas dari"
   },
   {
     "id": "ni-kakawaru",
@@ -2505,7 +2591,8 @@
     "tags": [
       "relation"
     ],
-    "notes": "Used for things with serious consequences: 命, 名誉, 信用, 将来. Also written 〜に関わる."
+    "notes": "Used for things with serious consequences: 命, 名誉, 信用, 将来. Also written 〜に関わる.",
+    "meaning_id": "berkaitan dengan; memengaruhi; menyangkut hal penting"
   },
   {
     "id": "ni-tsuki",
@@ -2536,7 +2623,8 @@
       "quantity",
       "formal"
     ],
-    "notes": "Two separate uses: 'per' with quantities, and 'because of' on notices and signs (工事中につき). The reason use is very formal."
+    "notes": "Two separate uses: 'per' with quantities, and 'because of' on notices and signs (工事中につき). The reason use is very formal.",
+    "meaning_id": "per; tiap-tiap; karena (pengumuman formal)"
   },
   {
     "id": "ni-mukete",
@@ -2567,7 +2655,8 @@
       "purpose",
       "relation"
     ],
-    "notes": "Marks a goal or event being worked toward, or the audience something is directed at. Different from 〜向け (N3), 'designed for'."
+    "notes": "Marks a goal or event being worked toward, or the audience something is directed at. Different from 〜向け (N3), 'designed for'.",
+    "meaning_id": "menuju; diarahkan untuk; sebagai persiapan"
   },
   {
     "id": "no-moto-de-no-moto-ni",
@@ -2598,7 +2687,8 @@
       "state",
       "formal"
     ],
-    "notes": "Under someone's guidance, protection or influence, or under a rule or condition. Often written 〜の下で / 〜の下に."
+    "notes": "Under someone's guidance, protection or influence, or under a rule or condition. Often written 〜の下で / 〜の下に.",
+    "meaning_id": "di bawah; dengan pengaruh atau bimbingan; berdasarkan"
   },
   {
     "id": "nuki-de-nuki-ni",
@@ -2629,7 +2719,8 @@
       "exclusion",
       "manner"
     ],
-    "notes": "Leaves out something normally included. 〜抜きには〜ない / 〜を抜きにしては〜ない means 'can't ... without'."
+    "notes": "Leaves out something normally included. 〜抜きには〜ない / 〜を抜きにしては〜ない means 'can't ... without'.",
+    "meaning_id": "tanpa; dengan mengecualikan; tidak menyertakan"
   },
   {
     "id": "o-komete",
@@ -2654,7 +2745,8 @@
       "emotion",
       "manner"
     ],
-    "notes": "Used with feelings or intentions (愛, 感謝, 願い, 心). Also written 〜を込めて."
+    "notes": "Used with feelings or intentions (愛, 感謝, 願い, 心). Also written 〜を込めて.",
+    "meaning_id": "dengan penuh; disertai perasaan; mencurahkan ... ke dalam"
   },
   {
     "id": "o-chuushin-ni",
@@ -2685,7 +2777,8 @@
       "range",
       "relation"
     ],
-    "notes": "A is the core or main part of a wider area, group or activity."
+    "notes": "A is the core or main part of a wider area, group or activity.",
+    "meaning_id": "berpusat pada; dengan fokus pada; terutama"
   },
   {
     "id": "o-moto-ni",
@@ -2710,7 +2803,8 @@
       "relation",
       "means"
     ],
-    "notes": "A is the material or hint from which something new is made. 〜に基づいて is used when strictly following a rule or fact as a standard."
+    "notes": "A is the material or hint from which something new is made. 〜に基づいて is used when strictly following a rule or fact as a standard.",
+    "meaning_id": "berdasarkan; menggunakan ... sebagai dasar atau sumber"
   },
   {
     "id": "o-towazu",
@@ -2741,7 +2835,8 @@
       "range",
       "formal"
     ],
-    "notes": "Used with nouns implying a range or an opposite pair (男女, 昼夜, 国内外). Very close to 〜にかかわらず; を問わず is typical of job ads and notices."
+    "notes": "Used with nouns implying a range or an opposite pair (男女, 昼夜, 国内外). Very close to 〜にかかわらず; を問わず is typical of job ads and notices.",
+    "meaning_id": "tanpa memandang; tidak peduli"
   },
   {
     "id": "o-hajime",
@@ -2771,7 +2866,8 @@
       "example",
       "addition"
     ],
-    "notes": "Names the most representative member of a group, then refers to the group as a whole. The main clause covers many items, not just A."
+    "notes": "Names the most representative member of a group, then refers to the group as a whole. The main clause covers many items, not just A.",
+    "meaning_id": "dimulai dari; termasuk; seperti (contoh yang mewakili)"
   },
   {
     "id": "o-to-shite",
@@ -2796,7 +2892,8 @@
       "standpoint",
       "manner"
     ],
-    "notes": "Puts A in the role or function of B; common B nouns are 目的, 目標, 中心, 対象, 条件. 〜を〜にして is a more casual variant."
+    "notes": "Puts A in the role or function of B; common B nouns are 目的, 目標, 中心, 対象, 条件. 〜を〜にして is a more casual variant.",
+    "meaning_id": "menjadikan A sebagai B; memperlakukan A sebagai B"
   },
   {
     "id": "ka-to-iu-to",
@@ -2826,7 +2923,8 @@
       "question",
       "topic"
     ],
-    "notes": "With a question word (なぜ, どうして) it introduces an explanation. Without one, it raises a question only to deny the easy assumption (〜かというと、そうではない). Also 〜かといえば."
+    "notes": "With a question word (なぜ, どうして) it introduces an explanation. Without one, it raises a question only to deny the easy assumption (〜かというと、そうではない). Also 〜かといえば.",
+    "meaning_id": "kalau ditanya apakah ...; sebenarnya tidak; alasan ... adalah"
   },
   {
     "id": "ka-to-omottara-ka-to-omou-to",
@@ -2858,7 +2956,8 @@
       "sequence",
       "surprise"
     ],
-    "notes": "B follows A immediately and unexpectedly. It describes what the speaker observes, so it isn't used for the speaker's own actions."
+    "notes": "B follows A immediately and unexpectedly. It describes what the speaker observes, so it isn't used for the speaker's own actions.",
+    "meaning_id": "baru saja ... tiba-tiba; tepat ketika ..."
   },
   {
     "id": "ka-nai-ka-no-uchi-ni",
@@ -2883,7 +2982,8 @@
       "time",
       "simultaneity"
     ],
-    "notes": "The same verb is repeated in positive and negative: it's unclear whether A has even finished before B happens. Describes observed events."
+    "notes": "The same verb is repeated in positive and negative: it's unclear whether A has even finished before B happens. Describes observed events.",
+    "meaning_id": "begitu ... langsung; sebelum sempat ..."
   },
   {
     "id": "kiri",
@@ -2913,7 +3013,8 @@
       "limitation",
       "time"
     ],
-    "notes": "Verb-ta + きり: something happened and the expected follow-up never came (often with ない). Noun + きり: 'only' (一度きり, 二人きり). Casual: 〜っきり."
+    "notes": "Verb-ta + きり: something happened and the expected follow-up never came (often with ない). Noun + きり: 'only' (一度きり, 二人きり). Casual: 〜っきり.",
+    "meaning_id": "sejak ... dan tidak berlanjut; hanya; sebatas"
   },
   {
     "id": "ge",
@@ -2944,7 +3045,8 @@
       "emotion",
       "written"
     ],
-    "notes": "Describes a feeling visible in someone's face or manner; conjugates like a na-adjective (〜げな, 〜げに). Rather literary."
+    "notes": "Describes a feeling visible in someone's face or manner; conjugates like a na-adjective (〜げな, 〜げに). Rather literary.",
+    "meaning_id": "tampak ...; terlihat memiliki kesan ..."
   },
   {
     "id": "kko-nai",
@@ -2970,7 +3072,8 @@
       "negation",
       "casual"
     ],
-    "notes": "Casual speech only; often with potential verbs (できっこない, 分かりっこない). A casual equivalent of 〜わけがない."
+    "notes": "Casual speech only; often with potential verbs (できっこない, 分かりっこない). A casual equivalent of 〜わけがない.",
+    "meaning_id": "tidak mungkin sama sekali; mustahil"
   },
   {
     "id": "dokoro-ka",
@@ -3000,7 +3103,8 @@
       "contrast",
       "emphasis"
     ],
-    "notes": "Either the reality is the opposite of A, or not even something lesser than A is possible (AどころかBも〜ない)."
+    "notes": "Either the reality is the opposite of A, or not even something lesser than A is possible (AどころかBも〜ない).",
+    "meaning_id": "jauh dari ...; apalagi; justru sebaliknya"
   },
   {
     "id": "dokoro-de-wa-nai",
@@ -3025,7 +3129,8 @@
       "negation",
       "emphasis"
     ],
-    "notes": "The circumstances make A impossible or unthinkable right now. Casual: 〜どころじゃない."
+    "notes": "The circumstances make A impossible or unthinkable right now. Casual: 〜どころじゃない.",
+    "meaning_id": "bukan saatnya untuk ...; tidak mungkin membicarakan ..."
   },
   {
     "id": "to-wa-kagiranai",
@@ -3051,7 +3156,8 @@
       "negation",
       "possibility"
     ],
-    "notes": "Denies that something is always true; often with 必ずしも or 〜からといって."
+    "notes": "Denies that something is always true; often with 必ずしも or 〜からといって.",
+    "meaning_id": "tidak selalu; belum tentu"
   },
   {
     "id": "to-iu-mono-da",
@@ -3081,7 +3187,8 @@
       "emphasis",
       "criticism"
     ],
-    "notes": "A firm opinion about what something really is or how things naturally are. Often used to criticize an attitude."
+    "notes": "A firm opinion about what something really is or how things naturally are. Often used to criticize an attitude.",
+    "meaning_id": "itulah yang disebut ...; memang begitulah ..."
   },
   {
     "id": "to-iu-mono-de-wa-nai",
@@ -3106,7 +3213,8 @@
       "negation",
       "criticism"
     ],
-    "notes": "Rejects an oversimplified belief; often with 〜ばいい or 〜さえ〜ば. 〜というものでもない is a softer variant."
+    "notes": "Rejects an oversimplified belief; often with 〜ばいい or 〜さえ〜ば. 〜というものでもない is a softer variant.",
+    "meaning_id": "bukan berarti bahwa ...; tidak selalu demikian"
   },
   {
     "id": "to-itte-mo",
@@ -3131,7 +3239,8 @@
       "concession",
       "limitation"
     ],
-    "notes": "Corrects or limits what the listener might assume from the first statement. Often followed by たった, ただ or 〜しか〜ない."
+    "notes": "Corrects or limits what the listener might assume from the first statement. Often followed by たった, ただ or 〜しか〜ない.",
+    "meaning_id": "meskipun disebut ...; walaupun saya mengatakan ..."
   },
   {
     "id": "to-ieba-to-iu-to",
@@ -3161,7 +3270,8 @@
       "topic",
       "example"
     ],
-    "notes": "Introduces something closely associated with a topic, or picks up a word just mentioned to shift the conversation. 〜といったら is a more emotional variant."
+    "notes": "Introduces something closely associated with a topic, or picks up a word just mentioned to shift the conversation. 〜といったら is a more emotional variant.",
+    "meaning_id": "berbicara tentang ...; kalau menyebut ..."
   },
   {
     "id": "hoka-nai",
@@ -3186,7 +3296,8 @@
       "obligation",
       "decision"
     ],
-    "notes": "A somewhat formal equivalent of 〜しかない (N3). Variants: 〜ほかはない, 〜よりほかない, 〜ほかしかたがない."
+    "notes": "A somewhat formal equivalent of 〜しかない (N3). Variants: 〜ほかはない, 〜よりほかない, 〜ほかしかたがない.",
+    "meaning_id": "tidak ada pilihan lain selain; terpaksa"
   },
   {
     "id": "mai",
@@ -3212,7 +3323,8 @@
       "intention",
       "conjecture"
     ],
-    "notes": "Written/formal. First person: firm resolve not to (〜ないつもりだ). Others: negative guess (〜ないだろう). する → するまい / すまい. Often 〜まいと思う / 〜まいと決心する."
+    "notes": "Written/formal. First person: firm resolve not to (〜ないつもりだ). Others: negative guess (〜ないだろう). する → するまい / すまい. Often 〜まいと思う / 〜まいと決心する.",
+    "meaning_id": "tidak akan (tekad); mungkin tidak (dugaan)"
   },
   {
     "id": "you-de-wa-nai-ka",
@@ -3237,7 +3349,8 @@
       "invitation",
       "formal"
     ],
-    "notes": "A strong, formal appeal to a group, typical of speeches and editorials. The casual version is 〜(よ)うじゃないか."
+    "notes": "A strong, formal appeal to a group, typical of speeches and editorials. The casual version is 〜(よ)うじゃないか.",
+    "meaning_id": "mari ...!; bagaimana kalau kita ...? (ajakan formal)"
   },
   {
     "id": "mo-kamawazu",
@@ -3262,7 +3375,8 @@
       "manner",
       "criticism"
     ],
-    "notes": "Doing something without minding what people would normally care about (人目, 周囲, 雨). Often implies disapproval."
+    "notes": "Doing something without minding what people would normally care about (人目, 周囲, 雨). Often implies disapproval.",
+    "meaning_id": "tanpa memedulikan; tidak menghiraukan"
   },
   {
     "id": "jou",
@@ -3294,7 +3408,8 @@
       "formal",
       "written"
     ],
-    "notes": "Attaches to Sino-Japanese nouns (歴史上, 経験上, 健康上, 表面上). Read じょう, not うえ."
+    "notes": "Attaches to Sino-Japanese nouns (歴史上, 経験上, 健康上, 表面上). Read じょう, not うえ.",
+    "meaning_id": "dari segi; dalam hal; berdasarkan alasan ..."
   },
   {
     "id": "osore-ga-aru",
@@ -3324,7 +3439,8 @@
       "possibility",
       "formal"
     ],
-    "notes": "For undesirable possibilities; typical of news, weather reports and official warnings. Also written 〜恐れがある. 〜かねない sounds more like the speaker's own judgment."
+    "notes": "For undesirable possibilities; typical of news, weather reports and official warnings. Also written 〜恐れがある. 〜かねない sounds more like the speaker's own judgment.",
+    "meaning_id": "ada risiko bahwa; dikhawatirkan akan ..."
   },
   {
     "id": "sei-ka",
@@ -3354,7 +3470,8 @@
       "reason",
       "conjecture"
     ],
-    "notes": "The speaker isn't sure of the cause. Mostly for bad or neutral results; for good results おかげか is also used."
+    "notes": "The speaker isn't sure of the cause. Mostly for bad or neutral results; for good results おかげか is also used.",
+    "meaning_id": "mungkin karena; barangkali disebabkan oleh"
   },
   {
     "id": "dake-atte-dake-ni",
@@ -3384,7 +3501,8 @@
       "reason",
       "emphasis"
     ],
-    "notes": "だけあって praises a result that matches expectations (often with さすが). だけに also means 'all the more because' and can lead to negative outcomes."
+    "notes": "だけあって praises a result that matches expectations (often with さすが). だけに also means 'all the more because' and can lead to negative outcomes.",
+    "meaning_id": "sesuai dugaan karena; justru karena; pantas saja"
   },
   {
     "id": "dake-no-koto-wa-aru",
@@ -3409,7 +3527,8 @@
       "reason",
       "emphasis"
     ],
-    "notes": "Judges a result as fully justified by the effort, price or reputation; often with さすが. Like 〜だけあって, but placed at the end of the sentence."
+    "notes": "Judges a result as fully justified by the effort, price or reputation; often with さすが. Like 〜だけあって, but placed at the end of the sentence.",
+    "meaning_id": "pantas saja; memang layak; sesuai dengan reputasinya"
   },
   {
     "id": "tatoe-te-mo",
@@ -3440,7 +3559,8 @@
       "condition",
       "emphasis"
     ],
-    "notes": "たとえ signals a hypothetical 'even if' in advance and strengthens it. A more written variant is たとえ〜としても."
+    "notes": "たとえ signals a hypothetical 'even if' in advance and strengthens it. A more written variant is たとえ〜としても.",
+    "meaning_id": "sekalipun; meskipun ..."
   },
   {
     "id": "yara-yara",
@@ -3465,7 +3585,8 @@
       "example",
       "emotion"
     ],
-    "notes": "Lists a few examples among many, often suggesting chaos or mixed feelings. Frequently followed by で + 大変だ / 忙しい."
+    "notes": "Lists a few examples among many, often suggesting chaos or mixed feelings. Frequently followed by で + 大変だ / 忙しい.",
+    "meaning_id": "entah ... entah ...; berbagai hal seperti ... dan ..."
   },
   {
     "id": "zu-ni-sumu-naide-sumu",
@@ -3491,7 +3612,8 @@
       "necessity",
       "negation"
     ],
-    "notes": "Something unpleasant or costly turned out to be unnecessary. する → せずに済む. Compare Noun + で済む, 'be settled with just ...'."
+    "notes": "Something unpleasant or costly turned out to be unnecessary. する → せずに済む. Compare Noun + で済む, 'be settled with just ...'.",
+    "meaning_id": "tidak perlu sampai ...; bisa terhindar dari keharusan ..."
   },
   {
     "id": "you-ni-yotte-wa",
@@ -3516,6 +3638,7 @@
       "condition",
       "manner"
     ],
-    "notes": "Mostly with 考え, 見, 言い, 使い: the result changes with the way A is done. Often offers a positive reinterpretation."
+    "notes": "Mostly with 考え, 見, 言い, 使い: the result changes with the way A is done. Often offers a positive reinterpretation.",
+    "meaning_id": "tergantung bagaimana; bergantung pada cara ..."
   }
 ]
