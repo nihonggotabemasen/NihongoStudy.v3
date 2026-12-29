@@ -1,0 +1,28 @@
+name: Build Indonesian vocabulary meanings
+on:
+  workflow_dispatch:
+  push:
+    branches: [upgrade-indonesia-kanji-grammar]
+    paths:
+      - 'scripts/build_id_glosses.py'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: upgrade-indonesia-kanji-grammar
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Build Indonesian gloss data
+        run: python scripts/build_id_glosses.py
+      - name: Commit generated data
+        run: |
+          git config user.name github-actions[bot]
+          git config user.email 41898282+github-actions[bot]@users.noreply.github.com
+          git add data/id-glosses.json
+          git diff --cached --quiet || git commit -m "Add Indonesian vocabulary meanings"
+          git push
