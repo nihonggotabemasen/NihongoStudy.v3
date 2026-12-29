@@ -2513,19 +2513,19 @@
         "ja": "バスがなかなか来ない。",
         "furigana": "バスがなかなか{来|こ}ない。",
         "en": "The bus just isn't coming.",
-        "id": "The bus just isn't coming."
+        "id": "Busnya tidak kunjung datang."
       },
       {
         "ja": "漢字がなかなか覚えられません。",
         "furigana": "{漢字|かんじ}がなかなか{覚|おぼ}えられません。",
         "en": "I just can't seem to memorize kanji.",
-        "id": "I just can't seem to memorize kanji."
+        "id": "Saya benar-benar sulit menghafal kanji."
       },
       {
         "ja": "子どもがなかなか寝てくれない。",
         "furigana": "{子|こ}どもがなかなか{寝|ね}てくれない。",
         "en": "The kids just won't go to sleep.",
-        "id": "The kids just won't go to sleep."
+        "id": "Anak-anak tidak kunjung mau tidur."
       }
     ],
     "tags": [
@@ -2534,8 +2534,8 @@
     ],
     "notes": "Shows that something doesn't happen as quickly or easily as hoped. With a positive form, なかなか means 'quite' (なかなかおいしい).",
     "meaning_id": "tidak mudah; sulit sekali; tidak kunjung ...",
-    "formation_id": "なかなか + Verb-nai",
-    "notes_id": "Shows that something doesn't happen as quickly or easily as hoped. With a positive form, なかなか means 'quite' (なかなかおいしい)."
+    "formation_id": "なかなか + kata kerja bentuk ない",
+    "notes_id": "Menunjukkan bahwa sesuatu tidak terjadi secepat atau semudah yang diharapkan. Jika diikuti bentuk positif, なかなか berarti 'cukup/sangat', misalnya なかなかおいしい (cukup enak)."
   },
   {
     "id": "zutsu",
@@ -2549,26 +2549,27 @@
         "ja": "りんごを一人に二つずつ配った。",
         "furigana": "りんごを{一人|ひとり}に{二|ふた}つずつ{配|くば}った。",
         "en": "I handed out two apples to each person.",
-        "id": "I handed out two apples to each person."
+        "id": "Saya membagikan dua buah apel kepada setiap orang."
       },
       {
         "ja": "毎日少しずつ漢字を覚えています。",
         "furigana": "{毎日|まいにち}{少|すこ}しずつ{漢字|かんじ}を{覚|おぼ}えています。",
         "en": "I'm learning kanji a little at a time every day.",
-        "id": "I'm learning kanji a little at a time every day."
+        "id": "Saya belajar kanji sedikit demi sedikit setiap hari."
       },
       {
         "ja": "一人ずつ部屋に入ってください。",
         "furigana": "{一人|ひとり}ずつ{部屋|へや}に{入|はい}ってください。",
         "en": "Please enter the room one at a time.",
-        "id": "Please enter the room one at a time."
+        "id": "Silakan masuk ke ruangan satu per satu."
       }
     ],
     "tags": [
       "quantity"
     ],
     "meaning_id": "masing-masing; sedikit demi sedikit",
-    "formation_id": "Noun (quantity) + ずつ"
+    "formation_id": "Nomina (jumlah + kata bantu bilangan) + ずつ",
+    "notes_id": ""
   },
   {
     "id": "mo-emphasis",
@@ -2582,19 +2583,19 @@
         "ja": "昨日は十時間も寝てしまった。",
         "furigana": "{昨日|きのう}は{十|じゅう}{時間|じかん}も{寝|ね}てしまった。",
         "en": "I slept for a whole ten hours yesterday.",
-        "id": "I slept for a whole ten hours yesterday."
+        "id": "Kemarin saya tidur selama sepuluh jam penuh."
       },
       {
         "ja": "このかばんは五万円もするんですか。",
         "furigana": "このかばんは{五|ご}{万|まん}{円|えん}もするんですか。",
         "en": "This bag costs as much as 50,000 yen?",
-        "id": "This bag costs as much as 50,000 yen?"
+        "id": "Tas ini harganya sampai 50.000 yen?"
       },
       {
         "ja": "財布の中に一円もない。",
         "furigana": "{財布|さいふ}の{中|なか}に{一|いち}{円|えん}もない。",
         "en": "I don't have a single yen in my wallet.",
-        "id": "I don't have a single yen in my wallet."
+        "id": "Dompet saya bahkan tidak memiliki satu yen pun."
       }
     ],
     "tags": [
@@ -2603,8 +2604,8 @@
     ],
     "notes": "Shows the speaker feels the amount is large. With 一 + counter and a negative verb, it means 'not even one'.",
     "meaning_id": "sebanyak ...; bahkan tidak satu pun",
-    "formation_id": "Noun (number + counter) + も",
-    "notes_id": "Shows the speaker feels the amount is large. With 一 + counter and a negative verb, it means 'not even one'."
+    "formation_id": "Nomina (angka + kata bantu bilangan) + も",
+    "notes_id": "Menunjukkan bahwa menurut pembicara jumlahnya sangat banyak. Jika digunakan bersama 一 + kata bantu bilangan dan kata kerja negatif, artinya menjadi 'bahkan satu pun tidak'."
   },
   {
     "id": "made-ni",
@@ -2618,19 +2619,19 @@
         "ja": "レポートは金曜日までに出してください。",
         "furigana": "レポートは{金曜日|きんようび}までに{出|だ}してください。",
         "en": "Please hand in the report by Friday.",
-        "id": "Please hand in the report by Friday."
+        "id": "Tolong kumpulkan laporan paling lambat hari Jumat."
       },
       {
         "ja": "六時までに家に帰らなければならない。",
         "furigana": "{六|ろく}{時|じ}までに{家|いえ}に{帰|かえ}らなければならない。",
         "en": "I have to be home by six.",
-        "id": "I have to be home by six."
+        "id": "Saya harus sudah berada di rumah sebelum pukul enam."
       },
       {
         "ja": "暗くなるまでに山を下りよう。",
         "furigana": "{暗|くら}くなるまでに{山|やま}を{下|お}りよう。",
         "en": "Let's get down the mountain before it gets dark.",
-        "id": "Let's get down the mountain before it gets dark."
+        "id": "Ayo turun gunung sebelum hari mulai gelap."
       }
     ],
     "tags": [
@@ -2638,8 +2639,8 @@
     ],
     "notes": "までに marks a deadline for a one-time action; まで marks how long something continues (六時まで働く).",
     "meaning_id": "paling lambat; sebelum batas waktu",
-    "formation_id": "Noun / Verb-dict + までに",
-    "notes_id": "までに marks a deadline for a one-time action; まで marks how long something continues (六時まで働く)."
+    "formation_id": "Nomina / kata kerja bentuk kamus + までに",
+    "notes_id": "までに menandai batas waktu untuk menyelesaikan satu tindakan. Sementara itu, まで menunjukkan durasi berlangsungnya sesuatu, misalnya 六時まで働く (bekerja sampai pukul enam)."
   },
   {
     "id": "koto-ga-aru",
@@ -2653,19 +2654,19 @@
         "ja": "忙しいときは、朝ご飯を食べないことがあります。",
         "furigana": "{忙|いそが}しいときは、{朝|あさ}ご{飯|はん}を{食|た}べないことがあります。",
         "en": "When I'm busy, I sometimes skip breakfast.",
-        "id": "When I'm busy, I sometimes skip breakfast."
+        "id": "Ketika sibuk, terkadang saya melewatkan sarapan."
       },
       {
         "ja": "この道は冬になると、雪で通れなくなることがある。",
         "furigana": "この{道|みち}は{冬|ふゆ}になると、{雪|ゆき}で{通|とお}れなくなることがある。",
         "en": "In winter, this road sometimes becomes impassable because of snow.",
-        "id": "In winter, this road sometimes becomes impassable because of snow."
+        "id": "Pada musim dingin, jalan ini terkadang tidak bisa dilewati karena salju."
       },
       {
         "ja": "週末は家族で料理をすることがある。",
         "furigana": "{週末|しゅうまつ}は{家族|かぞく}で{料理|りょうり}をすることがある。",
         "en": "On weekends, my family sometimes cooks together.",
-        "id": "On weekends, my family sometimes cooks together."
+        "id": "Pada akhir pekan, keluarga saya terkadang memasak bersama."
       }
     ],
     "tags": [
@@ -2674,8 +2675,8 @@
     ],
     "notes": "Takes the dictionary or ない form. With the past form (〜たことがある) it means 'have done before' instead.",
     "meaning_id": "kadang-kadang; ada kalanya",
-    "formation_id": "Verb-dict / Verb-nai + ことがある",
-    "notes_id": "Takes the dictionary or ない form. With the past form (〜たことがある) it means 'have done before' instead."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + ことがある",
+    "notes_id": "Menggunakan kata kerja bentuk kamus atau bentuk ない. Jika menggunakan bentuk lampau (〜たことがある), artinya berubah menjadi 'pernah melakukan'."
   },
   {
     "id": "nai-to-ikenai-nakucha",
@@ -2689,19 +2690,19 @@
         "ja": "明日は早いから、もう寝ないといけない。",
         "furigana": "{明日|あした}は{早|はや}いから、もう{寝|ね}ないといけない。",
         "en": "I have an early start tomorrow, so I need to go to bed now.",
-        "id": "I have an early start tomorrow, so I need to go to bed now."
+        "id": "Besok saya harus berangkat pagi, jadi sekarang saya harus tidur."
       },
       {
         "ja": "あ、もうこんな時間！帰らなくちゃ。",
         "furigana": "あ、もうこんな{時間|じかん}！{帰|かえ}らなくちゃ。",
         "en": "Oh, look at the time! I have to go home.",
-        "id": "Oh, look at the time! I have to go home."
+        "id": "Wah, lihat jam! Saya harus pulang."
       },
       {
         "ja": "この薬は毎日飲まないといけません。",
         "furigana": "この{薬|くすり}は{毎日|まいにち}{飲|の}まないといけません。",
         "en": "You have to take this medicine every day.",
-        "id": "You have to take this medicine every day."
+        "id": "Kamu harus minum obat ini setiap hari."
       }
     ],
     "tags": [
@@ -2710,8 +2711,8 @@
     ],
     "notes": "Everyday alternatives to なければならない. なくちゃ comes from なくては; なきゃ (from なければ) is also very common.",
     "meaning_id": "harus; wajib (bentuk percakapan)",
-    "formation_id": "Verb-nai + といけない / Verb-nai stem + なくちゃ",
-    "notes_id": "Everyday alternatives to なければならない. なくちゃ comes from なくては; なきゃ (from なければ) is also very common."
+    "formation_id": "Kata kerja bentuk ない + といけない / akar kata kerja bentuk ない + なくちゃ",
+    "notes_id": "Alternatif sehari-hari dari なければならない. なくちゃ berasal dari なくては; bentuk なきゃ (dari なければ) juga sangat umum digunakan."
   },
   {
     "id": "sasete-kudasai",
@@ -2725,19 +2726,19 @@
         "ja": "少し考えさせてください。",
         "furigana": "{少|すこ}し{考|かんが}えさせてください。",
         "en": "Please let me think about it for a bit.",
-        "id": "Please let me think about it for a bit."
+        "id": "Tolong beri saya waktu untuk memikirkannya sebentar."
       },
       {
         "ja": "今日は私に払わせてください。",
         "furigana": "{今日|きょう}は{私|わたし}に{払|はら}わせてください。",
         "en": "Please let me pay today.",
-        "id": "Please let me pay today."
+        "id": "Tolong izinkan saya yang membayar hari ini."
       },
       {
         "ja": "体の調子が悪いので、今日は早く帰らせてください。",
         "furigana": "{体|からだ}の{調子|ちょうし}が{悪|わる}いので、{今日|きょう}は{早|はや}く{帰|かえ}らせてください。",
         "en": "I'm not feeling well, so please let me go home early today.",
-        "id": "I'm not feeling well, so please let me go home early today."
+        "id": "Saya sedang tidak enak badan, jadi tolong izinkan saya pulang lebih awal hari ini."
       }
     ],
     "tags": [
@@ -2746,8 +2747,8 @@
     ],
     "notes": "Built on the causative て-form (する → させて). 〜させていただけませんか is more polite.",
     "meaning_id": "izinkan saya untuk ...",
-    "formation_id": "Verb-nai stem + せてください (Group 1) / Verb-nai stem + させてください (Group 2)",
-    "notes_id": "Built on the causative て-form (する → させて). 〜させていただけませんか is more polite."
+    "formation_id": "Akar kata kerja bentuk ない + せてください (kelompok 1) / akar kata kerja bentuk ない + させてください (kelompok 2)",
+    "notes_id": "Dibentuk dari bentuk て kata kerja kausatif (する → させて). Bentuk 〜させていただけませんか lebih sopan."
   },
   {
     "id": "sonkeigo",
@@ -2762,19 +2763,19 @@
         "ja": "社長は何時ごろいらっしゃいますか。",
         "furigana": "{社長|しゃちょう}は{何|なん}{時|じ}ごろいらっしゃいますか。",
         "en": "Around what time will the company president be here?",
-        "id": "Around what time will the company president be here?"
+        "id": "Kira-kira pukul berapa presiden direktur akan berada di sini?"
       },
       {
         "ja": "先生、どうぞ召し上がってください。",
         "furigana": "{先生|せんせい}、どうぞ{召|め}し{上|あ}がってください。",
         "en": "Please help yourself, sensei.",
-        "id": "Please help yourself, sensei."
+        "id": "Silakan dinikmati, Sensei."
       },
       {
         "ja": "部長は会議でそうおっしゃいました。",
         "furigana": "{部長|ぶちょう}は{会議|かいぎ}でそうおっしゃいました。",
         "en": "The department manager said so at the meeting.",
-        "id": "The department manager said so at the meeting."
+        "id": "Manajer departemen mengatakan hal tersebut dalam rapat."
       }
     ],
     "tags": [
@@ -2783,8 +2784,8 @@
     ],
     "notes": "Raises the actions of people you respect, such as customers, teachers and superiors. Never use it for your own actions.",
     "meaning_id": "bahasa hormat untuk tindakan orang yang dihormati",
-    "formation_id": "いらっしゃる（行く・来る・いる） / 召し上がる（食べる・飲む） / おっしゃる（言う） / なさる（する） / ご覧になる（見る） / くださる（くれる）",
-    "notes_id": "Raises the actions of people you respect, such as customers, teachers and superiors. Never use it for your own actions."
+    "formation_id": "いらっしゃる (行く・来る・いる) / 召し上がる (食べる・飲む) / おっしゃる (言う) / なさる (する) / ご覧になる (見る) / くださる (くれる)",
+    "notes_id": "Meninggikan tindakan orang yang dihormati, seperti pelanggan, guru, dan atasan. Jangan pernah menggunakan bentuk ini untuk tindakan diri sendiri."
   },
   {
     "id": "kenjougo",
@@ -2799,19 +2800,19 @@
         "ja": "明日の午後、そちらに伺います。",
         "furigana": "{明日|あした}の{午後|ごご}、そちらに{伺|うかが}います。",
         "en": "I'll come to your office tomorrow afternoon.",
-        "id": "I'll come to your office tomorrow afternoon."
+        "id": "Besok sore saya akan datang ke kantor Anda."
       },
       {
         "ja": "初めまして。リンと申します。",
         "furigana": "{初|はじ}めまして。リンと{申|もう}します。",
         "en": "Nice to meet you. My name is Lin.",
-        "id": "Nice to meet you. My name is Lin."
+        "id": "Salam kenal. Nama saya Lin."
       },
       {
         "ja": "お手紙、拝見しました。",
         "furigana": "お{手紙|てがみ}、{拝見|はいけん}しました。",
         "en": "I have read your letter.",
-        "id": "I have read your letter."
+        "id": "Saya sudah membaca surat Anda."
       }
     ],
     "tags": [
@@ -2820,8 +2821,8 @@
     ],
     "notes": "Lowers your own actions, or your group's, toward someone you respect. 参る, おる, 申す and いたす also make speech sound formal in general.",
     "meaning_id": "bahasa merendah untuk tindakan diri sendiri",
-    "formation_id": "参る（行く・来る） / おる（いる） / いただく（食べる・飲む・もらう） / 申す（言う） / いたす（する） / 拝見する（見る） / 伺う（聞く・訪ねる）",
-    "notes_id": "Lowers your own actions, or your group's, toward someone you respect. 参る, おる, 申す and いたす also make speech sound formal in general."
+    "formation_id": "参る (行く・来る) / おる (いる) / いただく (食べる・飲む・もらう) / 申す (言う) / いたす (する) / 拝見する (見る) / 伺う (聞く・訪ねる)",
+    "notes_id": "Merendahkan tindakan diri sendiri atau kelompok sendiri di hadapan orang yang dihormati. 参る, おる, 申す, dan いたす juga membuat tuturan terdengar formal secara umum."
   },
   {
     "id": "o-ni-naru",
@@ -2835,19 +2836,19 @@
         "ja": "先生はもうお帰りになりました。",
         "furigana": "{先生|せんせい}はもうお{帰|かえ}りになりました。",
         "en": "The teacher has already gone home.",
-        "id": "The teacher has already gone home."
+        "id": "Guru sudah pulang ke rumah."
       },
       {
         "ja": "この本をお読みになりましたか。",
         "furigana": "この{本|ほん}をお{読|よ}みになりましたか。",
         "en": "Have you read this book?",
-        "id": "Have you read this book?"
+        "id": "Apakah Anda sudah membaca buku ini?"
       },
       {
         "ja": "社長はいつもこのホテルにお泊まりになります。",
         "furigana": "{社長|しゃちょう}はいつもこのホテルにお{泊|と}まりになります。",
         "en": "The company president always stays at this hotel.",
-        "id": "The company president always stays at this hotel."
+        "id": "Presiden direktur perusahaan selalu menginap di hotel ini."
       }
     ],
     "tags": [
@@ -2855,8 +2856,8 @@
     ],
     "notes": "Not used with one-syllable stems (見る, 寝る) or verbs that have special forms (行く → いらっしゃる). する-nouns take ご + Noun + になる (ご利用になる).",
     "meaning_id": "bentuk hormat untuk tindakan orang yang dihormati",
-    "formation_id": "お + Verb-stem + になる",
-    "notes_id": "Not used with one-syllable stems (見る, 寝る) or verbs that have special forms (行く → いらっしゃる). する-nouns take ご + Noun + になる (ご利用になる)."
+    "formation_id": "お + akar kata kerja + になる",
+    "notes_id": "Tidak digunakan dengan akar kata kerja satu suku kata (見る, 寝る) atau kata kerja yang memiliki bentuk khusus (行く → いらっしゃる). Nomina yang berasal dari kata kerja する menggunakan ご + nomina + になる, misalnya ご利用になる."
   },
   {
     "id": "o-suru",
