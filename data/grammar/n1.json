@@ -11,13 +11,13 @@
         "ja": "散歩がてら、駅前の本屋に寄って新刊をのぞいてきた。",
         "furigana": "{散歩|さんぽ}がてら、{駅前|えきまえ}の{本屋|ほんや}に{寄|よ}って{新刊|しんかん}をのぞいてきた。",
         "en": "While out for a walk, I stopped by the bookstore in front of the station to look at the new releases.",
-        "id": "While out for a walk, I stopped by the bookstore in front of the station to look at the new releases."
+        "id": "Saat sedang berjalan-jalan, saya mampir ke toko buku di depan stasiun untuk melihat buku-buku terbaru."
       },
       {
         "ja": "お客さんを駅まで送りがてら、郵便局で小包を出してきた。",
         "furigana": "お{客|きゃく}さんを{駅|えき}まで{送|おく}りがてら、{郵便|ゆうびん}{局|きょく}で{小包|こづつみ}を{出|だ}してきた。",
         "en": "While seeing our guest off to the station, I also sent a parcel at the post office.",
-        "id": "While seeing our guest off to the station, I also sent a parcel at the post office."
+        "id": "Saat mengantar tamu ke stasiun, saya sekalian mengirim paket di kantor pos."
       }
     ],
     "tags": [
@@ -25,9 +25,9 @@
       "purpose"
     ],
     "notes": "One outing serves two purposes; the main clause is usually a movement (行く, 寄る, 歩く). Compare 〜かたがた (formal, greetings and visits) and 〜かたわら (two long-term activities).",
-    "meaning_id": "sambil; sekalian; dalam perjalanan melakukan ...",
-    "formation_id": "Verb-stem / Noun + がてら",
-    "notes_id": "One outing serves two purposes; the main clause is usually a movement (行く, 寄る, 歩く). Compare 〜かたがた (formal, greetings and visits) and 〜かたわら (two long-term activities)."
+    "meaning_id": "sambil; sekalian; dalam kesempatan",
+    "formation_id": "Akar kata kerja / nomina + がてら",
+    "notes_id": "Satu kegiatan bepergian sekaligus memiliki dua tujuan; klausa utama biasanya berupa gerakan seperti 行く, 寄る, atau 歩く. Bandingkan dengan 〜かたがた (formal, untuk salam dan kunjungan) serta 〜かたわら (dua kegiatan jangka panjang)."
   },
   {
     "id": "katawara",
@@ -41,13 +41,13 @@
         "ja": "彼女は会社勤めのかたわら、週末は日本語教室でボランティアをしている。",
         "furigana": "{彼女|かのじょ}は{会社|かいしゃ}{勤|づと}めのかたわら、{週末|しゅうまつ}は{日本語|にほんご}{教室|きょうしつ}でボランティアをしている。",
         "en": "Alongside her office job, she volunteers at a Japanese class on weekends.",
-        "id": "Alongside her office job, she volunteers at a Japanese class on weekends."
+        "id": "Di samping pekerjaan kantornya, dia menjadi relawan di kelas bahasa Jepang pada akhir pekan."
       },
       {
         "ja": "祖父は農業を営むかたわら、地元の歴史を研究して三冊の本にまとめた。",
         "furigana": "{祖父|そふ}は{農業|のうぎょう}を{営|いとな}むかたわら、{地元|じもと}の{歴史|れきし}を{研究|けんきゅう}して{三|さん}{冊|さつ}の{本|ほん}にまとめた。",
         "en": "While running a farm, my grandfather researched local history and compiled it into three books.",
-        "id": "While running a farm, my grandfather researched local history and compiled it into three books."
+        "id": "Sambil mengelola pertanian, kakek saya meneliti sejarah setempat dan merangkumnya menjadi tiga buku."
       }
     ],
     "tags": [
@@ -55,9 +55,9 @@
       "written"
     ],
     "notes": "Two activities pursued in parallel over a long period (a job and a side pursuit), not a one-off action. As a plain noun, かたわら also means 'beside'.",
-    "meaning_id": "sambil juga; di samping pekerjaan atau kegiatan utama",
-    "formation_id": "Verb-dict / Noun + の + かたわら",
-    "notes_id": "Two activities pursued in parallel over a long period (a job and a side pursuit), not a one-off action. As a plain noun, かたわら also means 'beside'."
+    "meaning_id": "sambil juga; di samping pekerjaan utama",
+    "formation_id": "Kata kerja bentuk kamus / nomina + の + かたわら",
+    "notes_id": "Dua kegiatan yang dilakukan secara paralel dalam jangka panjang (pekerjaan dan kegiatan sampingan), bukan tindakan satu kali. Sebagai nomina biasa, かたわら juga berarti 'di samping'."
   },
   {
     "id": "ga-hayai-ka",
@@ -72,19 +72,19 @@
         "ja": "子どもたちは玄関を開けるが早いか、ランドセルを放り出して遊びに行ってしまった。",
         "furigana": "{子|こ}どもたちは{玄関|げんかん}を{開|あ}けるが{早|はや}いか、ランドセルを{放|ほう}り{出|だ}して{遊|あそ}びに{行|い}ってしまった。",
         "en": "No sooner had the children opened the front door than they tossed their school bags aside and ran off to play.",
-        "id": "No sooner had the children opened the front door than they tossed their school bags aside and ran off to play."
+        "id": "Begitu anak-anak membuka pintu depan, mereka langsung melempar tas sekolah dan berlari pergi bermain."
       },
       {
         "ja": "開店のベルが鳴るが早いか、客たちは目当ての売り場へ駆け出した。",
         "furigana": "{開店|かいてん}のベルが{鳴|な}るが{早|はや}いか、{客|きゃく}たちは{目当|めあ}ての{売|う}り{場|ば}へ{駆|か}け{出|だ}した。",
         "en": "The moment the opening bell rang, the customers dashed toward the counters they were after.",
-        "id": "The moment the opening bell rang, the customers dashed toward the counters they were after."
+        "id": "Begitu bel pembukaan berbunyi, para pelanggan bergegas menuju konter yang mereka incar."
       },
       {
         "ja": "彼は給料をもらうが早いか、全部競馬につぎ込んでしまった。",
         "furigana": "{彼|かれ}は{給料|きゅうりょう}をもらうが{早|はや}いか、{全部|ぜんぶ}{競馬|けいば}につぎ{込|こ}んでしまった。",
         "en": "The minute he got his pay, he blew all of it on horse racing.",
-        "id": "The minute he got his pay, he blew all of it on horse racing."
+        "id": "Begitu menerima gaji, dia langsung menghabiskan semuanya untuk pacuan kuda."
       }
     ],
     "tags": [
@@ -93,9 +93,9 @@
       "written"
     ],
     "notes": "The second action follows almost instantly; it states a past fact, never a request or intention. Near-synonyms: 〜や否や (most formal), 〜なり (same subject, often surprising), 〜そばから (repeated).",
-    "meaning_id": "begitu ... langsung; baru saja ... sudah ...",
-    "formation_id": "Verb-dict + が早いか",
-    "notes_id": "The second action follows almost instantly; it states a past fact, never a request or intention. Near-synonyms: 〜や否や (most formal), 〜なり (same subject, often surprising), 〜そばから (repeated)."
+    "meaning_id": "begitu ... langsung; baru saja ... sudah",
+    "formation_id": "Kata kerja bentuk kamus + が早いか",
+    "notes_id": "Tindakan kedua terjadi hampir seketika; menyatakan fakta masa lalu, bukan permintaan atau niat. Sinonim dekat: 〜や否や (paling formal), 〜なり (subjek sama, sering mengejutkan), 〜そばから (berulang)."
   },
   {
     "id": "sura",
@@ -109,19 +109,19 @@
         "ja": "高熱が三日も続き、水を飲むことすらつらかった。",
         "furigana": "{高熱|こうねつ}が{三日|みっか}も{続|つづ}き、{水|みず}を{飲|の}むことすらつらかった。",
         "en": "The high fever lasted three days, and even drinking water was hard.",
-        "id": "The high fever lasted three days, and even drinking water was hard."
+        "id": "Demam tinggi berlangsung selama tiga hari, bahkan minum air pun terasa sulit."
       },
       {
         "ja": "この漢字は、専門家ですら読み間違えることがある。",
         "furigana": "この{漢字|かんじ}は、{専門|せんもん}{家|か}ですら{読|よ}み{間違|まちが}えることがある。",
         "en": "Even specialists sometimes misread this kanji.",
-        "id": "Even specialists sometimes misread this kanji."
+        "id": "Bahkan para ahli terkadang salah membaca kanji ini."
       },
       {
         "ja": "彼は長年連れ添った妻にすら、病気のことを打ち明けなかった。",
         "furigana": "{彼|かれ}は{長年|ながねん}{連|つ}れ{添|そ}った{妻|つま}にすら、{病気|びょうき}のことを{打|う}ち{明|あ}けなかった。",
         "en": "He didn't reveal his illness even to the wife he had been with for so many years.",
-        "id": "He didn't reveal his illness even to the wife he had been with for so many years."
+        "id": "Dia tidak mengungkapkan penyakitnya bahkan kepada istrinya yang telah menemaninya selama bertahun-tahun."
       }
     ],
     "tags": [
@@ -129,9 +129,9 @@
       "written"
     ],
     "notes": "A more literary 〜さえ. Unlike さえ, it is not used in the 〜さえ〜ば ('if only') construction.",
-    "meaning_id": "bahkan; sampai ... pun",
-    "formation_id": "Noun (+ particle) + すら",
-    "notes_id": "A more literary 〜さえ. Unlike さえ, it is not used in the 〜さえ〜ば ('if only') construction."
+    "meaning_id": "bahkan; bahkan ... pun tidak (contoh ekstrem)",
+    "formation_id": "Nomina (+ partikel) + すら",
+    "notes_id": "Bentuk 〜さえ yang lebih bernuansa sastra. Berbeda dari さえ, pola ini tidak digunakan dalam konstruksi 〜さえ〜ば ('asalkan ...')."
   },
   {
     "id": "zukume",
@@ -145,19 +145,19 @@
         "ja": "昇進に結婚、新居の購入と、今年はいいことずくめの一年だった。",
         "furigana": "{昇進|しょうしん}に{結婚|けっこん}、{新居|しんきょ}の{購入|こうにゅう}と、{今年|ことし}はいいことずくめの{一|いち}{年|ねん}だった。",
         "en": "A promotion, a wedding and a new home — this year brought nothing but good things.",
-        "id": "A promotion, a wedding and a new home — this year brought nothing but good things."
+        "id": "Promosi jabatan, pernikahan, dan rumah baru — tahun ini dipenuhi hal-hal baik."
       },
       {
         "ja": "黒ずくめの服を着た男が、店の前をうろうろしている。",
         "furigana": "{黒|くろ}ずくめの{服|ふく}を{着|き}た{男|おとこ}が、{店|みせ}の{前|まえ}をうろうろしている。",
         "en": "A man dressed all in black is loitering in front of the shop.",
-        "id": "A man dressed all in black is loitering in front of the shop."
+        "id": "Seorang pria berpakaian serba hitam sedang berkeliaran di depan toko."
       },
       {
         "ja": "規則ずくめの寮生活に、入学早々うんざりしてしまった。",
         "furigana": "{規則|きそく}ずくめの{寮|りょう}{生活|せいかつ}に、{入学|にゅうがく}{早々|そうそう}うんざりしてしまった。",
         "en": "Right after enrolling, I was already fed up with dorm life and its endless rules.",
-        "id": "Right after enrolling, I was already fed up with dorm life and its endless rules."
+        "id": "Baru saja masuk, saya sudah muak dengan kehidupan asrama dan peraturannya yang tak ada habisnya."
       }
     ],
     "tags": [
@@ -165,9 +165,9 @@
       "state"
     ],
     "notes": "Works with a limited set of nouns (黒, いいこと, 規則, ごちそう, 結構). Unlike だらけ or まみれ it can be positive and does not mean physically covered.",
-    "meaning_id": "penuh dengan; seluruhnya terdiri atas; serba ...",
-    "formation_id": "Noun + ずくめ",
-    "notes_id": "Works with a limited set of nouns (黒, いいこと, 規則, ごちそう, 結構). Unlike だらけ or まみれ it can be positive and does not mean physically covered."
+    "meaning_id": "serba; penuh dengan; satu demi satu (seluruhnya ...)",
+    "formation_id": "Nomina + ずくめ",
+    "notes_id": "Digunakan dengan kelompok nomina terbatas (黒, いいこと, 規則, ごちそう, 結構). Berbeda dengan だらけ atau まみれ, pola ini dapat bermakna positif dan tidak berarti tertutup secara fisik."
   },
   {
     "id": "tara-saigo-ga-saigo",
@@ -182,19 +182,19 @@
         "ja": "この子は一度泣き出したら最後、何をしても一時間は泣きやまない。",
         "furigana": "この{子|こ}は{一度|いちど}{泣|な}き{出|だ}したら{最後|さいご}、{何|なに}をしても{一|いち}{時間|じかん}は{泣|な}きやまない。",
         "en": "Once this child starts crying, nothing will stop her for an hour.",
-        "id": "Once this child starts crying, nothing will stop her for an hour."
+        "id": "Begitu anak ini mulai menangis, tidak ada yang bisa menghentikannya selama satu jam."
       },
       {
         "ja": "あの人に秘密を話したが最後、翌日には社内中に知れ渡っているだろう。",
         "furigana": "あの{人|ひと}に{秘密|ひみつ}を{話|はな}したが{最後|さいご}、{翌日|よくじつ}には{社内|しゃない}{中|じゅう}に{知|し}れ{渡|わた}っているだろう。",
         "en": "If you ever tell him a secret, the whole company will know by the next day.",
-        "id": "If you ever tell him a secret, the whole company will know by the next day."
+        "id": "Jika sampai memberitahunya sebuah rahasia, seluruh perusahaan akan mengetahuinya keesokan harinya."
       },
       {
         "ja": "この契約書に一度判を押したら最後、後から取り消すことはできない。",
         "furigana": "この{契約|けいやく}{書|しょ}に{一|いち}{度|ど}{判|はん}を{押|お}したら{最後|さいご}、{後|あと}から{取|と}り{消|け}すことはできない。",
         "en": "Once you stamp your seal on this contract, you cannot cancel it later.",
-        "id": "Once you stamp your seal on this contract, you cannot cancel it later."
+        "id": "Begitu membubuhkan cap pada kontrak ini, kamu tidak dapat membatalkannya lagi."
       }
     ],
     "tags": [
@@ -203,9 +203,9 @@
       "emphasis"
     ],
     "notes": "The result is bad or irreversible and stated with certainty. 〜が最後 is slightly more literary.",
-    "meaning_id": "sekali ... maka tamat; jika sampai ... tidak ada jalan kembali",
-    "formation_id": "Verb-ta + ら最後 / Verb-ta + が最後",
-    "notes_id": "The result is bad or irreversible and stated with certainty. 〜が最後 is slightly more literary."
+    "meaning_id": "sekali ... maka tidak bisa kembali; jika sampai ..., tamatlah",
+    "formation_id": "Kata kerja bentuk た + ら最後 / kata kerja bentuk た + が最後",
+    "notes_id": "Hasilnya buruk atau tidak dapat dibatalkan dan dinyatakan dengan kepastian. 〜が最後 sedikit lebih bernuansa sastra."
   },
   {
     "id": "te-kara-to-iu-mono",
@@ -219,19 +219,19 @@
         "ja": "犬を飼い始めてからというもの、父は毎朝六時に起きるようになった。",
         "furigana": "{犬|いぬ}を{飼|か}い{始|はじ}めてからというもの、{父|ちち}は{毎朝|まいあさ}{六|ろく}{時|じ}に{起|お}きるようになった。",
         "en": "Ever since we got a dog, my father has been getting up at six every morning.",
-        "id": "Ever since we got a dog, my father has been getting up at six every morning."
+        "id": "Sejak kami memelihara anjing, ayah saya bangun pukul enam setiap pagi."
       },
       {
         "ja": "彼女は留学から戻ってからというもの、見違えるほど積極的になった。",
         "furigana": "{彼女|かのじょ}は{留学|りゅうがく}から{戻|もど}ってからというもの、{見違|みちが}えるほど{積極|せっきょく}{的|てき}になった。",
         "en": "Ever since she came back from studying abroad, she has become remarkably outgoing.",
-        "id": "Ever since she came back from studying abroad, she has become remarkably outgoing."
+        "id": "Sejak kembali dari belajar di luar negeri, dia menjadi sangat terbuka dan mudah bergaul."
       },
       {
         "ja": "スマートフォンを手にしてからというもの、紙の本をほとんど読まなくなった。",
         "furigana": "スマートフォンを{手|て}にしてからというもの、{紙|かみ}の{本|ほん}をほとんど{読|よ}まなくなった。",
         "en": "Ever since I got a smartphone, I've hardly read any paper books.",
-        "id": "Ever since I got a smartphone, I've hardly read any paper books."
+        "id": "Sejak memiliki ponsel pintar, saya hampir tidak pernah membaca buku cetak."
       }
     ],
     "tags": [
@@ -239,9 +239,9 @@
       "change"
     ],
     "notes": "Stresses a marked, lasting change that began with the event; more emotional than the neutral 〜て以来.",
-    "meaning_id": "sejak saat ...; semenjak ...",
-    "formation_id": "Verb-te + からというもの",
-    "notes_id": "Stresses a marked, lasting change that began with the event; more emotional than the neutral 〜て以来."
+    "meaning_id": "sejak saat itu; semenjak",
+    "formation_id": "Kata kerja bentuk て + からというもの",
+    "notes_id": "Menekankan perubahan besar dan berkelanjutan yang dimulai sejak peristiwa tersebut; lebih emosional daripada 〜て以来 yang netral."
   },
   {
     "id": "te-yamanai",
@@ -255,19 +255,19 @@
         "ja": "皆様のご健康とご多幸を心より願ってやみません。",
         "furigana": "{皆様|みなさま}のご{健康|けんこう}とご{多幸|たこう}を{心|こころ}より{願|ねが}ってやみません。",
         "en": "I sincerely wish you all good health and happiness.",
-        "id": "I sincerely wish you all good health and happiness."
+        "id": "Saya sungguh berharap kalian semua selalu sehat dan bahagia."
       },
       {
         "ja": "恩師は、私が今も尊敬してやまない人物だ。",
         "furigana": "{恩師|おんし}は、{私|わたし}が{今|いま}も{尊敬|そんけい}してやまない{人物|じんぶつ}だ。",
         "en": "My former teacher is someone I still deeply respect.",
-        "id": "My former teacher is someone I still deeply respect."
+        "id": "Mantan guru saya adalah seseorang yang hingga kini sangat saya hormati."
       },
       {
         "ja": "この作家は、生涯故郷の海を愛してやまなかったという。",
         "furigana": "この{作家|さっか}は、{生涯|しょうがい}{故郷|こきょう}の{海|うみ}を{愛|あい}してやまなかったという。",
         "en": "This writer is said to have loved the sea of his hometown all his life.",
-        "id": "This writer is said to have loved the sea of his hometown all his life."
+        "id": "Konon penulis ini mencintai laut kampung halamannya sepanjang hidupnya."
       }
     ],
     "tags": [
@@ -276,9 +276,9 @@
       "written"
     ],
     "notes": "Used with verbs of feeling such as 願う, 祈る, 愛する, 尊敬する, 期待する. Typical of speeches, letters and formal writing.",
-    "meaning_id": "tidak pernah berhenti; sungguh-sungguh (berharap, menghormati, mencintai)",
-    "formation_id": "Verb-te + やまない",
-    "notes_id": "Used with verbs of feeling such as 願う, 祈る, 愛する, 尊敬する, 期待する. Typical of speeches, letters and formal writing."
+    "meaning_id": "terus-menerus; dengan tulus; sangat (harapan, hormat, cinta)",
+    "formation_id": "Kata kerja bentuk て + やまない",
+    "notes_id": "Digunakan bersama kata kerja perasaan seperti 願う, 祈る, 愛する, 尊敬する, dan 期待する. Khas dalam pidato, surat, dan tulisan formal."
   },
   {
     "id": "to-aimatte",
@@ -293,19 +293,19 @@
         "ja": "色づいた紅葉が澄んだ秋空と相まって、息をのむような景色をつくり出していた。",
         "furigana": "{色|いろ}づいた{紅葉|こうよう}が{澄|す}んだ{秋空|あきぞら}と{相|あい}まって、{息|いき}をのむような{景色|けしき}をつくり{出|だ}していた。",
         "en": "The red autumn leaves, together with the clear autumn sky, created a breathtaking view.",
-        "id": "The red autumn leaves, together with the clear autumn sky, created a breathtaking view."
+        "id": "Daun musim gugur yang merah, dipadukan dengan langit musim gugur yang cerah, menciptakan pemandangan yang menakjubkan."
       },
       {
         "ja": "円安に規制緩和も相まって、訪日客の数は過去最高を記録した。",
         "furigana": "{円安|えんやす}に{規制|きせい}{緩和|かんわ}も{相|あい}まって、{訪日|ほうにち}{客|きゃく}の{数|かず}は{過去|かこ}{最高|さいこう}を{記録|きろく}した。",
         "en": "The weak yen, coupled with deregulation, pushed the number of visitors to Japan to a record high.",
-        "id": "The weak yen, coupled with deregulation, pushed the number of visitors to Japan to a record high."
+        "id": "Nilai yen yang lemah, ditambah deregulasi, mendorong jumlah pengunjung ke Jepang mencapai rekor tertinggi."
       },
       {
         "ja": "誠実な人柄と確かな技術が相まって、彼の店は地元で厚い信頼を得ている。",
         "furigana": "{誠実|せいじつ}な{人柄|ひとがら}と{確|たし}かな{技術|ぎじゅつ}が{相|あい}まって、{彼|かれ}の{店|みせ}は{地元|じもと}で{厚|あつ}い{信頼|しんらい}を{得|え}ている。",
         "en": "His sincere character combined with solid skills has earned his shop deep trust locally.",
-        "id": "His sincere character combined with solid skills has earned his shop deep trust locally."
+        "id": "Karakter tulusnya yang dipadukan dengan keterampilan yang solid membuat tokonya sangat dipercaya masyarakat setempat."
       }
     ],
     "tags": [
@@ -314,9 +314,9 @@
       "written"
     ],
     "notes": "Two factors reinforce each other to produce a stronger effect. Also AとBが相まって and 〜も相まって.",
-    "meaning_id": "ditambah dengan; berpadu dengan",
-    "formation_id": "Noun + と相まって / Noun + も相まって",
-    "notes_id": "Two factors reinforce each other to produce a stronger effect. Also AとBが相まって and 〜も相まって."
+    "meaning_id": "dikombinasikan dengan; ditambah dengan",
+    "formation_id": "Nomina + と相まって / nomina + も相まって",
+    "notes_id": "Dua faktor saling memperkuat sehingga menghasilkan dampak yang lebih besar. Bentuk lain: AとBが相まって dan 〜も相まって."
   },
   {
     "id": "tomo-naru-to-tomo-nareba",
@@ -330,19 +330,19 @@
         "ja": "大企業の社長ともなると、分刻みのスケジュールで動かなければならない。",
         "furigana": "{大|だい}{企業|きぎょう}の{社長|しゃちょう}ともなると、{分|ふん}{刻|きざ}みのスケジュールで{動|うご}かなければならない。",
         "en": "When you're the president of a big company, you have to work to a minute-by-minute schedule.",
-        "id": "When you're the president of a big company, you have to work to a minute-by-minute schedule."
+        "id": "Ketika menjadi presiden perusahaan besar, kamu harus bekerja dengan jadwal yang diatur hingga menit demi menit."
       },
       {
         "ja": "十二月ともなれば、この辺りの山はすっかり雪に覆われる。",
         "furigana": "{十二月|じゅうにがつ}ともなれば、この{辺|あた}りの{山|やま}はすっかり{雪|ゆき}に{覆|おお}われる。",
         "en": "Come December, the mountains around here are completely covered in snow.",
-        "id": "Come December, the mountains around here are completely covered in snow."
+        "id": "Begitu memasuki bulan Desember, pegunungan di sekitar sini sepenuhnya tertutup salju."
       },
       {
         "ja": "子どもが三人ともなると、毎月の食費だけでも相当な額になる。",
         "furigana": "{子|こ}どもが{三|さん}{人|にん}ともなると、{毎月|まいつき}の{食費|しょくひ}だけでも{相当|そうとう}な{額|がく}になる。",
         "en": "Once you have three children, the monthly food bill alone is considerable.",
-        "id": "Once you have three children, the monthly food bill alone is considerable."
+        "id": "Begitu memiliki tiga anak, biaya makanan bulanan saja sudah sangat besar."
       }
     ],
     "tags": [
@@ -350,9 +350,9 @@
       "standpoint"
     ],
     "notes": "The noun marks a notably high status, time or amount; the rest states what naturally comes with it.",
-    "meaning_id": "ketika mencapai tahap ...; begitu sudah menjadi ...",
-    "formation_id": "Noun / Verb-dict + ともなると / Noun / Verb-dict + ともなれば",
-    "notes_id": "The noun marks a notably high status, time or amount; the rest states what naturally comes with it."
+    "meaning_id": "ketika mencapai; begitu berada pada tingkat/tahap tertentu",
+    "formation_id": "Nomina / kata kerja bentuk kamus + ともなると / nomina / kata kerja bentuk kamus + ともなれば",
+    "notes_id": "Nomina menandai status, waktu, atau jumlah yang tergolong tinggi; bagian selanjutnya menyatakan hal yang secara alami menyertainya."
   },
   {
     "id": "nara-de-wa",
