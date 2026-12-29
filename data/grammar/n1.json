@@ -2194,19 +2194,19 @@
         "ja": "子どもならいざしらず、大人がこんな簡単な漢字も読めないとは情けない。",
         "furigana": "{子|こ}どもならいざしらず、{大人|おとな}がこんな{簡単|かんたん}な{漢字|かんじ}も{読|よ}めないとは{情|なさ}けない。",
         "en": "It would be one thing for a child, but it's shameful that an adult can't read such simple kanji.",
-        "id": "It would be one thing for a child, but it's shameful that an adult can't read such simple kanji."
+        "id": "Jika anak kecil yang melakukannya, mungkin bisa dimaklumi, tetapi memalukan jika orang dewasa tidak bisa membaca kanji semudah itu."
       },
       {
         "ja": "昔はいざしらず、今の時代に手書きの履歴書にこだわる必要はないだろう。",
         "furigana": "{昔|むかし}はいざしらず、{今|いま}の{時代|じだい}に{手書|てが}きの{履歴|りれき}{書|しょ}にこだわる{必要|ひつよう}はないだろう。",
         "en": "Things may have been different in the past, but nowadays there's no need to insist on handwritten résumés.",
-        "id": "Things may have been different in the past, but nowadays there's no need to insist on handwritten résumés."
+        "id": "Keadaan mungkin berbeda pada masa lalu, tetapi sekarang tidak perlu bersikeras menggunakan CV tulisan tangan."
       },
       {
         "ja": "素人ならいざしらず、プロの料理人が塩と砂糖を間違えるなんて。",
         "furigana": "{素人|しろうと}ならいざしらず、プロの{料理|りょうり}{人|にん}が{塩|しお}と{砂糖|さとう}を{間違|まちが}えるなんて。",
         "en": "Maybe for an amateur, but a professional chef mixing up salt and sugar?",
-        "id": "Maybe for an amateur, but a professional chef mixing up salt and sugar?"
+        "id": "Kalau seorang amatir mungkin bisa dimaklumi, tetapi koki profesional yang tertukar garam dan gula?"
       }
     ],
     "tags": [
@@ -2214,9 +2214,9 @@
       "criticism"
     ],
     "notes": "The first case could be excused or is unknown; the actual case is judged more strictly. Close to 〜ならまだしも, but more literary.",
-    "meaning_id": "mungkin berbeda untuk ..., tetapi; saya tidak tahu tentang ..., namun ...",
-    "formation_id": "Noun + ならいざしらず / Noun + はいざしらず / Verb-plain + (の) + ならいざしらず",
-    "notes_id": "The first case could be excused or is unknown; the actual case is judged more strictly. Close to 〜ならまだしも, but more literary."
+    "meaning_id": "kalau untuk ... mungkin lain cerita; saya tidak tahu tentang ..., tetapi",
+    "formation_id": "Nomina + ならいざしらず / nomina + はいざしらず / kata kerja bentuk biasa + (の) + ならいざしらず",
+    "notes_id": "Kasus pertama mungkin dapat dimaklumi atau tidak diketahui; kasus sebenarnya dinilai dengan standar yang lebih ketat. Mirip dengan 〜ならまだしも, tetapi lebih bernuansa sastra."
   },
   {
     "id": "nara-mada-shimo",
@@ -2230,19 +2230,19 @@
         "ja": "一度ならまだしも、同じミスを三度も繰り返すのは問題だ。",
         "furigana": "{一|いち}{度|ど}ならまだしも、{同|おな}じミスを{三|さん}{度|ど}も{繰|く}り{返|かえ}すのは{問題|もんだい}だ。",
         "en": "Once would be one thing, but repeating the same mistake three times is a problem.",
-        "id": "Once would be one thing, but repeating the same mistake three times is a problem."
+        "id": "Jika hanya sekali, mungkin masih bisa dimaklumi, tetapi mengulangi kesalahan yang sama tiga kali adalah masalah."
       },
       {
         "ja": "遅刻するならまだしも、連絡もせずに休むのは社会人として失格だ。",
         "furigana": "{遅刻|ちこく}するならまだしも、{連絡|れんらく}もせずに{休|やす}むのは{社会|しゃかい}{人|じん}として{失格|しっかく}だ。",
         "en": "Being late is one thing, but skipping work without even calling is unacceptable for a working adult.",
-        "id": "Being late is one thing, but skipping work without even calling is unacceptable for a working adult."
+        "id": "Terlambat mungkin masih bisa dimaklumi, tetapi tidak masuk kerja tanpa menelepon sama sekali tidak dapat diterima bagi seorang pekerja dewasa."
       },
       {
         "ja": "冗談で言うならまだしも、本気でそう思っているのなら問題だ。",
         "furigana": "{冗談|じょうだん}で{言|い}うならまだしも、{本気|ほんき}でそう{思|おも}っているのなら{問題|もんだい}だ。",
         "en": "If you were joking, that'd be one thing, but if you really think that, it's a problem.",
-        "id": "If you were joking, that'd be one thing, but if you really think that, it's a problem."
+        "id": "Jika kamu hanya bercanda, mungkin masih bisa dimaklumi, tetapi jika kamu benar-benar berpikir begitu, itu masalah."
       }
     ],
     "tags": [
@@ -2251,9 +2251,9 @@
       "concession"
     ],
     "notes": "The first case is just about tolerable; the real situation is worse. More conversational than 〜ならいざしらず. Variant: 〜はまだしも.",
-    "meaning_id": "kalau hanya ..., masih bisa dimaklumi; tetapi ...",
-    "formation_id": "Noun + ならまだしも / Verb-plain + (の) + ならまだしも",
-    "notes_id": "The first case is just about tolerable; the real situation is worse. More conversational than 〜ならいざしらず. Variant: 〜はまだしも."
+    "meaning_id": "jika ... mungkin masih bisa dimaklumi, tetapi",
+    "formation_id": "Nomina + ならまだしも / kata kerja bentuk biasa + (の) + ならまだしも",
+    "notes_id": "Kasus pertama masih dapat ditoleransi; keadaan yang sebenarnya jauh lebih buruk. Lebih umum dalam percakapan daripada 〜ならいざしらず. Variasi: 〜はまだしも."
   },
   {
     "id": "nari",
@@ -2267,19 +2267,19 @@
         "ja": "娘は学校から帰ってくるなり、自分の部屋に閉じこもってしまった。",
         "furigana": "{娘|むすめ}は{学校|がっこう}から{帰|かえ}ってくるなり、{自分|じぶん}の{部屋|へや}に{閉|と}じこもってしまった。",
         "en": "The moment my daughter got home from school, she shut herself up in her room.",
-        "id": "The moment my daughter got home from school, she shut herself up in her room."
+        "id": "Begitu putri saya pulang sekolah, dia langsung mengurung diri di kamarnya."
       },
       {
         "ja": "彼は受話器を取るなり、大声で怒鳴り始めた。",
         "furigana": "{彼|かれ}は{受話器|じゅわき}を{取|と}るなり、{大声|おおごえ}で{怒鳴|どな}り{始|はじ}めた。",
         "en": "As soon as he picked up the phone, he started shouting.",
-        "id": "As soon as he picked up the phone, he started shouting."
+        "id": "Begitu mengangkat telepon, dia langsung mulai berteriak."
       },
       {
         "ja": "父は一口食べるなり、「懐かしい味だ」とつぶやいた。",
         "furigana": "{父|ちち}は{一口|ひとくち}{食|た}べるなり、「{懐|なつ}かしい{味|あじ}だ」とつぶやいた。",
         "en": "My father took one bite and immediately murmured, 'This tastes like the old days.'",
-        "id": "My father took one bite and immediately murmured, 'This tastes like the old days.'"
+        "id": "Ayah saya mencicipi satu suapan lalu langsung bergumam, 'Rasanya seperti masakan zaman dulu.'"
       }
     ],
     "tags": [
@@ -2287,9 +2287,9 @@
       "sequence"
     ],
     "notes": "Both actions are by the same (usually third-person) subject, and the second is often unexpected. Not for the speaker's own actions or future plans. Differs from 〜なり〜なり and 〜なりに.",
-    "meaning_id": "begitu ... langsung; segera setelah",
-    "formation_id": "Verb-dict + なり",
-    "notes_id": "Both actions are by the same (usually third-person) subject, and the second is often unexpected. Not for the speaker's own actions or future plans. Differs from 〜なり〜なり and 〜なりに."
+    "meaning_id": "begitu; segera setelah; tepat pada saat",
+    "formation_id": "Kata kerja bentuk kamus + なり",
+    "notes_id": "Kedua tindakan dilakukan oleh subjek yang sama (biasanya orang ketiga), dan tindakan kedua sering tidak terduga. Tidak digunakan untuk tindakan diri sendiri atau rencana masa depan. Berbeda dari 〜なり〜なり dan 〜なりに."
   },
   {
     "id": "nari-nari",
@@ -2303,19 +2303,19 @@
         "ja": "分からないことがあれば、先生に聞くなり辞書で調べるなりしなさい。",
         "furigana": "{分|わ}からないことがあれば、{先生|せんせい}に{聞|き}くなり{辞書|じしょ}で{調|しら}べるなりしなさい。",
         "en": "If there's something you don't understand, either ask your teacher or look it up in a dictionary.",
-        "id": "If there's something you don't understand, either ask your teacher or look it up in a dictionary."
+        "id": "Jika ada sesuatu yang tidak kamu pahami, tanyakan kepada guru atau cari di kamus."
       },
       {
         "ja": "週末は、映画なり買い物なり、好きなことをして過ごすといい。",
         "furigana": "{週末|しゅうまつ}は、{映画|えいが}なり{買|か}い{物|もの}なり、{好|す}きなことをして{過|す}ごすといい。",
         "en": "On the weekend, spend your time doing whatever you like — a movie, shopping, anything.",
-        "id": "On the weekend, spend your time doing whatever you like — a movie, shopping, anything."
+        "id": "Pada akhir pekan, lakukan apa pun yang kamu suka — menonton film, berbelanja, atau kegiatan lainnya."
       },
       {
         "ja": "結果が出たら、電話なりメールなりで知らせてください。",
         "furigana": "{結果|けっか}が{出|で}たら、{電話|でんわ}なりメールなりで{知|し}らせてください。",
         "en": "When the results come out, please let me know by phone, email or whatever.",
-        "id": "When the results come out, please let me know by phone, email or whatever."
+        "id": "Ketika hasilnya keluar, tolong beri tahu saya melalui telepon, email, atau cara lainnya."
       }
     ],
     "tags": [
@@ -2323,9 +2323,9 @@
       "suggestion"
     ],
     "notes": "Gives sample options and is usually followed by a suggestion, request or command, not a past event. A single 〜なり can mean 'or something' (お茶なり).",
-    "meaning_id": "entah A atau B; pilih A atau B",
-    "formation_id": "Noun + なり + Noun + なり / Verb-dict + なり + Verb-dict + なり",
-    "notes_id": "Gives sample options and is usually followed by a suggestion, request or command, not a past event. A single 〜なり can mean 'or something' (お茶なり)."
+    "meaning_id": "entah A atau B; A atau B atau semacamnya",
+    "formation_id": "Nomina + なり + nomina + なり / kata kerja bentuk kamus + なり + kata kerja bentuk kamus + なり",
+    "notes_id": "Memberikan beberapa pilihan sebagai contoh dan biasanya diikuti saran, permintaan, atau perintah, bukan peristiwa masa lalu. Satu 〜なり dapat berarti 'atau semacamnya' (お茶なり)."
   },
   {
     "id": "nari-ni-nari-no",
@@ -2339,19 +2339,19 @@
         "ja": "子どもは子どもなりに、親のことを心配しているものだ。",
         "furigana": "{子|こ}どもは{子|こ}どもなりに、{親|おや}のことを{心配|しんぱい}しているものだ。",
         "en": "Children, in their own way, worry about their parents.",
-        "id": "Children, in their own way, worry about their parents."
+        "id": "Anak-anak juga mengkhawatirkan orang tua mereka dengan caranya sendiri."
       },
       {
         "ja": "自分なりに努力したつもりだが、結果は思わしくなかった。",
         "furigana": "{自分|じぶん}なりに{努力|どりょく}したつもりだが、{結果|けっか}は{思|おも}わしくなかった。",
         "en": "I thought I'd tried my best in my own way, but the results were disappointing.",
-        "id": "I thought I'd tried my best in my own way, but the results were disappointing."
+        "id": "Saya merasa sudah berusaha sebaik mungkin dengan kemampuan saya sendiri, tetapi hasilnya mengecewakan."
       },
       {
         "ja": "狭い部屋には狭いなりの良さがある。",
         "furigana": "{狭|せま}い{部屋|へや}には{狭|せま}いなりの{良|よ}さがある。",
         "en": "A small room has its own merits precisely because it's small.",
-        "id": "A small room has its own merits precisely because it's small."
+        "id": "Kamar kecil memiliki kelebihannya sendiri justru karena ukurannya kecil."
       }
     ],
     "tags": [
@@ -2361,8 +2361,8 @@
     ],
     "notes": "Accepts a limitation (age, ability, size) and says something is done or valued within it. Can sound condescending if used about a superior.",
     "meaning_id": "dengan caranya sendiri; sesuai kemampuan atau batas masing-masing",
-    "formation_id": "Noun + なりに / Noun + なりの + Noun / i-Adj + なりに / Verb-plain + なりに",
-    "notes_id": "Accepts a limitation (age, ability, size) and says something is done or valued within it. Can sound condescending if used about a superior."
+    "formation_id": "Nomina + なりに / nomina + なりの + nomina / kata sifat-i + なりに / kata kerja bentuk biasa + なりに",
+    "notes_id": "Menerima keterbatasan (usia, kemampuan, ukuran) dan menyatakan bahwa sesuatu dilakukan atau dihargai dalam batas tersebut. Jika digunakan untuk atasan, dapat terdengar merendahkan."
   },
   {
     "id": "ni-wa-ataranai",
@@ -2377,19 +2377,19 @@
         "ja": "彼の実力を考えれば、今回の優勝は驚くには当たらない。",
         "furigana": "{彼|かれ}の{実力|じつりょく}を{考|かんが}えれば、{今回|こんかい}の{優勝|ゆうしょう}は{驚|おどろ}くには{当|あ}たらない。",
         "en": "Considering his ability, his victory this time is nothing to be surprised about.",
-        "id": "Considering his ability, his victory this time is nothing to be surprised about."
+        "id": "Melihat kemampuannya, kemenangan kali ini bukanlah sesuatu yang perlu dikejutkan."
       },
       {
         "ja": "新人のうちは誰でも失敗するものだから、それほど責めるには当たらない。",
         "furigana": "{新人|しんじん}のうちは{誰|だれ}でも{失敗|しっぱい}するものだから、それほど{責|せ}めるには{当|あ}たらない。",
         "en": "Everyone makes mistakes as a newcomer, so there's no need to blame him that much.",
-        "id": "Everyone makes mistakes as a newcomer, so there's no need to blame him that much."
+        "id": "Semua orang pernah melakukan kesalahan ketika masih baru, jadi tidak perlu menyalahkannya sedemikian rupa."
       },
       {
         "ja": "多少の遅れは想定内であり、心配するには当たらない。",
         "furigana": "{多少|たしょう}の{遅|おく}れは{想定|そうてい}{内|ない}であり、{心配|しんぱい}するには{当|あ}たらない。",
         "en": "A slight delay was expected, so there's no cause for concern.",
-        "id": "A slight delay was expected, so there's no cause for concern."
+        "id": "Sedikit keterlambatan sudah diperkirakan, jadi tidak ada alasan untuk khawatir."
       }
     ],
     "tags": [
@@ -2397,9 +2397,9 @@
       "negation"
     ],
     "notes": "Used with verbs of reaction: 驚く, 責める, 非難する, 心配する, 悲しむ, 賞賛する. The situation doesn't warrant that reaction.",
-    "meaning_id": "tidak perlu; tidak sampai pantas untuk ...",
-    "formation_id": "Verb-dict + には当たらない / Noun + には当たらない",
-    "notes_id": "Used with verbs of reaction: 驚く, 責める, 非難する, 心配する, 悲しむ, 賞賛する. The situation doesn't warrant that reaction."
+    "meaning_id": "tidak perlu; tidak layak untuk (terkejut, dan sebagainya)",
+    "formation_id": "Kata kerja bentuk kamus + には当たらない / nomina + には当たらない",
+    "notes_id": "Digunakan bersama kata kerja reaksi seperti 驚く, 責める, 非難する, 心配する, 悲しむ, dan 賞賛する. Situasinya tidak cukup untuk membenarkan reaksi tersebut."
   },
   {
     "id": "ni-atte",
@@ -2413,19 +2413,19 @@
         "ja": "物価が上がり続ける状況にあって、家計の見直しは避けられない。",
         "furigana": "{物価|ぶっか}が{上|あ}がり{続|つづ}ける{状況|じょうきょう}にあって、{家計|かけい}の{見直|みなお}しは{避|さ}けられない。",
         "en": "With prices continuing to rise, reviewing household finances is unavoidable.",
-        "id": "With prices continuing to rise, reviewing household finances is unavoidable."
+        "id": "Dengan harga yang terus meningkat, meninjau kembali keuangan rumah tangga tidak dapat dihindari."
       },
       {
         "ja": "彼女は逆境にあっても、決して笑顔を絶やさなかった。",
         "furigana": "{彼女|かのじょ}は{逆境|ぎゃっきょう}にあっても、{決|けっ}して{笑顔|えがお}を{絶|た}やさなかった。",
         "en": "Even in adversity, she never stopped smiling.",
-        "id": "Even in adversity, she never stopped smiling."
+        "id": "Bahkan dalam kesulitan, dia tidak pernah berhenti tersenyum."
       },
       {
         "ja": "責任ある立場にあっては、軽率な言動は慎むべきだ。",
         "furigana": "{責任|せきにん}ある{立場|たちば}にあっては、{軽率|けいそつ}な{言動|げんどう}は{慎|つつし}むべきだ。",
         "en": "When you're in a position of responsibility, you should refrain from careless words and actions.",
-        "id": "When you're in a position of responsibility, you should refrain from careless words and actions."
+        "id": "Ketika berada dalam posisi penuh tanggung jawab, kamu seharusnya menghindari perkataan dan tindakan yang ceroboh."
       }
     ],
     "tags": [
@@ -2434,9 +2434,9 @@
       "written"
     ],
     "notes": "A formal 〜で / 〜において that stresses being in a special situation. にあっても = 'even in'; にあっては = 'in (such a position)'.",
-    "meaning_id": "dalam situasi; di posisi; pada masa ...",
-    "formation_id": "Noun + にあって(は / も)",
-    "notes_id": "A formal 〜で / 〜において that stresses being in a special situation. にあっても = 'even in'; にあっては = 'in (such a position)'."
+    "meaning_id": "dalam (situasi atau posisi); pada (suatu waktu)",
+    "formation_id": "Nomina + にあって(は / も)",
+    "notes_id": "Bentuk formal dari 〜で / 〜において yang menekankan keberadaan dalam situasi khusus. にあっても berarti 'bahkan dalam ...'; にあっては berarti 'dalam posisi/situasi ...'."
   },
   {
     "id": "ni-kataku-nai",
@@ -2451,19 +2451,19 @@
         "ja": "突然家族を失った遺族の悲しみは、想像に難くない。",
         "furigana": "{突然|とつぜん}{家族|かぞく}を{失|うしな}った{遺族|いぞく}の{悲|かな}しみは、{想像|そうぞう}に{難|かた}くない。",
         "en": "It is not hard to imagine the grief of those who suddenly lost their loved ones.",
-        "id": "It is not hard to imagine the grief of those who suddenly lost their loved ones."
+        "id": "Tidak sulit membayangkan kesedihan orang-orang yang tiba-tiba kehilangan orang yang mereka cintai."
       },
       {
         "ja": "当時の彼がどれほど追い詰められていたかは、察するに難くない。",
         "furigana": "{当時|とうじ}の{彼|かれ}がどれほど{追|お}い{詰|つ}められていたかは、{察|さっ}するに{難|かた}くない。",
         "en": "It's easy to guess how cornered he must have felt at the time.",
-        "id": "It's easy to guess how cornered he must have felt at the time."
+        "id": "Mudah membayangkan betapa terdesaknya perasaan dia saat itu."
       },
       {
         "ja": "この条件で工事を強行すれば、事故が起きることは予想に難くない。",
         "furigana": "この{条件|じょうけん}で{工事|こうじ}を{強行|きょうこう}すれば、{事故|じこ}が{起|お}きることは{予想|よそう}に{難|かた}くない。",
         "en": "If construction is forced through under these conditions, it's easy to foresee an accident.",
-        "id": "If construction is forced through under these conditions, it's easy to foresee an accident."
+        "id": "Jika pembangunan dipaksakan dalam kondisi seperti ini, kecelakaan mudah diperkirakan akan terjadi."
       }
     ],
     "tags": [
@@ -2471,9 +2471,9 @@
       "written"
     ],
     "notes": "Limited to a few words: 想像, 理解, 察する, 予想. Formal written style.",
-    "meaning_id": "tidak sulit untuk; mudah untuk (dibayangkan atau dipahami)",
-    "formation_id": "Verb-dict + に難くない / Noun + に難くない",
-    "notes_id": "Limited to a few words: 想像, 理解, 察する, 予想. Formal written style."
+    "meaning_id": "tidak sulit untuk (membayangkan, memahami)",
+    "formation_id": "Kata kerja bentuk kamus + に難くない / nomina + に難くない",
+    "notes_id": "Terbatas pada beberapa kata: 想像, 理解, 察する, dan 予想. Gaya tulisan formal."
   },
   {
     "id": "ni-shite",
@@ -2487,19 +2487,19 @@
         "ja": "彼女は四十歳にして、初めて小説を書き上げた。",
         "furigana": "{彼女|かのじょ}は{四十歳|よんじゅっさい}にして、{初|はじ}めて{小説|しょうせつ}を{書|か}き{上|あ}げた。",
         "en": "She finished writing her first novel only at the age of forty.",
-        "id": "She finished writing her first novel only at the age of forty."
+        "id": "Dia baru menyelesaikan penulisan novel pertamanya pada usia empat puluh tahun."
       },
       {
         "ja": "このような精密な作業は、熟練の職人にしてはじめて可能になる。",
         "furigana": "このような{精密|せいみつ}な{作業|さぎょう}は、{熟練|じゅくれん}の{職人|しょくにん}にしてはじめて{可能|かのう}になる。",
         "en": "Precision work like this is only possible in the hands of a seasoned craftsman.",
-        "id": "Precision work like this is only possible in the hands of a seasoned craftsman."
+        "id": "Pekerjaan presisi seperti ini hanya mungkin dilakukan oleh pengrajin yang berpengalaman."
       },
       {
         "ja": "彼は医師にして作家でもあり、多方面で活躍している。",
         "furigana": "{彼|かれ}は{医師|いし}にして{作家|さっか}でもあり、{多方面|たほうめん}で{活躍|かつやく}している。",
         "en": "He is both a doctor and a writer, and is active in many fields.",
-        "id": "He is both a doctor and a writer, and is active in many fields."
+        "id": "Dia adalah dokter sekaligus penulis dan aktif dalam berbagai bidang."
       }
     ],
     "tags": [
@@ -2508,9 +2508,9 @@
       "written"
     ],
     "notes": "Main uses: a stage reached, often 〜にして初めて ('only at/with'); 'even for (someone exceptional)' (名人にしてなお解けない); and AにしてB 'both A and B'.",
-    "meaning_id": "hanya dengan; bahkan untuk; sekaligus menjadi A dan B",
-    "formation_id": "Noun + にして",
-    "notes_id": "Main uses: a stage reached, often 〜にして初めて ('only at/with'); 'even for (someone exceptional)' (名人にしてなお解けない); and AにしてB 'both A and B'."
+    "meaning_id": "baru pada; bahkan bagi; sekaligus A dan B",
+    "formation_id": "Nomina + にして",
+    "notes_id": "Penggunaan utama: tahap yang dicapai, sering sebagai 〜にして初めて ('baru pada/saat'); 'bahkan bagi orang yang luar biasa' (名人にしてなお解けない); dan AにしてB ('sekaligus A dan B')."
   },
   {
     "id": "ni-sokushite",
@@ -2525,19 +2525,19 @@
         "ja": "規則を機械的に当てはめるのではなく、実情に即して判断すべきだ。",
         "furigana": "{規則|きそく}を{機械|きかい}{的|てき}に{当|あ}てはめるのではなく、{実情|じつじょう}に{即|そく}して{判断|はんだん}すべきだ。",
         "en": "Rather than applying the rules mechanically, you should judge according to the actual circumstances.",
-        "id": "Rather than applying the rules mechanically, you should judge according to the actual circumstances."
+        "id": "Daripada menerapkan aturan secara kaku, kamu seharusnya menilai sesuai dengan keadaan sebenarnya."
       },
       {
         "ja": "本書は、実際の職場の場面に即した会話例を数多く取り上げている。",
         "furigana": "{本書|ほんしょ}は、{実際|じっさい}の{職場|しょくば}の{場面|ばめん}に{即|そく}した{会話|かいわ}{例|れい}を{数多|かずおお}く{取|と}り{上|あ}げている。",
         "en": "This book features many sample conversations based on real workplace situations.",
-        "id": "This book features many sample conversations based on real workplace situations."
+        "id": "Buku ini memuat banyak contoh percakapan berdasarkan situasi nyata di tempat kerja."
       },
       {
         "ja": "事実に即して報道することが、記者の最低限の責任である。",
         "furigana": "{事実|じじつ}に{即|そく}して{報道|ほうどう}することが、{記者|きしゃ}の{最低限|さいていげん}の{責任|せきにん}である。",
         "en": "Reporting in line with the facts is a journalist's most basic responsibility.",
-        "id": "Reporting in line with the facts is a journalist's most basic responsibility."
+        "id": "Pelaporan yang sesuai dengan fakta merupakan tanggung jawab paling mendasar seorang jurnalis."
       }
     ],
     "tags": [
@@ -2546,9 +2546,9 @@
       "written"
     ],
     "notes": "Typical nouns: 事実, 実情, 現実, 実態, 状況. With laws or rules, 〜に則して or 〜に則って is used.",
-    "meaning_id": "sesuai dengan; berdasarkan fakta atau kondisi nyata",
-    "formation_id": "Noun + に即して / Noun + に即した + Noun",
-    "notes_id": "Typical nouns: 事実, 実情, 現実, 実態, 状況. With laws or rules, 〜に則して or 〜に則って is used."
+    "meaning_id": "sesuai dengan; berdasarkan (fakta atau keadaan sebenarnya)",
+    "formation_id": "Nomina + に即して / nomina + に即した + nomina",
+    "notes_id": "Nomina yang umum: 事実, 実情, 現実, 実態, dan 状況. Untuk hukum atau peraturan, gunakan 〜に則して atau 〜に則って."
   },
   {
     "id": "ni-taeru-ni-taenai",
