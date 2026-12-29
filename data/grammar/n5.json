@@ -11,19 +11,19 @@
         "ja": "私は学生です。",
         "furigana": "{私|わたし}は{学生|がくせい}です。",
         "en": "I am a student.",
-        "id": "I am a student."
+        "id": "Saya adalah seorang pelajar."
       },
       {
         "ja": "今日は天気がいいです。",
         "furigana": "{今日|きょう}は{天気|てんき}がいいです。",
         "en": "The weather is nice today.",
-        "id": "The weather is nice today."
+        "id": "Hari ini cuacanya bagus."
       },
       {
         "ja": "この本はおもしろいです。",
         "furigana": "この{本|ほん}はおもしろいです。",
         "en": "This book is interesting.",
-        "id": "This book is interesting."
+        "id": "Buku ini menarik."
       }
     ],
     "tags": [
@@ -32,8 +32,8 @@
     ],
     "notes": "Written は but pronounced 'wa'. It sets up what the sentence is about; the key information comes after it.",
     "meaning_id": "menandai topik atau hal yang sedang dibicarakan",
-    "formation_id": "Noun + は",
-    "notes_id": "Written は but pronounced 'wa'. It sets up what the sentence is about; the key information comes after it."
+    "formation_id": "Kata benda + は",
+    "notes_id": "Partikel は ditulis dengan huruf は, tetapi dibaca 'wa'. Partikel ini menandai topik pembicaraan; informasi utama tentang topik tersebut dijelaskan setelahnya."
   },
   {
     "id": "ga-subject",
@@ -47,28 +47,28 @@
         "ja": "雨が降っています。",
         "furigana": "{雨|あめ}が{降|ふ}っています。",
         "en": "It is raining.",
-        "id": "It is raining."
+        "id": "Hujan sedang turun."
       },
       {
         "ja": "だれが窓を開けましたか。",
         "furigana": "だれが{窓|まど}を{開|あ}けましたか。",
         "en": "Who opened the window?",
-        "id": "Who opened the window?"
+        "id": "Siapa yang membuka jendela?"
       },
       {
         "ja": "私が行きます。",
         "furigana": "{私|わたし}が{行|い}きます。",
         "en": "I'll be the one to go.",
-        "id": "I'll be the one to go."
+        "id": "Saya yang akan pergi."
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Question words such as だれ and 何 take が, never は, when they are the subject. が is also used with 好き, ほしい, 上手 and わかる for the thing liked, wanted or understood.",
-    "meaning_id": "menandai subjek; menekankan informasi baru atau tertentu",
-    "formation_id": "Noun + が",
-    "notes_id": "Question words such as だれ and 何 take が, never は, when they are the subject. が is also used with 好き, ほしい, 上手 and わかる for the thing liked, wanted or understood."
+    "meaning_id": "menandai subjek atau informasi baru yang ingin ditekankan",
+    "formation_id": "Kata benda + が",
+    "notes_id": "Kata tanya seperti だれ (siapa) dan 何 (apa) menggunakan が, bukan は, ketika menjadi subjek kalimat. Partikel が juga digunakan bersama 好き (suka), ほしい (menginginkan), 上手 (pandai), dan わかる (mengerti) untuk menandai hal yang disukai, diinginkan, atau dipahami."
   },
   {
     "id": "o",
@@ -82,28 +82,28 @@
         "ja": "毎朝パンを食べます。",
         "furigana": "{毎朝|まいあさ}パンを{食|た}べます。",
         "en": "I eat bread every morning.",
-        "id": "I eat bread every morning."
+        "id": "Saya makan roti setiap pagi."
       },
       {
         "ja": "姉は新しいかばんを買いました。",
         "furigana": "{姉|あね}は{新|あたら}しいかばんを{買|か}いました。",
         "en": "My older sister bought a new bag.",
-        "id": "My older sister bought a new bag."
+        "id": "Kakak perempuan saya membeli tas baru."
       },
       {
         "ja": "公園を散歩しました。",
         "furigana": "{公園|こうえん}を{散歩|さんぽ}しました。",
         "en": "I took a walk in the park.",
-        "id": "I took a walk in the park."
+        "id": "Saya berjalan-jalan di taman."
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Written を but pronounced 'o'. With movement verbs such as 歩く, 散歩する and 出る it marks the route or the place being left.",
-    "meaning_id": "menandai objek langsung kata kerja; juga jalur atau tempat yang dilewati",
-    "formation_id": "Noun + を",
-    "notes_id": "Written を but pronounced 'o'. With movement verbs such as 歩く, 散歩する and 出る it marks the route or the place being left."
+    "meaning_id": "menandai objek langsung dari kata kerja; juga menandai tempat yang dilalui atau ditinggalkan",
+    "formation_id": "Kata benda + を",
+    "notes_id": "Partikel を ditulis を, tetapi dibaca 'o'. Bersama kata kerja gerak seperti 歩く (berjalan), 散歩する (berjalan-jalan), dan 出る (keluar/meninggalkan), partikel ini menandai rute yang dilalui atau tempat yang ditinggalkan."
   },
   {
     "id": "ni-time",
@@ -117,19 +117,19 @@
         "ja": "毎朝7時に起きます。",
         "furigana": "{毎朝|まいあさ}7{時|じ}に{起|お}きます。",
         "en": "I get up at seven every morning.",
-        "id": "I get up at seven every morning."
+        "id": "Saya bangun pukul tujuh setiap pagi."
       },
       {
         "ja": "日曜日に友達と会います。",
         "furigana": "{日曜日|にちようび}に{友達|ともだち}と{会|あ}います。",
         "en": "I'm meeting a friend on Sunday.",
-        "id": "I'm meeting a friend on Sunday."
+        "id": "Saya akan bertemu teman pada hari Minggu."
       },
       {
         "ja": "8月に国へ帰ります。",
         "furigana": "8{月|がつ}に{国|くに}へ{帰|かえ}ります。",
         "en": "I'm going back to my country in August.",
-        "id": "I'm going back to my country in August."
+        "id": "Saya akan pulang ke negara asal pada bulan Agustus."
       }
     ],
     "tags": [
@@ -137,9 +137,9 @@
       "time"
     ],
     "notes": "Used with clock times, dates, days of the week and months. Relative words such as 今日, 明日, 毎日 and 来週 take no に.",
-    "meaning_id": "pada (waktu atau tanggal tertentu)",
-    "formation_id": "Noun + に",
-    "notes_id": "Used with clock times, dates, days of the week and months. Relative words such as 今日, 明日, 毎日 and 来週 take no に."
+    "meaning_id": "pada; di (menunjukkan waktu tertentu)",
+    "formation_id": "Kata benda yang menunjukkan waktu + に",
+    "notes_id": "Digunakan bersama jam, tanggal, hari dalam seminggu, dan bulan. Kata keterangan waktu relatif seperti 今日 (hari ini), 明日 (besok), 毎日 (setiap hari), dan 来週 (minggu depan) tidak memerlukan に."
   },
   {
     "id": "ni-destination",
@@ -153,28 +153,28 @@
         "ja": "毎日バスで学校に行きます。",
         "furigana": "{毎日|まいにち}バスで{学校|がっこう}に{行|い}きます。",
         "en": "I go to school by bus every day.",
-        "id": "I go to school by bus every day."
+        "id": "Saya pergi ke sekolah naik bus setiap hari."
       },
       {
         "ja": "夜10時に家に帰りました。",
         "furigana": "{夜|よる}10{時|じ}に{家|いえ}に{帰|かえ}りました。",
         "en": "I got home at 10 p.m.",
-        "id": "I got home at 10 p.m."
+        "id": "Saya tiba di rumah pukul sepuluh malam."
       },
       {
         "ja": "来月、姉が日本に来ます。",
         "furigana": "{来月|らいげつ}、{姉|あね}が{日本|にほん}に{来|き}ます。",
         "en": "My older sister is coming to Japan next month.",
-        "id": "My older sister is coming to Japan next month."
+        "id": "Kakak perempuan saya akan datang ke Jepang bulan depan."
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Close in meaning to へ. に puts the focus on the arrival point, へ on the direction.",
-    "meaning_id": "ke; menuju tempat tujuan",
-    "formation_id": "Noun + に + 行く / 来る / 帰る",
-    "notes_id": "Close in meaning to へ. に puts the focus on the arrival point, へ on the direction."
+    "meaning_id": "ke; menuju (menunjukkan tujuan pergerakan)",
+    "formation_id": "Kata benda + に + 行く / 来る / 帰る",
+    "notes_id": "Maknanya mirip dengan partikel へ. Partikel に menekankan titik tujuan atau tempat tiba, sedangkan へ lebih menekankan arah pergerakan."
   },
   {
     "id": "ni-location",
@@ -188,28 +188,28 @@
         "ja": "机の上に辞書があります。",
         "furigana": "{机|つくえ}の{上|うえ}に{辞書|じしょ}があります。",
         "en": "There is a dictionary on the desk.",
-        "id": "There is a dictionary on the desk."
+        "id": "Ada kamus di atas meja."
       },
       {
         "ja": "姉は東京に住んでいます。",
         "furigana": "{姉|あね}は{東京|とうきょう}に{住|す}んでいます。",
         "en": "My older sister lives in Tokyo.",
-        "id": "My older sister lives in Tokyo."
+        "id": "Kakak perempuan saya tinggal di Tokyo."
       },
       {
         "ja": "猫は今どこにいますか。",
         "furigana": "{猫|ねこ}は{今|いま}どこにいますか。",
         "en": "Where is the cat now?",
-        "id": "Where is the cat now?"
+        "id": "Di mana kucing itu sekarang?"
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Used with ある, いる and 住む. For the place where an action happens (eat, study, play), use で instead.",
-    "meaning_id": "di; pada (lokasi keberadaan seseorang atau benda)",
-    "formation_id": "Noun + に + ある / いる",
-    "notes_id": "Used with ある, いる and 住む. For the place where an action happens (eat, study, play), use で instead."
+    "meaning_id": "di; pada (menunjukkan lokasi keberadaan seseorang atau sesuatu)",
+    "formation_id": "Kata benda + に + ある / いる",
+    "notes_id": "Digunakan bersama ある (ada untuk benda), いる (ada untuk makhluk hidup), dan 住む (tinggal). Untuk menunjukkan tempat berlangsungnya suatu kegiatan, seperti makan, belajar, atau bermain, gunakan で."
   },
   {
     "id": "ni-indirect-object",
@@ -223,28 +223,28 @@
         "ja": "母に手紙を書きます。",
         "furigana": "{母|はは}に{手紙|てがみ}を{書|か}きます。",
         "en": "I'm going to write a letter to my mother.",
-        "id": "I'm going to write a letter to my mother."
+        "id": "Saya akan menulis surat kepada ibu saya."
       },
       {
         "ja": "妹に本を貸しました。",
         "furigana": "{妹|いもうと}に{本|ほん}を{貸|か}しました。",
         "en": "I lent a book to my younger sister.",
-        "id": "I lent a book to my younger sister."
+        "id": "Saya meminjamkan buku kepada adik perempuan saya."
       },
       {
         "ja": "友達に電話をかけました。",
         "furigana": "{友達|ともだち}に{電話|でんわ}をかけました。",
         "en": "I called my friend.",
-        "id": "I called my friend."
+        "id": "Saya menelepon teman saya."
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Common with あげる, 貸す, 教える, 見せる, 電話をかける and 会う. With もらう and 借りる, に marks the person you get something from.",
-    "meaning_id": "kepada (penerima atau sasaran tindakan)",
-    "formation_id": "Noun + に",
-    "notes_id": "Common with あげる, 貸す, 教える, 見せる, 電話をかける and 会う. With もらう and 借りる, に marks the person you get something from."
+    "meaning_id": "kepada (menandai penerima atau sasaran suatu tindakan)",
+    "formation_id": "Kata benda yang menunjukkan orang atau sasaran + に",
+    "notes_id": "Sering digunakan bersama あげる (memberi), 貸す (meminjamkan), 教える (mengajari/memberi tahu), 見せる (memperlihatkan), 電話をかける (menelepon), dan 会う (bertemu). Bersama もらう dan 借りる, に menandai orang dari siapa sesuatu diterima atau dipinjam."
   },
   {
     "id": "ni-frequency",
@@ -258,19 +258,19 @@
         "ja": "一週間に二回、プールで泳ぎます。",
         "furigana": "{一週間|いっしゅうかん}に{二|に}{回|かい}、プールで{泳|およ}ぎます。",
         "en": "I swim in the pool twice a week.",
-        "id": "I swim in the pool twice a week."
+        "id": "Saya berenang di kolam dua kali seminggu."
       },
       {
         "ja": "母は一日に二回、犬の散歩をします。",
         "furigana": "{母|はは}は{一|いち}{日|にち}に{二|に}{回|かい}、{犬|いぬ}の{散歩|さんぽ}をします。",
         "en": "My mother walks the dog twice a day.",
-        "id": "My mother walks the dog twice a day."
+        "id": "Ibu saya mengajak anjing berjalan-jalan dua kali sehari."
       },
       {
         "ja": "一年に一度、家族で旅行します。",
         "furigana": "{一|いち}{年|ねん}に{一|いち}{度|ど}、{家族|かぞく}で{旅行|りょこう}します。",
         "en": "Once a year, my family goes on a trip.",
-        "id": "Once a year, my family goes on a trip."
+        "id": "Keluarga saya bepergian sekali dalam setahun."
       }
     ],
     "tags": [
@@ -278,9 +278,9 @@
       "quantity"
     ],
     "notes": "The period comes first, then に, then the number of times: 月に一回 (once a month).",
-    "meaning_id": "per (menyatakan frekuensi dalam suatu periode)",
-    "formation_id": "Noun + に + Noun",
-    "notes_id": "The period comes first, then に, then the number of times: 月に一回 (once a month)."
+    "meaning_id": "per; dalam (menunjukkan frekuensi dalam suatu jangka waktu)",
+    "formation_id": "Keterangan jangka waktu + に + jumlah frekuensi",
+    "notes_id": "Urutannya adalah jangka waktu, kemudian に, lalu jumlah frekuensi. Contoh: 月に一回 berarti satu kali dalam sebulan."
   },
   {
     "id": "e",
@@ -294,28 +294,28 @@
         "ja": "夏休みに北海道へ行きます。",
         "furigana": "{夏休|なつやす}みに{北海道|ほっかいどう}へ{行|い}きます。",
         "en": "I'm going to Hokkaido during summer vacation.",
-        "id": "I'm going to Hokkaido during summer vacation."
+        "id": "Saya akan pergi ke Hokkaido selama liburan musim panas."
       },
       {
         "ja": "来週、国へ帰ります。",
         "furigana": "{来週|らいしゅう}、{国|くに}へ{帰|かえ}ります。",
         "en": "I'm going back to my home country next week.",
-        "id": "I'm going back to my home country next week."
+        "id": "Saya akan pulang ke negara asal minggu depan."
       },
       {
         "ja": "どこへ行きますか。",
         "furigana": "どこへ{行|い}きますか。",
         "en": "Where are you going?",
-        "id": "Where are you going?"
+        "id": "Kamu akan pergi ke mana?"
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Written へ but pronounced 'e'. Usually interchangeable with に for destinations; へ stresses the direction a little more.",
-    "meaning_id": "ke; menuju (arah pergerakan)",
-    "formation_id": "Noun + へ",
-    "notes_id": "Written へ but pronounced 'e'. Usually interchangeable with に for destinations; へ stresses the direction a little more."
+    "meaning_id": "ke; menuju (menunjukkan arah pergerakan)",
+    "formation_id": "Kata benda + へ",
+    "notes_id": "Partikel へ ditulis dengan huruf へ, tetapi dibaca 'e'. Biasanya dapat saling menggantikan dengan に untuk menunjukkan tujuan, tetapi へ sedikit lebih menekankan arah pergerakan."
   },
   {
     "id": "de-place",
@@ -329,28 +329,28 @@
         "ja": "図書館で本を読みます。",
         "furigana": "{図書館|としょかん}で{本|ほん}を{読|よ}みます。",
         "en": "I read books at the library.",
-        "id": "I read books at the library."
+        "id": "Saya membaca buku di perpustakaan."
       },
       {
         "ja": "きのう、デパートでくつを買いました。",
         "furigana": "きのう、デパートでくつを{買|か}いました。",
         "en": "Yesterday I bought shoes at the department store.",
-        "id": "Yesterday I bought shoes at the department store."
+        "id": "Kemarin saya membeli sepatu di pusat perbelanjaan."
       },
       {
         "ja": "駅の前で友達を待ちました。",
         "furigana": "{駅|えき}の{前|まえ}で{友達|ともだち}を{待|ま}ちました。",
         "en": "I waited for my friend in front of the station.",
-        "id": "I waited for my friend in front of the station."
+        "id": "Saya menunggu teman di depan stasiun."
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Compare 教室にいます (being somewhere: に) with 教室で勉強します (doing something there: で).",
-    "meaning_id": "di (tempat berlangsungnya kegiatan)",
-    "formation_id": "Noun + で",
-    "notes_id": "Compare 教室にいます (being somewhere: に) with 教室で勉強します (doing something there: で)."
+    "meaning_id": "di; pada (menunjukkan tempat berlangsungnya suatu kegiatan)",
+    "formation_id": "Kata benda yang menunjukkan tempat + で",
+    "notes_id": "Bandingkan 教室にいます (berada di ruang kelas: に) dengan 教室で勉強します (belajar di ruang kelas: で). に menunjukkan lokasi keberadaan, sedangkan で menunjukkan tempat suatu kegiatan dilakukan."
   },
   {
     "id": "de-means",
