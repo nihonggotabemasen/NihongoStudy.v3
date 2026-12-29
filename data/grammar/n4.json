@@ -2871,19 +2871,19 @@
         "ja": "重そうですね。お持ちしましょうか。",
         "furigana": "{重|おも}そうですね。お{持|も}ちしましょうか。",
         "en": "That looks heavy. Shall I carry it for you?",
-        "id": "That looks heavy. Shall I carry it for you?"
+        "id": "Kelihatannya berat. Bolehkah saya membawakannya untuk Anda?"
       },
       {
         "ja": "後で詳しくご説明します。",
         "furigana": "{後|あと}で{詳|くわ}しくご{説明|せつめい}します。",
         "en": "I'll explain in detail later.",
-        "id": "I'll explain in detail later."
+        "id": "Nanti saya akan menjelaskannya secara terperinci."
       },
       {
         "ja": "駅までお送りします。",
         "furigana": "{駅|えき}までお{送|おく}りします。",
         "en": "I'll see you to the station.",
-        "id": "I'll see you to the station."
+        "id": "Saya akan mengantar Anda sampai stasiun."
       }
     ],
     "tags": [
@@ -2891,8 +2891,8 @@
     ],
     "notes": "Only for actions that affect or benefit the other person. お〜いたします is even more formal.",
     "meaning_id": "bentuk rendah hati untuk tindakan diri sendiri kepada orang yang dihormati",
-    "formation_id": "お + Verb-stem + する / ご + Noun + する",
-    "notes_id": "Only for actions that affect or benefit the other person. お〜いたします is even more formal."
+    "formation_id": "お + akar kata kerja + する / ご + nomina + する",
+    "notes_id": "Hanya digunakan untuk tindakan yang memengaruhi atau memberi manfaat kepada orang lain. Bentuk お〜いたします bahkan lebih formal."
   },
   {
     "id": "de-gozaimasu",
@@ -2906,19 +2906,19 @@
         "ja": "お手洗いはあちらでございます。",
         "furigana": "お{手洗|てあら}いはあちらでございます。",
         "en": "The restroom is over there.",
-        "id": "The restroom is over there."
+        "id": "Toilet berada di sebelah sana."
       },
       {
         "ja": "こちらが、お部屋のかぎでございます。",
         "furigana": "こちらが、お{部屋|へや}のかぎでございます。",
         "en": "Here is your room key.",
-        "id": "Here is your room key."
+        "id": "Berikut kunci kamar Anda."
       },
       {
         "ja": "はい、山田商店でございます。",
         "furigana": "はい、{山田|やまだ}{商店|しょうてん}でございます。",
         "en": "Hello, Yamada Shoten speaking.",
-        "id": "Hello, Yamada Shoten speaking."
+        "id": "Halo, ini Yamada Shoten."
       }
     ],
     "tags": [
@@ -2927,8 +2927,8 @@
     ],
     "notes": "The very polite version of です, typical of shop and hotel staff speaking to customers. ございます on its own is the polite form of あります.",
     "meaning_id": "adalah; merupakan (bentuk sangat sopan)",
-    "formation_id": "Noun / na-Adj + でございます",
-    "notes_id": "The very polite version of です, typical of shop and hotel staff speaking to customers. ございます on its own is the polite form of あります."
+    "formation_id": "Nomina / kata sifat-na + でございます",
+    "notes_id": "Bentuk です yang sangat sopan, umum digunakan oleh staf toko dan hotel ketika berbicara kepada pelanggan. ございます jika berdiri sendiri merupakan bentuk sopan dari あります."
   },
   {
     "id": "te-mo-kamawanai",
@@ -2943,19 +2943,19 @@
         "ja": "ここに荷物を置いても構いませんか。",
         "furigana": "ここに{荷物|にもつ}を{置|お}いても{構|かま}いませんか。",
         "en": "Do you mind if I leave my bags here?",
-        "id": "Do you mind if I leave my bags here?"
+        "id": "Apakah tidak masalah jika saya meninggalkan tas di sini?"
       },
       {
         "ja": "少しぐらい高くても構わないから、いい辞書を買いたい。",
         "furigana": "{少|すこ}しぐらい{高|たか}くても{構|かま}わないから、いい{辞書|じしょ}を{買|か}いたい。",
         "en": "I don't mind if it's a bit pricey; I want to buy a good dictionary.",
-        "id": "I don't mind if it's a bit pricey; I want to buy a good dictionary."
+        "id": "Tidak masalah jika harganya agak mahal; saya ingin membeli kamus yang bagus."
       },
       {
         "ja": "返事は明日でも構いませんよ。",
         "furigana": "{返事|へんじ}は{明日|あした}でも{構|かま}いませんよ。",
         "en": "It's fine if you answer tomorrow.",
-        "id": "It's fine if you answer tomorrow."
+        "id": "Tidak masalah jika kamu menjawabnya besok."
       }
     ],
     "tags": [
@@ -2963,8 +2963,8 @@
     ],
     "notes": "A little more formal than 〜てもいい. 〜なくても構わない means 'it's fine not to'.",
     "meaning_id": "tidak masalah jika; boleh saja",
-    "formation_id": "Verb-te + も構わない / i-Adj-ku + ても構わない / na-Adj + でも構わない / Noun + でも構わない",
-    "notes_id": "A little more formal than 〜てもいい. 〜なくても構わない means 'it's fine not to'."
+    "formation_id": "Kata kerja bentuk て + も構わない / kata sifat-i bentuk く + ても構わない / kata sifat-na + でも構わない / nomina + でも構わない",
+    "notes_id": "Sedikit lebih formal daripada 〜てもいい. 〜なくても構わない berarti 'tidak masalah jika tidak ...'."
   },
   {
     "id": "no-koto-nominalizer",
@@ -2978,19 +2978,19 @@
         "ja": "私は写真を撮るのが好きです。",
         "furigana": "{私|わたし}は{写真|しゃしん}を{撮|と}るのが{好|す}きです。",
         "en": "I like taking photos.",
-        "id": "I like taking photos."
+        "id": "Saya suka mengambil foto."
       },
       {
         "ja": "趣味は古い映画を見ることです。",
         "furigana": "{趣味|しゅみ}は{古|ふる}い{映画|えいが}を{見|み}ることです。",
         "en": "My hobby is watching old movies.",
-        "id": "My hobby is watching old movies."
+        "id": "Hobi saya adalah menonton film-film lama."
       },
       {
         "ja": "かぎをかけるのを忘れました。",
         "furigana": "かぎをかけるのを{忘|わす}れました。",
         "en": "I forgot to lock the door.",
-        "id": "I forgot to lock the door."
+        "id": "Saya lupa mengunci pintu."
       }
     ],
     "tags": [
@@ -2998,8 +2998,8 @@
     ],
     "notes": "の is preferred with perception verbs (見る, 聞こえる) and in casual speech; こと is needed before です/だ and in set patterns such as 〜ことができる.",
     "meaning_id": "kegiatan melakukan sesuatu; mengubah frasa kerja menjadi kata benda",
-    "formation_id": "Verb-plain + の / Verb-plain + こと",
-    "notes_id": "の is preferred with perception verbs (見る, 聞こえる) and in casual speech; こと is needed before です/だ and in set patterns such as 〜ことができる."
+    "formation_id": "Kata kerja bentuk biasa + の / kata kerja bentuk biasa + こと",
+    "notes_id": "の lebih disukai bersama kata kerja persepsi seperti 見る dan 聞こえる serta dalam percakapan santai. こと diperlukan sebelum です/だ dan dalam pola tetap seperti 〜ことができる."
   },
   {
     "id": "ba-yokatta",
@@ -3013,19 +3013,19 @@
         "ja": "もっと早く家を出ればよかった。",
         "furigana": "もっと{早|はや}く{家|いえ}を{出|で}ればよかった。",
         "en": "I should have left home earlier.",
-        "id": "I should have left home earlier."
+        "id": "Seharusnya saya berangkat dari rumah lebih awal."
       },
       {
         "ja": "あんなこと、言わなければよかった。",
         "furigana": "あんなこと、{言|い}わなければよかった。",
         "en": "I wish I hadn't said that.",
-        "id": "I wish I hadn't said that."
+        "id": "Seandainya saya tidak mengatakan hal itu."
       },
       {
         "ja": "傘を持ってくればよかったなあ。",
         "furigana": "{傘|かさ}を{持|も}ってくればよかったなあ。",
         "en": "I wish I'd brought an umbrella.",
-        "id": "I wish I'd brought an umbrella."
+        "id": "Seandainya saya membawa payung."
       }
     ],
     "tags": [
@@ -3033,8 +3033,8 @@
     ],
     "notes": "Expresses regret about the past. 〜たらよかった is a common conversational alternative.",
     "meaning_id": "seharusnya dulu ...; andai saja saya ...",
-    "formation_id": "Verb-ba + よかった / Verb-nai stem + なければよかった",
-    "notes_id": "Expresses regret about the past. 〜たらよかった is a common conversational alternative."
+    "formation_id": "Kata kerja bentuk ば + よかった / akar kata kerja bentuk ない + なければよかった",
+    "notes_id": "Menyatakan penyesalan tentang masa lalu. 〜たらよかった merupakan alternatif yang umum dalam percakapan."
   },
   {
     "id": "tara-dou",
@@ -3048,13 +3048,13 @@
         "ja": "疲れているなら、少し休んだらどう？",
         "furigana": "{疲|つか}れているなら、{少|すこ}し{休|やす}んだらどう？",
         "en": "If you're tired, why not rest a bit?",
-        "id": "If you're tired, why not rest a bit?"
+        "id": "Kalau lelah, bagaimana kalau istirahat sebentar?"
       },
       {
         "ja": "分からなければ、先生に聞いてみたらどうですか。",
         "furigana": "{分|わ}からなければ、{先生|せんせい}に{聞|き}いてみたらどうですか。",
         "en": "If you don't understand, why don't you try asking the teacher?",
-        "id": "If you don't understand, why don't you try asking the teacher?"
+        "id": "Kalau tidak mengerti, bagaimana kalau mencoba bertanya kepada guru?"
       }
     ],
     "tags": [
@@ -3063,8 +3063,8 @@
     ],
     "notes": "Often shortened to 〜たら？. Can sound pushy toward superiors; 〜たらいかがですか is the polite version.",
     "meaning_id": "bagaimana kalau ...?; mengapa tidak ...?",
-    "formation_id": "Verb-ta + らどう",
-    "notes_id": "Often shortened to 〜たら？. Can sound pushy toward superiors; 〜たらいかがですか is the polite version."
+    "formation_id": "Kata kerja bentuk た + らどう",
+    "notes_id": "Sering disingkat menjadi 〜たら？. Jika diucapkan kepada atasan, pola ini dapat terdengar memaksa. Bentuk sopannya adalah 〜たらいかがですか."
   },
   {
     "id": "hou-ga-ii",
@@ -3078,19 +3078,19 @@
         "ja": "熱があるなら、病院に行ったほうがいいですよ。",
         "furigana": "{熱|ねつ}があるなら、{病院|びょういん}に{行|い}ったほうがいいですよ。",
         "en": "If you have a fever, you'd better go to the hospital.",
-        "id": "If you have a fever, you'd better go to the hospital."
+        "id": "Jika demam, sebaiknya kamu pergi ke rumah sakit."
       },
       {
         "ja": "夜遅くに一人で歩かないほうがいい。",
         "furigana": "{夜|よる}{遅|おそ}くに{一人|ひとり}で{歩|ある}かないほうがいい。",
         "en": "You'd better not walk alone late at night.",
-        "id": "You'd better not walk alone late at night."
+        "id": "Sebaiknya jangan berjalan sendirian larut malam."
       },
       {
         "ja": "大事な書類は、コピーしておいたほうがいいですよ。",
         "furigana": "{大事|だいじ}な{書類|しょるい}は、コピーしておいたほうがいいですよ。",
         "en": "It's a good idea to make copies of important documents.",
-        "id": "It's a good idea to make copies of important documents."
+        "id": "Sebaiknya buat salinan dokumen penting."
       }
     ],
     "tags": [
@@ -3098,8 +3098,8 @@
     ],
     "notes": "For advice, the past form (行ったほうがいい) is the usual choice and sounds stronger. The negative uses the ない form, not the past.",
     "meaning_id": "sebaiknya; lebih baik ...",
-    "formation_id": "Verb-ta / Verb-nai + ほうがいい",
-    "notes_id": "For advice, the past form (行ったほうがいい) is the usual choice and sounds stronger. The negative uses the ない form, not the past."
+    "formation_id": "Kata kerja bentuk た / kata kerja bentuk ない + ほうがいい",
+    "notes_id": "Untuk memberikan saran, bentuk lampau (行ったほうがいい) adalah pilihan yang umum dan terdengar lebih tegas. Bentuk negatif menggunakan bentuk ない, bukan bentuk lampau."
   },
   {
     "id": "toka-toka",
@@ -3113,19 +3113,19 @@
         "ja": "冷蔵庫に卵とか牛乳とかが入っています。",
         "furigana": "{冷蔵庫|れいぞうこ}に{卵|たまご}とか{牛乳|ぎゅうにゅう}とかが{入|はい}っています。",
         "en": "There are things like eggs and milk in the fridge.",
-        "id": "There are things like eggs and milk in the fridge."
+        "id": "Di dalam kulkas ada bahan seperti telur dan susu."
       },
       {
         "ja": "休みの日は、映画とか買い物とかに行きます。",
         "furigana": "{休|やす}みの{日|ひ}は、{映画|えいが}とか{買|か}い{物|もの}とかに{行|い}きます。",
         "en": "On my days off, I go to the movies, go shopping, that kind of thing.",
-        "id": "On my days off, I go to the movies, go shopping, that kind of thing."
+        "id": "Saat libur, saya pergi menonton film, berbelanja, dan kegiatan semacam itu."
       },
       {
         "ja": "健康のために、野菜を食べるとか運動するとか、何かしたほうがいい。",
         "furigana": "{健康|けんこう}のために、{野菜|やさい}を{食|た}べるとか{運動|うんどう}するとか、{何|なに}かしたほうがいい。",
         "en": "For your health, you should do something, like eating vegetables or exercising.",
-        "id": "For your health, you should do something, like eating vegetables or exercising."
+        "id": "Demi kesehatan, sebaiknya lakukan sesuatu seperti makan sayuran atau berolahraga."
       }
     ],
     "tags": [
@@ -3134,8 +3134,8 @@
     ],
     "notes": "More casual than 〜や〜など, and it can also list verbs or whole phrases.",
     "meaning_id": "hal-hal seperti A dan B; A, B, dan sebagainya (kasual)",
-    "formation_id": "Noun + とか + Noun + とか / Verb-dict + とか + Verb-dict + とか",
-    "notes_id": "More casual than 〜や〜など, and it can also list verbs or whole phrases."
+    "formation_id": "Nomina + とか + nomina + とか / kata kerja bentuk kamus + とか + kata kerja bentuk kamus + とか",
+    "notes_id": "Lebih santai daripada 〜や〜など dan dapat digunakan untuk menyebutkan kata kerja atau seluruh frasa."
   },
   {
     "id": "nado",
@@ -3149,19 +3149,19 @@
         "ja": "机の上に本やノートなどがあります。",
         "furigana": "{机|つくえ}の{上|うえ}に{本|ほん}やノートなどがあります。",
         "en": "On the desk there are books, notebooks and so on.",
-        "id": "On the desk there are books, notebooks and so on."
+        "id": "Di atas meja ada buku, buku catatan, dan sebagainya."
       },
       {
         "ja": "夏休みに京都や奈良などに行きました。",
         "furigana": "{夏休|なつやす}みに{京都|きょうと}や{奈良|なら}などに{行|い}きました。",
         "en": "During summer vacation I went to places like Kyoto and Nara.",
-        "id": "During summer vacation I went to places like Kyoto and Nara."
+        "id": "Selama liburan musim panas, saya pergi ke tempat-tempat seperti Kyoto dan Nara."
       },
       {
         "ja": "お茶など、いかがですか。",
         "furigana": "お{茶|ちゃ}など、いかがですか。",
         "en": "Would you care for some tea or something?",
-        "id": "Would you care for some tea or something?"
+        "id": "Mau minum teh atau semacamnya?"
       }
     ],
     "tags": [
@@ -3169,8 +3169,8 @@
     ],
     "notes": "Often paired with や (AやBなど). After a single noun it softens a suggestion.",
     "meaning_id": "dan sebagainya; seperti; antara lain",
-    "formation_id": "Noun + など",
-    "notes_id": "Often paired with や (AやBなど). After a single noun it softens a suggestion."
+    "formation_id": "Nomina + など",
+    "notes_id": "Sering dipasangkan dengan や (AやBなど). Setelah satu nomina, pola ini dapat membuat saran terdengar lebih halus."
   },
   {
     "id": "de-mo-suggestion",
@@ -3184,19 +3184,19 @@
         "ja": "ちょっと休んで、コーヒーでも飲みませんか。",
         "furigana": "ちょっと{休|やす}んで、コーヒーでも{飲|の}みませんか。",
         "en": "Why don't we take a break and have a coffee or something?",
-        "id": "Why don't we take a break and have a coffee or something?"
+        "id": "Bagaimana kalau kita istirahat dan minum kopi atau semacamnya?"
       },
       {
         "ja": "雨だから、家でゲームでもしよう。",
         "furigana": "{雨|あめ}だから、{家|いえ}でゲームでもしよう。",
         "en": "It's raining, so let's play a game or something at home.",
-        "id": "It's raining, so let's play a game or something at home."
+        "id": "Karena hujan, ayo bermain gim atau sesuatu di rumah."
       },
       {
         "ja": "暇なら、本でも読んだら？",
         "furigana": "{暇|ひま}なら、{本|ほん}でも{読|よ}んだら？",
         "en": "If you're bored, why not read a book or something?",
-        "id": "If you're bored, why not read a book or something?"
+        "id": "Kalau bosan, bagaimana kalau membaca buku atau semacamnya?"
       }
     ],
     "tags": [
@@ -3205,8 +3205,8 @@
     ],
     "notes": "Offers one example while leaving other options open, which makes invitations and advice sound less pushy.",
     "meaning_id": "atau semacamnya (memperhalus saran)",
-    "formation_id": "Noun + でも",
-    "notes_id": "Offers one example while leaving other options open, which makes invitations and advice sound less pushy."
+    "formation_id": "Nomina + でも",
+    "notes_id": "Menawarkan satu contoh sambil membiarkan pilihan lain tetap terbuka. Hal ini membuat ajakan dan saran terdengar tidak terlalu memaksa."
   },
   {
     "id": "sa",
