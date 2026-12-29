@@ -27,7 +27,8 @@
       "particle",
       "topic"
     ],
-    "notes": "Written は but pronounced 'wa'. It sets up what the sentence is about; the key information comes after it."
+    "notes": "Written は but pronounced 'wa'. It sets up what the sentence is about; the key information comes after it.",
+    "meaning_id": "menandai topik atau hal yang sedang dibicarakan"
   },
   {
     "id": "ga-subject",
@@ -56,7 +57,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Question words such as だれ and 何 take が, never は, when they are the subject. が is also used with 好き, ほしい, 上手 and わかる for the thing liked, wanted or understood."
+    "notes": "Question words such as だれ and 何 take が, never は, when they are the subject. が is also used with 好き, ほしい, 上手 and わかる for the thing liked, wanted or understood.",
+    "meaning_id": "menandai subjek; menekankan informasi baru atau tertentu"
   },
   {
     "id": "o",
@@ -85,7 +87,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Written を but pronounced 'o'. With movement verbs such as 歩く, 散歩する and 出る it marks the route or the place being left."
+    "notes": "Written を but pronounced 'o'. With movement verbs such as 歩く, 散歩する and 出る it marks the route or the place being left.",
+    "meaning_id": "menandai objek langsung kata kerja; juga jalur atau tempat yang dilewati"
   },
   {
     "id": "ni-time",
@@ -115,7 +118,8 @@
       "particle",
       "time"
     ],
-    "notes": "Used with clock times, dates, days of the week and months. Relative words such as 今日, 明日, 毎日 and 来週 take no に."
+    "notes": "Used with clock times, dates, days of the week and months. Relative words such as 今日, 明日, 毎日 and 来週 take no に.",
+    "meaning_id": "pada (waktu atau tanggal tertentu)"
   },
   {
     "id": "ni-destination",
@@ -144,7 +148,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Close in meaning to へ. に puts the focus on the arrival point, へ on the direction."
+    "notes": "Close in meaning to へ. に puts the focus on the arrival point, へ on the direction.",
+    "meaning_id": "ke; menuju tempat tujuan"
   },
   {
     "id": "ni-location",
@@ -173,7 +178,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Used with ある, いる and 住む. For the place where an action happens (eat, study, play), use で instead."
+    "notes": "Used with ある, いる and 住む. For the place where an action happens (eat, study, play), use で instead.",
+    "meaning_id": "di; pada (lokasi keberadaan seseorang atau benda)"
   },
   {
     "id": "ni-indirect-object",
@@ -202,7 +208,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Common with あげる, 貸す, 教える, 見せる, 電話をかける and 会う. With もらう and 借りる, に marks the person you get something from."
+    "notes": "Common with あげる, 貸す, 教える, 見せる, 電話をかける and 会う. With もらう and 借りる, に marks the person you get something from.",
+    "meaning_id": "kepada (penerima atau sasaran tindakan)"
   },
   {
     "id": "ni-frequency",
@@ -232,7 +239,8 @@
       "particle",
       "quantity"
     ],
-    "notes": "The period comes first, then に, then the number of times: 月に一回 (once a month)."
+    "notes": "The period comes first, then に, then the number of times: 月に一回 (once a month).",
+    "meaning_id": "per (menyatakan frekuensi dalam suatu periode)"
   },
   {
     "id": "e",
@@ -261,7 +269,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Written へ but pronounced 'e'. Usually interchangeable with に for destinations; へ stresses the direction a little more."
+    "notes": "Written へ but pronounced 'e'. Usually interchangeable with に for destinations; へ stresses the direction a little more.",
+    "meaning_id": "ke; menuju (arah pergerakan)"
   },
   {
     "id": "de-place",
@@ -290,7 +299,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Compare 教室にいます (being somewhere: に) with 教室で勉強します (doing something there: で)."
+    "notes": "Compare 教室にいます (being somewhere: に) with 教室で勉強します (doing something there: で).",
+    "meaning_id": "di (tempat berlangsungnya kegiatan)"
   },
   {
     "id": "de-means",
@@ -320,7 +330,8 @@
       "particle",
       "means"
     ],
-    "notes": "To say 'on foot', use 歩いて行きます rather than で."
+    "notes": "To say 'on foot', use 歩いて行きます rather than で.",
+    "meaning_id": "dengan; menggunakan; melalui (alat, cara, atau bahasa)"
   },
   {
     "id": "to-and",
@@ -350,7 +361,8 @@
       "particle",
       "addition"
     ],
-    "notes": "と lists every item; to give just some examples, use や. It joins nouns only, not verbs or adjectives."
+    "notes": "と lists every item; to give just some examples, use や. It joins nouns only, not verbs or adjectives.",
+    "meaning_id": "dan (menggabungkan daftar kata benda)"
   },
   {
     "id": "to-with",
@@ -379,7 +391,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Often followed by いっしょに. With verbs like 話す, 会う and 結婚する, と marks the other person."
+    "notes": "Often followed by いっしょに. With verbs like 話す, 会う and 結婚する, と marks the other person.",
+    "meaning_id": "dengan; bersama (orang yang melakukan kegiatan)"
   },
   {
     "id": "ya",
@@ -404,7 +417,8 @@
       "particle",
       "example"
     ],
-    "notes": "Suggests the list is not complete. Often ends with など: 本や雑誌など."
+    "notes": "Suggests the list is not complete. Often ends with など: 本や雑誌など.",
+    "meaning_id": "dan; dan sebagainya (menyebutkan beberapa contoh)"
   },
   {
     "id": "ka-or",
@@ -433,7 +447,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Means one of the items is chosen. To list items together, use と or や."
+    "notes": "Means one of the items is chosen. To list items together, use と or や.",
+    "meaning_id": "atau (pilihan di antara kata benda)"
   },
   {
     "id": "mo",
@@ -463,7 +478,8 @@
       "particle",
       "addition"
     ],
-    "notes": "も replaces は, が and を, but comes after other particles: 京都にも行きました."
+    "notes": "も replaces は, が and を, but comes after other particles: 京都にも行きました.",
+    "meaning_id": "juga; pun; tidak ... juga dalam kalimat negatif"
   },
   {
     "id": "no",
@@ -492,7 +508,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "The first noun describes the second: 日本の車 (a Japanese car). The second noun can be dropped when clear: それは私のです."
+    "notes": "The first noun describes the second: 日本の車 (a Japanese car). The second noun can be dropped when clear: それは私のです.",
+    "meaning_id": "milik; dari (menyatakan kepemilikan atau hubungan)"
   },
   {
     "id": "kara-from",
@@ -523,7 +540,8 @@
       "time",
       "range"
     ],
-    "notes": "Often paired with まで: 月曜日から金曜日まで (from Monday to Friday)."
+    "notes": "Often paired with まで: 月曜日から金曜日まで (from Monday to Friday).",
+    "meaning_id": "dari (titik awal tempat atau waktu)"
   },
   {
     "id": "made",
@@ -554,7 +572,8 @@
       "time",
       "range"
     ],
-    "notes": "Marks the end point of something that continues. For a deadline ('by'), use までに (N4)."
+    "notes": "Marks the end point of something that continues. For a deadline ('by'), use までに (N4).",
+    "meaning_id": "sampai; hingga; sejauh"
   },
   {
     "id": "ka-question",
@@ -582,7 +601,8 @@
       "particle",
       "question"
     ],
-    "notes": "Polite questions end in か and are usually written with 。. In casual speech か is normally dropped and rising intonation is used instead."
+    "notes": "Polite questions end in か and are usually written with 。. In casual speech か is normally dropped and rising intonation is used instead.",
+    "meaning_id": "partikel penanda pertanyaan"
   },
   {
     "id": "ne",
@@ -610,7 +630,8 @@
     "tags": [
       "particle"
     ],
-    "notes": "Used when the speaker expects the listener to share the same view or knowledge. Compare よ, which tells the listener something new."
+    "notes": "Used when the speaker expects the listener to share the same view or knowledge. Compare よ, which tells the listener something new.",
+    "meaning_id": "ya kan?; bukan? (meminta persetujuan atau berbagi perasaan)"
   },
   {
     "id": "yo",
@@ -639,7 +660,8 @@
       "particle",
       "emphasis"
     ],
-    "notes": "Tells the listener something they may not know. Overusing it with superiors can sound pushy."
+    "notes": "Tells the listener something they may not know. Overusing it with superiors can sound pushy.",
+    "meaning_id": "lho; memberi informasi baru atau penekanan"
   },
   {
     "id": "yori",
@@ -669,7 +691,8 @@
       "particle",
       "comparison"
     ],
-    "notes": "In X は Y より + adjective, Y is the standard. Japanese adjectives have no '-er' form; より does that job."
+    "notes": "In X は Y より + adjective, Y is the standard. Japanese adjectives have no '-er' form; より does that job.",
+    "meaning_id": "daripada (membandingkan dua hal)"
   },
   {
     "id": "no-hou-ga-yori",
@@ -699,7 +722,8 @@
     "tags": [
       "comparison"
     ],
-    "notes": "The two parts can come in either order. Often used to answer a どちら question."
+    "notes": "The two parts can come in either order. Often used to answer a どちら question.",
+    "meaning_id": "X lebih ... daripada Y"
   },
   {
     "id": "to-to-dochira-ga",
@@ -729,7 +753,8 @@
       "comparison",
       "question"
     ],
-    "notes": "Compares exactly two things. どっち is the casual form of どちら. Answer with 〜の方が."
+    "notes": "Compares exactly two things. どっち is the casual form of どちら. Answer with 〜の方が.",
+    "meaning_id": "mana yang lebih ..., X atau Y?"
   },
   {
     "id": "no-naka-de-ga-ichiban",
@@ -760,7 +785,8 @@
       "comparison",
       "range"
     ],
-    "notes": "Used for three or more items. In questions use 何, だれ, どこ or いつ before が一番."
+    "notes": "Used for three or more items. In questions use 何, だれ, どこ or いつ before が一番.",
+    "meaning_id": "yang paling ... di antara/dalam ..."
   },
   {
     "id": "desu",
@@ -790,7 +816,8 @@
       "copula",
       "politeness"
     ],
-    "notes": "Forms: です, ではありません, でした, ではありませんでした. After an い-adjective, です only adds politeness: 高いです."
+    "notes": "Forms: です, ではありません, でした, ではありませんでした. After an い-adjective, です only adds politeness: 高いです.",
+    "meaning_id": "adalah; merupakan (bentuk sopan)"
   },
   {
     "id": "da",
@@ -820,7 +847,8 @@
       "copula",
       "casual"
     ],
-    "notes": "Forms: だ, じゃない, だった, じゃなかった. Never used right after an い-adjective (高いだ is wrong). Often dropped in casual questions: 学生？"
+    "notes": "Forms: だ, じゃない, だった, じゃなかった. Never used right after an い-adjective (高いだ is wrong). Often dropped in casual questions: 学生？",
+    "meaning_id": "adalah; merupakan (bentuk biasa)"
   },
   {
     "id": "de-wa-arimasen-ja-nai",
@@ -850,7 +878,8 @@
       "copula",
       "negation"
     ],
-    "notes": "じゃありません and じゃないです are more conversational polite forms. Past: ではありませんでした / じゃなかった. い-adjectives use 〜くない instead."
+    "notes": "じゃありません and じゃないです are more conversational polite forms. Past: ではありませんでした / じゃなかった. い-adjectives use 〜くない instead.",
+    "meaning_id": "bukan; tidak (bentuk negatif)"
   },
   {
     "id": "deshita",
@@ -880,7 +909,8 @@
       "tense",
       "politeness"
     ],
-    "notes": "Past negative: ではありませんでした. い-adjectives do not take でした: say 高かったです, not 高いでした."
+    "notes": "Past negative: ではありませんでした. い-adjectives do not take でした: say 高かったです, not 高いでした.",
+    "meaning_id": "dulu adalah; merupakan (bentuk lampau sopan)"
   },
   {
     "id": "masu",
@@ -910,7 +940,8 @@
       "conjugation",
       "politeness"
     ],
-    "notes": "Covers habits and future actions. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます."
+    "notes": "Covers habits and future actions. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます.",
+    "meaning_id": "akhiran kata kerja bentuk sopan untuk nonlampau"
   },
   {
     "id": "masen",
@@ -941,7 +972,8 @@
       "negation",
       "politeness"
     ],
-    "notes": "The plain equivalent is the ない-form: 飲みません = 飲まない."
+    "notes": "The plain equivalent is the ない-form: 飲みません = 飲まない.",
+    "meaning_id": "tidak; tidak akan (bentuk negatif sopan)"
   },
   {
     "id": "mashita",
@@ -972,7 +1004,8 @@
       "tense",
       "politeness"
     ],
-    "notes": "The plain equivalent is the た-form: 会いました = 会った."
+    "notes": "The plain equivalent is the た-form: 会いました = 会った.",
+    "meaning_id": "telah; sudah melakukan (bentuk lampau sopan)"
   },
   {
     "id": "masen-deshita",
@@ -1003,7 +1036,8 @@
       "tense",
       "negation"
     ],
-    "notes": "The plain equivalent is 〜なかった: 食べませんでした = 食べなかった."
+    "notes": "The plain equivalent is 〜なかった: 食べませんでした = 食べなかった.",
+    "meaning_id": "tidak melakukan (bentuk lampau negatif sopan)"
   },
   {
     "id": "nai",
@@ -1034,7 +1068,8 @@
       "negation",
       "casual"
     ],
-    "notes": "う-verbs change the last -u sound to -a: 書く→書かない, 買う→買わない. る-verbs drop る: 食べない. する→しない, 来る→こない, ある→ない. Past: 〜なかった."
+    "notes": "う-verbs change the last -u sound to -a: 書く→書かない, 買う→買わない. る-verbs drop る: 食べない. する→しない, 来る→こない, ある→ない. Past: 〜なかった.",
+    "meaning_id": "tidak; tidak akan (bentuk negatif biasa)"
   },
   {
     "id": "ta",
@@ -1065,7 +1100,8 @@
       "tense",
       "casual"
     ],
-    "notes": "Made exactly like the て-form, with て→た and で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Polite equivalent: 〜ました."
+    "notes": "Made exactly like the て-form, with て→た and で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Polite equivalent: 〜ました.",
+    "meaning_id": "telah; sudah melakukan (bentuk lampau biasa)"
   },
   {
     "id": "mashou",
@@ -1095,7 +1131,8 @@
       "invitation",
       "suggestion"
     ],
-    "notes": "Used when the speaker expects the listener to agree. To invite more gently, use 〜ませんか."
+    "notes": "Used when the speaker expects the listener to agree. To invite more gently, use 〜ませんか.",
+    "meaning_id": "mari; ayo (melakukan sesuatu)"
   },
   {
     "id": "mashou-ka",
@@ -1125,7 +1162,8 @@
       "suggestion",
       "invitation"
     ],
-    "notes": "Offers to do something for the listener (shall I?) or asks them to decide something together (shall we?)."
+    "notes": "Offers to do something for the listener (shall I?) or asks them to decide something together (shall we?).",
+    "meaning_id": "bagaimana kalau saya/kita ...?; boleh saya ...?"
   },
   {
     "id": "masen-ka",
@@ -1154,7 +1192,8 @@
     "tags": [
       "invitation"
     ],
-    "notes": "Gentler than 〜ましょう because it leaves the listener room to decline. Accept with ええ、〜ましょう."
+    "notes": "Gentler than 〜ましょう because it leaves the listener room to decline. Accept with ええ、〜ましょう.",
+    "meaning_id": "maukah ...?; bagaimana kalau ...? (ajakan sopan)"
   },
   {
     "id": "tai",
@@ -1183,7 +1222,8 @@
     "tags": [
       "desire"
     ],
-    "notes": "Conjugates like an い-adjective: 〜たくない, 〜たかった. The object can take が or を. Not used to state another person's wishes directly."
+    "notes": "Conjugates like an い-adjective: 〜たくない, 〜たかった. The object can take が or を. Not used to state another person's wishes directly.",
+    "meaning_id": "ingin (melakukan sesuatu)"
   },
   {
     "id": "ga-hoshii",
@@ -1212,7 +1252,8 @@
     "tags": [
       "desire"
     ],
-    "notes": "For things, not actions (actions use 〜たい). Conjugates like an い-adjective: ほしくない, ほしかった."
+    "notes": "For things, not actions (actions use 〜たい). Conjugates like an い-adjective: ほしくない, ほしかった.",
+    "meaning_id": "menginginkan (suatu benda)"
   },
   {
     "id": "o-kudasai",
@@ -1240,7 +1281,8 @@
     "tags": [
       "request"
     ],
-    "notes": "Used when shopping or ordering. A quantity goes after を with no particle: 切手を二枚ください."
+    "notes": "Used when shopping or ordering. A quantity goes after を with no particle: 切手を二枚ください.",
+    "meaning_id": "tolong beri saya ...; saya pesan ..."
   },
   {
     "id": "te-kudasai",
@@ -1269,7 +1311,8 @@
       "request",
       "politeness"
     ],
-    "notes": "Polite, but still an instruction the speaker expects to be followed. Softer requests use 〜てくれませんか (N4)."
+    "notes": "Polite, but still an instruction the speaker expects to be followed. Softer requests use 〜てくれませんか (N4).",
+    "meaning_id": "silakan; tolong lakukan ..."
   },
   {
     "id": "naide-kudasai",
@@ -1299,7 +1342,8 @@
       "request",
       "prohibition"
     ],
-    "notes": "Softer than 〜てはいけません. In casual speech ください is dropped: 見ないで."
+    "notes": "Softer than 〜てはいけません. In casual speech ください is dropped: 見ないで.",
+    "meaning_id": "tolong jangan ..."
   },
   {
     "id": "te-mo-ii",
@@ -1327,7 +1371,8 @@
     "tags": [
       "permission"
     ],
-    "notes": "Add ですか to ask for permission. A polite refusal is often just すみません、ちょっと…."
+    "notes": "Add ですか to ask for permission. A polite refusal is often just すみません、ちょっと….",
+    "meaning_id": "boleh; tidak apa-apa jika ..."
   },
   {
     "id": "te-wa-ikenai",
@@ -1356,7 +1401,8 @@
     "tags": [
       "prohibition"
     ],
-    "notes": "A strong prohibition, often for rules. Polite form: 〜てはいけません. Casual contraction: 〜ちゃいけない / 〜じゃいけない."
+    "notes": "A strong prohibition, often for rules. Polite form: 〜てはいけません. Casual contraction: 〜ちゃいけない / 〜じゃいけない.",
+    "meaning_id": "tidak boleh; dilarang ..."
   },
   {
     "id": "nakereba-naranai-nakute-wa-ikenai",
@@ -1385,7 +1431,8 @@
     "tags": [
       "obligation"
     ],
-    "notes": "Polite forms end in なりません / いけません. The two mean the same; なければならない sounds slightly more formal."
+    "notes": "Polite forms end in なりません / いけません. The two mean the same; なければならない sounds slightly more formal.",
+    "meaning_id": "harus; wajib ..."
   },
   {
     "id": "nakute-mo-ii",
@@ -1415,7 +1462,8 @@
       "necessity",
       "permission"
     ],
-    "notes": "The opposite of 〜なければならない. Ask with 〜なくてもいいですか (Is it all right if I don't ...?)."
+    "notes": "The opposite of 〜なければならない. Ask with 〜なくてもいいですか (Is it all right if I don't ...?).",
+    "meaning_id": "tidak perlu; tidak harus ..."
   },
   {
     "id": "te-iru",
@@ -1444,7 +1492,8 @@
     "tags": [
       "state"
     ],
-    "notes": "With action verbs (食べる, 読む) it shows an action in progress; with change verbs (結婚する, 開く, 知る) it shows the resulting state. Polite: 〜ています."
+    "notes": "With action verbs (食べる, 読む) it shows an action in progress; with change verbs (結婚する, 開く, 知る) it shows the resulting state. Polite: 〜ています.",
+    "meaning_id": "sedang melakukan; berada dalam keadaan hasil perubahan; melakukan secara rutin"
   },
   {
     "id": "te",
@@ -1473,7 +1522,8 @@
     "tags": [
       "sequence"
     ],
-    "notes": "The final verb sets the tense for the whole sentence. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (irregular)."
+    "notes": "The final verb sets the tense for the whole sentence. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (irregular).",
+    "meaning_id": "menghubungkan tindakan yang berurutan: lalu; dan"
   },
   {
     "id": "te-kara",
@@ -1503,7 +1553,8 @@
       "sequence",
       "time"
     ],
-    "notes": "Stresses that A is finished before B starts, more clearly than a plain て. With ている in the main clause it often means 'since'."
+    "notes": "Stresses that A is finished before B starts, more clearly than a plain て. With ている in the main clause it often means 'since'.",
+    "meaning_id": "setelah melakukan ...; kemudian; sejak"
   },
   {
     "id": "tari-tari-suru",
@@ -1532,7 +1583,8 @@
     "tags": [
       "example"
     ],
-    "notes": "Picks out a few actions from many. Tense and politeness go on the final する: 〜たりしました."
+    "notes": "Picks out a few actions from many. Tense and politeness go on the final する: 〜たりしました.",
+    "meaning_id": "melakukan hal-hal seperti A dan B; kadang A, kadang B"
   },
   {
     "id": "ta-koto-ga-aru",
@@ -1561,7 +1613,8 @@
     "tags": [
       "experience"
     ],
-    "notes": "Talks about life experience, not something just done: きのう食べたことがある is wrong. Negative 〜たことがありません means 'have never'."
+    "notes": "Talks about life experience, not something just done: きのう食べたことがある is wrong. Negative 〜たことがありません means 'have never'.",
+    "meaning_id": "pernah melakukan; memiliki pengalaman melakukan"
   },
   {
     "id": "mae-ni",
@@ -1592,7 +1645,8 @@
       "time",
       "sequence"
     ],
-    "notes": "The verb before 前に is always in dictionary form, even when talking about the past. With a length of time there is no の: 3年前に (three years ago)."
+    "notes": "The verb before 前に is always in dictionary form, even when talking about the past. With a length of time there is no の: 3年前に (three years ago).",
+    "meaning_id": "sebelum melakukan; sebelum suatu peristiwa; yang lalu (waktu)"
   },
   {
     "id": "ato-de",
@@ -1623,7 +1677,8 @@
       "time",
       "sequence"
     ],
-    "notes": "The verb before 後で is always in た-form, even for future plans. On its own, 後で means 'later'."
+    "notes": "The verb before 後で is always in た-form, even for future plans. On its own, 後で means 'later'.",
+    "meaning_id": "setelah melakukan; sesudah suatu peristiwa"
   },
   {
     "id": "nagara",
@@ -1652,7 +1707,8 @@
     "tags": [
       "simultaneity"
     ],
-    "notes": "Both actions are done by the same person. The main action comes last: in A-ながら B, B is the main activity."
+    "notes": "Both actions are done by the same person. The main action comes last: in A-ながら B, B is the main activity.",
+    "meaning_id": "sambil (melakukan dua kegiatan bersamaan)"
   },
   {
     "id": "ni-iku",
@@ -1682,7 +1738,8 @@
     "tags": [
       "purpose"
     ],
-    "notes": "来る and 帰る work the same way: 遊びに来る. With する-nouns the noun can come directly: 買い物に行く, 散歩に行く."
+    "notes": "来る and 帰る work the same way: 遊びに来る. With する-nouns the noun can come directly: 買い物に行く, 散歩に行く.",
+    "meaning_id": "pergi ke suatu tempat untuk melakukan ..."
   },
   {
     "id": "ga-suki-ga-kirai",
@@ -1712,7 +1769,8 @@
     "tags": [
       "emotion"
     ],
-    "notes": "好き and 嫌い are な-adjectives, so the thing liked takes が, not を. 大好き and 大嫌い are stronger. 嫌い can sound blunt; あまり好きじゃない is softer."
+    "notes": "好き and 嫌い are な-adjectives, so the thing liked takes が, not を. 大好き and 大嫌い are stronger. 嫌い can sound blunt; あまり好きじゃない is softer.",
+    "meaning_id": "suka; tidak suka"
   },
   {
     "id": "ga-jouzu-ga-heta",
@@ -1742,7 +1800,8 @@
     "tags": [
       "ability"
     ],
-    "notes": "Mostly used about other people; calling yourself 上手 can sound like bragging. Both are な-adjectives: 料理が上手な人."
+    "notes": "Mostly used about other people; calling yourself 上手 can sound like bragging. Both are な-adjectives: 料理が上手な人.",
+    "meaning_id": "pandai; kurang mahir"
   },
   {
     "id": "ga-aru-ga-iru",
@@ -1771,7 +1830,8 @@
     "tags": [
       "state"
     ],
-    "notes": "ある is for things, plants and events; いる is for people and animals. Negatives: ない / いない (polite: ありません / いません)."
+    "notes": "ある is for things, plants and events; いる is for people and animals. Negatives: ない / いない (polite: ありません / いません).",
+    "meaning_id": "ada; terdapat; mempunyai (ある untuk benda, いる untuk orang/hewan)"
   },
   {
     "id": "kara-reason",
@@ -1800,7 +1860,8 @@
     "tags": [
       "reason"
     ],
-    "notes": "The reason comes first: A から B (A, so B). Answer どうして with 〜からです. Nouns and な-adjectives need だ: 雨だから."
+    "notes": "The reason comes first: A から B (A, so B). Answer どうして with 〜からです. Nouns and な-adjectives need だ: 雨だから.",
+    "meaning_id": "karena; sebab"
   },
   {
     "id": "ga-but",
@@ -1830,7 +1891,8 @@
       "contrast",
       "particle"
     ],
-    "notes": "Also used just to soften a request or lead into a topic: すみませんが…. A little more formal than けど (N4)."
+    "notes": "Also used just to soften a request or lead into a topic: すみませんが…. A little more formal than けど (N4).",
+    "meaning_id": "tetapi; namun; meskipun"
   },
   {
     "id": "deshou",
@@ -1858,7 +1920,8 @@
     "tags": [
       "conjecture"
     ],
-    "notes": "Typical of weather forecasts. Said with rising intonation, it asks the listener to agree. Plain form: だろう (N4)."
+    "notes": "Typical of weather forecasts. Said with rising intonation, it asks the listener to agree. Plain form: だろう (N4).",
+    "meaning_id": "mungkin; sepertinya; ..., bukan?"
   },
   {
     "id": "ku-naru-ni-naru",
@@ -1886,7 +1949,8 @@
     "tags": [
       "change"
     ],
-    "notes": "いい becomes よくなる. Often used in the past to describe a change that has happened: 大きくなりました."
+    "notes": "いい becomes よくなる. Often used in the past to describe a change that has happened: 大きくなりました.",
+    "meaning_id": "menjadi; berubah menjadi"
   },
   {
     "id": "ni-suru",
@@ -1915,7 +1979,8 @@
     "tags": [
       "decision"
     ],
-    "notes": "Common when ordering food or picking from options. Past: 〜にしました (I decided on ...)."
+    "notes": "Common when ordering food or picking from options. Past: 〜にしました (I decided on ...).",
+    "meaning_id": "memutuskan; memilih (sesuatu)"
   },
   {
     "id": "mada-te-inai",
@@ -1945,7 +2010,8 @@
       "negation",
       "completion"
     ],
-    "notes": "Use ていない, not ませんでした, for something that may still happen. The short answer is いいえ、まだです."
+    "notes": "Use ていない, not ませんでした, for something that may still happen. The short answer is いいえ、まだです.",
+    "meaning_id": "belum (melakukan sesuatu)"
   },
   {
     "id": "mou-ta",
@@ -1975,7 +2041,8 @@
       "completion",
       "time"
     ],
-    "notes": "In questions もう means 'yet'. With a negative verb, もう means 'no longer': もう食べません."
+    "notes": "In questions もう means 'yet'. With a negative verb, もう means 'no longer': もう食べません.",
+    "meaning_id": "sudah (melakukan sesuatu); dalam pertanyaan: sudah ... belum?"
   },
   {
     "id": "amari-nai",
@@ -2005,7 +2072,8 @@
       "negation",
       "degree"
     ],
-    "notes": "Always followed by a negative form. あまり好きじゃない is a softer way to say you dislike something."
+    "notes": "Always followed by a negative form. あまり好きじゃない is a softer way to say you dislike something.",
+    "meaning_id": "tidak terlalu; tidak banyak; jarang"
   },
   {
     "id": "zenzen-nai",
@@ -2036,7 +2104,8 @@
       "negation",
       "degree"
     ],
-    "notes": "Stronger than あまり〜ない. In casual speech 全然 is sometimes used with positive words (全然大丈夫), but with a negative is the standard use."
+    "notes": "Stronger than あまり〜ない. In casual speech 全然 is sometimes used with positive words (全然大丈夫), but with a negative is the standard use.",
+    "meaning_id": "sama sekali tidak"
   },
   {
     "id": "dake",
@@ -2065,7 +2134,8 @@
     "tags": [
       "limitation"
     ],
-    "notes": "Neutral in tone. Compare しか〜ない (N4), which stresses that the amount is small."
+    "notes": "Neutral in tone. Compare しか〜ない (N4), which stresses that the amount is small.",
+    "meaning_id": "hanya; sebatas"
   },
   {
     "id": "kurai-gurai",
@@ -2095,7 +2165,8 @@
       "quantity",
       "degree"
     ],
-    "notes": "Used with amounts and durations. For a point in time (around three o'clock), use ごろ: 3時ごろ."
+    "notes": "Used with amounts and durations. For a point in time (around three o'clock), use ごろ: 3時ごろ.",
+    "meaning_id": "sekitar; kira-kira (jumlah atau durasi)"
   },
   {
     "id": "goro",
@@ -2124,7 +2195,8 @@
     "tags": [
       "time"
     ],
-    "notes": "Attaches to clock times, dates and months. に after ごろ is optional: 7時ごろ(に)起きます."
+    "notes": "Attaches to clock times, dates and months. に after ごろ is optional: 7時ごろ(に)起きます.",
+    "meaning_id": "sekitar; kira-kira (waktu tertentu)"
   },
   {
     "id": "nani-mo-nai-dare-mo-nai",
@@ -2154,7 +2226,8 @@
     "tags": [
       "negation"
     ],
-    "notes": "With places, a particle comes before も: どこにも / どこへも行きません (go nowhere). 誰 is often written in hiragana: だれ."
+    "notes": "With places, a particle comes before も: どこにも / どこへも行きません (go nowhere). 誰 is often written in hiragana: だれ.",
+    "meaning_id": "tidak ada apa-apa; tidak seorang pun"
   },
   {
     "id": "nani-ka-dare-ka-doko-ka",
@@ -2184,7 +2257,8 @@
     "tags": [
       "question"
     ],
-    "notes": "Question word + か gives 'some-' words; question word + も + negative gives 'no-' words. が and を after 何か / だれか are often dropped."
+    "notes": "Question word + か gives 'some-' words; question word + も + negative gives 'no-' words. が and を after 何か / だれか are often dropped.",
+    "meaning_id": "sesuatu; seseorang; suatu tempat"
   },
   {
     "id": "kore-sore-are-dore",
@@ -2212,7 +2286,8 @@
     "tags": [
       "demonstrative"
     ],
-    "notes": "こ = near the speaker, そ = near the listener, あ = away from both, ど = question. They stand alone; as a subject どれ takes が, not は."
+    "notes": "こ = near the speaker, そ = near the listener, あ = away from both, ど = question. They stand alone; as a subject どれ takes が, not は.",
+    "meaning_id": "ini; itu (dekat lawan bicara); itu (jauh); yang mana"
   },
   {
     "id": "kono-sono-ano-dono",
@@ -2240,7 +2315,8 @@
     "tags": [
       "demonstrative"
     ],
-    "notes": "Always followed by a noun: この本, never この alone. これ / それ / あれ / どれ are used when there is no noun."
+    "notes": "Always followed by a noun: この本, never この alone. これ / それ / あれ / どれ are used when there is no noun.",
+    "meaning_id": "ini; itu (dekat lawan bicara); itu (jauh); yang mana (di depan kata benda)"
   },
   {
     "id": "koko-soko-asoko-doko",
@@ -2268,7 +2344,8 @@
     "tags": [
       "demonstrative"
     ],
-    "notes": "こちら / そちら / あちら / どちら are politer versions: お国はどちらですか (Where are you from?)."
+    "notes": "こちら / そちら / あちら / どちら are politer versions: お国はどちらですか (Where are you from?).",
+    "meaning_id": "di sini; di situ; di sana; di mana"
   },
   {
     "id": "ku-nai-katta-ku-nakatta",
@@ -2299,7 +2376,8 @@
       "negation",
       "tense"
     ],
-    "notes": "高い→高くない, 高かった, 高くなかった. Add です to be polite. いい is irregular: よくない, よかった, よくなかった."
+    "notes": "高い→高くない, 高かった, 高くなかった. Add です to be polite. いい is irregular: よくない, よかった, よくなかった.",
+    "meaning_id": "bentuk negatif dan lampau kata sifat-i"
   },
   {
     "id": "na-na-adjective",
@@ -2328,7 +2406,8 @@
     "tags": [
       "conjugation"
     ],
-    "notes": "Before a noun, add な: 静かな部屋. At the end of a sentence they change like nouns. きれい and きらい end in い but are な-adjectives."
+    "notes": "Before a noun, add な: 静かな部屋. At the end of a sentence they change like nouns. きれい and きらい end in い but are な-adjectives.",
+    "meaning_id": "kata sifat-na: menggunakan な sebelum kata benda dan です/だ di akhir kalimat"
   },
   {
     "id": "kute-de",
@@ -2358,7 +2437,8 @@
       "addition",
       "conjugation"
     ],
-    "notes": "いい becomes よくて. Join qualities that point the same way (both good or both bad); for a contrast, use が instead."
+    "notes": "いい becomes よくて. Join qualities that point the same way (both good or both bad); for a contrast, use が instead.",
+    "meaning_id": "dan (menghubungkan kata sifat atau kata benda)"
   },
   {
     "id": "to-iu-named",
@@ -2387,6 +2467,7 @@
     "tags": [
       "quotation"
     ],
-    "notes": "Introduces a name the listener may not know."
+    "notes": "Introduces a name the listener may not know.",
+    "meaning_id": "bernama; yang disebut"
   }
 ]
