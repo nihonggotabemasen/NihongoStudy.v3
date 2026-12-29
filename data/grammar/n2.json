@@ -2098,19 +2098,19 @@
         "ja": "あの誠実な人が不正をしたとは、信じがたい。",
         "furigana": "あの{誠実|せいじつ}な{人|ひと}が{不正|ふせい}をしたとは、{信|しん}じがたい。",
         "en": "It's hard to believe that such an honest person committed fraud.",
-        "id": "It's hard to believe that such an honest person committed fraud."
+        "id": "Sulit dipercaya bahwa orang yang begitu jujur melakukan penipuan."
       },
       {
         "ja": "彼の失礼な態度は、どうにも許しがたい。",
         "furigana": "{彼|かれ}の{失礼|しつれい}な{態度|たいど}は、どうにも{許|ゆる}しがたい。",
         "en": "His rude attitude is simply unforgivable.",
-        "id": "His rude attitude is simply unforgivable."
+        "id": "Sikap kasarnya benar-benar tidak bisa dimaafkan."
       },
       {
         "ja": "生まれ育った町は、やはり離れがたいものだ。",
         "furigana": "{生|う}まれ{育|そだ}った{町|まち}は、やはり{離|はな}れがたいものだ。",
         "en": "The town you grew up in is, after all, hard to leave.",
-        "id": "The town you grew up in is, after all, hard to leave."
+        "id": "Bagaimanapun juga, sulit untuk meninggalkan kota tempat kamu dibesarkan."
       }
     ],
     "tags": [
@@ -2119,9 +2119,9 @@
       "written"
     ],
     "notes": "Used with verbs of thinking and feeling (信じる, 理解する, 許す, 離れる). Unlike 〜にくい, not for physical difficulty (×この肉は食べがたい).",
-    "meaning_id": "sangat sulit; hampir mustahil (secara perasaan atau penilaian)",
-    "formation_id": "Verb-stem + がたい",
-    "notes_id": "Used with verbs of thinking and feeling (信じる, 理解する, 許す, 離れる). Unlike 〜にくい, not for physical difficulty (×この肉は食べがたい)."
+    "meaning_id": "sulit untuk; hampir mustahil (secara emosional)",
+    "formation_id": "Akar kata kerja + がたい",
+    "notes_id": "Digunakan bersama kata kerja yang berkaitan dengan pikiran dan perasaan (信じる, 理解する, 許す, 離れる). Berbeda dengan 〜にくい, pola ini tidak digunakan untuk kesulitan fisik (×この肉は食べがたい)."
   },
   {
     "id": "you-ga-nai",
@@ -2135,19 +2135,19 @@
         "ja": "連絡先が分からないので、知らせようがない。",
         "furigana": "{連絡|れんらく}{先|さき}が{分|わ}からないので、{知|し}らせようがない。",
         "en": "I don't have his contact details, so there's no way to let him know.",
-        "id": "I don't have his contact details, so there's no way to let him know."
+        "id": "Saya tidak memiliki informasi kontaknya, jadi tidak ada cara untuk memberitahunya."
       },
       {
         "ja": "これだけ証拠がそろっていては、言い訳のしようがない。",
         "furigana": "これだけ{証拠|しょうこ}がそろっていては、{言|い}い{訳|わけ}のしようがない。",
         "en": "With this much evidence, there's no way to make excuses.",
-        "id": "With this much evidence, there's no way to make excuses."
+        "id": "Dengan bukti sebanyak ini, tidak ada cara untuk mencari alasan."
       },
       {
         "ja": "壊れた部品がもう生産されていないので、直しようがない。",
         "furigana": "{壊|こわ}れた{部品|ぶひん}がもう{生産|せいさん}されていないので、{直|なお}しようがない。",
         "en": "The broken part is no longer made, so there's no way to fix it.",
-        "id": "The broken part is no longer made, so there's no way to fix it."
+        "id": "Suku cadang yang rusak itu sudah tidak diproduksi lagi, jadi tidak ada cara untuk memperbaikinya."
       }
     ],
     "tags": [
@@ -2156,9 +2156,9 @@
       "means"
     ],
     "notes": "There's no method at all, even if one wanted to. 〜ようもない is more emphatic. With suru-nouns: 説明のしようがない.",
-    "meaning_id": "tidak ada cara untuk; tidak mungkin dilakukan",
-    "formation_id": "Verb-stem + ようがない / Noun + の + しようがない",
-    "notes_id": "There's no method at all, even if one wanted to. 〜ようもない is more emphatic. With suru-nouns: 説明のしようがない."
+    "meaning_id": "tidak ada cara untuk; sama sekali tidak bisa (tidak tersedia sarana)",
+    "formation_id": "Akar kata kerja + ようがない / nomina + の + しようがない",
+    "notes_id": "Tidak ada metode sama sekali, meskipun seseorang ingin melakukannya. 〜ようもない lebih tegas. Dengan nomina suru: 説明のしようがない (tidak ada cara untuk menjelaskannya)."
   },
   {
     "id": "you-de-wa",
@@ -2172,13 +2172,13 @@
         "ja": "こんな簡単なミスをするようでは、大きな仕事は任せられない。",
         "furigana": "こんな{簡単|かんたん}なミスをするようでは、{大|おお}きな{仕事|しごと}は{任|まか}せられない。",
         "en": "If you make simple mistakes like this, we can't trust you with big jobs.",
-        "id": "If you make simple mistakes like this, we can't trust you with big jobs."
+        "id": "Jika kamu membuat kesalahan sederhana seperti ini, kami tidak bisa mempercayakan pekerjaan besar kepadamu."
       },
       {
         "ja": "毎朝遅刻しているようでは、信頼を得られないよ。",
         "furigana": "{毎朝|まいあさ}{遅刻|ちこく}しているようでは、{信頼|しんらい}を{得|え}られないよ。",
         "en": "If you're late every morning, you won't earn anyone's trust.",
-        "id": "If you're late every morning, you won't earn anyone's trust."
+        "id": "Jika setiap pagi kamu terlambat, kamu tidak akan mendapatkan kepercayaan siapa pun."
       }
     ],
     "tags": [
@@ -2186,9 +2186,9 @@
       "criticism"
     ],
     "notes": "Criticizes an undesirable state and predicts a bad outcome; the main clause is negative (〜ない, 困る, だめだ).",
-    "meaning_id": "jika terus dalam keadaan seperti ini, maka ... (peringatan)",
-    "formation_id": "Verb-plain + ようでは",
-    "notes_id": "Criticizes an undesirable state and predicts a bad outcome; the main clause is negative (〜ない, 困る, だめだ)."
+    "meaning_id": "jika (keadaan seperti ini terus berlanjut), hasilnya akan buruk",
+    "formation_id": "Kata kerja bentuk biasa + ようでは",
+    "notes_id": "Mengkritik keadaan yang tidak diinginkan dan memperkirakan hasil buruk; klausa utama berbentuk negatif (〜ない, 困る, だめだ)."
   },
   {
     "id": "te-naranai",
@@ -2202,19 +2202,19 @@
         "ja": "故郷の母のことが心配でならない。",
         "furigana": "{故郷|こきょう}の{母|はは}のことが{心配|しんぱい}でならない。",
         "en": "I can't stop worrying about my mother back home.",
-        "id": "I can't stop worrying about my mother back home."
+        "id": "Saya tidak bisa berhenti mengkhawatirkan ibu di kampung halaman."
       },
       {
         "ja": "あのとき本当のことを言わなかったのが、悔やまれてならない。",
         "furigana": "あのとき{本当|ほんとう}のことを{言|い}わなかったのが、{悔|く}やまれてならない。",
         "en": "I bitterly regret not telling the truth back then.",
-        "id": "I bitterly regret not telling the truth back then."
+        "id": "Saya sangat menyesal karena waktu itu tidak mengatakan yang sebenarnya."
       },
       {
         "ja": "この計画には何か裏があるような気がしてならない。",
         "furigana": "この{計画|けいかく}には{何|なに}か{裏|うら}があるような{気|き}がしてならない。",
         "en": "I can't shake the feeling that there's something behind this plan.",
-        "id": "I can't shake the feeling that there's something behind this plan."
+        "id": "Saya tidak bisa menghilangkan perasaan bahwa ada sesuatu yang tersembunyi di balik rencana ini."
       }
     ],
     "tags": [
@@ -2222,9 +2222,9 @@
       "degree"
     ],
     "notes": "For feelings or impressions that arise on their own (気がする, 思われる, 心配だ, 残念だ). More formal and written than 〜てたまらない / 〜てしょうがない.",
-    "meaning_id": "tidak bisa menahan perasaan; sangat ...",
-    "formation_id": "Verb-te + ならない / i-Adj-ku + てならない / na-Adj + でならない",
-    "notes_id": "For feelings or impressions that arise on their own (気がする, 思われる, 心配だ, 残念だ). More formal and written than 〜てたまらない / 〜てしょうがない."
+    "meaning_id": "tidak bisa menahan perasaan; sangat merasa; amat",
+    "formation_id": "Kata kerja bentuk て + ならない / kata sifat-i bentuk く + てならない / kata sifat-na + でならない",
+    "notes_id": "Digunakan untuk perasaan atau kesan yang muncul dengan sendirinya (気がする, 思われる, 心配だ, 残念だ). Lebih formal dan bernuansa tulisan daripada 〜てたまらない / 〜てしょうがない."
   },
   {
     "id": "te-koso",
@@ -2238,13 +2238,13 @@
         "ja": "自分で経験してこそ、本当の意味で理解できるのだ。",
         "furigana": "{自分|じぶん}で{経験|けいけん}してこそ、{本当|ほんとう}の{意味|いみ}で{理解|りかい}できるのだ。",
         "en": "Only by experiencing it yourself can you truly understand it.",
-        "id": "Only by experiencing it yourself can you truly understand it."
+        "id": "Hanya dengan mengalaminya sendiri, kamu benar-benar bisa memahaminya."
       },
       {
         "ja": "お互いに協力し合ってこそ、チームは強くなる。",
         "furigana": "お{互|たが}いに{協力|きょうりょく}し{合|あ}ってこそ、チームは{強|つよ}くなる。",
         "en": "A team only becomes strong when its members work together.",
-        "id": "A team only becomes strong when its members work together."
+        "id": "Sebuah tim baru menjadi kuat ketika para anggotanya bekerja sama."
       }
     ],
     "tags": [
@@ -2252,9 +2252,9 @@
       "emphasis"
     ],
     "notes": "Stresses that A is the essential condition for the real value or result in B. 〜てはじめて (N3) is more neutral, focusing on timing.",
-    "meaning_id": "justru dengan ...; hanya jika ...",
-    "formation_id": "Verb-te + こそ",
-    "notes_id": "Stresses that A is the essential condition for the real value or result in B. 〜てはじめて (N3) is more neutral, focusing on timing."
+    "meaning_id": "hanya dengan; baru jika; justru melalui",
+    "formation_id": "Kata kerja bentuk て + こそ",
+    "notes_id": "Menekankan bahwa A merupakan syarat penting agar nilai atau hasil sebenarnya dalam B dapat terwujud. 〜てはじめて (N3) lebih netral dan berfokus pada waktu."
   },
   {
     "id": "te-kara-de-nai-to",
@@ -2268,13 +2268,13 @@
         "ja": "実物を見てからでないと、買うかどうか決められない。",
         "furigana": "{実物|じつぶつ}を{見|み}てからでないと、{買|か}うかどうか{決|き}められない。",
         "en": "I can't decide whether to buy it until I've seen the real thing.",
-        "id": "I can't decide whether to buy it until I've seen the real thing."
+        "id": "Saya tidak bisa memutuskan apakah akan membelinya sebelum melihat barang aslinya."
       },
       {
         "ja": "この薬は、医師に相談してからでなければ服用しないでください。",
         "furigana": "この{薬|くすり}は、{医師|いし}に{相談|そうだん}してからでなければ{服用|ふくよう}しないでください。",
         "en": "Please do not take this medicine until you have consulted a doctor.",
-        "id": "Please do not take this medicine until you have consulted a doctor."
+        "id": "Tolong jangan minum obat ini sebelum berkonsultasi dengan dokter."
       }
     ],
     "tags": [
@@ -2282,9 +2282,9 @@
       "sequence"
     ],
     "notes": "The main clause is negative or expresses difficulty: B can't happen unless A is done first.",
-    "meaning_id": "tidak bisa sampai sebelum ...; hanya setelah ...",
-    "formation_id": "Verb-te + からでないと / Verb-te + からでなければ",
-    "notes_id": "The main clause is negative or expresses difficulty: B can't happen unless A is done first."
+    "meaning_id": "tidak sampai ... sebelum; hanya setelah",
+    "formation_id": "Kata kerja bentuk て + からでないと / kata kerja bentuk て + からでなければ",
+    "notes_id": "Klausa utama berbentuk negatif atau menyatakan kesulitan: B tidak dapat terjadi kecuali A dilakukan terlebih dahulu."
   },
   {
     "id": "te-irai",
@@ -2299,28 +2299,28 @@
         "ja": "大学を卒業して以来、彼とは一度も会っていない。",
         "furigana": "{大学|だいがく}を{卒業|そつぎょう}して{以来|いらい}、{彼|かれ}とは{一|いち}{度|ど}も{会|あ}っていない。",
         "en": "I haven't seen him once since we graduated from university.",
-        "id": "I haven't seen him once since we graduated from university."
+        "id": "Sejak lulus dari universitas, saya belum pernah bertemu dengannya sekalipun."
       },
       {
         "ja": "この町に越してきて以来、毎朝川沿いを散歩するのが日課になっている。",
         "furigana": "この{町|まち}に{越|こ}してきて{以来|いらい}、{毎朝|まいあさ}{川|かわ}{沿|ぞ}いを{散歩|さんぽ}するのが{日課|にっか}になっている。",
         "en": "Ever since I moved to this town, a morning walk along the river has been part of my routine.",
-        "id": "Ever since I moved to this town, a morning walk along the river has been part of my routine."
+        "id": "Sejak pindah ke kota ini, berjalan pagi di sepanjang sungai menjadi bagian dari rutinitas saya."
       },
       {
         "ja": "創業以来、この店は同じ味を守り続けている。",
         "furigana": "{創業|そうぎょう}{以来|いらい}、この{店|みせ}は{同|おな}じ{味|あじ}を{守|まも}り{続|つづ}けている。",
         "en": "Since its founding, this shop has kept the same flavor.",
-        "id": "Since its founding, this shop has kept the same flavor."
+        "id": "Sejak didirikan, toko ini tetap mempertahankan cita rasa yang sama."
       }
     ],
     "tags": [
       "time"
     ],
     "notes": "The main clause is a state or habit continuing from that past point up to now, not a single later event. More formal than 〜てから.",
-    "meaning_id": "sejak; semenjak melakukan ...",
-    "formation_id": "Verb-te + 以来 / Noun + 以来",
-    "notes_id": "The main clause is a state or habit continuing from that past point up to now, not a single later event. More formal than 〜てから."
+    "meaning_id": "sejak; semenjak",
+    "formation_id": "Kata kerja bentuk て + 以来 / nomina + 以来",
+    "notes_id": "Klausa utama menyatakan keadaan atau kebiasaan yang terus berlanjut dari masa lalu hingga sekarang, bukan satu peristiwa tunggal setelahnya. Lebih formal daripada 〜てから."
   },
   {
     "id": "ni-suginai",
@@ -2335,19 +2335,19 @@
         "ja": "それは単なるうわさに過ぎない。",
         "furigana": "それは{単|たん}なるうわさに{過|す}ぎない。",
         "en": "That's nothing more than a rumor.",
-        "id": "That's nothing more than a rumor."
+        "id": "Itu tidak lebih dari sekadar rumor."
       },
       {
         "ja": "私は自分の仕事をしたに過ぎません。",
         "furigana": "{私|わたし}は{自分|じぶん}の{仕事|しごと}をしたに{過|す}ぎません。",
         "en": "I was merely doing my job.",
-        "id": "I was merely doing my job."
+        "id": "Saya hanya melakukan pekerjaan saya."
       },
       {
         "ja": "今回明らかになった問題は、氷山の一角に過ぎない。",
         "furigana": "{今回|こんかい}{明|あき}らかになった{問題|もんだい}は、{氷山|ひょうざん}の{一角|いっかく}に{過|す}ぎない。",
         "en": "The problem that has come to light this time is merely the tip of the iceberg.",
-        "id": "The problem that has come to light this time is merely the tip of the iceberg."
+        "id": "Masalah yang terungkap kali ini hanyalah puncak gunung es."
       }
     ],
     "tags": [
@@ -2357,8 +2357,8 @@
     ],
     "notes": "Downplays something as small or unimportant. Often with ただ or 単なる.",
     "meaning_id": "tidak lebih dari; hanya; semata-mata",
-    "formation_id": "Verb-plain / Noun + に過ぎない",
-    "notes_id": "Downplays something as small or unimportant. Often with ただ or 単なる."
+    "formation_id": "Kata kerja bentuk biasa / nomina + に過ぎない",
+    "notes_id": "Mengecilkan sesuatu seolah-olah jumlah atau kepentingannya tidak besar. Sering digunakan bersama ただ atau 単なる."
   },
   {
     "id": "ni-kagiru",
@@ -2373,19 +2373,19 @@
         "ja": "疲れたときは、早く寝るに限る。",
         "furigana": "{疲|つか}れたときは、{早|はや}く{寝|ね}るに{限|かぎ}る。",
         "en": "When you're tired, there's nothing better than going to bed early.",
-        "id": "When you're tired, there's nothing better than going to bed early."
+        "id": "Ketika lelah, tidak ada yang lebih baik daripada tidur lebih awal."
       },
       {
         "ja": "夏の暑い日は、冷たいビールに限る。",
         "furigana": "{夏|なつ}の{暑|あつ}い{日|ひ}は、{冷|つめ}たいビールに{限|かぎ}る。",
         "en": "On a hot summer day, nothing beats a cold beer.",
-        "id": "On a hot summer day, nothing beats a cold beer."
+        "id": "Pada hari musim panas yang panas, tidak ada yang mengalahkan bir dingin."
       },
       {
         "ja": "面倒なことには関わらないに限る。",
         "furigana": "{面倒|めんどう}なことには{関|かか}わらないに{限|かぎ}る。",
         "en": "It's best to stay out of troublesome matters.",
-        "id": "It's best to stay out of troublesome matters."
+        "id": "Sebaiknya hindari urusan yang merepotkan."
       }
     ],
     "tags": [
@@ -2393,9 +2393,9 @@
       "suggestion"
     ],
     "notes": "The speaker's personal conviction that something is the best choice; conversational. For a more general 'it's best to', use 〜に越したことはない.",
-    "meaning_id": "tidak ada yang mengalahkan; yang terbaik adalah",
-    "formation_id": "Verb-dict / Verb-nai / Noun + に限る",
-    "notes_id": "The speaker's personal conviction that something is the best choice; conversational. For a more general 'it's best to', use 〜に越したことはない."
+    "meaning_id": "tidak ada yang mengalahkan; pilihan terbaik adalah",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない / nomina + に限る",
+    "notes_id": "Menyatakan keyakinan pribadi pembicara bahwa sesuatu merupakan pilihan terbaik; bersifat percakapan. Untuk makna umum 'sebaiknya', gunakan 〜に越したことはない."
   },
   {
     "id": "ni-kagirazu",
@@ -2410,13 +2410,13 @@
         "ja": "この遊園地は、子どもに限らず大人にも人気がある。",
         "furigana": "この{遊園|ゆうえん}{地|ち}は、{子|こ}どもに{限|かぎ}らず{大人|おとな}にも{人気|にんき}がある。",
         "en": "This amusement park is popular not only with children but with adults as well.",
-        "id": "This amusement park is popular not only with children but with adults as well."
+        "id": "Taman hiburan ini populer bukan hanya di kalangan anak-anak, tetapi juga orang dewasa."
       },
       {
         "ja": "日本に限らず、多くの先進国が少子化の問題を抱えている。",
         "furigana": "{日本|にほん}に{限|かぎ}らず、{多|おお}くの{先進|せんしん}{国|こく}が{少子化|しょうしか}の{問題|もんだい}を{抱|かか}えている。",
         "en": "Not just Japan but many developed countries face a falling birthrate.",
-        "id": "Not just Japan but many developed countries face a falling birthrate."
+        "id": "Bukan hanya Jepang, banyak negara maju juga menghadapi penurunan angka kelahiran."
       }
     ],
     "tags": [
@@ -2425,8 +2425,8 @@
     ],
     "notes": "Widens the scope beyond A; the second part usually has も. Close to 〜だけでなく but a bit more formal.",
     "meaning_id": "tidak terbatas pada; bukan hanya",
-    "formation_id": "Noun + に限らず",
-    "notes_id": "Widens the scope beyond A; the second part usually has も. Close to 〜だけでなく but a bit more formal."
+    "formation_id": "Nomina + に限らず",
+    "notes_id": "Memperluas cakupan agar tidak hanya mencakup A; bagian kedua biasanya menggunakan も. Mirip dengan 〜だけでなく, tetapi sedikit lebih formal."
   },
   {
     "id": "ni-kagitte",
