@@ -28,5 +28,6 @@ jobs:
             echo "No translation changes"
           else
             git commit -m "Complete Indonesian vocabulary and grammar translations"
+            git pull --rebase origin upgrade-indonesia-kanji-grammar
             git push
           fi
