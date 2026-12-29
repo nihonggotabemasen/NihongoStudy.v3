@@ -45,7 +45,8 @@
       "九日",
       "十日",
       "七日"
-    ]
+    ],
+    "meaning_id": "hari, matahari"
   },
   {
     "character": "一",
@@ -89,7 +90,8 @@
       "一人",
       "一昨日",
       "一昨年"
-    ]
+    ],
+    "meaning_id": "satu"
   },
   {
     "character": "国",
@@ -121,7 +123,8 @@
       "国民",
       "国家",
       "国会"
-    ]
+    ],
+    "meaning_id": "negara"
   },
   {
     "character": "人",
@@ -159,7 +162,8 @@
       "人口",
       "人形",
       "御主人"
-    ]
+    ],
+    "meaning_id": "orang"
   },
   {
     "character": "年",
@@ -191,7 +195,8 @@
       "一昨年",
       "再来年",
       "万年筆"
-    ]
+    ],
+    "meaning_id": "tahun"
   },
   {
     "character": "大",
@@ -238,7 +243,8 @@
       "大きな",
       "大使館",
       "大丈夫"
-    ]
+    ],
+    "meaning_id": "besar"
   },
   {
     "character": "十",
@@ -283,7 +289,8 @@
       "十分",
       "五十音",
       "十字路"
-    ]
+    ],
+    "meaning_id": "sepuluh"
   },
   {
     "character": "二",
@@ -326,7 +333,8 @@
       "二十日",
       "二階建て",
       "真っ二つ"
-    ]
+    ],
+    "meaning_id": "dua"
   },
   {
     "character": "本",
@@ -364,7 +372,8 @@
       "本人",
       "本物",
       "標本"
-    ]
+    ],
+    "meaning_id": "buku, pokok"
   },
   {
     "character": "中",
@@ -402,7 +411,8 @@
       "真ん中",
       "最中",
       "集中"
-    ]
+    ],
+    "meaning_id": "dalam, tengah"
   },
   {
     "character": "長",
@@ -443,7 +453,8 @@
       "議長",
       "身長",
       "成長"
-    ]
+    ],
+    "meaning_id": "panjang, kepala"
   },
   {
     "character": "出",
@@ -491,7 +502,8 @@
       "出発",
       "輸出",
       "思い出す"
-    ]
+    ],
+    "meaning_id": "keluar"
   },
   {
     "character": "三",
@@ -538,7 +550,8 @@
       "三角",
       "三日月",
       "三味線"
-    ]
+    ],
+    "meaning_id": "tiga"
   },
   {
     "character": "時",
@@ -572,7 +585,8 @@
       "一時",
       "時期",
       "時刻"
-    ]
+    ],
+    "meaning_id": "waktu, jam"
   },
   {
     "character": "行",
@@ -624,7 +638,8 @@
       "急行",
       "飛行場",
       "行き"
-    ]
+    ],
+    "meaning_id": "pergi"
   },
   {
     "character": "見",
@@ -660,7 +675,8 @@
       "花見",
       "見える",
       "お見舞い"
-    ]
+    ],
+    "meaning_id": "melihat"
   },
   {
     "character": "月",
@@ -697,7 +713,8 @@
       "月曜日",
       "再来月",
       "月曜"
-    ]
+    ],
+    "meaning_id": "bulan"
   },
   {
     "character": "分",
@@ -748,7 +765,8 @@
       "分",
       "部分"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "menit"
   },
   {
     "character": "後",
@@ -789,7 +807,8 @@
       "今後",
       "明後日",
       "以後"
-    ]
+    ],
+    "meaning_id": "belakang, setelah"
   },
   {
     "character": "前",
@@ -824,7 +843,8 @@
       "前進",
       "前後",
       "直前"
-    ]
+    ],
+    "meaning_id": "depan, sebelum"
   },
   {
     "character": "生",
@@ -899,7 +919,8 @@
       "生まれる",
       "生活",
       "生産"
-    ]
+    ],
+    "meaning_id": "lahir, hidup"
   },
   {
     "character": "五",
@@ -935,7 +956,8 @@
       "五十音",
       "四捨五入",
       "五月蝿い"
-    ]
+    ],
+    "meaning_id": "lima"
   },
   {
     "character": "間",
@@ -973,7 +995,8 @@
       "居間",
       "期間",
       "週間"
-    ]
+    ],
+    "meaning_id": "antara, ruang"
   },
   {
     "character": "上",
@@ -1030,7 +1053,8 @@
       "屋上",
       "上がる",
       "差し上げる"
-    ]
+    ],
+    "meaning_id": "atas"
   },
   {
     "character": "東",
@@ -1067,7 +1091,8 @@
       "関東",
       "東西",
       "東洋"
-    ]
+    ],
+    "meaning_id": "timur"
   },
   {
     "character": "四",
@@ -1103,7 +1128,8 @@
       "四角い",
       "四つ角",
       "四捨五入"
-    ]
+    ],
+    "meaning_id": "empat"
   },
   {
     "character": "今",
@@ -1135,7 +1161,8 @@
       "今週",
       "今晩",
       "今度"
-    ]
+    ],
+    "meaning_id": "sekarang"
   },
   {
     "character": "金",
@@ -1174,7 +1201,8 @@
       "金庫",
       "金銭",
       "金属"
-    ]
+    ],
+    "meaning_id": "uang, emas"
   },
   {
     "character": "九",
@@ -1205,7 +1233,8 @@
       "九",
       "九日",
       "九つ"
-    ]
+    ],
+    "meaning_id": "sembilan"
   },
   {
     "character": "入",
@@ -1247,7 +1276,8 @@
       "輸入",
       "押し入れ",
       "記入"
-    ]
+    ],
+    "meaning_id": "masuk"
   },
   {
     "character": "学",
@@ -1281,7 +1311,8 @@
       "科学",
       "数学",
       "入学"
-    ]
+    ],
+    "meaning_id": "belajar"
   },
   {
     "character": "高",
@@ -1322,7 +1353,8 @@
       "高速",
       "最高",
       "高級"
-    ]
+    ],
+    "meaning_id": "tinggi, mahal"
   },
   {
     "character": "円",
@@ -1360,7 +1392,8 @@
       "円い",
       "円滑",
       "円満"
-    ]
+    ],
+    "meaning_id": "yen"
   },
   {
     "character": "子",
@@ -1403,7 +1436,8 @@
       "子",
       "息子",
       "王子"
-    ]
+    ],
+    "meaning_id": "anak"
   },
   {
     "character": "外",
@@ -1441,7 +1475,8 @@
       "意外",
       "海外",
       "外交"
-    ]
+    ],
+    "meaning_id": "luar"
   },
   {
     "character": "八",
@@ -1477,7 +1512,8 @@
       "八つ",
       "八日",
       "八百屋"
-    ]
+    ],
+    "meaning_id": "delapan"
   },
   {
     "character": "六",
@@ -1510,7 +1546,8 @@
       "六",
       "六日",
       "六つ"
-    ]
+    ],
+    "meaning_id": "enam"
   },
   {
     "character": "下",
@@ -1559,7 +1596,8 @@
       "以下",
       "下宿",
       "下着"
-    ]
+    ],
+    "meaning_id": "bawah"
   },
   {
     "character": "来",
@@ -1604,7 +1642,8 @@
       "将来",
       "再来月",
       "再来週"
-    ]
+    ],
+    "meaning_id": "datang"
   },
   {
     "character": "気",
@@ -1638,7 +1677,8 @@
       "気分",
       "空気",
       "気持ち"
-    ]
+    ],
+    "meaning_id": "semangat, roh"
   },
   {
     "character": "小",
@@ -1677,7 +1717,8 @@
       "小",
       "小包",
       "小麦"
-    ]
+    ],
+    "meaning_id": "kecil"
   },
   {
     "character": "七",
@@ -1708,7 +1749,8 @@
       "七",
       "七つ",
       "七日"
-    ]
+    ],
+    "meaning_id": "tujuh"
   },
   {
     "character": "山",
@@ -1742,7 +1784,8 @@
       "山岳",
       "山腹",
       "山脈"
-    ]
+    ],
+    "meaning_id": "gunung"
   },
   {
     "character": "話",
@@ -1772,7 +1815,8 @@
       "話題",
       "話し合う",
       "神話"
-    ]
+    ],
+    "meaning_id": "berbicara, cerita"
   },
   {
     "character": "女",
@@ -1810,7 +1854,8 @@
       "女王",
       "女子",
       "女優"
-    ]
+    ],
+    "meaning_id": "perempuan"
   },
   {
     "character": "北",
@@ -1839,7 +1884,8 @@
       "北",
       "南北",
       "北極"
-    ]
+    ],
+    "meaning_id": "utara"
   },
   {
     "character": "午",
@@ -1865,7 +1911,8 @@
       "午後",
       "午前",
       "正午"
-    ]
+    ],
+    "meaning_id": "tengah hari"
   },
   {
     "character": "百",
@@ -1899,7 +1946,8 @@
     "words": [
       "百",
       "八百屋"
-    ]
+    ],
+    "meaning_id": "seratus"
   },
   {
     "character": "書",
@@ -1932,7 +1980,8 @@
       "書物",
       "書類",
       "読書"
-    ]
+    ],
+    "meaning_id": "menulis"
   },
   {
     "character": "先",
@@ -1968,7 +2017,8 @@
       "先日",
       "先程",
       "先祖"
-    ]
+    ],
+    "meaning_id": "terdahulu, ujung"
   },
   {
     "character": "名",
@@ -2004,7 +2054,8 @@
       "宛名",
       "仮名",
       "氏名"
-    ]
+    ],
+    "meaning_id": "nama"
   },
   {
     "character": "川",
@@ -2033,7 +2084,8 @@
     "words": [
       "川",
       "河川"
-    ]
+    ],
+    "meaning_id": "sungai"
   },
   {
     "character": "千",
@@ -2058,7 +2110,8 @@
     ],
     "words": [
       "千"
-    ]
+    ],
+    "meaning_id": "seribu"
   },
   {
     "character": "水",
@@ -2098,7 +2151,8 @@
       "下水",
       "香水",
       "水産"
-    ]
+    ],
+    "meaning_id": "air"
   },
   {
     "character": "半",
@@ -2133,7 +2187,8 @@
       "半島",
       "過半数",
       "半端"
-    ]
+    ],
+    "meaning_id": "setengah"
   },
   {
     "character": "男",
@@ -2164,7 +2219,8 @@
       "男子",
       "男の人",
       "長男"
-    ]
+    ],
+    "meaning_id": "laki-laki"
   },
   {
     "character": "西",
@@ -2198,7 +2254,8 @@
       "西暦",
       "東西",
       "西日"
-    ]
+    ],
+    "meaning_id": "barat"
   },
   {
     "character": "電",
@@ -2224,7 +2281,8 @@
       "電子",
       "停電",
       "電球"
-    ]
+    ],
+    "meaning_id": "listrik"
   },
   {
     "character": "無",
@@ -2259,7 +2317,8 @@
       "無視",
       "無駄"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "ketiadaan, tidak ada"
   },
   {
     "character": "校",
@@ -2293,7 +2352,8 @@
       "中学校",
       "高等学校",
       "校舎"
-    ]
+    ],
+    "meaning_id": "sekolah"
   },
   {
     "character": "語",
@@ -2324,7 +2384,8 @@
       "国語",
       "単語",
       "物語"
-    ]
+    ],
+    "meaning_id": "bahasa"
   },
   {
     "character": "土",
@@ -2361,7 +2422,8 @@
       "土産",
       "国土",
       "土台"
-    ]
+    ],
+    "meaning_id": "tanah"
   },
   {
     "character": "木",
@@ -2397,7 +2459,8 @@
       "材木",
       "大木",
       "並木"
-    ]
+    ],
+    "meaning_id": "pohon, kayu"
   },
   {
     "character": "聞",
@@ -2426,7 +2489,8 @@
       "新聞社",
       "聞こえる",
       "聞き取り"
-    ]
+    ],
+    "meaning_id": "mendengar, bertanya"
   },
   {
     "character": "食",
@@ -2462,7 +2526,8 @@
       "食う",
       "食卓",
       "食品"
-    ]
+    ],
+    "meaning_id": "makan"
   },
   {
     "character": "車",
@@ -2494,7 +2559,8 @@
       "駐車場",
       "駐車",
       "発車"
-    ]
+    ],
+    "meaning_id": "mobil, kendaraan"
   },
   {
     "character": "何",
@@ -2528,7 +2594,8 @@
       "何々",
       "何分",
       "何卒"
-    ]
+    ],
+    "meaning_id": "apa"
   },
   {
     "character": "南",
@@ -2559,7 +2626,8 @@
       "南極",
       "南米",
       "南北"
-    ]
+    ],
+    "meaning_id": "selatan"
   },
   {
     "character": "万",
@@ -2592,7 +2660,8 @@
       "万歳",
       "万人",
       "万能"
-    ]
+    ],
+    "meaning_id": "sepuluh ribu"
   },
   {
     "character": "毎",
@@ -2624,7 +2693,8 @@
       "毎晩",
       "毎度",
       "毎"
-    ]
+    ],
+    "meaning_id": "setiap"
   },
   {
     "character": "白",
@@ -2660,7 +2730,8 @@
       "告白",
       "白状",
       "明白"
-    ]
+    ],
+    "meaning_id": "putih"
   },
   {
     "character": "天",
@@ -2700,7 +2771,8 @@
       "天津",
       "雨天",
       "晴天"
-    ]
+    ],
+    "meaning_id": "langit, surga"
   },
   {
     "character": "母",
@@ -2729,7 +2801,8 @@
       "叔母さん",
       "分母",
       "母校"
-    ]
+    ],
+    "meaning_id": "ibu"
   },
   {
     "character": "火",
@@ -2759,7 +2832,8 @@
       "火口",
       "火山",
       "花火"
-    ]
+    ],
+    "meaning_id": "api"
   },
   {
     "character": "右",
@@ -2786,7 +2860,8 @@
     "words": [
       "右",
       "左右"
-    ]
+    ],
+    "meaning_id": "kanan"
   },
   {
     "character": "読",
@@ -2820,7 +2895,8 @@
       "購読",
       "読者",
       "朗読"
-    ]
+    ],
+    "meaning_id": "membaca"
   },
   {
     "character": "友",
@@ -2851,7 +2927,8 @@
       "友情",
       "友人",
       "友好"
-    ]
+    ],
+    "meaning_id": "teman"
   },
   {
     "character": "左",
@@ -2878,7 +2955,8 @@
       "左",
       "左右",
       "左利き"
-    ]
+    ],
+    "meaning_id": "kiri"
   },
   {
     "character": "休",
@@ -2911,7 +2989,8 @@
       "休憩",
       "休業",
       "休講"
-    ]
+    ],
+    "meaning_id": "istirahat"
   },
   {
     "character": "父",
@@ -2939,7 +3018,8 @@
       "叔父さん",
       "小父さん",
       "伯父さん"
-    ]
+    ],
+    "meaning_id": "ayah"
   },
   {
     "character": "雨",
@@ -2966,7 +3046,8 @@
       "雨戸",
       "雨具",
       "雨天"
-    ]
+    ],
+    "meaning_id": "hujan"
   },
   {
     "character": "丈",
@@ -3006,7 +3087,8 @@
       "丈",
       "頑丈"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "panjang, sepuluh shaku"
   },
   {
     "character": "誰",
@@ -3033,7 +3115,8 @@
       "誰",
       "誰か"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "siapa, seseorang"
   },
   {
     "character": "貼",
@@ -3059,6 +3142,7 @@
     "words": [
       "貼る"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "menempel, merekatkan"
   }
 ]
