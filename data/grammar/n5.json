@@ -1751,28 +1751,28 @@
         "ja": "朝起きて、顔を洗います。",
         "furigana": "{朝|あさ}{起|お}きて、{顔|かお}を{洗|あら}います。",
         "en": "I get up in the morning and wash my face.",
-        "id": "I get up in the morning and wash my face."
+        "id": "Saya bangun pagi, lalu mencuci muka."
       },
       {
         "ja": "デパートへ行って、セーターを買いました。",
         "furigana": "デパートへ{行|い}って、セーターを{買|か}いました。",
         "en": "I went to the department store and bought a sweater.",
-        "id": "I went to the department store and bought a sweater."
+        "id": "Saya pergi ke pusat perbelanjaan, lalu membeli sweter."
       },
       {
         "ja": "家に帰って、晩ご飯を食べて、寝ました。",
         "furigana": "{家|いえ}に{帰|かえ}って、{晩|ばん}ご{飯|はん}を{食|た}べて、{寝|ね}ました。",
         "en": "I went home, ate dinner and went to bed.",
-        "id": "I went home, ate dinner and went to bed."
+        "id": "Saya pulang ke rumah, makan malam, lalu tidur."
       }
     ],
     "tags": [
       "sequence"
     ],
     "notes": "The final verb sets the tense for the whole sentence. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (irregular).",
-    "meaning_id": "menghubungkan tindakan yang berurutan: lalu; dan",
-    "formation_id": "Verb-te + Sentence",
-    "notes_id": "The final verb sets the tense for the whole sentence. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (irregular)."
+    "meaning_id": "dan; lalu (menghubungkan tindakan secara berurutan)",
+    "formation_id": "Kata kerja bentuk て + kalimat berikutnya",
+    "notes_id": "Kata kerja terakhir menentukan waktu untuk seluruh rangkaian kalimat. Contoh: 書く menjadi 書いて, 飲む menjadi 飲んで, 話す menjadi 話して, 買う menjadi 買って, dan 行く menjadi 行って (bentuk khusus)."
   },
   {
     "id": "te-kara",
@@ -1786,19 +1786,19 @@
         "ja": "手を洗ってから、ご飯を食べましょう。",
         "furigana": "{手|て}を{洗|あら}ってから、ご{飯|はん}を{食|た}べましょう。",
         "en": "Let's wash our hands and then eat.",
-        "id": "Let's wash our hands and then eat."
+        "id": "Mari kita mencuci tangan terlebih dahulu, lalu makan."
       },
       {
         "ja": "宿題をしてから、テレビを見ます。",
         "furigana": "{宿題|しゅくだい}をしてから、テレビを{見|み}ます。",
         "en": "I'll watch TV after I do my homework.",
-        "id": "I'll watch TV after I do my homework."
+        "id": "Saya akan menonton televisi setelah mengerjakan PR."
       },
       {
         "ja": "日本に来てから、毎日日本語を勉強しています。",
         "furigana": "{日本|にほん}に{来|き}てから、{毎日|まいにち}{日本語|にほんご}を{勉強|べんきょう}しています。",
         "en": "Since coming to Japan, I've been studying Japanese every day.",
-        "id": "Since coming to Japan, I've been studying Japanese every day."
+        "id": "Sejak datang ke Jepang, saya belajar bahasa Jepang setiap hari."
       }
     ],
     "tags": [
@@ -1806,9 +1806,9 @@
       "time"
     ],
     "notes": "Stresses that A is finished before B starts, more clearly than a plain て. With ている in the main clause it often means 'since'.",
-    "meaning_id": "setelah melakukan ...; kemudian; sejak",
-    "formation_id": "Verb-te + から",
-    "notes_id": "Stresses that A is finished before B starts, more clearly than a plain て. With ている in the main clause it often means 'since'."
+    "meaning_id": "setelah melakukan; sesudah itu; sejak",
+    "formation_id": "Kata kerja bentuk て + から",
+    "notes_id": "Menekankan bahwa tindakan A selesai sebelum tindakan B dimulai. Jika klausa utama menggunakan ている, pola ini sering berarti 'sejak'."
   },
   {
     "id": "tari-tari-suru",
@@ -1822,19 +1822,19 @@
         "ja": "日曜日はそうじをしたり、洗濯をしたりします。",
         "furigana": "{日曜日|にちようび}はそうじをしたり、{洗濯|せんたく}をしたりします。",
         "en": "On Sundays I do things like cleaning and laundry.",
-        "id": "On Sundays I do things like cleaning and laundry."
+        "id": "Pada hari Minggu saya melakukan kegiatan seperti bersih-bersih dan mencuci pakaian."
       },
       {
         "ja": "休みの日は本を読んだり、音楽を聞いたりします。",
         "furigana": "{休|やす}みの{日|ひ}は{本|ほん}を{読|よ}んだり、{音楽|おんがく}を{聞|き}いたりします。",
         "en": "On my days off I read books, listen to music and so on.",
-        "id": "On my days off I read books, listen to music and so on."
+        "id": "Pada hari libur saya melakukan hal-hal seperti membaca buku dan mendengarkan musik."
       },
       {
         "ja": "夏休みは海で泳いだり、山に登ったりしました。",
         "furigana": "{夏休|なつやす}みは{海|うみ}で{泳|およ}いだり、{山|やま}に{登|のぼ}ったりしました。",
         "en": "During summer vacation I swam in the sea, climbed mountains and so on.",
-        "id": "During summer vacation I swam in the sea, climbed mountains and so on."
+        "id": "Saat liburan musim panas, saya melakukan kegiatan seperti berenang di laut dan mendaki gunung."
       }
     ],
     "tags": [
@@ -1842,8 +1842,8 @@
     ],
     "notes": "Picks out a few actions from many. Tense and politeness go on the final する: 〜たりしました.",
     "meaning_id": "melakukan hal-hal seperti A dan B; kadang A, kadang B",
-    "formation_id": "Verb-ta + り + Verb-ta + りする",
-    "notes_id": "Picks out a few actions from many. Tense and politeness go on the final する: 〜たりしました."
+    "formation_id": "Kata kerja bentuk た + り + kata kerja bentuk た + りする",
+    "notes_id": "Digunakan untuk menyebutkan beberapa contoh kegiatan. Penanda waktu dan kesopanan diletakkan pada する yang terakhir, misalnya 〜たりしました."
   },
   {
     "id": "ta-koto-ga-aru",
@@ -1857,28 +1857,28 @@
         "ja": "富士山に登ったことがあります。",
         "furigana": "{富士山|ふじさん}に{登|のぼ}ったことがあります。",
         "en": "I have climbed Mt. Fuji.",
-        "id": "I have climbed Mt. Fuji."
+        "id": "Saya pernah mendaki Gunung Fuji."
       },
       {
         "ja": "日本の映画を見たことがありますか。",
         "furigana": "{日本|にほん}の{映画|えいが}を{見|み}たことがありますか。",
         "en": "Have you ever seen a Japanese movie?",
-        "id": "Have you ever seen a Japanese movie?"
+        "id": "Apakah kamu pernah menonton film Jepang?"
       },
       {
         "ja": "私は馬に乗ったことがありません。",
         "furigana": "{私|わたし}は{馬|うま}に{乗|の}ったことがありません。",
         "en": "I have never ridden a horse.",
-        "id": "I have never ridden a horse."
+        "id": "Saya belum pernah menunggang kuda."
       }
     ],
     "tags": [
       "experience"
     ],
     "notes": "Talks about life experience, not something just done: きのう食べたことがある is wrong. Negative 〜たことがありません means 'have never'.",
-    "meaning_id": "pernah melakukan; memiliki pengalaman melakukan",
-    "formation_id": "Verb-ta + ことがある",
-    "notes_id": "Talks about life experience, not something just done: きのう食べたことがある is wrong. Negative 〜たことがありません means 'have never'."
+    "meaning_id": "pernah melakukan; memiliki pengalaman melakukan sesuatu",
+    "formation_id": "Kata kerja bentuk た + ことがある",
+    "notes_id": "Digunakan untuk menceritakan pengalaman hidup, bukan tindakan yang baru saja dilakukan. Bentuk negatif 〜たことがありません berarti 'belum pernah'."
   },
   {
     "id": "mae-ni",
@@ -1893,19 +1893,19 @@
         "ja": "寝る前に歯をみがきます。",
         "furigana": "{寝|ね}る{前|まえ}に{歯|は}をみがきます。",
         "en": "I brush my teeth before going to bed.",
-        "id": "I brush my teeth before going to bed."
+        "id": "Saya menggosok gigi sebelum tidur."
       },
       {
         "ja": "授業の前にコーヒーを飲みます。",
         "furigana": "{授業|じゅぎょう}の{前|まえ}にコーヒーを{飲|の}みます。",
         "en": "I drink coffee before class.",
-        "id": "I drink coffee before class."
+        "id": "Saya minum kopi sebelum pelajaran dimulai."
       },
       {
         "ja": "3年前に日本へ来ました。",
         "furigana": "3{年|ねん}{前|まえ}に{日本|にほん}へ{来|き}ました。",
         "en": "I came to Japan three years ago.",
-        "id": "I came to Japan three years ago."
+        "id": "Saya datang ke Jepang tiga tahun yang lalu."
       }
     ],
     "tags": [
@@ -1913,9 +1913,9 @@
       "sequence"
     ],
     "notes": "The verb before 前に is always in dictionary form, even when talking about the past. With a length of time there is no の: 3年前に (three years ago).",
-    "meaning_id": "sebelum melakukan; sebelum suatu peristiwa; yang lalu (waktu)",
-    "formation_id": "Verb-dict + 前に / Noun + の + 前に",
-    "notes_id": "The verb before 前に is always in dictionary form, even when talking about the past. With a length of time there is no の: 3年前に (three years ago)."
+    "meaning_id": "sebelum; sebelum melakukan sesuatu; ... yang lalu",
+    "formation_id": "Kata kerja bentuk kamus + 前に / kata benda + の + 前に",
+    "notes_id": "Kata kerja sebelum 前に selalu menggunakan bentuk kamus, termasuk ketika membicarakan kejadian lampau. Jika didahului jangka waktu, の tidak digunakan. Contoh: 3年前に (tiga tahun yang lalu)."
   },
   {
     "id": "ato-de",
@@ -1930,19 +1930,19 @@
         "ja": "晩ご飯を食べた後で、散歩をします。",
         "furigana": "{晩|ばん}ご{飯|はん}を{食|た}べた{後|あと}で、{散歩|さんぽ}をします。",
         "en": "I take a walk after eating dinner.",
-        "id": "I take a walk after eating dinner."
+        "id": "Saya berjalan-jalan setelah makan malam."
       },
       {
         "ja": "仕事の後で、いっしょに飲みに行きませんか。",
         "furigana": "{仕事|しごと}の{後|あと}で、いっしょに{飲|の}みに{行|い}きませんか。",
         "en": "Would you like to go for a drink after work?",
-        "id": "Would you like to go for a drink after work?"
+        "id": "Maukah kamu pergi minum bersama setelah bekerja?"
       },
       {
         "ja": "テストが終わった後で、友達と遊びました。",
         "furigana": "テストが{終|お}わった{後|あと}で、{友達|ともだち}と{遊|あそ}びました。",
         "en": "After the test was over, I hung out with friends.",
-        "id": "After the test was over, I hung out with friends."
+        "id": "Setelah ujian selesai, saya bermain bersama teman."
       }
     ],
     "tags": [
@@ -1950,9 +1950,9 @@
       "sequence"
     ],
     "notes": "The verb before 後で is always in た-form, even for future plans. On its own, 後で means 'later'.",
-    "meaning_id": "setelah melakukan; sesudah suatu peristiwa",
-    "formation_id": "Verb-ta + 後で / Noun + の + 後で",
-    "notes_id": "The verb before 後で is always in た-form, even for future plans. On its own, 後で means 'later'."
+    "meaning_id": "setelah; sesudah melakukan sesuatu atau suatu peristiwa",
+    "formation_id": "Kata kerja bentuk た + 後で / kata benda + の + 後で",
+    "notes_id": "Kata kerja sebelum 後で selalu menggunakan bentuk た, termasuk untuk rencana masa depan. Jika digunakan sendiri, 後で berarti 'nanti'."
   },
   {
     "id": "nagara",
