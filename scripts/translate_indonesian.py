@@ -40,6 +40,77 @@ TRANSLATOR = setup_translation()
 # Kata serapan yang memang lazim dan sah digunakan dalam bahasa Indonesia.
 # Argos kadang mengembalikannya tanpa perubahan; itu bukan kegagalan terjemahan.
 INDONESIAN_UNCHANGED_TERMS = {"absurd"}
+# Fallback terverifikasi untuk token tunggal yang tidak dikenali model Argos.
+INDONESIAN_WORD_FALLBACKS = {
+    "extent": "cakupan", "scope": "cakupan", "range": "rentang",
+    "degree": "tingkat", "level": "tingkat", "amount": "jumlah",
+    "quantity": "jumlah", "purpose": "tujuan", "reason": "alasan",
+    "cause": "penyebab", "effect": "dampak", "result": "hasil",
+    "case": "kasus", "matter": "hal", "issue": "masalah",
+    "content": "isi", "meaning": "arti", "form": "bentuk",
+    "state": "keadaan", "condition": "kondisi", "situation": "situasi",
+    "relation": "hubungan", "relationship": "hubungan",
+    "difference": "perbedaan", "similarity": "kemiripan",
+    "example": "contoh", "part": "bagian", "whole": "keseluruhan",
+    "side": "sisi", "presence": "kehadiran", "absence": "ketiadaan",
+    "increase": "peningkatan", "decrease": "penurunan", "change": "perubahan",
+    "movement": "gerakan", "action": "tindakan", "activity": "kegiatan",
+    "work": "pekerjaan", "business": "bisnis", "service": "layanan",
+    "support": "dukungan", "help": "bantuan", "care": "perhatian",
+    "attention": "perhatian", "interest": "minat", "feeling": "perasaan",
+    "thought": "pikiran", "idea": "gagasan", "knowledge": "pengetahuan",
+    "information": "informasi", "experience": "pengalaman", "memory": "ingatan",
+    "habit": "kebiasaan", "custom": "adat", "rule": "aturan", "law": "hukum",
+    "system": "sistem", "method": "metode", "way": "cara", "means": "sarana",
+    "tool": "alat", "device": "perangkat", "material": "bahan",
+    "object": "benda", "thing": "sesuatu", "person": "orang",
+    "people": "orang-orang", "human": "manusia", "child": "anak",
+    "adult": "orang dewasa", "family": "keluarga", "friend": "teman",
+    "place": "tempat", "location": "lokasi", "area": "wilayah",
+    "region": "daerah", "country": "negara", "world": "dunia",
+    "society": "masyarakat", "community": "komunitas", "group": "kelompok",
+    "company": "perusahaan", "school": "sekolah", "student": "siswa",
+    "teacher": "guru", "book": "buku", "word": "kata", "language": "bahasa",
+    "speech": "ucapan", "sound": "suara", "voice": "suara", "name": "nama",
+    "number": "angka", "time": "waktu", "period": "periode", "moment": "saat",
+    "old": "lama", "new": "baru", "young": "muda", "large": "besar",
+    "small": "kecil", "high": "tinggi", "low": "rendah", "long": "panjang",
+    "short": "pendek", "wide": "lebar", "narrow": "sempit", "deep": "dalam",
+    "strong": "kuat", "weak": "lemah", "good": "baik", "bad": "buruk",
+    "right": "benar", "wrong": "salah", "same": "sama", "different": "berbeda",
+    "possible": "mungkin", "impossible": "mustahil", "necessary": "perlu",
+    "important": "penting", "special": "khusus", "general": "umum",
+    "usual": "biasa", "common": "umum", "rare": "langka", "simple": "sederhana",
+    "complex": "rumit", "clear": "jelas", "unclear": "tidak jelas",
+    "certain": "tertentu", "various": "berbagai", "several": "beberapa",
+    "many": "banyak", "few": "sedikit", "more": "lebih", "less": "kurang",
+    "most": "paling", "least": "paling sedikit", "all": "semua",
+    "each": "setiap", "every": "setiap", "other": "lain", "another": "yang lain",
+    "only": "hanya", "also": "juga", "even": "bahkan", "almost": "hampir",
+    "already": "sudah", "still": "masih", "again": "lagi", "always": "selalu",
+    "never": "tidak pernah", "often": "sering", "sometimes": "kadang-kadang",
+    "usually": "biasanya", "perhaps": "mungkin", "maybe": "mungkin",
+    "probably": "mungkin", "certainly": "tentu", "exactly": "tepat",
+    "about": "sekitar", "around": "sekitar", "above": "di atas", "below": "di bawah",
+    "before": "sebelum", "after": "sesudah", "during": "selama",
+    "between": "di antara", "among": "di antara", "within": "di dalam",
+    "without": "tanpa", "through": "melalui", "toward": "menuju",
+    "against": "melawan", "under": "di bawah", "over": "di atas",
+    "near": "dekat", "far": "jauh", "together": "bersama",
+    "quickly": "dengan cepat", "slowly": "dengan lambat",
+    "carefully": "dengan hati-hati", "easily": "dengan mudah",
+    "directly": "secara langsung", "especially": "terutama",
+    "particularly": "khususnya", "generally": "secara umum",
+    "finally": "akhirnya", "recently": "baru-baru ini",
+    "currently": "saat ini", "previously": "sebelumnya",
+    "actually": "sebenarnya", "however": "namun",
+    "therefore": "oleh karena itu", "although": "meskipun",
+    "unless": "kecuali jika", "whether": "apakah", "while": "sementara",
+    "since": "sejak", "until": "sampai", "because": "karena",
+    "despite": "meskipun", "instead": "sebagai gantinya",
+    "rather": "agak", "quite": "cukup", "very": "sangat",
+    "too": "terlalu", "enough": "cukup", "indeed": "memang",
+}
 
 def translate_batch(items):
     """Translate locally with Argos; no rate-limited public translation API."""
@@ -51,10 +122,14 @@ def translate_batch(items):
         if not value:
             raise RuntimeError("Translation returned empty text: " + str(item)[:100])
         if value.strip().lower() == str(item).strip().lower():
-            if str(item).strip().lower() in INDONESIAN_UNCHANGED_TERMS:
-                value = str(item).strip()
+            source = str(item).strip()
+            key = source.lower()
+            if key in INDONESIAN_WORD_FALLBACKS:
+                value = INDONESIAN_WORD_FALLBACKS[key]
+            elif key in INDONESIAN_UNCHANGED_TERMS:
+                value = source
             else:
-                raise RuntimeError("Translation returned unchanged text that is not approved as Indonesian: " + str(item)[:100])
+                raise RuntimeError("Translation returned unchanged text with no verified Indonesian fallback: " + source[:100])
         results.append(value)
     return results
 
