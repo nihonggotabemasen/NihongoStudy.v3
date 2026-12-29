@@ -3312,19 +3312,19 @@
         "ja": "名前を間違えたので、書類を書き直した。",
         "furigana": "{名前|なまえ}を{間違|まちが}えたので、{書類|しょるい}を{書|か}き{直|なお}した。",
         "en": "I got the name wrong, so I rewrote the document.",
-        "id": "I got the name wrong, so I rewrote the document."
+        "id": "Saya salah menulis nama, jadi saya menulis ulang dokumen itu."
       },
       {
         "ja": "すみません、電波が悪いので、あとでかけ直します。",
         "furigana": "すみません、{電波|でんぱ}が{悪|わる}いので、あとでかけ{直|なお}します。",
         "en": "Sorry, the signal's bad, so I'll call you back later.",
-        "id": "Sorry, the signal's bad, so I'll call you back later."
+        "id": "Maaf, sinyalnya buruk, jadi nanti saya akan menelepon kembali."
       },
       {
         "ja": "一度はあきらめた夢だが、もう一度考え直してみることにした。",
         "furigana": "{一|いち}{度|ど}はあきらめた{夢|ゆめ}だが、もう{一度|いちど}{考|かんが}え{直|なお}してみることにした。",
         "en": "It's a dream I once gave up on, but I've decided to reconsider it.",
-        "id": "It's a dream I once gave up on, but I've decided to reconsider it."
+        "id": "Itu adalah impian yang pernah saya lepaskan, tetapi sekarang saya memutuskan untuk mempertimbangkannya kembali."
       }
     ],
     "tags": [
@@ -3332,9 +3332,9 @@
       "attempt"
     ],
     "notes": "Doing something again in order to correct or improve it. Plain repetition (もう一度〜する) doesn't carry that sense of fixing.",
-    "meaning_id": "melakukan kembali untuk memperbaiki; mengulang",
-    "formation_id": "Verb-stem + 直す",
-    "notes_id": "Doing something again in order to correct or improve it. Plain repetition (もう一度〜する) doesn't carry that sense of fixing."
+    "meaning_id": "mengulang; melakukan kembali untuk memperbaiki",
+    "formation_id": "Akar kata kerja + 直す",
+    "notes_id": "Melakukan sesuatu kembali dengan tujuan memperbaiki atau meningkatkannya. Pengulangan biasa (もう一度〜する) tidak memiliki nuansa memperbaiki tersebut."
   },
   {
     "id": "zurai",
