@@ -2930,19 +2930,19 @@
         "ja": "境内の池のほとりには、「魚にえさを与えるべからず」と書かれた立て札がある。",
         "furigana": "{境内|けいだい}の{池|いけ}のほとりには、「{魚|さかな}にえさを{与|あた}えるべからず」と{書|か}かれた{立|た}て{札|ふだ}がある。",
         "en": "By the pond in the temple grounds stands a sign that reads, 'Do not feed the fish.'",
-        "id": "By the pond in the temple grounds stands a sign that reads, 'Do not feed the fish.'"
+        "id": "Di dekat kolam dalam area kuil terdapat papan bertuliskan, 'Dilarang memberi makan ikan.'"
       },
       {
         "ja": "彼の発言は、公職にある者として許すべからざるものだ。",
         "furigana": "{彼|かれ}の{発言|はつげん}は、{公職|こうしょく}にある{者|もの}として{許|ゆる}すべからざるものだ。",
         "en": "His remarks are unforgivable for someone holding public office.",
-        "id": "His remarks are unforgivable for someone holding public office."
+        "id": "Pernyataannya tidak dapat dimaafkan bagi seseorang yang memegang jabatan publik."
       },
       {
         "ja": "水は人間の生活にとって欠くべからざるものである。",
         "furigana": "{水|みず}は{人間|にんげん}の{生活|せいかつ}にとって{欠|か}くべからざるものである。",
         "en": "Water is indispensable to human life.",
-        "id": "Water is indispensable to human life."
+        "id": "Air merupakan kebutuhan yang tidak dapat dipisahkan dari kehidupan manusia."
       }
     ],
     "tags": [
@@ -2950,9 +2950,9 @@
       "written"
     ],
     "notes": "Archaic; mainly on signs, in rules and in set phrases. べからざる before a noun appears in 欠くべからざる ('indispensable') and 許すべからざる ('unforgivable').",
-    "meaning_id": "dilarang; tidak boleh; yang tidak boleh ...",
-    "formation_id": "Verb-dict + べからず / Verb-dict + べからざる + Noun (する → すべからず)",
-    "notes_id": "Archaic; mainly on signs, in rules and in set phrases. べからざる before a noun appears in 欠くべからざる ('indispensable') and 許すべからざる ('unforgivable')."
+    "meaning_id": "dilarang; jangan (pada papan larangan); tidak boleh",
+    "formation_id": "Kata kerja bentuk kamus + べからず / kata kerja bentuk kamus + べからざる + nomina (する → すべからず)",
+    "notes_id": "Bentuk kuno; terutama digunakan pada papan larangan, peraturan, dan ungkapan tetap. べからざる sebelum nomina muncul dalam 欠くべからざる ('sangat diperlukan') dan 許すべからざる ('tidak dapat dimaafkan')."
   },
   {
     "id": "beku-mo-nai",
@@ -2966,19 +2966,19 @@
         "ja": "プロの演奏と私の演奏とでは、比べるべくもない。",
         "furigana": "プロの{演奏|えんそう}と{私|わたし}の{演奏|えんそう}とでは、{比|くら}べるべくもない。",
         "en": "There's no comparing a professional's performance with mine.",
-        "id": "There's no comparing a professional's performance with mine."
+        "id": "Kemampuan seorang profesional sama sekali tidak bisa dibandingkan dengan kemampuan saya."
       },
       {
         "ja": "都心の一等地に家を買うなど、今の収入では望むべくもない。",
         "furigana": "{都心|としん}の{一等地|いっとうち}に{家|いえ}を{買|か}うなど、{今|いま}の{収入|しゅうにゅう}では{望|のぞ}むべくもない。",
         "en": "With my current income, buying a house in a prime central location is out of the question.",
-        "id": "With my current income, buying a house in a prime central location is out of the question."
+        "id": "Dengan penghasilan saya saat ini, membeli rumah di lokasi pusat kota yang strategis sama sekali tidak mungkin."
       },
       {
         "ja": "当事者が全員亡くなった今となっては、事故の真相は知るべくもない。",
         "furigana": "{当事者|とうじしゃ}が{全員|ぜんいん}{亡|な}くなった{今|いま}となっては、{事故|じこ}の{真相|しんそう}は{知|し}るべくもない。",
         "en": "Now that everyone involved has died, there is no way to know the truth about the accident.",
-        "id": "Now that everyone involved has died, there is no way to know the truth about the accident."
+        "id": "Karena semua orang yang terlibat sudah meninggal, tidak ada cara untuk mengetahui kebenaran kecelakaan itu."
       }
     ],
     "tags": [
@@ -2987,9 +2987,9 @@
       "written"
     ],
     "notes": "Common with 望む, 知る, 比べる (also classical 比ぶべくもない). Literary; the impossibility comes from circumstances.",
-    "meaning_id": "sama sekali tidak mungkin; tidak ada cara untuk ...",
-    "formation_id": "Verb-dict + べくもない (する → すべくもない)",
-    "notes_id": "Common with 望む, 知る, 比べる (also classical 比ぶべくもない). Literary; the impossibility comes from circumstances."
+    "meaning_id": "sama sekali tidak mungkin; tidak ada cara untuk",
+    "formation_id": "Kata kerja bentuk kamus + べくもない (する → すべくもない)",
+    "notes_id": "Umum digunakan bersama 望む, 知る, dan 比べる (juga bentuk klasik 比ぶべくもない). Bernuansa sastra; kemustahilannya berasal dari keadaan."
   },
   {
     "id": "majiki",
@@ -3003,13 +3003,13 @@
         "ja": "生徒に暴言を吐くなど、教育者にあるまじき行為だ。",
         "furigana": "{生徒|せいと}に{暴言|ぼうげん}を{吐|は}くなど、{教育|きょういく}{者|しゃ}にあるまじき{行為|こうい}だ。",
         "en": "Verbally abusing students is conduct unbecoming of an educator.",
-        "id": "Verbally abusing students is conduct unbecoming of an educator."
+        "id": "Melakukan kekerasan verbal terhadap siswa merupakan perilaku yang tidak pantas bagi seorang pendidik."
       },
       {
         "ja": "賄賂を受け取るとは、政治家としてあるまじきことである。",
         "furigana": "{賄賂|わいろ}を{受|う}け{取|と}るとは、{政治|せいじ}{家|か}としてあるまじきことである。",
         "en": "Accepting bribes is utterly unacceptable for a politician.",
-        "id": "Accepting bribes is utterly unacceptable for a politician."
+        "id": "Menerima suap sama sekali tidak pantas bagi seorang politikus."
       }
     ],
     "tags": [
@@ -3018,9 +3018,9 @@
       "written"
     ],
     "notes": "Mostly as 〜にあるまじき / 〜としてあるまじき + 行為, 発言, 態度: behavior unworthy of a role. Strongly critical and formal.",
-    "meaning_id": "tidak pantas bagi; tidak seharusnya dilakukan oleh",
-    "formation_id": "Noun + に + あるまじき + Noun / Verb-dict + まじき + Noun",
-    "notes_id": "Mostly as 〜にあるまじき / 〜としてあるまじき + 行為, 発言, 態度: behavior unworthy of a role. Strongly critical and formal."
+    "meaning_id": "tidak pantas bagi (orang dalam posisi tersebut); tidak seharusnya",
+    "formation_id": "Nomina + に + あるまじき + nomina / kata kerja bentuk kamus + まじき + nomina",
+    "notes_id": "Umumnya digunakan sebagai 〜にあるまじき / 〜としてあるまじき + 行為, 発言, 態度: perilaku yang tidak pantas bagi suatu jabatan. Sangat kritis dan formal."
   },
   {
     "id": "made-mo-nai",
@@ -3034,19 +3034,19 @@
         "ja": "言うまでもないが、試験中の私語は禁止だ。",
         "furigana": "{言|い}うまでもないが、{試験|しけん}{中|ちゅう}の{私語|しご}は{禁止|きんし}だ。",
         "en": "Needless to say, talking during the exam is prohibited.",
-        "id": "Needless to say, talking during the exam is prohibited."
+        "id": "Tidak perlu dikatakan lagi, berbicara selama ujian dilarang."
       },
       {
         "ja": "この程度の傷なら、わざわざ病院へ行くまでもない。",
         "furigana": "この{程度|ていど}の{傷|きず}なら、わざわざ{病院|びょういん}へ{行|い}くまでもない。",
         "en": "A cut this minor isn't worth going all the way to the hospital for.",
-        "id": "A cut this minor isn't worth going all the way to the hospital for."
+        "id": "Luka sekecil ini tidak perlu sampai pergi jauh-jauh ke rumah sakit."
       },
       {
         "ja": "彼女の実力は、改めて説明するまでもないだろう。",
         "furigana": "{彼女|かのじょ}の{実力|じつりょく}は、{改|あらた}めて{説明|せつめい}するまでもないだろう。",
         "en": "Her abilities hardly need explaining again.",
-        "id": "Her abilities hardly need explaining again."
+        "id": "Kemampuannya hampir tidak perlu dijelaskan lagi."
       }
     ],
     "tags": [
@@ -3054,9 +3054,9 @@
       "negation"
     ],
     "notes": "The matter is too obvious or minor to need the action. 言うまでもなく ('needless to say') is a common set phrase.",
-    "meaning_id": "tidak perlu sampai; tidak ada perlunya untuk ...",
-    "formation_id": "Verb-dict + までもない",
-    "notes_id": "The matter is too obvious or minor to need the action. 言うまでもなく ('needless to say') is a common set phrase."
+    "meaning_id": "tidak perlu sampai; tidak perlu melakukan sejauh itu",
+    "formation_id": "Kata kerja bentuk kamus + までもない",
+    "notes_id": "Hal tersebut terlalu jelas atau sepele sehingga tindakan itu tidak diperlukan. 言うまでもなく ('tidak perlu dikatakan lagi') merupakan ungkapan tetap yang umum."
   },
   {
     "id": "made-da-made-no-koto-da",
@@ -3070,19 +3070,19 @@
         "ja": "電車が動かないなら、歩いて帰るまでだ。",
         "furigana": "{電車|でんしゃ}が{動|うご}かないなら、{歩|ある}いて{帰|かえ}るまでだ。",
         "en": "If the trains aren't running, I'll just walk home.",
-        "id": "If the trains aren't running, I'll just walk home."
+        "id": "Jika kereta tidak beroperasi, saya cukup berjalan kaki pulang."
       },
       {
         "ja": "今回だめでも、また来年挑戦するまでのことだ。",
         "furigana": "{今回|こんかい}だめでも、また{来年|らいねん}{挑戦|ちょうせん}するまでのことだ。",
         "en": "Even if I fail this time, I'll simply try again next year.",
-        "id": "Even if I fail this time, I'll simply try again next year."
+        "id": "Sekalipun gagal kali ini, saya hanya akan mencoba lagi tahun depan."
       },
       {
         "ja": "別に怒っているわけではない。事実を言ったまでだ。",
         "furigana": "{別|べつ}に{怒|おこ}っているわけではない。{事実|じじつ}を{言|い}ったまでだ。",
         "en": "I'm not angry. I was merely stating the facts.",
-        "id": "I'm not angry. I was merely stating the facts."
+        "id": "Saya tidak marah. Saya hanya menyampaikan fakta."
       }
     ],
     "tags": [
@@ -3090,9 +3090,9 @@
       "limitation"
     ],
     "notes": "With Verb-dict: calm resolve to take the only remaining option. With Verb-ta: 'I only did X, nothing more', justifying one's action.",
-    "meaning_id": "cukup ... saja; hanya melakukan ...",
-    "formation_id": "Verb-dict + までだ / Verb-ta + までだ / Verb-dict + までのことだ",
-    "notes_id": "With Verb-dict: calm resolve to take the only remaining option. With Verb-ta: 'I only did X, nothing more', justifying one's action."
+    "meaning_id": "cukup (saya akan ...); saya hanya (melakukan)",
+    "formation_id": "Kata kerja bentuk kamus + までだ / kata kerja bentuk た + までだ / kata kerja bentuk kamus + までのことだ",
+    "notes_id": "Dengan kata kerja bentuk kamus: tekad tenang untuk mengambil satu-satunya pilihan yang tersisa. Dengan bentuk た: 'saya hanya melakukan X, tidak lebih', untuk membenarkan tindakan."
   },
   {
     "id": "mamire",
@@ -3106,19 +3106,19 @@
         "ja": "子どもたちは泥まみれになって、日が暮れるまで遊んでいた。",
         "furigana": "{子|こ}どもたちは{泥|どろ}まみれになって、{日|ひ}が{暮|く}れるまで{遊|あそ}んでいた。",
         "en": "The children played until sundown, getting covered in mud.",
-        "id": "The children played until sundown, getting covered in mud."
+        "id": "Anak-anak bermain hingga matahari terbenam dan pulang dengan tubuh berlumuran lumpur."
       },
       {
         "ja": "救助隊員は汗まみれになりながら、がれきの中を捜索し続けた。",
         "furigana": "{救助|きゅうじょ}{隊員|たいいん}は{汗|あせ}まみれになりながら、がれきの{中|なか}を{捜索|そうさく}し{続|つづ}けた。",
         "en": "Drenched in sweat, the rescue workers kept searching through the rubble.",
-        "id": "Drenched in sweat, the rescue workers kept searching through the rubble."
+        "id": "Bermandikan keringat, para petugas penyelamat terus mencari di antara reruntuhan."
       },
       {
         "ja": "彼は事業に失敗して以来、借金まみれの生活を送っている。",
         "furigana": "{彼|かれ}は{事業|じぎょう}に{失敗|しっぱい}して{以来|いらい}、{借金|しゃっきん}まみれの{生活|せいかつ}を{送|おく}っている。",
         "en": "Ever since his business failed, he has been living a life buried in debt.",
-        "id": "Ever since his business failed, he has been living a life buried in debt."
+        "id": "Sejak bisnisnya bangkrut, dia menjalani hidup yang dipenuhi utang."
       }
     ],
     "tags": [
@@ -3126,9 +3126,9 @@
       "degree"
     ],
     "notes": "Something (mud, blood, sweat, oil, dust, debt) sticks all over. Compare だらけ (lots of scattered things, even mistakes) and ずくめ (entirely, can be positive).",
-    "meaning_id": "berlumuran; tertutup oleh",
-    "formation_id": "Noun + まみれ",
-    "notes_id": "Something (mud, blood, sweat, oil, dust, debt) sticks all over. Compare だらけ (lots of scattered things, even mistakes) and ずくめ (entirely, can be positive)."
+    "meaning_id": "berlumuran; tertutup oleh; penuh dengan",
+    "formation_id": "Nomina + まみれ",
+    "notes_id": "Sesuatu (lumpur, darah, keringat, minyak, debu, utang) menempel dan menutupi seluruh permukaan. Bandingkan dengan だらけ (banyak hal tersebar, termasuk kesalahan) dan ずくめ (serba, dapat bermakna positif)."
   },
   {
     "id": "meku",
@@ -3142,19 +3142,19 @@
         "ja": "三月に入り、日差しもだいぶ春めいてきた。",
         "furigana": "{三月|さんがつ}に{入|はい}り、{日差|ひざ}しもだいぶ{春|はる}めいてきた。",
         "en": "Now that it's March, the sunlight has become quite spring-like.",
-        "id": "Now that it's March, the sunlight has become quite spring-like."
+        "id": "Sekarang sudah bulan Maret, sinar matahari mulai terasa seperti musim semi."
       },
       {
         "ja": "彼女は謎めいた微笑みを浮かべて、何も答えなかった。",
         "furigana": "{彼女|かのじょ}は{謎|なぞ}めいた{微笑|ほほえ}みを{浮|う}かべて、{何|なに}も{答|こた}えなかった。",
         "en": "She gave an enigmatic smile and said nothing.",
-        "id": "She gave an enigmatic smile and said nothing."
+        "id": "Dia memberikan senyum misterius dan tidak mengatakan apa-apa."
       },
       {
         "ja": "先輩の皮肉めいた言い方が、どうも気になった。",
         "furigana": "{先輩|せんぱい}の{皮肉|ひにく}めいた{言|い}い{方|かた}が、どうも{気|き}になった。",
         "en": "The slightly sarcastic way my senior colleague spoke kept bothering me.",
-        "id": "The slightly sarcastic way my senior colleague spoke kept bothering me."
+        "id": "Cara rekan senior saya berbicara yang sedikit sarkastis terus mengganggu pikiran saya."
       }
     ],
     "tags": [
@@ -3162,9 +3162,9 @@
       "change"
     ],
     "notes": "Limited to certain nouns: 春めく, 秋めく, 謎めく, 皮肉めく, 冗談めく, 言い訳めく. More literary than 〜らしい / 〜っぽい.",
-    "meaning_id": "menunjukkan tanda-tanda; menjadi seperti; bernuansa ...",
-    "formation_id": "Noun + めく / Noun + めいた + Noun",
-    "notes_id": "Limited to certain nouns: 春めく, 秋めく, 謎めく, 皮肉めく, 冗談めく, 言い訳めく. More literary than 〜らしい / 〜っぽい."
+    "meaning_id": "menunjukkan tanda; menjadi seperti; -ish",
+    "formation_id": "Nomina + めく / nomina + めいた + nomina",
+    "notes_id": "Terbatas pada nomina tertentu: 春めく, 秋めく, 謎めく, 皮肉めく, 冗談めく, dan 言い訳めく. Lebih bernuansa sastra daripada 〜らしい / 〜っぽい."
   },
   {
     "id": "mo-saru-koto-nagara",
@@ -3178,19 +3178,19 @@
         "ja": "この店は、料理の味もさることながら、器の美しさにも心を奪われる。",
         "furigana": "この{店|みせ}は、{料理|りょうり}の{味|あじ}もさることながら、{器|うつわ}の{美|うつく}しさにも{心|こころ}を{奪|うば}われる。",
         "en": "At this restaurant, it's not just the flavor of the food — the beauty of the tableware captivates you too.",
-        "id": "At this restaurant, it's not just the flavor of the food — the beauty of the tableware captivates you too."
+        "id": "Di restoran ini, bukan hanya rasa makanannya, keindahan peralatan makannya juga memikat pengunjung."
       },
       {
         "ja": "彼の成功は、才能もさることながら、人一倍の努力によるものだ。",
         "furigana": "{彼|かれ}の{成功|せいこう}は、{才能|さいのう}もさることながら、{人一倍|ひといちばい}の{努力|どりょく}によるものだ。",
         "en": "His success is due not only to talent but, even more, to his extraordinary effort.",
-        "id": "His success is due not only to talent but, even more, to his extraordinary effort."
+        "id": "Kesuksesannya bukan hanya berkat bakat, tetapi terlebih lagi berkat usaha luar biasa."
       },
       {
         "ja": "この本は内容もさることながら、装丁の美しさが話題を呼んだ。",
         "furigana": "この{本|ほん}は{内容|ないよう}もさることながら、{装丁|そうてい}の{美|うつく}しさが{話題|わだい}を{呼|よ}んだ。",
         "en": "The book's content was good, but it was the beauty of its binding that got people talking.",
-        "id": "The book's content was good, but it was the beauty of its binding that got people talking."
+        "id": "Isi buku itu bagus, tetapi justru keindahan sampul dan penjilidannya yang menjadi bahan pembicaraan."
       }
     ],
     "tags": [
@@ -3199,9 +3199,9 @@
       "formal"
     ],
     "notes": "Acknowledges A, then stresses B as even more important or notable. Usually positive evaluations.",
-    "meaning_id": "bukan hanya ...; terlebih lagi ...",
-    "formation_id": "Noun + もさることながら",
-    "notes_id": "Acknowledges A, then stresses B as even more important or notable. Usually positive evaluations."
+    "meaning_id": "bukan hanya ... tetapi juga (bahkan lebih); selain",
+    "formation_id": "Nomina + もさることながら",
+    "notes_id": "Mengakui A, lalu menekankan B sebagai hal yang bahkan lebih penting atau menonjol. Biasanya digunakan untuk penilaian positif."
   },
   {
     "id": "mono-o",
@@ -3215,19 +3215,19 @@
         "ja": "一言相談してくれれば手伝ったものを、どうして一人で抱え込んだのか。",
         "furigana": "{一言|ひとこと}{相談|そうだん}してくれれば{手伝|てつだ}ったものを、どうして{一人|ひとり}で{抱|かか}え{込|こ}んだのか。",
         "en": "If only you'd asked me, I would have helped — why did you keep it all to yourself?",
-        "id": "If only you'd asked me, I would have helped — why did you keep it all to yourself?"
+        "id": "Seandainya saja kamu bertanya kepada saya, saya pasti sudah membantu — mengapa kamu menyimpan semuanya sendiri?"
       },
       {
         "ja": "すぐに病院へ行けば軽く済んだものを、我慢したせいで入院する羽目になった。",
         "furigana": "すぐに{病院|びょういん}へ{行|い}けば{軽|かる}く{済|す}んだものを、{我慢|がまん}したせいで{入院|にゅういん}する{羽目|はめ}になった。",
         "en": "It would have been minor if he'd gone to the hospital right away, but because he put up with it, he ended up hospitalized.",
-        "id": "It would have been minor if he'd gone to the hospital right away, but because he put up with it, he ended up hospitalized."
+        "id": "Lukanya mungkin ringan jika dia segera pergi ke rumah sakit, tetapi karena dibiarkan, akhirnya dia harus dirawat."
       },
       {
         "ja": "黙っていればいいものを、彼は余計なことを言って話をこじらせた。",
         "furigana": "{黙|だま}っていればいいものを、{彼|かれ}は{余計|よけい}なことを{言|い}って{話|はなし}をこじらせた。",
         "en": "He should have just kept quiet, but he said something unnecessary and complicated matters.",
-        "id": "He should have just kept quiet, but he said something unnecessary and complicated matters."
+        "id": "Seharusnya dia diam saja, tetapi dia malah mengatakan sesuatu yang tidak perlu dan memperumit keadaan."
       }
     ],
     "tags": [
@@ -3235,9 +3235,9 @@
       "criticism"
     ],
     "notes": "Regret, dissatisfaction or reproach that things didn't go as they could have. Often with 〜ば / 〜たら; can end the sentence: 言ってくれればよかったものを.",
-    "meaning_id": "seandainya ...; padahal ... (penyesalan atau teguran)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な + ものを",
-    "notes_id": "Regret, dissatisfaction or reproach that things didn't go as they could have. Often with 〜ば / 〜たら; can end the sentence: 言ってくれればよかったものを."
+    "meaning_id": "seandainya saja; padahal (penyesalan atau celaan)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な + ものを",
+    "notes_id": "Menyatakan penyesalan, ketidakpuasan, atau celaan karena keadaan tidak berjalan sebagaimana mestinya. Sering digunakan bersama 〜ば / 〜たら; dapat mengakhiri kalimat: 言ってくれればよかったものを."
   },
   {
     "id": "ya-ina-ya",
@@ -3252,19 +3252,19 @@
         "ja": "首相が会見場に姿を現すや否や、一斉にカメラのフラッシュがたかれた。",
         "furigana": "{首相|しゅしょう}が{会見|かいけん}{場|じょう}に{姿|すがた}を{現|あらわ}すや{否|いな}や、{一斉|いっせい}にカメラのフラッシュがたかれた。",
         "en": "The moment the prime minister appeared in the press room, cameras flashed all at once.",
-        "id": "The moment the prime minister appeared in the press room, cameras flashed all at once."
+        "id": "Begitu perdana menteri muncul di ruang pers, kamera langsung berkedip serentak."
       },
       {
         "ja": "新製品は発売されるや否や、たちまち品切れになった。",
         "furigana": "{新|しん}{製品|せいひん}は{発売|はつばい}されるや{否|いな}や、たちまち{品切|しなぎ}れになった。",
         "en": "No sooner had the new product gone on sale than it sold out.",
-        "id": "No sooner had the new product gone on sale than it sold out."
+        "id": "Belum lama produk baru dijual, barang itu langsung habis terjual."
       },
       {
         "ja": "終業のベルが鳴るや、生徒たちは教室を飛び出していった。",
         "furigana": "{終業|しゅうぎょう}のベルが{鳴|な}るや、{生徒|せいと}たちは{教室|きょうしつ}を{飛|と}び{出|だ}していった。",
         "en": "As soon as the final bell rang, the students dashed out of the classroom.",
-        "id": "As soon as the final bell rang, the students dashed out of the classroom."
+        "id": "Begitu bel terakhir berbunyi, para siswa bergegas keluar dari ruang kelas."
       }
     ],
     "tags": [
@@ -3273,9 +3273,9 @@
       "written"
     ],
     "notes": "The most written of the 'as soon as' group; past facts only, not intentions or commands. Also shortened to 〜や. Compare 〜なり (same subject) and 〜そばから (repeated).",
-    "meaning_id": "begitu ... langsung; segera setelah",
-    "formation_id": "Verb-dict + や否や / Verb-dict + や",
-    "notes_id": "The most written of the 'as soon as' group; past facts only, not intentions or commands. Also shortened to 〜や. Compare 〜なり (same subject) and 〜そばから (repeated)."
+    "meaning_id": "begitu; segera setelah; belum sempat ... sudah",
+    "formation_id": "Kata kerja bentuk kamus + や否や / kata kerja bentuk kamus + や",
+    "notes_id": "Bentuk paling bernuansa tulisan dalam kelompok ungkapan 'segera setelah'; hanya untuk fakta masa lalu, bukan niat atau perintah. Juga disingkat menjadi 〜や. Bandingkan dengan 〜なり (subjek sama) dan 〜そばから (berulang)."
   },
   {
     "id": "yue-ni",
