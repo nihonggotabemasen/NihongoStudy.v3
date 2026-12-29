@@ -1752,19 +1752,19 @@
         "ja": "この公園は、週末はもちろん平日も家族連れでにぎわう。",
         "furigana": "この{公園|こうえん}は、{週末|しゅうまつ}はもちろん{平日|へいじつ}も{家族|かぞく}{連|づ}れでにぎわう。",
         "en": "This park is busy with families on weekdays, not to mention weekends.",
-        "id": "This park is busy with families on weekdays, not to mention weekends."
+        "id": "Taman ini ramai dikunjungi keluarga pada hari kerja, apalagi pada akhir pekan."
       },
       {
         "ja": "この料理教室では、基本の調理法はもとより、盛り付けのコツまで教えてもらえる。",
         "furigana": "この{料理|りょうり}{教室|きょうしつ}では、{基本|きほん}の{調理|ちょうり}{法|ほう}はもとより、{盛|も}り{付|つ}けのコツまで{教|おし}えてもらえる。",
         "en": "At this cooking class, they teach you not only basic techniques but even tips on presentation.",
-        "id": "At this cooking class, they teach you not only basic techniques but even tips on presentation."
+        "id": "Di kelas memasak ini, mereka mengajarkan bukan hanya teknik dasar, tetapi juga kiat-kiat penyajian."
       },
       {
         "ja": "地震の後、電気はもちろん、水道もガスも止まってしまった。",
         "furigana": "{地震|じしん}の{後|あと}、{電気|でんき}はもちろん、{水道|すいどう}もガスも{止|と}まってしまった。",
         "en": "After the earthquake, the water and gas were cut off, not to mention the electricity.",
-        "id": "After the earthquake, the water and gas were cut off, not to mention the electricity."
+        "id": "Setelah gempa bumi, air dan gas terputus, belum lagi listrik."
       }
     ],
     "tags": [
@@ -1772,9 +1772,9 @@
       "emphasis"
     ],
     "notes": "A is the obvious case; B is added with も or まで. 〜はもとより is more formal and written than 〜はもちろん.",
-    "meaning_id": "tentu saja ...; belum lagi; tidak hanya ...",
-    "formation_id": "Noun + はもちろん / Noun + はもとより",
-    "notes_id": "A is the obvious case; B is added with も or まで. 〜はもとより is more formal and written than 〜はもちろん."
+    "meaning_id": "apalagi; tentu saja ... dan juga",
+    "formation_id": "Nomina + はもちろん / nomina + はもとより",
+    "notes_id": "A merupakan hal yang sudah jelas; B ditambahkan dengan も atau まで. 〜はもとより lebih formal dan lebih umum dalam tulisan daripada 〜はもちろん."
   },
   {
     "id": "wa-tomokaku",
@@ -1788,13 +1788,13 @@
         "ja": "見た目はともかく、味はなかなかいい。",
         "furigana": "{見|み}た{目|め}はともかく、{味|あじ}はなかなかいい。",
         "en": "Looks aside, it tastes pretty good.",
-        "id": "Looks aside, it tastes pretty good."
+        "id": "Terlepas dari penampilannya, rasanya cukup enak."
       },
       {
         "ja": "結果はともかくとして、最後まで諦めなかったことは評価したい。",
         "furigana": "{結果|けっか}はともかくとして、{最後|さいご}まで{諦|あきら}めなかったことは{評価|ひょうか}したい。",
         "en": "Whatever the result, I want to give you credit for not giving up until the end.",
-        "id": "Whatever the result, I want to give you credit for not giving up until the end."
+        "id": "Apa pun hasilnya, saya ingin menghargai usahamu yang tidak menyerah sampai akhir."
       }
     ],
     "tags": [
@@ -1802,9 +1802,9 @@
       "topic"
     ],
     "notes": "Sets A aside to focus on B, which the speaker sees as more important. Compare 〜はさておき, used more to shelve a topic for now and move on.",
-    "meaning_id": "mengesampingkan; terlepas dari ...",
-    "formation_id": "Noun + はともかく / Noun + はともかくとして",
-    "notes_id": "Sets A aside to focus on B, which the speaker sees as more important. Compare 〜はさておき, used more to shelve a topic for now and move on."
+    "meaning_id": "mengesampingkan; terlepas dari; soal ... nanti dulu",
+    "formation_id": "Nomina + はともかく / nomina + はともかくとして",
+    "notes_id": "Mengesampingkan A untuk berfokus pada B yang dianggap lebih penting oleh pembicara. Bandingkan dengan 〜はさておき yang lebih digunakan untuk menangguhkan suatu topik sementara dan beralih ke hal lain."
   },
   {
     "id": "wa-sateoki",
@@ -1818,13 +1818,13 @@
         "ja": "冗談はさておき、そろそろ本題に入りましょう。",
         "furigana": "{冗談|じょうだん}はさておき、そろそろ{本題|ほんだい}に{入|はい}りましょう。",
         "en": "Joking aside, let's get down to business.",
-        "id": "Joking aside, let's get down to business."
+        "id": "Bercanda dulu kita kesampingkan, mari mulai membahas pekerjaan."
       },
       {
         "ja": "費用の問題はさておき、まずは実現可能かどうかを検討すべきだ。",
         "furigana": "{費用|ひよう}の{問題|もんだい}はさておき、まずは{実現|じつげん}{可能|かのう}かどうかを{検討|けんとう}すべきだ。",
         "en": "Setting aside the question of cost, we should first consider whether it's feasible.",
-        "id": "Setting aside the question of cost, we should first consider whether it's feasible."
+        "id": "Terlepas dari masalah biaya, pertama-tama kita harus mempertimbangkan apakah hal ini memungkinkan."
       }
     ],
     "tags": [
@@ -1832,9 +1832,9 @@
       "contrast"
     ],
     "notes": "Often used to switch to the main point, as in 冗談はさておき or それはさておき. Slightly more formal than 〜はともかく.",
-    "meaning_id": "mengesampingkan dahulu; untuk sementara tidak membahas ...",
-    "formation_id": "Noun + はさておき",
-    "notes_id": "Often used to switch to the main point, as in 冗談はさておき or それはさておき. Slightly more formal than 〜はともかく."
+    "meaning_id": "mengesampingkan dulu; selain itu; terlepas dari",
+    "formation_id": "Nomina + はさておき",
+    "notes_id": "Sering digunakan untuk beralih ke pokok pembicaraan, seperti 冗談はさておき atau それはさておき. Sedikit lebih formal daripada 〜はともかく."
   },
   {
     "id": "hanmen",
@@ -1849,28 +1849,28 @@
         "ja": "都会の暮らしは便利な反面、ストレスも多い。",
         "furigana": "{都会|とかい}の{暮|く}らしは{便利|べんり}な{反面|はんめん}、ストレスも{多|おお}い。",
         "en": "City life is convenient, but on the other hand it's also stressful.",
-        "id": "City life is convenient, but on the other hand it's also stressful."
+        "id": "Kehidupan kota praktis, tetapi di sisi lain juga membuat stres."
       },
       {
         "ja": "インターネットは情報を手軽に得られる反面、誤った情報も広まりやすい。",
         "furigana": "インターネットは{情報|じょうほう}を{手軽|てがる}に{得|え}られる{反面|はんめん}、{誤|あやま}った{情報|じょうほう}も{広|ひろ}まりやすい。",
         "en": "While the internet lets you get information easily, false information also spreads easily.",
-        "id": "While the internet lets you get information easily, false information also spreads easily."
+        "id": "Internet memungkinkan kita memperoleh informasi dengan mudah, tetapi informasi palsu juga mudah menyebar."
       },
       {
         "ja": "彼は仕事には厳しい反面、部下思いの一面もある。",
         "furigana": "{彼|かれ}は{仕事|しごと}には{厳|きび}しい{反面|はんめん}、{部下|ぶか}{思|おも}いの{一|いち}{面|めん}もある。",
         "en": "Though he's strict about work, he also has a side that looks out for his staff.",
-        "id": "Though he's strict about work, he also has a side that looks out for his staff."
+        "id": "Meskipun tegas dalam pekerjaan, dia juga memiliki sisi yang perhatian terhadap stafnya."
       }
     ],
     "tags": [
       "contrast"
     ],
     "notes": "Presents two opposite sides of the same thing. 〜一方で (N3) is broader and can also contrast two different things.",
-    "meaning_id": "di sisi lain; sementara memiliki sifat yang berlawanan",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / na-Adj + である / Noun + である + 反面",
-    "notes_id": "Presents two opposite sides of the same thing. 〜一方で (N3) is broader and can also contrast two different things."
+    "meaning_id": "di sisi lain; meskipun ... tetapi",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / kata sifat-na + である / nomina + である + 反面",
+    "notes_id": "Menampilkan dua sisi yang berlawanan dari hal yang sama. 〜一方で (N3) lebih luas dan juga dapat membandingkan dua hal yang berbeda."
   },
   {
     "id": "nagara-mo",
@@ -1884,19 +1884,19 @@
         "ja": "狭いながらも、日当たりのいい快適な部屋だ。",
         "furigana": "{狭|せま}いながらも、{日当|ひあ}たりのいい{快適|かいてき}な{部屋|へや}だ。",
         "en": "Although it's small, it's a comfortable, sunny room.",
-        "id": "Although it's small, it's a comfortable, sunny room."
+        "id": "Meskipun kecil, kamar ini nyaman dan mendapat banyak sinar matahari."
       },
       {
         "ja": "悪いと知りながら、つい嘘をついてしまった。",
         "furigana": "{悪|わる}いと{知|し}りながら、つい{嘘|うそ}をついてしまった。",
         "en": "Even though I knew it was wrong, I ended up telling a lie.",
-        "id": "Even though I knew it was wrong, I ended up telling a lie."
+        "id": "Meskipun tahu bahwa itu salah, pada akhirnya saya tetap berbohong."
       },
       {
         "ja": "彼女は若いながらも、しっかりした考えを持っている。",
         "furigana": "{彼女|かのじょ}は{若|わか}いながらも、しっかりした{考|かんが}えを{持|も}っている。",
         "en": "Young as she is, she has very sound views.",
-        "id": "Young as she is, she has very sound views."
+        "id": "Meskipun masih muda, dia memiliki pandangan yang sangat matang."
       }
     ],
     "tags": [
@@ -1904,9 +1904,9 @@
       "written"
     ],
     "notes": "Not the 'while doing' ながら: the subject is in state A, yet B is true. Set phrases: 残念ながら, 知りながら, 及ばずながら.",
-    "meaning_id": "meskipun; walaupun; sambil (berlawanan dengan dugaan)",
-    "formation_id": "Verb-stem / Verb-nai / i-Adj / na-Adj / Noun + ながら（も）",
-    "notes_id": "Not the 'while doing' ながら: the subject is in state A, yet B is true. Set phrases: 残念ながら, 知りながら, 及ばずながら."
+    "meaning_id": "meskipun; walaupun; sambil (bertentangan dengan dugaan)",
+    "formation_id": "Akar kata kerja / kata kerja bentuk ない / kata sifat-i / kata sifat-na / nomina + ながら（も）",
+    "notes_id": "Bukan penggunaan ながら yang berarti 'sambil melakukan'. Subjek berada dalam keadaan A, tetapi B juga benar. Ungkapan tetap: 残念ながら, 知りながら, 及ばずながら."
   },
   {
     "id": "tsutsu-tsutsu-mo",
@@ -1920,19 +1920,19 @@
         "ja": "今年の業績を振り返りつつ、来年の目標を考えたい。",
         "furigana": "{今年|ことし}の{業績|ぎょうせき}を{振|ふ}り{返|かえ}りつつ、{来年|らいねん}の{目標|もくひょう}を{考|かんが}えたい。",
         "en": "While looking back on this year's results, I'd like to think about next year's goals.",
-        "id": "While looking back on this year's results, I'd like to think about next year's goals."
+        "id": "Sambil meninjau hasil tahun ini, saya ingin memikirkan target tahun depan."
       },
       {
         "ja": "体に悪いと分かりつつも、夜更かしがやめられない。",
         "furigana": "{体|からだ}に{悪|わる}いと{分|わ}かりつつも、{夜更|よふ}かしがやめられない。",
         "en": "Even though I know it's bad for me, I can't stop staying up late.",
-        "id": "Even though I know it's bad for me, I can't stop staying up late."
+        "id": "Meskipun tahu itu buruk bagi kesehatan, saya tidak bisa berhenti tidur larut malam."
       },
       {
         "ja": "早く返事をしなければと思いつつ、もう一週間もたってしまった。",
         "furigana": "{早|はや}く{返事|へんじ}をしなければと{思|おも}いつつ、もう{一週間|いっしゅうかん}もたってしまった。",
         "en": "Even as I kept thinking I had to reply soon, a whole week has gone by.",
-        "id": "Even as I kept thinking I had to reply soon, a whole week has gone by."
+        "id": "Meskipun terus berpikir bahwa saya harus segera membalas, ternyata satu minggu telah berlalu."
       }
     ],
     "tags": [
@@ -1941,9 +1941,9 @@
       "written"
     ],
     "notes": "つつ alone is a written 〜ながら (two actions at once). つつも means 'although', typically with verbs of knowing or thinking (思いつつ, 知りつつ).",
-    "meaning_id": "sambil melakukan; meskipun sedang ...",
-    "formation_id": "Verb-stem + つつ / Verb-stem + つつも",
-    "notes_id": "つつ alone is a written 〜ながら (two actions at once). つつも means 'although', typically with verbs of knowing or thinking (思いつつ, 知りつつ)."
+    "meaning_id": "sambil; meskipun; walaupun",
+    "formation_id": "Akar kata kerja + つつ / akar kata kerja + つつも",
+    "notes_id": "つつ saja merupakan bentuk tulisan dari 〜ながら (dua tindakan dilakukan bersamaan). つつも berarti 'meskipun', biasanya digunakan bersama kata kerja yang menyatakan mengetahui atau berpikir (思いつつ, 知りつつ)."
   },
   {
     "id": "tsutsu-aru",
@@ -1957,13 +1957,13 @@
         "ja": "地球の平均気温は、年々上昇しつつある。",
         "furigana": "{地球|ちきゅう}の{平均|へいきん}{気温|きおん}は、{年々|ねんねん}{上昇|じょうしょう}しつつある。",
         "en": "The earth's average temperature is steadily rising year by year.",
-        "id": "The earth's average temperature is steadily rising year by year."
+        "id": "Suhu rata-rata bumi terus meningkat dari tahun ke tahun."
       },
       {
         "ja": "この地域の伝統的な祭りは、若者の減少とともに失われつつある。",
         "furigana": "この{地域|ちいき}の{伝統|でんとう}{的|てき}な{祭|まつ}りは、{若者|わかもの}の{減少|げんしょう}とともに{失|うしな}われつつある。",
         "en": "This area's traditional festivals are gradually being lost as the young population declines.",
-        "id": "This area's traditional festivals are gradually being lost as the young population declines."
+        "id": "Festival tradisional di daerah ini perlahan-lahan mulai hilang seiring berkurangnya jumlah penduduk muda."
       }
     ],
     "tags": [
@@ -1971,9 +1971,9 @@
       "written"
     ],
     "notes": "Written style for change that is underway toward some result. Used with change verbs (増える, 回復する, 変わる), not with simple ongoing actions like 食べる.",
-    "meaning_id": "sedang dalam proses; berangsur-angsur ...",
-    "formation_id": "Verb-stem + つつある",
-    "notes_id": "Written style for change that is underway toward some result. Used with change verbs (増える, 回復する, 変わる), not with simple ongoing actions like 食べる."
+    "meaning_id": "sedang dalam proses; secara bertahap mengalami perubahan",
+    "formation_id": "Akar kata kerja + つつある",
+    "notes_id": "Bentuk tulisan untuk perubahan yang sedang berlangsung menuju suatu hasil. Digunakan dengan kata kerja perubahan (増える, 回復する, 変わる), bukan tindakan berkelanjutan biasa seperti 食べる."
   },
   {
     "id": "ppanashi",
@@ -1987,19 +1987,19 @@
         "ja": "部屋の電気をつけっぱなしにして出かけてしまった。",
         "furigana": "{部屋|へや}の{電気|でんき}をつけっぱなしにして{出|で}かけてしまった。",
         "en": "I went out and left the light on in my room.",
-        "id": "I went out and left the light on in my room."
+        "id": "Saya pergi keluar dan membiarkan lampu kamar tetap menyala."
       },
       {
         "ja": "今日は朝から立ちっぱなしで、足が痛い。",
         "furigana": "{今日|きょう}は{朝|あさ}から{立|た}ちっぱなしで、{足|あし}が{痛|いた}い。",
         "en": "I've been on my feet since this morning, and my legs hurt.",
-        "id": "I've been on my feet since this morning, and my legs hurt."
+        "id": "Sejak pagi saya terus berdiri, dan kaki saya terasa sakit."
       },
       {
         "ja": "窓を開けっぱなしにしないでください。",
         "furigana": "{窓|まど}を{開|あ}けっぱなしにしないでください。",
         "en": "Please don't leave the window open.",
-        "id": "Please don't leave the window open."
+        "id": "Tolong jangan biarkan jendela terbuka."
       }
     ],
     "tags": [
@@ -2008,9 +2008,9 @@
       "casual"
     ],
     "notes": "Either something left undone that should have been dealt with (often a complaint), or a state that goes on without a break. Conversational.",
-    "meaning_id": "membiarkan tetap ...; terus melakukan tanpa henti",
-    "formation_id": "Verb-stem + っぱなし",
-    "notes_id": "Either something left undone that should have been dealt with (often a complaint), or a state that goes on without a break. Conversational."
+    "meaning_id": "membiarkan begitu saja; terus melakukan tanpa jeda",
+    "formation_id": "Akar kata kerja + っぱなし",
+    "notes_id": "Dapat berarti membiarkan sesuatu yang seharusnya dibereskan tetap begitu saja (sering berupa keluhan), atau keadaan yang terus berlangsung tanpa jeda. Bersifat percakapan."
   },
   {
     "id": "nuku",
@@ -2025,19 +2025,19 @@
         "ja": "足を痛めていたが、彼は最後まで走り抜いた。",
         "furigana": "{足|あし}を{痛|いた}めていたが、{彼|かれ}は{最後|さいご}まで{走|はし}り{抜|ぬ}いた。",
         "en": "Although he had hurt his leg, he ran all the way to the finish.",
-        "id": "Although he had hurt his leg, he ran all the way to the finish."
+        "id": "Meskipun kakinya cedera, dia berlari sampai garis finis."
       },
       {
         "ja": "悩み抜いた末に出した結論なので、後悔はない。",
         "furigana": "{悩|なや}み{抜|ぬ}いた{末|すえ}に{出|だ}した{結論|けつろん}なので、{後悔|こうかい}はない。",
         "en": "It's a conclusion I reached after thinking it through thoroughly, so I have no regrets.",
-        "id": "It's a conclusion I reached after thinking it through thoroughly, so I have no regrets."
+        "id": "Itu adalah kesimpulan yang saya capai setelah memikirkannya dengan matang, jadi saya tidak menyesal."
       },
       {
         "ja": "チームは苦しい試合で一点のリードを守り抜いた。",
         "furigana": "チームは{苦|くる}しい{試合|しあい}で{一点|いってん}のリードを{守|まも}り{抜|ぬ}いた。",
         "en": "The team held on to its one-point lead through a tough game.",
-        "id": "The team held on to its one-point lead through a tough game."
+        "id": "Tim itu mempertahankan keunggulan satu poin hingga akhir pertandingan yang berat."
       }
     ],
     "tags": [
@@ -2045,9 +2045,9 @@
       "emphasis"
     ],
     "notes": "Stresses finishing something hard despite difficulty, or doing it to the fullest (考え抜く, 生き抜く).",
-    "meaning_id": "melakukan sampai tuntas; menyelesaikan dengan sepenuh usaha",
-    "formation_id": "Verb-stem + 抜く",
-    "notes_id": "Stresses finishing something hard despite difficulty, or doing it to the fullest (考え抜く, 生き抜く)."
+    "meaning_id": "melakukan sampai tuntas; bertahan hingga akhir; melakukan sepenuhnya",
+    "formation_id": "Akar kata kerja + 抜く",
+    "notes_id": "Menekankan penyelesaian sesuatu yang sulit meskipun menghadapi kesulitan, atau melakukan sesuatu secara maksimal (考え抜く, 生き抜く)."
   },
   {
     "id": "uru-enai",
@@ -2062,19 +2062,19 @@
         "ja": "どんなに注意していても、事故は起こり得る。",
         "furigana": "どんなに{注意|ちゅうい}していても、{事故|じこ}は{起|お}こり{得|え}る。",
         "en": "No matter how careful you are, accidents can happen.",
-        "id": "No matter how careful you are, accidents can happen."
+        "id": "Seberapa hati-hati pun kamu, kecelakaan tetap bisa terjadi."
       },
       {
         "ja": "あの真面目な彼が犯人だなんて、あり得ない。",
         "furigana": "あの{真面目|まじめ}な{彼|かれ}が{犯人|はんにん}だなんて、あり{得|え}ない。",
         "en": "There's no way someone as serious as him could be the culprit.",
-        "id": "There's no way someone as serious as him could be the culprit."
+        "id": "Tidak mungkin orang seserius dia adalah pelakunya."
       },
       {
         "ja": "今回の調査で、これまで知り得なかった事実が明らかになった。",
         "furigana": "{今回|こんかい}の{調査|ちょうさ}で、これまで{知|し}り{得|え}なかった{事実|じじつ}が{明|あき}らかになった。",
         "en": "This investigation brought to light facts we had been unable to learn until now.",
-        "id": "This investigation brought to light facts we had been unable to learn until now."
+        "id": "Penyelidikan ini mengungkap fakta-fakta yang sebelumnya tidak dapat kita ketahui."
       }
     ],
     "tags": [
@@ -2082,9 +2082,9 @@
       "written"
     ],
     "notes": "Logical possibility, not personal skill (not ×泳ぎ得る for 'can swim'). The positive is read うる or える; other forms use え- (えない, えた).",
-    "meaning_id": "dapat terjadi; mungkin / tidak mungkin; mustahil",
-    "formation_id": "Verb-stem + 得る / Verb-stem + 得ない",
-    "notes_id": "Logical possibility, not personal skill (not ×泳ぎ得る for 'can swim'). The positive is read うる or える; other forms use え- (えない, えた)."
+    "meaning_id": "mungkin; dapat terjadi / tidak mungkin; mustahil terjadi",
+    "formation_id": "Akar kata kerja + 得る / akar kata kerja + 得ない",
+    "notes_id": "Menyatakan kemungkinan secara logis, bukan kemampuan pribadi (bukan ×泳ぎ得る untuk arti 'bisa berenang'). Bentuk positif dibaca うる atau える; bentuk lainnya menggunakan え (えない, えた)."
   },
   {
     "id": "gatai",
