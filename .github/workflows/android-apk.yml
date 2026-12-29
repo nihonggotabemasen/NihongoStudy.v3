@@ -1,4 +1,4 @@
-name: Build Nihongo Study Android APK
+name: Build Nihongo Study Android APK # Indonesian translation refresh
 on:
   push:
     branches: [upgrade-indonesia-kanji-grammar]
