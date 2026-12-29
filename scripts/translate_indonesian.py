@@ -37,6 +37,10 @@ def setup_translation():
 
 TRANSLATOR = setup_translation()
 
+# Kata serapan yang memang lazim dan sah digunakan dalam bahasa Indonesia.
+# Argos kadang mengembalikannya tanpa perubahan; itu bukan kegagalan terjemahan.
+INDONESIAN_UNCHANGED_TERMS = {"absurd"}
+
 def translate_batch(items):
     """Translate locally with Argos; no rate-limited public translation API."""
     if not items:
@@ -44,8 +48,13 @@ def translate_batch(items):
     results = []
     for item in items:
         value = TRANSLATOR.translate(str(item))
-        if not value or value.strip().lower() == str(item).strip().lower():
-            raise RuntimeError("Translation returned empty or unchanged English text: " + str(item)[:100])
+        if not value:
+            raise RuntimeError("Translation returned empty text: " + str(item)[:100])
+        if value.strip().lower() == str(item).strip().lower():
+            if str(item).strip().lower() in INDONESIAN_UNCHANGED_TERMS:
+                value = str(item).strip()
+            else:
+                raise RuntimeError("Translation returned unchanged text that is not approved as Indonesian: " + str(item)[:100])
         results.append(value)
     return results
 
