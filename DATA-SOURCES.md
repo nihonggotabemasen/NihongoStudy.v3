@@ -19,3 +19,12 @@ Rencana integrasi terjemahan kosakata menggunakan [Jitendex JP-ID](https://githu
 ## Catatan
 
 Data sumber OpenJLPT menyediakan gloss bahasa Inggris. Terjemahan Indonesia harus berasal dari sumber JP-ID yang dapat dicocokkan atau dari terjemahan yang ditinjau; aplikasi tidak boleh mengklaim semua entri sudah diterjemahkan jika belum tersedia.
+
+## Arti kanji bahasa Indonesia
+
+Data arti kanji bahasa Indonesia untuk 2.383 karakter menggunakan dataset [orme-jp/jlpt-kanji](https://github.com/orme-jp/jlpt-kanji), yang menyediakan arti dalam 44 bahasa.
+
+- Lisensi: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0).
+- Arti bahasa Indonesia pada dataset ini diterjemahkan dengan bantuan LLM dan belum ditinjau penutur asli; perlakukan sebagai terjemahan awal yang perlu pemeriksaan.
+- Sumber bacaan dan arti dasar: KANJIDIC2; contoh kata: JMdict; daftar level: Jonathan Waller.
+- Atribusi: Contains data from orme-jp/jlpt-kanji (https://github.com/orme-jp/jlpt-kanji), licensed under CC BY-SA 4.0. Original sources include KANJIDIC2 (EDRDG) and JMdict.
