@@ -1831,19 +1831,19 @@
         "ja": "うちの夫ときたら、休みの日は一日中ソファでごろごろしている。",
         "furigana": "うちの{夫|おっと}ときたら、{休|やす}みの{日|ひ}は{一日中|いちにちじゅう}ソファでごろごろしている。",
         "en": "As for my husband, he lazes around on the sofa all day on his days off.",
-        "id": "As for my husband, he lazes around on the sofa all day on his days off."
+        "id": "Kalau suami saya, pada hari libur dia hanya bermalas-malasan di sofa sepanjang hari."
       },
       {
         "ja": "最近のテレビ番組ときたら、どの局も似たような内容ばかりだ。",
         "furigana": "{最近|さいきん}のテレビ{番組|ばんぐみ}ときたら、どの{局|きょく}も{似|に}たような{内容|ないよう}ばかりだ。",
         "en": "TV programs these days — every channel shows the same kind of thing.",
-        "id": "TV programs these days — every channel shows the same kind of thing."
+        "id": "Program televisi zaman sekarang — setiap saluran menayangkan hal yang sama."
       },
       {
         "ja": "このパソコンときたら、肝心なときに限って固まってしまう。",
         "furigana": "このパソコンときたら、{肝心|かんじん}なときに{限|かぎ}って{固|かた}まってしまう。",
         "en": "This computer always freezes right when I need it most.",
-        "id": "This computer always freezes right when I need it most."
+        "id": "Komputer ini selalu macet tepat ketika saya paling membutuhkannya."
       }
     ],
     "tags": [
@@ -1852,9 +1852,9 @@
       "casual"
     ],
     "notes": "Introduces a familiar person or thing the speaker is fed up with; what follows is a complaint. Conversational.",
-    "meaning_id": "kalau sudah soal ...; mengenai ... (biasanya keluhan)",
-    "formation_id": "Noun + ときたら",
-    "notes_id": "Introduces a familiar person or thing the speaker is fed up with; what follows is a complaint. Conversational."
+    "meaning_id": "kalau soal; berbicara tentang (keluhan)",
+    "formation_id": "Nomina + ときたら",
+    "notes_id": "Memperkenalkan orang atau benda yang sudah akrab tetapi membuat pembicara kesal; bagian selanjutnya berisi keluhan. Bersifat percakapan."
   },
   {
     "id": "to-shita-tokoro-de-ni-shita-tokoro-de",
@@ -1868,19 +1868,19 @@
         "ja": "今から急いだとしたところで、最終電車には間に合わないだろう。",
         "furigana": "{今|いま}から{急|いそ}いだとしたところで、{最終|さいしゅう}{電車|でんしゃ}には{間|ま}に{合|あ}わないだろう。",
         "en": "Even if we hurried now, we probably wouldn't make the last train.",
-        "id": "Even if we hurried now, we probably wouldn't make the last train."
+        "id": "Sekalipun kita bergegas sekarang, kemungkinan besar kita tidak akan sempat naik kereta terakhir."
       },
       {
         "ja": "部長にしたところで、この問題の解決策を持っているわけではない。",
         "furigana": "{部長|ぶちょう}にしたところで、この{問題|もんだい}の{解決|かいけつ}{策|さく}を{持|も}っているわけではない。",
         "en": "Even the department manager doesn't have a solution to this problem.",
-        "id": "Even the department manager doesn't have a solution to this problem."
+        "id": "Bahkan manajer departemen pun tidak memiliki solusi untuk masalah ini."
       },
       {
         "ja": "仮に予算が倍になったとしたところで、人手が足りなければ計画は進まない。",
         "furigana": "{仮|かり}に{予算|よさん}が{倍|ばい}になったとしたところで、{人手|ひとで}が{足|た}りなければ{計画|けいかく}は{進|すす}まない。",
         "en": "Even supposing the budget were doubled, the plan wouldn't move forward without enough staff.",
-        "id": "Even supposing the budget were doubled, the plan wouldn't move forward without enough staff."
+        "id": "Sekalipun anggarannya digandakan, rencana ini tidak akan berjalan tanpa jumlah staf yang memadai."
       }
     ],
     "tags": [
@@ -1888,9 +1888,9 @@
       "condition"
     ],
     "notes": "Like 〜としても / 〜にしても, but stresses that the outcome won't change. Casual: 〜としたって / 〜にしたって.",
-    "meaning_id": "sekalipun; bahkan jika seandainya",
-    "formation_id": "Verb-plain / Noun + としたところで / Noun + にしたところで",
-    "notes_id": "Like 〜としても / 〜にしても, but stresses that the outcome won't change. Casual: 〜としたって / 〜にしたって."
+    "meaning_id": "sekalipun; bahkan jika diasumsikan; bahkan bagi",
+    "formation_id": "Kata kerja bentuk biasa / nomina + としたところで / nomina + にしたところで",
+    "notes_id": "Mirip dengan 〜としても / 〜にしても, tetapi menekankan bahwa hasilnya tidak akan berubah. Bentuk santai: 〜としたって / 〜にしたって."
   },
   {
     "id": "to-wa",
@@ -1904,19 +1904,19 @@
         "ja": "あの真面目な彼が、会社の金に手をつけていたとは。",
         "furigana": "あの{真面目|まじめ}な{彼|かれ}が、{会社|かいしゃ}の{金|かね}に{手|て}をつけていたとは。",
         "en": "To think that someone as serious as him had been dipping into company money!",
-        "id": "To think that someone as serious as him had been dipping into company money!"
+        "id": "Sungguh tak disangka orang seserius dia ternyata menggunakan uang perusahaan untuk kepentingan pribadi!"
       },
       {
         "ja": "十年ぶりに訪れた故郷が、これほど様変わりしているとは思いもしなかった。",
         "furigana": "{十|じゅう}{年|ねん}ぶりに{訪|おとず}れた{故郷|こきょう}が、これほど{様変|さまが}わりしているとは{思|おも}いもしなかった。",
         "en": "I never imagined my hometown would have changed so much when I visited after ten years.",
-        "id": "I never imagined my hometown would have changed so much when I visited after ten years."
+        "id": "Saya tidak pernah membayangkan kampung halaman saya akan berubah begitu banyak ketika saya berkunjung setelah sepuluh tahun."
       },
       {
         "ja": "初めて出場した大会でいきなり優勝するとは、本人も驚いているに違いない。",
         "furigana": "{初|はじ}めて{出場|しゅつじょう}した{大会|たいかい}でいきなり{優勝|ゆうしょう}するとは、{本人|ほんにん}も{驚|おどろ}いているに{違|ちが}いない。",
         "en": "Winning the very first tournament she entered — she must be surprised herself.",
-        "id": "Winning the very first tournament she entered — she must be surprised herself."
+        "id": "Menang di turnamen pertama yang dia ikuti — dia sendiri pasti terkejut."
       }
     ],
     "tags": [
@@ -1924,9 +1924,9 @@
       "exclamation"
     ],
     "notes": "Can end the sentence, leaving the reaction unsaid, or be followed by 思わなかった, 驚いた, etc. Different from definitional 〜とは ('X means ...').",
-    "meaning_id": "sungguh ...!; tidak menyangka bahwa ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + とは",
-    "notes_id": "Can end the sentence, leaving the reaction unsaid, or be followed by 思わなかった, 驚いた, etc. Different from definitional 〜とは ('X means ...')."
+    "meaning_id": "sungguh ...!; tak menyangka bahwa ...",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + とは",
+    "notes_id": "Dapat mengakhiri kalimat dengan membiarkan reaksi tidak diucapkan, atau diikuti 思わなかった, 驚いた, dan sebagainya. Berbeda dari 〜とは yang digunakan untuk mendefinisikan sesuatu ('X berarti ...')."
   },
   {
     "id": "to-bakari-ni",
@@ -1940,19 +1940,19 @@
         "ja": "店員は「早く帰れ」とばかりに、私たちのテーブルを片付け始めた。",
         "furigana": "{店員|てんいん}は「{早|はや}く{帰|かえ}れ」とばかりに、{私|わたし}たちのテーブルを{片付|かたづ}け{始|はじ}めた。",
         "en": "The waiter began clearing our table as if to say, 'Hurry up and leave.'",
-        "id": "The waiter began clearing our table as if to say, 'Hurry up and leave.'"
+        "id": "Pelayan mulai membereskan meja kami seolah-olah berkata, 'Cepatlah pergi.'"
       },
       {
         "ja": "相手のミスを見て、彼はここぞとばかりに攻め込んだ。",
         "furigana": "{相手|あいて}のミスを{見|み}て、{彼|かれ}はここぞとばかりに{攻|せ}め{込|こ}んだ。",
         "en": "Seeing his opponent's mistake, he went on the attack as if to say, 'Now's my chance.'",
-        "id": "Seeing his opponent's mistake, he went on the attack as if to say, 'Now's my chance.'"
+        "id": "Melihat kesalahan lawannya, dia langsung menyerang seolah-olah berkata, 'Inilah kesempatan saya.'"
       },
       {
         "ja": "息子は待ってましたとばかりに、誕生日プレゼントの包みを開けた。",
         "furigana": "{息子|むすこ}は{待|ま}ってましたとばかりに、{誕生|たんじょう}{日|び}プレゼントの{包|つつ}みを{開|あ}けた。",
         "en": "My son tore open his birthday present as if he'd been waiting for this very moment.",
-        "id": "My son tore open his birthday present as if he'd been waiting for this very moment."
+        "id": "Anak laki-laki saya merobek bungkus hadiah ulang tahunnya seolah-olah sudah menunggu momen ini."
       }
     ],
     "tags": [
@@ -1961,9 +1961,9 @@
       "quotation"
     ],
     "notes": "Describes someone else's attitude or gesture that seems to say something without words; not used about oneself. Compare 〜んばかり (a nearly-reached extreme state).",
-    "meaning_id": "seolah-olah hendak mengatakan ...",
-    "formation_id": "Sentence + とばかりに",
-    "notes_id": "Describes someone else's attitude or gesture that seems to say something without words; not used about oneself. Compare 〜んばかり (a nearly-reached extreme state)."
+    "meaning_id": "seolah-olah mengatakan",
+    "formation_id": "Kalimat + とばかりに",
+    "notes_id": "Menggambarkan sikap atau gerak-gerik orang lain yang seolah-olah mengatakan sesuatu tanpa kata-kata; tidak digunakan untuk diri sendiri. Bandingkan dengan 〜んばかり yang menunjukkan keadaan hampir mencapai batas ekstrem."
   },
   {
     "id": "to-mo-naku-to-mo-nashi-ni",
@@ -1977,19 +1977,19 @@
         "ja": "電車の中で、隣の二人の会話を聞くともなく聞いていた。",
         "furigana": "{電車|でんしゃ}の{中|なか}で、{隣|となり}の{二人|ふたり}の{会話|かいわ}を{聞|き}くともなく{聞|き}いていた。",
         "en": "On the train, I was half-listening to the conversation of the two people next to me.",
-        "id": "On the train, I was half-listening to the conversation of the two people next to me."
+        "id": "Di kereta, saya setengah mendengarkan percakapan dua orang yang duduk di sebelah."
       },
       {
         "ja": "窓の外を見るともなしに眺めていると、雪がちらつき始めた。",
         "furigana": "{窓|まど}の{外|そと}を{見|み}るともなしに{眺|なが}めていると、{雪|ゆき}がちらつき{始|はじ}めた。",
         "en": "As I gazed idly out of the window, snow began to fall.",
-        "id": "As I gazed idly out of the window, snow began to fall."
+        "id": "Saat memandang ke luar jendela tanpa tujuan, salju mulai turun."
       },
       {
         "ja": "どこからともなく、焼き魚のいい匂いが漂ってきた。",
         "furigana": "どこからともなく、{焼|や}き{魚|ざかな}のいい{匂|にお}いが{漂|ただよ}ってきた。",
         "en": "From somewhere or other came the pleasant smell of grilled fish.",
-        "id": "From somewhere or other came the pleasant smell of grilled fish."
+        "id": "Dari suatu tempat entah dari mana, tercium aroma ikan panggang yang sedap."
       }
     ],
     "tags": [
@@ -1998,8 +1998,8 @@
     ],
     "notes": "The same verb is usually repeated (見るともなく見る). With question words: どこからともなく 'from nowhere in particular', 誰からともなく 'someone or other'.",
     "meaning_id": "tanpa sengaja; sambil lalu; tanpa tujuan khusus",
-    "formation_id": "Verb-dict + ともなく / Verb-dict + ともなしに / Question word + (particle) + ともなく",
-    "notes_id": "The same verb is usually repeated (見るともなく見る). With question words: どこからともなく 'from nowhere in particular', 誰からともなく 'someone or other'."
+    "formation_id": "Kata kerja bentuk kamus + ともなく / kata kerja bentuk kamus + ともなしに / kata tanya + (partikel) + ともなく",
+    "notes_id": "Kata kerja yang sama biasanya diulang (見るともなく見る). Dengan kata tanya: どこからともなく ('entah dari mana'), 誰からともなく ('dari seseorang entah siapa')."
   },
   {
     "id": "nai-made-mo",
@@ -2013,19 +2013,19 @@
         "ja": "毎日とは言わないまでも、週に一度くらいは実家に電話しなさい。",
         "furigana": "{毎日|まいにち}とは{言|い}わないまでも、{週|しゅう}に{一|いち}{度|ど}くらいは{実家|じっか}に{電話|でんわ}しなさい。",
         "en": "I won't say every day, but at least call home once a week.",
-        "id": "I won't say every day, but at least call home once a week."
+        "id": "Saya tidak meminta setiap hari, tetapi setidaknya teleponlah ke rumah sekali seminggu."
       },
       {
         "ja": "優勝はできないまでも、せめて決勝までは勝ち進みたい。",
         "furigana": "{優勝|ゆうしょう}はできないまでも、せめて{決勝|けっしょう}までは{勝|か}ち{進|すす}みたい。",
         "en": "Even if we can't win the championship, I'd at least like to make it to the final.",
-        "id": "Even if we can't win the championship, I'd at least like to make it to the final."
+        "id": "Meskipun tidak bisa menjadi juara, setidaknya saya ingin mencapai babak final."
       },
       {
         "ja": "完璧には理解できないまでも、大まかな流れはつかんでおくべきだ。",
         "furigana": "{完璧|かんぺき}には{理解|りかい}できないまでも、{大|おお}まかな{流|なが}れはつかんでおくべきだ。",
         "en": "Even if you can't understand it perfectly, you should at least grasp the general flow.",
-        "id": "Even if you can't understand it perfectly, you should at least grasp the general flow."
+        "id": "Meskipun tidak dapat memahaminya dengan sempurna, setidaknya kamu harus memahami alur umumnya."
       }
     ],
     "tags": [
@@ -2033,9 +2033,9 @@
       "degree"
     ],
     "notes": "The first part names a high level not reached; the second a lower, acceptable level, often with せめて, 少なくとも or advice.",
-    "meaning_id": "meskipun tidak sampai ...; setidaknya",
-    "formation_id": "Verb-nai + までも",
-    "notes_id": "The first part names a high level not reached; the second a lower, acceptable level, often with せめて, 少なくとも or advice."
+    "meaning_id": "meskipun tidak sampai; setidaknya",
+    "formation_id": "Kata kerja bentuk ない + までも",
+    "notes_id": "Bagian pertama menyebut tingkat tinggi yang tidak tercapai; bagian kedua menyebut tingkat yang lebih rendah dan masih dapat diterima, sering bersama せめて, 少なくとも, atau saran."
   },
   {
     "id": "nai-mono-de-mo-nai",
@@ -2049,19 +2049,19 @@
         "ja": "条件次第では、その仕事を引き受けないものでもない。",
         "furigana": "{条件|じょうけん}{次第|しだい}では、その{仕事|しごと}を{引|ひ}き{受|う}けないものでもない。",
         "en": "Depending on the terms, I might be willing to take on the job.",
-        "id": "Depending on the terms, I might be willing to take on the job."
+        "id": "Bergantung pada persyaratannya, saya mungkin bersedia menerima pekerjaan itu."
       },
       {
         "ja": "今から全力で走れば、終電に間に合わないものでもない。",
         "furigana": "{今|いま}から{全力|ぜんりょく}で{走|はし}れば、{終電|しゅうでん}に{間|ま}に{合|あ}わないものでもない。",
         "en": "If we run flat out now, it's not impossible we'll catch the last train.",
-        "id": "If we run flat out now, it's not impossible we'll catch the last train."
+        "id": "Jika sekarang kita berlari sekuat tenaga, bukan tidak mungkin kita bisa mengejar kereta terakhir."
       },
       {
         "ja": "彼の言い分も分からないものでもないが、やはり規則は規則だ。",
         "furigana": "{彼|かれ}の{言|い}い{分|ぶん}も{分|わ}からないものでもないが、やはり{規則|きそく}は{規則|きそく}だ。",
         "en": "I can see his point to some extent, but rules are rules.",
-        "id": "I can see his point to some extent, but rules are rules."
+        "id": "Saya bisa memahami pendapatnya sampai batas tertentu, tetapi peraturan tetaplah peraturan."
       }
     ],
     "tags": [
@@ -2069,9 +2069,9 @@
       "negation"
     ],
     "notes": "A roundabout, somewhat reluctant way to admit a possibility. Similar to 〜ないことはない (N3) but stiffer.",
-    "meaning_id": "bukan berarti mustahil; masih ada kemungkinan",
-    "formation_id": "Verb-nai + ものでもない",
-    "notes_id": "A roundabout, somewhat reluctant way to admit a possibility. Similar to 〜ないことはない (N3) but stiffer."
+    "meaning_id": "bukan berarti mustahil; mungkin saja (dengan syarat tertentu)",
+    "formation_id": "Kata kerja bentuk ない + ものでもない",
+    "notes_id": "Cara berputar dan agak enggan untuk mengakui suatu kemungkinan. Mirip dengan 〜ないことはない (N3), tetapi lebih kaku."
   },
   {
     "id": "nagara-ni-nagara-no",
@@ -2085,19 +2085,19 @@
         "ja": "この町には、昔ながらの手作りの和菓子屋が今も残っている。",
         "furigana": "この{町|まち}には、{昔|むかし}ながらの{手作|てづく}りの{和菓子|わがし}{屋|や}が{今|いま}も{残|のこ}っている。",
         "en": "This town still has an old-fashioned shop that makes Japanese sweets by hand.",
-        "id": "This town still has an old-fashioned shop that makes Japanese sweets by hand."
+        "id": "Kota ini masih memiliki toko bergaya lama yang membuat kue tradisional Jepang dengan tangan."
       },
       {
         "ja": "被害者の母親は、涙ながらに事件当日の様子を語った。",
         "furigana": "{被害|ひがい}{者|しゃ}の{母親|ははおや}は、{涙|なみだ}ながらに{事件|じけん}{当日|とうじつ}の{様子|ようす}を{語|かた}った。",
         "en": "The victim's mother tearfully described what happened on the day of the incident.",
-        "id": "The victim's mother tearfully described what happened on the day of the incident."
+        "id": "Ibu korban menceritakan dengan berlinang air mata apa yang terjadi pada hari insiden."
       },
       {
         "ja": "彼女は生まれながらに優れた音感を持っていた。",
         "furigana": "{彼女|かのじょ}は{生|う}まれながらに{優|すぐ}れた{音感|おんかん}を{持|も}っていた。",
         "en": "She had an excellent ear for pitch from birth.",
-        "id": "She had an excellent ear for pitch from birth."
+        "id": "Sejak lahir, dia memiliki kepekaan pendengaran yang sangat baik terhadap nada."
       }
     ],
     "tags": [
@@ -2105,9 +2105,9 @@
       "manner"
     ],
     "notes": "Limited to set expressions: 昔ながら, 涙ながら, 生まれながら, いつもながら, いながらにして ('without leaving one's place').",
-    "meaning_id": "sejak lahir; dalam keadaan tetap; sambil tetap ...",
-    "formation_id": "Noun + ながらに / Noun + ながらの + Noun / Verb-stem + ながらに",
-    "notes_id": "Limited to set expressions: 昔ながら, 涙ながら, 生まれながら, いつもながら, いながらにして ('without leaving one's place')."
+    "meaning_id": "dalam keadaan tetap; sejak lahir; sambil tetap seperti semula",
+    "formation_id": "Nomina + ながらに / nomina + ながらの + nomina / akar kata kerja + ながらに",
+    "notes_id": "Terbatas pada ungkapan tetap: 昔ながら, 涙ながら, 生まれながら, いつもながら, いながらにして ('tanpa meninggalkan tempat')."
   },
   {
     "id": "nakushite-wa",
@@ -2121,19 +2121,19 @@
         "ja": "地域住民の理解なくして、この計画の成功はあり得ない。",
         "furigana": "{地域|ちいき}{住民|じゅうみん}の{理解|りかい}なくして、この{計画|けいかく}の{成功|せいこう}はあり{得|え}ない。",
         "en": "Without the understanding of local residents, this project cannot succeed.",
-        "id": "Without the understanding of local residents, this project cannot succeed."
+        "id": "Tanpa pemahaman dari warga setempat, proyek ini tidak akan berhasil."
       },
       {
         "ja": "失敗なくしては、本当の成長は得られない。",
         "furigana": "{失敗|しっぱい}なくしては、{本当|ほんとう}の{成長|せいちょう}は{得|え}られない。",
         "en": "Without failure, there can be no real growth.",
-        "id": "Without failure, there can be no real growth."
+        "id": "Tanpa kegagalan, tidak akan ada perkembangan yang sesungguhnya."
       },
       {
         "ja": "多くの支援者の協力なくしては、この映画は完成しなかっただろう。",
         "furigana": "{多|おお}くの{支援|しえん}{者|しゃ}の{協力|きょうりょく}なくしては、この{映画|えいが}は{完成|かんせい}しなかっただろう。",
         "en": "Without the cooperation of many supporters, this film would never have been finished.",
-        "id": "Without the cooperation of many supporters, this film would never have been finished."
+        "id": "Tanpa kerja sama dari banyak pendukung, film ini tidak akan pernah selesai dibuat."
       }
     ],
     "tags": [
@@ -2142,9 +2142,9 @@
       "written"
     ],
     "notes": "Followed by a negative or impossibility; stresses that the noun is indispensable. More emphatic and literary than 〜なしに(は).",
-    "meaning_id": "tanpa ... yang penting, tidak mungkin ...",
-    "formation_id": "Noun + なくして(は)",
-    "notes_id": "Followed by a negative or impossibility; stresses that the noun is indispensable. More emphatic and literary than 〜なしに(は)."
+    "meaning_id": "tanpa (sesuatu yang penting), (tidak dapat)",
+    "formation_id": "Nomina + なくして(は)",
+    "notes_id": "Diikuti bentuk negatif atau pernyataan kemustahilan; menekankan bahwa nomina tersebut sangat diperlukan. Lebih tegas dan bernuansa sastra daripada 〜なしに(は)."
   },
   {
     "id": "nashi-ni-wa",
@@ -2158,19 +2158,19 @@
         "ja": "彼は何の連絡もなしに、三日間会社を休んだ。",
         "furigana": "{彼|かれ}は{何|なん}の{連絡|れんらく}もなしに、{三日間|みっかかん}{会社|かいしゃ}を{休|やす}んだ。",
         "en": "He stayed away from work for three days without any notice.",
-        "id": "He stayed away from work for three days without any notice."
+        "id": "Dia tidak masuk kerja selama tiga hari tanpa pemberitahuan apa pun."
       },
       {
         "ja": "事前の許可なしには、この区域に立ち入ることはできません。",
         "furigana": "{事前|じぜん}の{許可|きょか}なしには、この{区域|くいき}に{立|た}ち{入|い}ることはできません。",
         "en": "You may not enter this area without prior permission.",
-        "id": "You may not enter this area without prior permission."
+        "id": "Kamu tidak boleh memasuki area ini tanpa izin terlebih dahulu."
       },
       {
         "ja": "この話は、涙なしには聞けない。",
         "furigana": "この{話|はなし}は、{涙|なみだ}なしには{聞|き}けない。",
         "en": "You can't listen to this story without shedding tears.",
-        "id": "You can't listen to this story without shedding tears."
+        "id": "Kisah ini tidak bisa didengarkan tanpa meneteskan air mata."
       }
     ],
     "tags": [
@@ -2178,9 +2178,9 @@
       "negation"
     ],
     "notes": "なしに simply means 'without'; なしには is followed by a negative ('can't ... without'). Conversation often uses 〜なしで.",
-    "meaning_id": "tanpa; jika tidak ada ...",
-    "formation_id": "Noun + なしに(は)",
-    "notes_id": "なしに simply means 'without'; なしには is followed by a negative ('can't ... without'). Conversation often uses 〜なしで."
+    "meaning_id": "tanpa",
+    "formation_id": "Nomina + なしに(は)",
+    "notes_id": "なしに berarti 'tanpa'; なしには diikuti bentuk negatif ('tidak bisa ... tanpa'). Dalam percakapan sering digunakan 〜なしで."
   },
   {
     "id": "nara-iza-shirazu-wa-iza-shirazu",
