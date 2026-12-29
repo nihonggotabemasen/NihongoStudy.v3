@@ -3797,13 +3797,13 @@
         "ja": "終電を逃してしまったので、タクシーで帰るほかない。",
         "furigana": "{終電|しゅうでん}を{逃|のが}してしまったので、タクシーで{帰|かえ}るほかない。",
         "en": "I've missed the last train, so I have no choice but to take a taxi home.",
-        "id": "I've missed the last train, so I have no choice but to take a taxi home."
+        "id": "Saya ketinggalan kereta terakhir, jadi tidak punya pilihan selain naik taksi pulang."
       },
       {
         "ja": "自分で決めた道なのだから、前に進むよりほかない。",
         "furigana": "{自分|じぶん}で{決|き}めた{道|みち}なのだから、{前|まえ}に{進|すす}むよりほかない。",
         "en": "It's the path I chose, so there's nothing to do but keep going.",
-        "id": "It's the path I chose, so there's nothing to do but keep going."
+        "id": "Itu adalah jalan yang sudah saya pilih, jadi tidak ada pilihan lain selain terus melangkah."
       }
     ],
     "tags": [
@@ -3811,9 +3811,9 @@
       "decision"
     ],
     "notes": "A somewhat formal equivalent of 〜しかない (N3). Variants: 〜ほかはない, 〜よりほかない, 〜ほかしかたがない.",
-    "meaning_id": "tidak ada pilihan lain selain; terpaksa",
-    "formation_id": "Verb-dict + ほかない / Verb-dict + よりほかない",
-    "notes_id": "A somewhat formal equivalent of 〜しかない (N3). Variants: 〜ほかはない, 〜よりほかない, 〜ほかしかたがない."
+    "meaning_id": "tidak punya pilihan selain; tidak ada yang bisa dilakukan kecuali",
+    "formation_id": "Kata kerja bentuk kamus + ほかない / kata kerja bentuk kamus + よりほかない",
+    "notes_id": "Padanan yang sedikit lebih formal dari 〜しかない (N3). Variasi: 〜ほかはない, 〜よりほかない, 〜ほかしかたがない."
   },
   {
     "id": "mai",
@@ -3827,13 +3827,13 @@
         "ja": "あんな恥ずかしい思いは、二度とするまいと心に誓った。",
         "furigana": "あんな{恥|は}ずかしい{思|おも}いは、{二度|にど}とするまいと{心|こころ}に{誓|ちか}った。",
         "en": "I swore to myself that I would never go through such embarrassment again.",
-        "id": "I swore to myself that I would never go through such embarrassment again."
+        "id": "Saya bersumpah pada diri sendiri bahwa saya tidak akan pernah mengalami rasa malu seperti itu lagi."
       },
       {
         "ja": "この大雨では、今日はもう誰も来るまい。",
         "furigana": "この{大雨|おおあめ}では、{今日|きょう}はもう{誰|だれ}も{来|く}るまい。",
         "en": "In this downpour, probably no one else will come today.",
-        "id": "In this downpour, probably no one else will come today."
+        "id": "Dalam hujan sederas ini, mungkin tidak akan ada orang lain yang datang hari ini."
       }
     ],
     "tags": [
@@ -3842,9 +3842,9 @@
       "conjecture"
     ],
     "notes": "Written/formal. First person: firm resolve not to (〜ないつもりだ). Others: negative guess (〜ないだろう). する → するまい / すまい. Often 〜まいと思う / 〜まいと決心する.",
-    "meaning_id": "tidak akan (tekad); mungkin tidak (dugaan)",
-    "formation_id": "Verb-dict + まい / Verb-stem (ichidan verbs) + まい",
-    "notes_id": "Written/formal. First person: firm resolve not to (〜ないつもりだ). Others: negative guess (〜ないだろう). する → するまい / すまい. Often 〜まいと思う / 〜まいと決心する."
+    "meaning_id": "tidak akan (tekad); mungkin tidak akan (dugaan)",
+    "formation_id": "Kata kerja bentuk kamus + まい / akar kata kerja (kata kerja kelompok 2) + まい",
+    "notes_id": "Bentuk tulisan/formal. Orang pertama: tekad kuat untuk tidak melakukan (〜ないつもりだ). Orang lain: dugaan negatif (〜ないだろう). する → するまい / すまい. Sering digunakan sebagai 〜まいと思う / 〜まいと決心する."
   },
   {
     "id": "you-de-wa-nai-ka",
@@ -3858,13 +3858,13 @@
         "ja": "この町の未来のために、皆で力を合わせようではないか。",
         "furigana": "この{町|まち}の{未来|みらい}のために、{皆|みな}で{力|ちから}を{合|あ}わせようではないか。",
         "en": "For the future of this town, let us all join forces.",
-        "id": "For the future of this town, let us all join forces."
+        "id": "Demi masa depan kota ini, mari kita semua bersatu dan bekerja sama."
       },
       {
         "ja": "失敗を恐れず、新しいことに挑戦してみようではありませんか。",
         "furigana": "{失敗|しっぱい}を{恐|おそ}れず、{新|あたら}しいことに{挑戦|ちょうせん}してみようではありませんか。",
         "en": "Let's not fear failure, and try taking on something new, shall we?",
-        "id": "Let's not fear failure, and try taking on something new, shall we?"
+        "id": "Mari kita tidak takut gagal dan mencoba tantangan baru, bagaimana?"
       }
     ],
     "tags": [
@@ -3872,9 +3872,9 @@
       "formal"
     ],
     "notes": "A strong, formal appeal to a group, typical of speeches and editorials. The casual version is 〜(よ)うじゃないか.",
-    "meaning_id": "mari ...!; bagaimana kalau kita ...? (ajakan formal)",
-    "formation_id": "Verb-volitional + ではないか / Verb-volitional + ではありませんか",
-    "notes_id": "A strong, formal appeal to a group, typical of speeches and editorials. The casual version is 〜(よ)うじゃないか."
+    "meaning_id": "mari kita (ajakan atau seruan formal); bagaimana kalau kita",
+    "formation_id": "Kata kerja bentuk volisional + ではないか / kata kerja bentuk volisional + ではありませんか",
+    "notes_id": "Seruan atau ajakan yang kuat dan formal kepada kelompok, umum dalam pidato dan tajuk rencana. Bentuk santainya adalah 〜(よ)うじゃないか."
   },
   {
     "id": "mo-kamawazu",
@@ -3888,13 +3888,13 @@
         "ja": "彼女は人目もかまわず、駅のホームで大声で泣いた。",
         "furigana": "{彼女|かのじょ}は{人目|ひとめ}もかまわず、{駅|えき}のホームで{大声|おおごえ}で{泣|な}いた。",
         "en": "She cried out loud on the station platform, not caring who was watching.",
-        "id": "She cried out loud on the station platform, not caring who was watching."
+        "id": "Dia menangis keras di peron stasiun tanpa memedulikan siapa yang melihat."
       },
       {
         "ja": "服が汚れるのもかまわず、子どもたちは泥の中で遊び続けた。",
         "furigana": "{服|ふく}が{汚|よご}れるのもかまわず、{子|こ}どもたちは{泥|どろ}の{中|なか}で{遊|あそ}び{続|つづ}けた。",
         "en": "The children kept playing in the mud without caring that their clothes were getting dirty.",
-        "id": "The children kept playing in the mud without caring that their clothes were getting dirty."
+        "id": "Anak-anak terus bermain di lumpur tanpa memedulikan pakaian mereka yang menjadi kotor."
       }
     ],
     "tags": [
@@ -3902,9 +3902,9 @@
       "criticism"
     ],
     "notes": "Doing something without minding what people would normally care about (人目, 周囲, 雨). Often implies disapproval.",
-    "meaning_id": "tanpa memedulikan; tidak menghiraukan",
-    "formation_id": "Noun + もかまわず / Verb-plain + の + もかまわず",
-    "notes_id": "Doing something without minding what people would normally care about (人目, 周囲, 雨). Often implies disapproval."
+    "meaning_id": "tanpa memedulikan; tidak menghiraukan; terlepas dari",
+    "formation_id": "Nomina + もかまわず / kata kerja bentuk biasa + の + もかまわず",
+    "notes_id": "Melakukan sesuatu tanpa memedulikan hal yang biasanya diperhatikan orang, seperti 人目 (pandangan orang), 周囲 (lingkungan sekitar), atau 雨 (hujan). Sering menyiratkan ketidaksetujuan."
   },
   {
     "id": "jou",
@@ -3919,19 +3919,19 @@
         "ja": "この映画には、教育上好ましくない場面が多い。",
         "furigana": "この{映画|えいが}には、{教育|きょういく}{上|じょう}{好|この}ましくない{場面|ばめん}が{多|おお}い。",
         "en": "This movie has many scenes that are undesirable from an educational standpoint.",
-        "id": "This movie has many scenes that are undesirable from an educational standpoint."
+        "id": "Film ini memiliki banyak adegan yang tidak pantas dari segi pendidikan."
       },
       {
         "ja": "安全上の理由から、この先には立ち入らないでください。",
         "furigana": "{安全|あんぜん}{上|じょう}の{理由|りゆう}から、この{先|さき}には{立|た}ち{入|い}らないでください。",
         "en": "For safety reasons, please do not go beyond this point.",
-        "id": "For safety reasons, please do not go beyond this point."
+        "id": "Demi alasan keselamatan, harap jangan melewati batas ini."
       },
       {
         "ja": "法律上は問題がなくても、道徳的に許されないこともある。",
         "furigana": "{法律|ほうりつ}{上|じょう}は{問題|もんだい}がなくても、{道徳|どうとく}{的|てき}に{許|ゆる}されないこともある。",
         "en": "Even if something is legally fine, it may still be morally unacceptable.",
-        "id": "Even if something is legally fine, it may still be morally unacceptable."
+        "id": "Sekalipun sesuatu diperbolehkan secara hukum, hal itu belum tentu dapat diterima secara moral."
       }
     ],
     "tags": [
@@ -3940,9 +3940,9 @@
       "written"
     ],
     "notes": "Attaches to Sino-Japanese nouns (歴史上, 経験上, 健康上, 表面上). Read じょう, not うえ.",
-    "meaning_id": "dari segi; dalam hal; berdasarkan alasan ...",
-    "formation_id": "Noun + 上 / Noun + 上の + Noun",
-    "notes_id": "Attaches to Sino-Japanese nouns (歴史上, 経験上, 健康上, 表面上). Read じょう, not うえ."
+    "meaning_id": "dari segi; dalam hal; karena alasan",
+    "formation_id": "Nomina + 上 / nomina + 上の + nomina",
+    "notes_id": "Melekat pada nomina Sino-Jepang seperti 歴史上, 経験上, 健康上, dan 表面上. Dibaca じょう, bukan うえ."
   },
   {
     "id": "osore-ga-aru",
@@ -3956,19 +3956,19 @@
         "ja": "台風の影響で、今夜から大雨になるおそれがあります。",
         "furigana": "{台風|たいふう}の{影響|えいきょう}で、{今夜|こんや}から{大雨|おおあめ}になるおそれがあります。",
         "en": "Due to the typhoon, there is a risk of heavy rain from tonight.",
-        "id": "Due to the typhoon, there is a risk of heavy rain from tonight."
+        "id": "Akibat topan, ada risiko hujan lebat mulai malam ini."
       },
       {
         "ja": "この薬は眠くなるおそれがあるので、服用後の運転は避けてください。",
         "furigana": "この{薬|くすり}は{眠|ねむ}くなるおそれがあるので、{服用|ふくよう}{後|ご}の{運転|うんてん}は{避|さ}けてください。",
         "en": "This medicine may cause drowsiness, so avoid driving after taking it.",
-        "id": "This medicine may cause drowsiness, so avoid driving after taking it."
+        "id": "Obat ini dapat menyebabkan kantuk, jadi hindari mengemudi setelah meminumnya."
       },
       {
         "ja": "沿岸部には津波のおそれがあるため、避難指示が出された。",
         "furigana": "{沿岸|えんがん}{部|ぶ}には{津波|つなみ}のおそれがあるため、{避難|ひなん}{指示|しじ}が{出|だ}された。",
         "en": "An evacuation order was issued for coastal areas because of the risk of a tsunami.",
-        "id": "An evacuation order was issued for coastal areas because of the risk of a tsunami."
+        "id": "Perintah evakuasi dikeluarkan untuk daerah pesisir karena adanya risiko tsunami."
       }
     ],
     "tags": [
@@ -3976,9 +3976,9 @@
       "formal"
     ],
     "notes": "For undesirable possibilities; typical of news, weather reports and official warnings. Also written 〜恐れがある. 〜かねない sounds more like the speaker's own judgment.",
-    "meaning_id": "ada risiko bahwa; dikhawatirkan akan ...",
-    "formation_id": "Verb-dict + おそれがある / Noun + の + おそれがある",
-    "notes_id": "For undesirable possibilities; typical of news, weather reports and official warnings. Also written 〜恐れがある. 〜かねない sounds more like the speaker's own judgment."
+    "meaning_id": "ada risiko bahwa; berpotensi mengalami (hasil buruk)",
+    "formation_id": "Kata kerja bentuk kamus + おそれがある / nomina + の + おそれがある",
+    "notes_id": "Untuk kemungkinan yang tidak diinginkan; umum dalam berita, laporan cuaca, dan peringatan resmi. Juga ditulis 〜恐れがある. 〜かねない lebih terdengar seperti penilaian pribadi pembicara."
   },
   {
     "id": "sei-ka",
@@ -3992,19 +3992,19 @@
         "ja": "年のせいか、最近疲れが取れにくくなった。",
         "furigana": "{年|とし}のせいか、{最近|さいきん}{疲|つか}れが{取|と}れにくくなった。",
         "en": "Maybe it's my age, but lately it takes longer to recover from fatigue.",
-        "id": "Maybe it's my age, but lately it takes longer to recover from fatigue."
+        "id": "Mungkin karena usia saya, akhir-akhir ini pemulihan dari kelelahan membutuhkan waktu lebih lama."
       },
       {
         "ja": "昨夜遅くまで起きていたせいか、今日は頭がぼんやりしている。",
         "furigana": "{昨夜|さくや}{遅|おそ}くまで{起|お}きていたせいか、{今日|きょう}は{頭|あたま}がぼんやりしている。",
         "en": "Perhaps because I stayed up late last night, my head feels foggy today.",
-        "id": "Perhaps because I stayed up late last night, my head feels foggy today."
+        "id": "Mungkin karena tadi malam saya tidur larut, hari ini kepala terasa berat."
       },
       {
         "ja": "気のせいか、彼女は少し元気がないように見えた。",
         "furigana": "{気|き}のせいか、{彼女|かのじょ}は{少|すこ}し{元気|げんき}がないように{見|み}えた。",
         "en": "Maybe it was just my imagination, but she seemed a little down.",
-        "id": "Maybe it was just my imagination, but she seemed a little down."
+        "id": "Mungkin hanya perasaan saya, tetapi dia tampak sedikit murung."
       }
     ],
     "tags": [
@@ -4013,8 +4013,8 @@
     ],
     "notes": "The speaker isn't sure of the cause. Mostly for bad or neutral results; for good results おかげか is also used.",
     "meaning_id": "mungkin karena; barangkali disebabkan oleh",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + せいか",
-    "notes_id": "The speaker isn't sure of the cause. Mostly for bad or neutral results; for good results おかげか is also used."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + せいか",
+    "notes_id": "Pembicara tidak yakin dengan penyebabnya. Umumnya digunakan untuk hasil buruk atau netral; untuk hasil baik dapat digunakan おかげか."
   },
   {
     "id": "dake-atte-dake-ni",
@@ -4028,19 +4028,19 @@
         "ja": "さすが一流ホテルだけあって、サービスが行き届いている。",
         "furigana": "さすが{一流|いちりゅう}ホテルだけあって、サービスが{行|い}き{届|とど}いている。",
         "en": "As you'd expect from a first-class hotel, the service is impeccable.",
-        "id": "As you'd expect from a first-class hotel, the service is impeccable."
+        "id": "Sesuai dugaan dari hotel kelas satu, pelayanannya sempurna."
       },
       {
         "ja": "十年も日本に住んでいただけあって、彼の日本語はとても自然だ。",
         "furigana": "{十|じゅう}{年|ねん}も{日本|にほん}に{住|す}んでいただけあって、{彼|かれ}の{日本語|にほんご}はとても{自然|しぜん}だ。",
         "en": "As you'd expect from someone who lived in Japan for ten years, his Japanese is very natural.",
-        "id": "As you'd expect from someone who lived in Japan for ten years, his Japanese is very natural."
+        "id": "Sesuai dugaan dari seseorang yang pernah tinggal di Jepang selama sepuluh tahun, bahasa Jepangnya sangat alami."
       },
       {
         "ja": "期待していただけに、落選の知らせはショックだった。",
         "furigana": "{期待|きたい}していただけに、{落選|らくせん}の{知|し}らせはショックだった。",
         "en": "Because I'd had such high hopes, the news that I wasn't selected hit me all the harder.",
-        "id": "Because I'd had such high hopes, the news that I wasn't selected hit me all the harder."
+        "id": "Karena saya memiliki harapan yang begitu tinggi, berita bahwa saya tidak terpilih terasa semakin menyakitkan."
       }
     ],
     "tags": [
@@ -4048,9 +4048,9 @@
       "emphasis"
     ],
     "notes": "だけあって praises a result that matches expectations (often with さすが). だけに also means 'all the more because' and can lead to negative outcomes.",
-    "meaning_id": "sesuai dugaan karena; justru karena; pantas saja",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + だけあって・だけに",
-    "notes_id": "だけあって praises a result that matches expectations (often with さすが). だけに also means 'all the more because' and can lead to negative outcomes."
+    "meaning_id": "sesuai dugaan (karena); justru karena; semakin ... karena",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + だけあって・だけに",
+    "notes_id": "だけあって memuji hasil yang sesuai dengan harapan (sering bersama さすが). だけに juga berarti 'semakin ... karena' dan dapat mengarah pada hasil negatif."
   },
   {
     "id": "dake-no-koto-wa-aru",
@@ -4064,13 +4064,13 @@
         "ja": "この料理は本当においしい。人気店だけのことはある。",
         "furigana": "この{料理|りょうり}は{本当|ほんとう}においしい。{人気|にんき}{店|てん}だけのことはある。",
         "en": "This food is really delicious. No wonder the place is so popular.",
-        "id": "This food is really delicious. No wonder the place is so popular."
+        "id": "Makanan ini benar-benar lezat. Pantas saja tempat ini sangat populer."
       },
       {
         "ja": "素晴らしい演奏だった。さすが毎日練習しているだけのことはある。",
         "furigana": "{素晴|すば}らしい{演奏|えんそう}だった。さすが{毎日|まいにち}{練習|れんしゅう}しているだけのことはある。",
         "en": "It was a wonderful performance. All that daily practice really shows.",
-        "id": "It was a wonderful performance. All that daily practice really shows."
+        "id": "Pertunjukannya luar biasa. Terlihat hasil dari latihan setiap hari."
       }
     ],
     "tags": [
@@ -4078,9 +4078,9 @@
       "emphasis"
     ],
     "notes": "Judges a result as fully justified by the effort, price or reputation; often with さすが. Like 〜だけあって, but placed at the end of the sentence.",
-    "meaning_id": "pantas saja; memang layak; sesuai dengan reputasinya",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + だけのことはある",
-    "notes_id": "Judges a result as fully justified by the effort, price or reputation; often with さすが. Like 〜だけあって, but placed at the end of the sentence."
+    "meaning_id": "pantas saja; sesuai dengan; terbukti layak",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + だけのことはある",
+    "notes_id": "Menilai bahwa suatu hasil sepadan dengan usaha, harga, atau reputasinya; sering digunakan bersama さすが. Mirip dengan 〜だけあって, tetapi diletakkan di akhir kalimat."
   },
   {
     "id": "tatoe-te-mo",
@@ -4094,19 +4094,19 @@
         "ja": "たとえ反対されても、自分の夢を諦めるつもりはない。",
         "furigana": "たとえ{反対|はんたい}されても、{自分|じぶん}の{夢|ゆめ}を{諦|あきら}めるつもりはない。",
         "en": "Even if people oppose me, I have no intention of giving up my dream.",
-        "id": "Even if people oppose me, I have no intention of giving up my dream."
+        "id": "Sekalipun orang-orang menentang saya, saya tidak berniat menyerah pada impian saya."
       },
       {
         "ja": "たとえ小さな会社でも、やりがいのある仕事がしたい。",
         "furigana": "たとえ{小|ちい}さな{会社|かいしゃ}でも、やりがいのある{仕事|しごと}がしたい。",
         "en": "Even if it's a small company, I want to do rewarding work.",
-        "id": "Even if it's a small company, I want to do rewarding work."
+        "id": "Sekalipun perusahaannya kecil, saya ingin melakukan pekerjaan yang bermakna."
       },
       {
         "ja": "たとえ給料が安くても、好きな仕事なら続けられる。",
         "furigana": "たとえ{給料|きゅうりょう}が{安|やす}くても、{好|す}きな{仕事|しごと}なら{続|つづ}けられる。",
         "en": "Even if the pay is low, I can keep at it if it's work I love.",
-        "id": "Even if the pay is low, I can keep at it if it's work I love."
+        "id": "Sekalipun gajinya rendah, saya bisa terus menjalaninya jika pekerjaan itu saya sukai."
       }
     ],
     "tags": [
@@ -4115,9 +4115,9 @@
       "emphasis"
     ],
     "notes": "たとえ signals a hypothetical 'even if' in advance and strengthens it. A more written variant is たとえ〜としても.",
-    "meaning_id": "sekalipun; meskipun ...",
-    "formation_id": "たとえ + Verb-te + も / たとえ + i-Adj-ku + ても / たとえ + na-Adj + でも / たとえ + Noun + でも",
-    "notes_id": "たとえ signals a hypothetical 'even if' in advance and strengthens it. A more written variant is たとえ〜としても."
+    "meaning_id": "sekalipun; meskipun; tidak peduli",
+    "formation_id": "たとえ + kata kerja bentuk て + も / たとえ + kata sifat-i bentuk く + ても / たとえ + kata sifat-na + でも / たとえ + nomina + でも",
+    "notes_id": "たとえ memperkenalkan pengandaian 'sekalipun' terlebih dahulu dan memperkuat maknanya. Variasi yang lebih umum dalam tulisan adalah たとえ〜としても."
   },
   {
     "id": "yara-yara",
@@ -4131,13 +4131,13 @@
         "ja": "引っ越しの前は、荷造りやら手続きやらで目が回るほど忙しかった。",
         "furigana": "{引|ひ}っ{越|こ}しの{前|まえ}は、{荷造|にづく}りやら{手続|てつづ}きやらで{目|め}が{回|まわ}るほど{忙|いそが}しかった。",
         "en": "Before the move, what with packing and paperwork, I was run off my feet.",
-        "id": "Before the move, what with packing and paperwork, I was run off my feet."
+        "id": "Sebelum pindah rumah, karena harus mengemas barang, mengurus dokumen, dan sebagainya, saya sangat kewalahan."
       },
       {
         "ja": "財布をなくして、情けないやら腹が立つやらで、泣きたくなった。",
         "furigana": "{財布|さいふ}をなくして、{情|なさ}けないやら{腹|はら}が{立|た}つやらで、{泣|な}きたくなった。",
         "en": "I lost my wallet, and between feeling pathetic and angry, I wanted to cry.",
-        "id": "I lost my wallet, and between feeling pathetic and angry, I wanted to cry."
+        "id": "Dompet saya hilang, dan antara merasa sedih serta marah, saya sampai ingin menangis."
       }
     ],
     "tags": [
@@ -4145,9 +4145,9 @@
       "emotion"
     ],
     "notes": "Lists a few examples among many, often suggesting chaos or mixed feelings. Frequently followed by で + 大変だ / 忙しい.",
-    "meaning_id": "entah ... entah ...; berbagai hal seperti ... dan ...",
-    "formation_id": "Noun + やら + Noun + やら / Verb-dict + やら + Verb-dict + やら / i-Adj + やら + i-Adj + やら",
-    "notes_id": "Lists a few examples among many, often suggesting chaos or mixed feelings. Frequently followed by で + 大変だ / 忙しい."
+    "meaning_id": "ini dan itu; berbagai hal seperti ... dan ...",
+    "formation_id": "Nomina + やら + nomina + やら / kata kerja bentuk kamus + やら + kata kerja bentuk kamus + やら / kata sifat-i + やら + kata sifat-i + やら",
+    "notes_id": "Menyebutkan beberapa contoh dari banyak hal, sering menyiratkan keadaan kacau atau perasaan campur aduk. Sering diikuti で + 大変だ / 忙しい."
   },
   {
     "id": "zu-ni-sumu-naide-sumu",
@@ -4162,13 +4162,13 @@
         "ja": "友人が車で送ってくれたので、タクシーを使わずに済んだ。",
         "furigana": "{友人|ゆうじん}が{車|くるま}で{送|おく}ってくれたので、タクシーを{使|つか}わずに{済|す}んだ。",
         "en": "My friend gave me a ride, so I didn't have to take a taxi.",
-        "id": "My friend gave me a ride, so I didn't have to take a taxi."
+        "id": "Teman saya memberi tumpangan, jadi saya tidak perlu naik taksi."
       },
       {
         "ja": "早めに治療を始めたおかげで、手術しないで済んだ。",
         "furigana": "{早|はや}めに{治療|ちりょう}を{始|はじ}めたおかげで、{手術|しゅじゅつ}しないで{済|す}んだ。",
         "en": "Thanks to starting treatment early, I didn't need surgery.",
-        "id": "Thanks to starting treatment early, I didn't need surgery."
+        "id": "Berkat memulai pengobatan lebih awal, saya tidak perlu menjalani operasi."
       }
     ],
     "tags": [
@@ -4176,9 +4176,9 @@
       "negation"
     ],
     "notes": "Something unpleasant or costly turned out to be unnecessary. する → せずに済む. Compare Noun + で済む, 'be settled with just ...'.",
-    "meaning_id": "tidak perlu sampai ...; bisa terhindar dari keharusan ...",
-    "formation_id": "Verb-nai stem + ずに済む / Verb-nai + で済む",
-    "notes_id": "Something unpleasant or costly turned out to be unnecessary. する → せずに済む. Compare Noun + で済む, 'be settled with just ...'."
+    "meaning_id": "bisa terhindar dari; tidak perlu; selesai tanpa harus",
+    "formation_id": "Akar kata kerja bentuk ない + ずに済む / kata kerja bentuk ない + で済む",
+    "notes_id": "Sesuatu yang tidak menyenangkan atau mahal ternyata tidak perlu dilakukan. する → せずに済む. Bandingkan dengan nomina + で済む ('cukup diselesaikan dengan ...')."
   },
   {
     "id": "you-ni-yotte-wa",
@@ -4192,13 +4192,13 @@
         "ja": "考えようによっては、今回の失敗はいい教訓になったとも言える。",
         "furigana": "{考|かんが}えようによっては、{今回|こんかい}の{失敗|しっぱい}はいい{教訓|きょうくん}になったとも{言|い}える。",
         "en": "Depending on how you look at it, you could say this failure taught us a good lesson.",
-        "id": "Depending on how you look at it, you could say this failure taught us a good lesson."
+        "id": "Bergantung pada cara memandangnya, kegagalan ini bisa dianggap sebagai pelajaran berharga bagi kita."
       },
       {
         "ja": "古い家具も、使いようによってはおしゃれなインテリアになる。",
         "furigana": "{古|ふる}い{家具|かぐ}も、{使|つか}いようによってはおしゃれなインテリアになる。",
         "en": "Depending on how you use it, even old furniture can become stylish decor.",
-        "id": "Depending on how you use it, even old furniture can become stylish decor."
+        "id": "Bergantung pada cara menggunakannya, bahkan furnitur lama pun bisa menjadi dekorasi yang bergaya."
       }
     ],
     "tags": [
@@ -4206,8 +4206,8 @@
       "manner"
     ],
     "notes": "Mostly with 考え, 見, 言い, 使い: the result changes with the way A is done. Often offers a positive reinterpretation.",
-    "meaning_id": "tergantung bagaimana; bergantung pada cara ...",
-    "formation_id": "Verb-stem + ようによっては",
-    "notes_id": "Mostly with 考え, 見, 言い, 使い: the result changes with the way A is done. Often offers a positive reinterpretation."
+    "meaning_id": "bergantung pada bagaimana (melakukannya)",
+    "formation_id": "Akar kata kerja + ようによっては",
+    "notes_id": "Umumnya digunakan bersama 考え, 見, 言い, atau 使い: hasilnya berubah bergantung pada cara A dilakukan. Sering menawarkan penafsiran yang positif."
   }
 ]
