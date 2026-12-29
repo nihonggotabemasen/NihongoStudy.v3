@@ -181,7 +181,7 @@ gloss=json.loads((ROOT/"data/id-glosses.json").read_text(encoding="utf-8"))
 for level in ["n1","n2","n3","n4","n5"]:
     path=ROOT/(level+".json")
     rows=json.loads(path.read_text(encoding="utf-8"))
-    missing=[x for x in rows if not gloss.get(x.get("word","")+"|"+x.get("reading",""))]
+    missing=[x for x in rows if not x.get("meaning_id") and not gloss.get(x.get("word","")+"|"+x.get("reading",""))]
     for start in range(0,len(missing),20):
         batch=missing[start:start+20]
         source=["; ".join(x.get("meanings",[])) for x in batch]
