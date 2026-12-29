@@ -3220,19 +3220,19 @@
         "ja": "この橋の長さはどのくらいですか。",
         "furigana": "この{橋|はし}の{長|なが}さはどのくらいですか。",
         "en": "How long is this bridge?",
-        "id": "How long is this bridge?"
+        "id": "Berapa panjang jembatan ini?"
       },
       {
         "ja": "山の上の寒さにびっくりした。",
         "furigana": "{山|やま}の{上|うえ}の{寒|さむ}さにびっくりした。",
         "en": "I was surprised by how cold it was at the top of the mountain.",
-        "id": "I was surprised by how cold it was at the top of the mountain."
+        "id": "Saya terkejut mengetahui betapa dinginnya udara di puncak gunung."
       },
       {
         "ja": "この仕事の大変さは、やってみないと分からない。",
         "furigana": "この{仕事|しごと}の{大変|たいへん}さは、やってみないと{分|わ}からない。",
         "en": "You can't understand how tough this job is until you try it.",
-        "id": "You can't understand how tough this job is until you try it."
+        "id": "Kamu tidak akan memahami betapa beratnya pekerjaan ini sebelum mencobanya."
       }
     ],
     "tags": [
@@ -3241,8 +3241,8 @@
     ],
     "notes": "いい becomes よさ. Common for measurements (高さ, 重さ, 大きさ, 長さ).",
     "meaning_id": "akhiran -nya; mengubah kata sifat menjadi kata benda yang menyatakan tingkat",
-    "formation_id": "i-Adj stem + さ / na-Adj + さ",
-    "notes_id": "いい becomes よさ. Common for measurements (高さ, 重さ, 大きさ, 長さ)."
+    "formation_id": "Akar kata sifat-i + さ / kata sifat-na + さ",
+    "notes_id": "いい berubah menjadi よさ. Umum digunakan untuk menyatakan ukuran atau tingkat, seperti 高さ (tinggi), 重さ (berat), 大きさ (ukuran), dan 長さ (panjang)."
   },
   {
     "id": "me",
@@ -3257,26 +3257,26 @@
         "ja": "右から三つ目の建物が図書館です。",
         "furigana": "{右|みぎ}から{三|みっ}つ{目|め}の{建物|たてもの}が{図書館|としょかん}です。",
         "en": "The third building from the right is the library.",
-        "id": "The third building from the right is the library."
+        "id": "Gedung ketiga dari sebelah kanan adalah perpustakaan."
       },
       {
         "ja": "日本に来るのは今回で二回目です。",
         "furigana": "{日本|にほん}に{来|く}るのは{今回|こんかい}で{二|に}{回|かい}{目|め}です。",
         "en": "This is my second time coming to Japan.",
-        "id": "This is my second time coming to Japan."
+        "id": "Ini adalah kali kedua saya datang ke Jepang."
       },
       {
         "ja": "二つ目の角を左に曲がってください。",
         "furigana": "{二|ふた}つ{目|め}の{角|かど}を{左|ひだり}に{曲|ま}がってください。",
         "en": "Please turn left at the second corner.",
-        "id": "Please turn left at the second corner."
+        "id": "Silakan belok kiri di tikungan kedua."
       }
     ],
     "tags": [
       "quantity"
     ],
     "meaning_id": "ke- (urutan: pertama, kedua, ketiga, dan seterusnya)",
-    "formation_id": "Noun (number + counter) + 目"
+    "formation_id": "Nomina (angka + kata bantu bilangan) + 目"
   },
   {
     "id": "oki-ni",
@@ -3290,19 +3290,19 @@
         "ja": "このバスは十五分おきに来ます。",
         "furigana": "このバスは{十|じゅう}{五|ご}{分|ふん}おきに{来|き}ます。",
         "en": "This bus comes every fifteen minutes.",
-        "id": "This bus comes every fifteen minutes."
+        "id": "Bus ini datang setiap lima belas menit."
       },
       {
         "ja": "一日おきにジョギングをしています。",
         "furigana": "{一|いち}{日|にち}おきにジョギングをしています。",
         "en": "I go jogging every other day.",
-        "id": "I go jogging every other day."
+        "id": "Saya pergi joging selang sehari."
       },
       {
         "ja": "道の両側に、木が五メートルおきに植えてある。",
         "furigana": "{道|みち}の{両側|りょうがわ}に、{木|き}が{五|ご}メートルおきに{植|う}えてある。",
         "en": "Trees are planted every five meters on both sides of the road.",
-        "id": "Trees are planted every five meters on both sides of the road."
+        "id": "Pohon-pohon ditanam setiap lima meter di kedua sisi jalan."
       }
     ],
     "tags": [
@@ -3311,8 +3311,8 @@
     ],
     "notes": "With days (一日おき) it skips one unit, meaning 'every other day'. With minutes or distances it usually just means 'every X'.",
     "meaning_id": "setiap selang; setiap ... sekali",
-    "formation_id": "Noun (number + counter) + おきに",
-    "notes_id": "With days (一日おき) it skips one unit, meaning 'every other day'. With minutes or distances it usually just means 'every X'."
+    "formation_id": "Nomina (angka + kata bantu bilangan) + おきに",
+    "notes_id": "Jika digunakan untuk hari (一日おき), pola ini melewati satu satuan sehingga berarti 'selang sehari'. Untuk menit atau jarak, biasanya berarti 'setiap X'."
   },
   {
     "id": "ku-suru-ni-suru",
@@ -3326,19 +3326,19 @@
         "ja": "テレビの音を小さくしてください。",
         "furigana": "テレビの{音|おと}を{小|ちい}さくしてください。",
         "en": "Please turn the TV down.",
-        "id": "Please turn the TV down."
+        "id": "Tolong kecilkan volume televisi."
       },
       {
         "ja": "お客さんが来るから、部屋をきれいにしよう。",
         "furigana": "お{客|きゃく}さんが{来|く}るから、{部屋|へや}をきれいにしよう。",
         "en": "We have guests coming, so let's tidy up the room.",
-        "id": "We have guests coming, so let's tidy up the room."
+        "id": "Karena akan ada tamu yang datang, mari rapikan kamar."
       },
       {
         "ja": "暑いので、髪を短くしました。",
         "furigana": "{暑|あつ}いので、{髪|かみ}を{短|みじか}くしました。",
         "en": "It's hot, so I had my hair cut short.",
-        "id": "It's hot, so I had my hair cut short."
+        "id": "Karena cuaca panas, saya memotong rambut menjadi pendek."
       }
     ],
     "tags": [
@@ -3346,8 +3346,8 @@
     ],
     "notes": "Someone deliberately changes something. Compare 〜くなる / 〜になる, where the change happens by itself.",
     "meaning_id": "membuat sesuatu menjadi; mengubah sesuatu ke suatu keadaan",
-    "formation_id": "i-Adj-ku + する / na-Adj + に + する / Noun + に + する",
-    "notes_id": "Someone deliberately changes something. Compare 〜くなる / 〜になる, where the change happens by itself."
+    "formation_id": "Kata sifat-i bentuk く + する / kata sifat-na + に + する / nomina + に + する",
+    "notes_id": "Menunjukkan seseorang sengaja mengubah sesuatu menjadi keadaan tertentu. Bandingkan dengan 〜くなる / 〜になる, yang menunjukkan perubahan terjadi dengan sendirinya."
   },
   {
     "id": "ga-suru",
@@ -3361,19 +3361,19 @@
         "ja": "台所からいいにおいがする。",
         "furigana": "{台所|だいどころ}からいいにおいがする。",
         "en": "There's a nice smell coming from the kitchen.",
-        "id": "There's a nice smell coming from the kitchen."
+        "id": "Ada aroma harum yang berasal dari dapur."
       },
       {
         "ja": "外で変な音がしました。",
         "furigana": "{外|そと}で{変|へん}な{音|おと}がしました。",
         "en": "I heard a strange noise outside.",
-        "id": "I heard a strange noise outside."
+        "id": "Saya mendengar suara aneh dari luar."
       },
       {
         "ja": "このお茶は少し甘い味がする。",
         "furigana": "このお{茶|ちゃ}は{少|すこ}し{甘|あま}い{味|あじ}がする。",
         "en": "This tea tastes slightly sweet.",
-        "id": "This tea tastes slightly sweet."
+        "id": "Teh ini rasanya sedikit manis."
       }
     ],
     "tags": [
@@ -3382,8 +3382,8 @@
     ],
     "notes": "Used with におい, 音, 声, 味 and 気 (〜気がする: 'have a feeling that').",
     "meaning_id": "tercium; terdengar; terasa (bau, suara, rasa, atau perasaan)",
-    "formation_id": "Noun + がする",
-    "notes_id": "Used with におい, 音, 声, 味 and 気 (〜気がする: 'have a feeling that')."
+    "formation_id": "Nomina + がする",
+    "notes_id": "Digunakan bersama kata seperti におい (bau), 音 (suara/bunyi), 声 (suara orang), 味 (rasa), dan 気 (perasaan), misalnya 〜気がする ('merasa bahwa ...')."
   },
   {
     "id": "kana-kashira",
@@ -3397,19 +3397,19 @@
         "ja": "明日は晴れるかな。",
         "furigana": "{明日|あした}は{晴|は}れるかな。",
         "en": "I wonder if it'll be sunny tomorrow.",
-        "id": "I wonder if it'll be sunny tomorrow."
+        "id": "Kira-kira besok cuacanya cerah tidak, ya?"
       },
       {
         "ja": "このお菓子、誰が買ってきたのかな。",
         "furigana": "このお{菓子|かし}、{誰|だれ}が{買|か}ってきたのかな。",
         "en": "I wonder who bought these snacks.",
-        "id": "I wonder who bought these snacks."
+        "id": "Saya penasaran siapa yang membeli camilan ini."
       },
       {
         "ja": "この服、私に似合うかしら。",
         "furigana": "この{服|ふく}、{私|わたし}に{似合|にあ}うかしら。",
         "en": "I wonder if this outfit suits me.",
-        "id": "I wonder if this outfit suits me."
+        "id": "Kira-kira pakaian ini cocok untuk saya tidak, ya?"
       }
     ],
     "tags": [
@@ -3418,8 +3418,8 @@
     ],
     "notes": "A soft question, often said to oneself. かしら sounds feminine and a little old-fashioned. 〜ないかな can express a wish (早く来ないかな).",
     "meaning_id": "aku bertanya-tanya; kira-kira ... ya?",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + かな / かしら",
-    "notes_id": "A soft question, often said to oneself. かしら sounds feminine and a little old-fashioned. 〜ないかな can express a wish (早く来ないかな)."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + かな / かしら",
+    "notes_id": "Pertanyaan lembut yang sering diucapkan kepada diri sendiri. かしら terdengar feminin dan sedikit kuno. 〜ないかな dapat menyatakan harapan, misalnya 早く来ないかな (semoga dia cepat datang)."
   },
   {
     "id": "te-kuremasen-ka-te-itadakemasen-ka",
@@ -3433,19 +3433,19 @@
         "ja": "すみません、写真を撮ってくれませんか。",
         "furigana": "すみません、{写真|しゃしん}を{撮|と}ってくれませんか。",
         "en": "Excuse me, could you take my picture?",
-        "id": "Excuse me, could you take my picture?"
+        "id": "Permisi, bisakah Anda mengambilkan foto saya?"
       },
       {
         "ja": "この書類の書き方を教えていただけませんか。",
         "furigana": "この{書類|しょるい}の{書|か}き{方|かた}を{教|おし}えていただけませんか。",
         "en": "Could you please show me how to fill out this form?",
-        "id": "Could you please show me how to fill out this form?"
+        "id": "Bisakah Anda menunjukkan cara mengisi formulir ini?"
       },
       {
         "ja": "もう少し大きい声で話していただけませんか。",
         "furigana": "もう{少|すこ}し{大|おお}きい{声|こえ}で{話|はな}していただけませんか。",
         "en": "Could you speak a little louder, please?",
-        "id": "Could you speak a little louder, please?"
+        "id": "Bisakah Anda berbicara sedikit lebih keras?"
       }
     ],
     "tags": [
@@ -3454,8 +3454,8 @@
     ],
     "notes": "Softer than 〜てください. Politeness rises from 〜てくれませんか to 〜てもらえませんか to 〜ていただけませんか.",
     "meaning_id": "bisakah Anda ...?; mohon ... (permintaan sopan)",
-    "formation_id": "Verb-te + くれませんか / Verb-te + いただけませんか",
-    "notes_id": "Softer than 〜てください. Politeness rises from 〜てくれませんか to 〜てもらえませんか to 〜ていただけませんか."
+    "formation_id": "Kata kerja bentuk て + くれませんか / kata kerja bentuk て + いただけませんか",
+    "notes_id": "Lebih halus daripada 〜てください. Tingkat kesopanannya meningkat dari 〜てくれませんか, ke 〜てもらえませんか, lalu 〜ていただけませんか."
   },
   {
     "id": "naide",
@@ -3469,19 +3469,19 @@
         "ja": "今朝は朝ご飯を食べないで学校に行った。",
         "furigana": "{今朝|けさ}は{朝|あさ}ご{飯|はん}を{食|た}べないで{学校|がっこう}に{行|い}った。",
         "en": "This morning I went to school without eating breakfast.",
-        "id": "This morning I went to school without eating breakfast."
+        "id": "Pagi ini saya pergi ke sekolah tanpa sarapan."
       },
       {
         "ja": "傘を持たないで出かけて、雨にぬれてしまった。",
         "furigana": "{傘|かさ}を{持|も}たないで{出|で}かけて、{雨|あめ}にぬれてしまった。",
         "en": "I went out without an umbrella and got soaked.",
-        "id": "I went out without an umbrella and got soaked."
+        "id": "Saya pergi keluar tanpa payung dan basah kuyup."
       },
       {
         "ja": "エレベーターを使わないで、階段で上がりましょう。",
         "furigana": "エレベーターを{使|つか}わないで、{階段|かいだん}で{上|あ}がりましょう。",
         "en": "Let's take the stairs instead of the elevator.",
-        "id": "Let's take the stairs instead of the elevator."
+        "id": "Ayo gunakan tangga alih-alih lift."
       }
     ],
     "tags": [
@@ -3490,7 +3490,7 @@
     ],
     "notes": "〜ずに (N3) means the same but is more formal. Differs from 〜なくて, which gives a reason.",
     "meaning_id": "tanpa melakukan; alih-alih melakukan",
-    "formation_id": "Verb-nai + で",
-    "notes_id": "〜ずに (N3) means the same but is more formal. Differs from 〜なくて, which gives a reason."
+    "formation_id": "Kata kerja bentuk ない + で",
+    "notes_id": "〜ずに (materi N3) memiliki arti yang sama, tetapi lebih formal. Berbeda dengan 〜なくて yang digunakan untuk menyatakan alasan."
   }
 ]
