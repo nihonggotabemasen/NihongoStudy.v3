@@ -2777,19 +2777,19 @@
         "ja": "どんなに健康でも、定期的に検診を受けるに越したことはない。",
         "furigana": "どんなに{健康|けんこう}でも、{定期|ていき}{的|てき}に{検診|けんしん}を{受|う}けるに{越|こ}したことはない。",
         "en": "No matter how healthy you are, it's best to get regular checkups.",
-        "id": "No matter how healthy you are, it's best to get regular checkups."
+        "id": "Seberapa sehat pun kamu, sebaiknya tetap melakukan pemeriksaan kesehatan secara rutin."
       },
       {
         "ja": "旅行の荷物は、軽いに越したことはない。",
         "furigana": "{旅行|りょこう}の{荷物|にもつ}は、{軽|かる}いに{越|こ}したことはない。",
         "en": "When you travel, the lighter your luggage, the better.",
-        "id": "When you travel, the lighter your luggage, the better."
+        "id": "Saat bepergian, semakin ringan barang bawaanmu, semakin baik."
       },
       {
         "ja": "住まいは駅に近いに越したことはないが、その分家賃が高くなる。",
         "furigana": "{住|す}まいは{駅|えき}に{近|ちか}いに{越|こ}したことはないが、その{分|ぶん}{家賃|やちん}が{高|たか}くなる。",
         "en": "It's best to live near the station, of course, but the rent goes up accordingly.",
-        "id": "It's best to live near the station, of course, but the rent goes up accordingly."
+        "id": "Tentu saja, sebaiknya tinggal dekat stasiun, tetapi biaya sewanya juga akan meningkat."
       }
     ],
     "tags": [
@@ -2797,9 +2797,9 @@
       "suggestion"
     ],
     "notes": "States a common-sense preference, often followed by が / けれど and a practical reservation. Compare 〜に限る, which is a more personal choice.",
-    "meaning_id": "tidak ada yang lebih baik daripada; sebaiknya ...",
-    "formation_id": "Verb-dict / Verb-nai / i-Adj / na-Adj / Noun + に越したことはない",
-    "notes_id": "States a common-sense preference, often followed by が / けれど and a practical reservation. Compare 〜に限る, which is a more personal choice."
+    "meaning_id": "sebaiknya; tidak ada yang lebih baik daripada",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない / kata sifat-i / kata sifat-na / nomina + に越したことはない",
+    "notes_id": "Menyatakan pilihan yang dianggap paling baik menurut akal sehat, sering diikuti が / けれど untuk menambahkan pertimbangan praktis. Bandingkan dengan 〜に限る yang lebih merupakan pilihan pribadi."
   },
   {
     "id": "ni-hoka-naranai",
@@ -2813,13 +2813,13 @@
         "ja": "今回の成功は、社員一人ひとりの努力の結果にほかならない。",
         "furigana": "{今回|こんかい}の{成功|せいこう}は、{社員|しゃいん}{一人|ひとり}ひとりの{努力|どりょく}の{結果|けっか}にほかならない。",
         "en": "This success is nothing other than the result of each employee's efforts.",
-        "id": "This success is nothing other than the result of each employee's efforts."
+        "id": "Kesuksesan ini tidak lain adalah hasil dari usaha setiap karyawan."
       },
       {
         "ja": "彼が厳しく指導するのは、選手の才能を信じているからにほかならない。",
         "furigana": "{彼|かれ}が{厳|きび}しく{指導|しどう}するのは、{選手|せんしゅ}の{才能|さいのう}を{信|しん}じているからにほかならない。",
         "en": "He coaches strictly precisely because he believes in the athletes' talent.",
-        "id": "He coaches strictly precisely because he believes in the athletes' talent."
+        "id": "Dia melatih dengan tegas justru karena percaya pada bakat para atlet."
       }
     ],
     "tags": [
@@ -2827,9 +2827,9 @@
       "written"
     ],
     "notes": "Strongly asserts that this and nothing else is the case. 〜からにほかならない stresses a reason. Formal/written.",
-    "meaning_id": "tidak lain adalah; tepat merupakan",
-    "formation_id": "Noun + にほかならない / Verb-plain + から + にほかならない",
-    "notes_id": "Strongly asserts that this and nothing else is the case. 〜からにほかならない stresses a reason. Formal/written."
+    "meaning_id": "tidak lain adalah; tepat merupakan; semata-mata",
+    "formation_id": "Nomina + にほかならない / kata kerja bentuk biasa + から + にほかならない",
+    "notes_id": "Menegaskan dengan kuat bahwa sesuatu memang demikian dan tidak ada hal lain. 〜からにほかならない menekankan alasan. Bersifat formal dan umum dalam tulisan."
   },
   {
     "id": "ni-mo-kakawarazu",
@@ -2843,13 +2843,13 @@
         "ja": "悪天候にもかかわらず、大勢の観客が会場に集まった。",
         "furigana": "{悪天候|あくてんこう}にもかかわらず、{大勢|おおぜい}の{観客|かんきゃく}が{会場|かいじょう}に{集|あつ}まった。",
         "en": "Despite the bad weather, a large crowd gathered at the venue.",
-        "id": "Despite the bad weather, a large crowd gathered at the venue."
+        "id": "Meskipun cuaca buruk, banyak orang berkumpul di tempat acara."
       },
       {
         "ja": "何度も注意されたにもかかわらず、彼は同じミスを繰り返した。",
         "furigana": "{何|なん}{度|ど}も{注意|ちゅうい}されたにもかかわらず、{彼|かれ}は{同|おな}じミスを{繰|く}り{返|かえ}した。",
         "en": "Despite being warned many times, he repeated the same mistake.",
-        "id": "Despite being warned many times, he repeated the same mistake."
+        "id": "Meskipun sudah diperingatkan berkali-kali, dia mengulangi kesalahan yang sama."
       }
     ],
     "tags": [
@@ -2857,9 +2857,9 @@
       "formal"
     ],
     "notes": "A formal counterpart of 〜のに, common in news and writing; stresses that the result goes against what A would lead one to expect. Don't confuse with 〜にかかわらず (regardless of).",
-    "meaning_id": "meskipun; terlepas dari",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + である / Noun + にもかかわらず",
-    "notes_id": "A formal counterpart of 〜のに, common in news and writing; stresses that the result goes against what A would lead one to expect. Don't confuse with 〜にかかわらず (regardless of)."
+    "meaning_id": "meskipun; terlepas dari; walaupun",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + である / nomina + にもかかわらず",
+    "notes_id": "Padanan formal dari 〜のに, umum dalam berita dan tulisan; menekankan bahwa hasilnya bertentangan dengan apa yang diperkirakan dari A. Jangan tertukar dengan 〜にかかわらず ('tanpa memandang')."
   },
   {
     "id": "ni-atatte",
@@ -2873,19 +2873,19 @@
         "ja": "新生活を始めるにあたって、必要な物をリストにまとめた。",
         "furigana": "{新|しん}{生活|せいかつ}を{始|はじ}めるにあたって、{必要|ひつよう}な{物|もの}をリストにまとめた。",
         "en": "When starting my new life, I made a list of the things I'd need.",
-        "id": "When starting my new life, I made a list of the things I'd need."
+        "id": "Saat memulai kehidupan baru, saya membuat daftar barang-barang yang akan saya perlukan."
       },
       {
         "ja": "開会にあたり、主催者を代表して一言ご挨拶申し上げます。",
         "furigana": "{開会|かいかい}にあたり、{主催|しゅさい}{者|しゃ}を{代表|だいひょう}して{一言|ひとこと}ご{挨拶|あいさつ}{申|もう}し{上|あ}げます。",
         "en": "On the occasion of the opening, allow me to say a few words on behalf of the organizers.",
-        "id": "On the occasion of the opening, allow me to say a few words on behalf of the organizers."
+        "id": "Dalam rangka pembukaan acara ini, izinkan saya menyampaikan beberapa patah kata mewakili panitia."
       },
       {
         "ja": "論文を書くにあたっては、引用のルールを守らなければならない。",
         "furigana": "{論文|ろんぶん}を{書|か}くにあたっては、{引用|いんよう}のルールを{守|まも}らなければならない。",
         "en": "When writing a thesis, you must follow the rules of citation.",
-        "id": "When writing a thesis, you must follow the rules of citation."
+        "id": "Saat menulis skripsi, kamu harus mengikuti aturan pengutipan."
       }
     ],
     "tags": [
@@ -2893,9 +2893,9 @@
       "formal"
     ],
     "notes": "Formal; used when facing an important undertaking, often with a sense of preparation or resolve. 〜に際して is similar but simply marks the occasion. Written form: 〜にあたり.",
-    "meaning_id": "ketika memulai; pada kesempatan penting ...",
-    "formation_id": "Noun + にあたって / Verb-dict + にあたって / Noun + にあたっての + Noun",
-    "notes_id": "Formal; used when facing an important undertaking, often with a sense of preparation or resolve. 〜に際して is similar but simply marks the occasion. Written form: 〜にあたり."
+    "meaning_id": "ketika; pada saat; dalam rangka memulai sesuatu yang penting",
+    "formation_id": "Nomina + にあたって / kata kerja bentuk kamus + にあたって / nomina + にあたっての + nomina",
+    "notes_id": "Bentuk formal yang digunakan ketika menghadapi suatu pekerjaan atau peristiwa penting, sering dengan nuansa persiapan atau tekad. 〜に際して mirip, tetapi hanya menandai kesempatan. Bentuk tulisan: 〜にあたり."
   },
   {
     "id": "ni-oite-ni-okeru",
@@ -2909,19 +2909,19 @@
         "ja": "卒業式は大講堂において行われます。",
         "furigana": "{卒業|そつぎょう}{式|しき}は{大|だい}{講堂|こうどう}において{行|おこな}われます。",
         "en": "The graduation ceremony will be held in the main auditorium.",
-        "id": "The graduation ceremony will be held in the main auditorium."
+        "id": "Upacara wisuda akan diadakan di auditorium utama."
       },
       {
         "ja": "現代社会における家族の役割について考えてみたい。",
         "furigana": "{現代|げんだい}{社会|しゃかい}における{家族|かぞく}の{役割|やくわり}について{考|かんが}えてみたい。",
         "en": "I'd like to consider the role of the family in modern society.",
-        "id": "I'd like to consider the role of the family in modern society."
+        "id": "Saya ingin membahas peran keluarga dalam masyarakat modern."
       },
       {
         "ja": "彼女はデザインの分野において高く評価されている。",
         "furigana": "{彼女|かのじょ}はデザインの{分野|ぶんや}において{高|たか}く{評価|ひょうか}されている。",
         "en": "She is highly regarded in the field of design.",
-        "id": "She is highly regarded in the field of design."
+        "id": "Dia sangat dihargai dalam bidang desain."
       }
     ],
     "tags": [
@@ -2930,9 +2930,9 @@
       "written"
     ],
     "notes": "A formal version of で for places, times, fields or situations. Before a noun, the form is 〜における.",
-    "meaning_id": "di; pada; dalam bidang ... (ungkapan formal)",
-    "formation_id": "Noun + において / Noun + における + Noun",
-    "notes_id": "A formal version of で for places, times, fields or situations. Before a noun, the form is 〜における."
+    "meaning_id": "di; pada; dalam bidang (formal)",
+    "formation_id": "Nomina + において / nomina + における + nomina",
+    "notes_id": "Bentuk formal dari で untuk tempat, waktu, bidang, atau situasi. Sebelum nomina, bentuknya adalah 〜における."
   },
   {
     "id": "ni-kakawarazu",
@@ -2946,19 +2946,19 @@
         "ja": "このセミナーは、経験の有無にかかわらず、どなたでも参加できます。",
         "furigana": "このセミナーは、{経験|けいけん}の{有無|うむ}にかかわらず、どなたでも{参加|さんか}できます。",
         "en": "Anyone can join this seminar, regardless of experience.",
-        "id": "Anyone can join this seminar, regardless of experience."
+        "id": "Siapa pun boleh mengikuti seminar ini tanpa memandang pengalaman."
       },
       {
         "ja": "天候にかかわらず、試合は予定通り行います。",
         "furigana": "{天候|てんこう}にかかわらず、{試合|しあい}は{予定|よてい}{通|どお}り{行|おこな}います。",
         "en": "The match will go ahead as scheduled regardless of the weather.",
-        "id": "The match will go ahead as scheduled regardless of the weather."
+        "id": "Pertandingan akan tetap berlangsung sesuai jadwal tanpa memandang cuaca."
       },
       {
         "ja": "出席するしないにかかわらず、必ず返信してください。",
         "furigana": "{出席|しゅっせき}するしないにかかわらず、{必|かなら}ず{返信|へんしん}してください。",
         "en": "Please be sure to reply whether or not you will attend.",
-        "id": "Please be sure to reply whether or not you will attend."
+        "id": "Harap tetap membalas apakah Anda akan hadir atau tidak."
       }
     ],
     "tags": [
@@ -2967,9 +2967,9 @@
       "formal"
     ],
     "notes": "Used with nouns implying a range or an opposite pair (年齢, 天候, 有無, 男女). Very close to 〜を問わず. Don't confuse with 〜にもかかわらず (despite).",
-    "meaning_id": "tanpa memandang; terlepas dari",
-    "formation_id": "Noun + にかかわらず / Verb-dict + Verb-nai + にかかわらず",
-    "notes_id": "Used with nouns implying a range or an opposite pair (年齢, 天候, 有無, 男女). Very close to 〜を問わず. Don't confuse with 〜にもかかわらず (despite)."
+    "meaning_id": "tanpa memandang; terlepas dari; tidak bergantung pada",
+    "formation_id": "Nomina + にかかわらず / kata kerja bentuk kamus + kata kerja bentuk ない + にかかわらず",
+    "notes_id": "Digunakan bersama nomina yang menyiratkan rentang atau pasangan berlawanan (年齢, 天候, 有無, 男女). Sangat mirip dengan 〜を問わず. Jangan tertukar dengan 〜にもかかわらず ('meskipun')."
   },
   {
     "id": "ni-kakawaru",
@@ -2983,22 +2983,22 @@
         "ja": "これは人の命にかかわる問題だから、慎重に判断しなければならない。",
         "furigana": "これは{人|ひと}の{命|いのち}にかかわる{問題|もんだい}だから、{慎重|しんちょう}に{判断|はんだん}しなければならない。",
         "en": "This is a matter of life and death, so we must judge carefully.",
-        "id": "This is a matter of life and death, so we must judge carefully."
+        "id": "Ini adalah masalah hidup dan mati, jadi kita harus menilainya dengan hati-hati."
       },
       {
         "ja": "会社の信用にかかわるようなミスは、絶対に避けたい。",
         "furigana": "{会社|かいしゃ}の{信用|しんよう}にかかわるようなミスは、{絶対|ぜったい}に{避|さ}けたい。",
         "en": "I absolutely want to avoid any mistake that could damage the company's reputation.",
-        "id": "I absolutely want to avoid any mistake that could damage the company's reputation."
+        "id": "Saya benar-benar ingin menghindari kesalahan apa pun yang dapat merusak reputasi perusahaan."
       }
     ],
     "tags": [
       "relation"
     ],
     "notes": "Used for things with serious consequences: 命, 名誉, 信用, 将来. Also written 〜に関わる.",
-    "meaning_id": "berkaitan dengan; memengaruhi; menyangkut hal penting",
-    "formation_id": "Noun + にかかわる",
-    "notes_id": "Used for things with serious consequences: 命, 名誉, 信用, 将来. Also written 〜に関わる."
+    "meaning_id": "menyangkut; berkaitan dengan (hal penting); berhubungan dengan",
+    "formation_id": "Nomina + にかかわる",
+    "notes_id": "Digunakan untuk hal-hal yang memiliki konsekuensi serius, seperti 命 (nyawa), 名誉 (kehormatan), 信用 (kredibilitas), dan 将来 (masa depan). Juga ditulis 〜に関わる."
   },
   {
     "id": "ni-tsuki",
@@ -3012,19 +3012,19 @@
         "ja": "駐車料金は、一時間につき三百円です。",
         "furigana": "{駐車|ちゅうしゃ}{料金|りょうきん}は、{一|いち}{時間|じかん}につき{三百|さんびゃく}{円|えん}です。",
         "en": "Parking costs 300 yen per hour.",
-        "id": "Parking costs 300 yen per hour."
+        "id": "Biaya parkir adalah 300 yen per jam."
       },
       {
         "ja": "本日は定休日につき、お休みさせていただきます。",
         "furigana": "{本日|ほんじつ}は{定休|ていきゅう}{日|び}につき、お{休|やす}みさせていただきます。",
         "en": "We are closed today as it is our regular holiday.",
-        "id": "We are closed today as it is our regular holiday."
+        "id": "Hari ini kami tutup karena merupakan hari libur rutin."
       },
       {
         "ja": "工事中につき、この先は通行止めです。",
         "furigana": "{工事|こうじ}{中|ちゅう}につき、この{先|さき}は{通行止|つうこうど}めです。",
         "en": "Due to construction, the road ahead is closed.",
-        "id": "Due to construction, the road ahead is closed."
+        "id": "Karena ada pekerjaan konstruksi, jalan di depan ditutup."
       }
     ],
     "tags": [
@@ -3033,9 +3033,9 @@
       "formal"
     ],
     "notes": "Two separate uses: 'per' with quantities, and 'because of' on notices and signs (工事中につき). The reason use is very formal.",
-    "meaning_id": "per; tiap-tiap; karena (pengumuman formal)",
-    "formation_id": "Noun + につき",
-    "notes_id": "Two separate uses: 'per' with quantities, and 'because of' on notices and signs (工事中につき). The reason use is very formal."
+    "meaning_id": "per; untuk setiap; karena (dalam pengumuman formal)",
+    "formation_id": "Nomina + につき",
+    "notes_id": "Dua penggunaan terpisah: 'per' untuk jumlah, dan 'karena' pada pengumuman atau papan petunjuk (工事中につき). Penggunaan sebagai alasan sangat formal."
   },
   {
     "id": "ni-mukete",
@@ -3050,19 +3050,19 @@
         "ja": "来年の全国大会に向けて、毎日練習に励んでいる。",
         "furigana": "{来年|らいねん}の{全国|ぜんこく}{大会|たいかい}に{向|む}けて、{毎日|まいにち}{練習|れんしゅう}に{励|はげ}んでいる。",
         "en": "We're practicing hard every day for next year's national tournament.",
-        "id": "We're practicing hard every day for next year's national tournament."
+        "id": "Kami berlatih keras setiap hari untuk menghadapi turnamen nasional tahun depan."
       },
       {
         "ja": "政府は、温室効果ガス削減に向けた新しい計画を発表した。",
         "furigana": "{政府|せいふ}は、{温室|おんしつ}{効果|こうか}ガス{削減|さくげん}に{向|む}けた{新|あたら}しい{計画|けいかく}を{発表|はっぴょう}した。",
         "en": "The government announced a new plan aimed at reducing greenhouse gases.",
-        "id": "The government announced a new plan aimed at reducing greenhouse gases."
+        "id": "Pemerintah mengumumkan rencana baru yang ditujukan untuk mengurangi gas rumah kaca."
       },
       {
         "ja": "大統領は国民に向けてメッセージを発表した。",
         "furigana": "{大統領|だいとうりょう}は{国民|こくみん}に{向|む}けてメッセージを{発表|はっぴょう}した。",
         "en": "The president issued a message addressed to the nation.",
-        "id": "The president issued a message addressed to the nation."
+        "id": "Presiden menyampaikan pesan yang ditujukan kepada seluruh rakyat."
       }
     ],
     "tags": [
@@ -3070,9 +3070,9 @@
       "relation"
     ],
     "notes": "Marks a goal or event being worked toward, or the audience something is directed at. Different from 〜向け (N3), 'designed for'.",
-    "meaning_id": "menuju; diarahkan untuk; sebagai persiapan",
-    "formation_id": "Noun + に向けて / Noun + に向けた + Noun",
-    "notes_id": "Marks a goal or event being worked toward, or the audience something is directed at. Different from 〜向け (N3), 'designed for'."
+    "meaning_id": "menuju; diarahkan pada; sebagai persiapan; ditujukan kepada",
+    "formation_id": "Nomina + に向けて / nomina + に向けた + nomina",
+    "notes_id": "Menandai tujuan atau peristiwa yang sedang diupayakan, atau audiens yang menjadi sasaran. Berbeda dengan 〜向け (N3) yang berarti 'dirancang untuk'."
   },
   {
     "id": "no-moto-de-no-moto-ni",
@@ -3086,19 +3086,19 @@
         "ja": "私は大学院で、有名な教授のもとで研究を続けた。",
         "furigana": "{私|わたし}は{大学院|だいがくいん}で、{有名|ゆうめい}な{教授|きょうじゅ}のもとで{研究|けんきゅう}を{続|つづ}けた。",
         "en": "In graduate school, I continued my research under a famous professor.",
-        "id": "In graduate school, I continued my research under a famous professor."
+        "id": "Di sekolah pascasarjana, saya melanjutkan penelitian di bawah bimbingan seorang profesor terkenal."
       },
       {
         "ja": "明るい太陽のもとで、子どもたちが元気に遊んでいる。",
         "furigana": "{明|あか}るい{太陽|たいよう}のもとで、{子|こ}どもたちが{元気|げんき}に{遊|あそ}んでいる。",
         "en": "Children are playing happily under the bright sun.",
-        "id": "Children are playing happily under the bright sun."
+        "id": "Anak-anak bermain dengan gembira di bawah sinar matahari yang cerah."
       },
       {
         "ja": "すべての国民は、法のもとに平等である。",
         "furigana": "すべての{国民|こくみん}は、{法|ほう}のもとに{平等|びょうどう}である。",
         "en": "All citizens are equal under the law.",
-        "id": "All citizens are equal under the law."
+        "id": "Semua warga negara setara di hadapan hukum."
       }
     ],
     "tags": [
@@ -3107,9 +3107,9 @@
       "formal"
     ],
     "notes": "Under someone's guidance, protection or influence, or under a rule or condition. Often written 〜の下で / 〜の下に.",
-    "meaning_id": "di bawah; dengan pengaruh atau bimbingan; berdasarkan",
-    "formation_id": "Noun + のもとで / Noun + のもとに",
-    "notes_id": "Under someone's guidance, protection or influence, or under a rule or condition. Often written 〜の下で / 〜の下に."
+    "meaning_id": "di bawah (bimbingan, pengaruh, aturan); dengan",
+    "formation_id": "Nomina + のもとで / nomina + のもとに",
+    "notes_id": "Menunjukkan berada di bawah bimbingan, perlindungan, atau pengaruh seseorang, atau di bawah aturan maupun kondisi tertentu. Sering ditulis 〜の下で / 〜の下に."
   },
   {
     "id": "nuki-de-nuki-ni",
