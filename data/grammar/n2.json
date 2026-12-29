@@ -3464,19 +3464,19 @@
         "ja": "兄は十年前に家を出たきり、一度も連絡をよこさない。",
         "furigana": "{兄|あに}は{十|じゅう}{年|ねん}{前|まえ}に{家|いえ}を{出|で}たきり、{一|いち}{度|ど}も{連絡|れんらく}をよこさない。",
         "en": "My brother left home ten years ago and hasn't been in touch once since.",
-        "id": "My brother left home ten years ago and hasn't been in touch once since."
+        "id": "Kakak laki-laki saya meninggalkan rumah sepuluh tahun lalu dan sejak itu tidak pernah menghubungi kami lagi."
       },
       {
         "ja": "今度の休みは、久しぶりに二人きりで旅行したい。",
         "furigana": "{今度|こんど}の{休|やす}みは、{久|ひさ}しぶりに{二人|ふたり}きりで{旅行|りょこう}したい。",
         "en": "For our next holiday, I'd like us to take a trip, just the two of us, for the first time in ages.",
-        "id": "For our next holiday, I'd like us to take a trip, just the two of us, for the first time in ages."
+        "id": "Untuk liburan berikutnya, saya ingin kita bepergian berdua saja, hanya kita berdua, untuk pertama kalinya setelah sekian lama."
       },
       {
         "ja": "チャンスは一度きりだから、絶対に失敗できない。",
         "furigana": "チャンスは{一|いち}{度|ど}きりだから、{絶対|ぜったい}に{失敗|しっぱい}できない。",
         "en": "There's only one chance, so I absolutely can't fail.",
-        "id": "There's only one chance, so I absolutely can't fail."
+        "id": "Kesempatan ini hanya ada satu kali, jadi saya benar-benar tidak boleh gagal."
       }
     ],
     "tags": [
@@ -3484,9 +3484,9 @@
       "time"
     ],
     "notes": "Verb-ta + きり: something happened and the expected follow-up never came (often with ない). Noun + きり: 'only' (一度きり, 二人きり). Casual: 〜っきり.",
-    "meaning_id": "sejak ... dan tidak berlanjut; hanya; sebatas",
-    "formation_id": "Verb-ta + きり / Noun + きり",
-    "notes_id": "Verb-ta + きり: something happened and the expected follow-up never came (often with ない). Noun + きり: 'only' (一度きり, 二人きり). Casual: 〜っきり."
+    "meaning_id": "sejak; setelah itu tidak lagi; hanya; cuma",
+    "formation_id": "Kata kerja bentuk た + きり / nomina + きり",
+    "notes_id": "Kata kerja bentuk た + きり: sesuatu terjadi, tetapi kelanjutan yang diharapkan tidak pernah terjadi (sering bersama bentuk ない). Nomina + きり: 'hanya' (一度きり, 二人きり). Bentuk santai: 〜っきり."
   },
   {
     "id": "ge",
@@ -3500,19 +3500,19 @@
         "ja": "彼女は窓の外を寂しげに見つめていた。",
         "furigana": "{彼女|かのじょ}は{窓|まど}の{外|そと}を{寂|さび}しげに{見|み}つめていた。",
         "en": "She was gazing out the window with a lonely look.",
-        "id": "She was gazing out the window with a lonely look."
+        "id": "Dia menatap ke luar jendela dengan ekspresi kesepian."
       },
       {
         "ja": "少年は得意げな顔で、描いた絵を見せてくれた。",
         "furigana": "{少年|しょうねん}は{得意|とくい}げな{顔|かお}で、{描|えが}いた{絵|え}を{見|み}せてくれた。",
         "en": "The boy proudly showed me the picture he had drawn.",
-        "id": "The boy proudly showed me the picture he had drawn."
+        "id": "Anak laki-laki itu dengan bangga menunjukkan gambar yang telah dibuatnya kepada saya."
       },
       {
         "ja": "何か言いたげな様子だったが、彼は黙って帰っていった。",
         "furigana": "{何|なに}か{言|い}いたげな{様子|ようす}だったが、{彼|かれ}は{黙|だま}って{帰|かえ}っていった。",
         "en": "He looked as if he wanted to say something, but he left without a word.",
-        "id": "He looked as if he wanted to say something, but he left without a word."
+        "id": "Dia tampak ingin mengatakan sesuatu, tetapi pergi tanpa sepatah kata pun."
       }
     ],
     "tags": [
@@ -3521,9 +3521,9 @@
       "written"
     ],
     "notes": "Describes a feeling visible in someone's face or manner; conjugates like a na-adjective (〜げな, 〜げに). Rather literary.",
-    "meaning_id": "tampak ...; terlihat memiliki kesan ...",
-    "formation_id": "i-Adj stem + げ / na-Adj + げ / Verb-stem + たげ",
-    "notes_id": "Describes a feeling visible in someone's face or manner; conjugates like a na-adjective (〜げな, 〜げに). Rather literary."
+    "meaning_id": "tampak; terlihat (seolah-olah); dengan ekspresi",
+    "formation_id": "Akar kata sifat-i + げ / kata sifat-na + げ / akar kata kerja + たげ",
+    "notes_id": "Menggambarkan perasaan yang terlihat dari wajah atau sikap seseorang; berubah bentuk seperti kata sifat-na (〜げな, 〜げに). Cukup bernuansa sastra."
   },
   {
     "id": "kko-nai",
@@ -3537,13 +3537,13 @@
         "ja": "こんな量の仕事、一日で終わりっこないよ。",
         "furigana": "こんな{量|りょう}の{仕事|しごと}、{一|いち}{日|にち}で{終|お}わりっこないよ。",
         "en": "There's no way this much work will get done in one day.",
-        "id": "There's no way this much work will get done in one day."
+        "id": "Tidak mungkin pekerjaan sebanyak ini selesai dalam satu hari."
       },
       {
         "ja": "宝くじなんて当たりっこないと思いながら、毎年買っている。",
         "furigana": "{宝|たから}くじなんて{当|あ}たりっこないと{思|おも}いながら、{毎年|まいとし}{買|か}っている。",
         "en": "I buy lottery tickets every year, even though I figure there's no way I'll win.",
-        "id": "I buy lottery tickets every year, even though I figure there's no way I'll win."
+        "id": "Setiap tahun saya membeli tiket lotre, meskipun saya merasa tidak mungkin akan menang."
       }
     ],
     "tags": [
@@ -3552,9 +3552,9 @@
       "casual"
     ],
     "notes": "Casual speech only; often with potential verbs (できっこない, 分かりっこない). A casual equivalent of 〜わけがない.",
-    "meaning_id": "tidak mungkin sama sekali; mustahil",
-    "formation_id": "Verb-stem + っこない",
-    "notes_id": "Casual speech only; often with potential verbs (できっこない, 分かりっこない). A casual equivalent of 〜わけがない."
+    "meaning_id": "tidak mungkin; sama sekali tidak ada peluang",
+    "formation_id": "Akar kata kerja + っこない",
+    "notes_id": "Hanya digunakan dalam percakapan santai; sering dipakai bersama kata kerja potensial (できっこない, 分かりっこない). Merupakan bentuk santai dari 〜わけがない."
   },
   {
     "id": "dokoro-ka",
@@ -3568,19 +3568,19 @@
         "ja": "薬を飲んだが、熱は下がるどころか、ますます高くなった。",
         "furigana": "{薬|くすり}を{飲|の}んだが、{熱|ねつ}は{下|さ}がるどころか、ますます{高|たか}くなった。",
         "en": "I took medicine, but far from going down, my fever got even higher.",
-        "id": "I took medicine, but far from going down, my fever got even higher."
+        "id": "Saya sudah minum obat, tetapi bukannya turun, demam saya justru semakin tinggi."
       },
       {
         "ja": "忙しくて、旅行どころか週末に休むこともできない。",
         "furigana": "{忙|いそが}しくて、{旅行|りょこう}どころか{週末|しゅうまつ}に{休|やす}むこともできない。",
         "en": "I'm so busy I can't even take weekends off, let alone travel.",
-        "id": "I'm so busy I can't even take weekends off, let alone travel."
+        "id": "Saya sangat sibuk sampai tidak bisa mengambil libur akhir pekan, jangankan bepergian."
       },
       {
         "ja": "彼は謝るどころか、逆に私を責めてきた。",
         "furigana": "{彼|かれ}は{謝|あやま}るどころか、{逆|ぎゃく}に{私|わたし}を{責|せ}めてきた。",
         "en": "Far from apologizing, he turned around and blamed me.",
-        "id": "Far from apologizing, he turned around and blamed me."
+        "id": "Bukannya meminta maaf, dia malah berbalik dan menyalahkan saya."
       }
     ],
     "tags": [
@@ -3588,9 +3588,9 @@
       "emphasis"
     ],
     "notes": "Either the reality is the opposite of A, or not even something lesser than A is possible (AどころかBも〜ない).",
-    "meaning_id": "jauh dari ...; apalagi; justru sebaliknya",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + どころか",
-    "notes_id": "Either the reality is the opposite of A, or not even something lesser than A is possible (AどころかBも〜ない)."
+    "meaning_id": "jauh dari; jangankan; justru sebaliknya",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + どころか",
+    "notes_id": "Kenyataannya justru berlawanan dengan A, atau bahkan hal yang lebih ringan daripada A pun tidak mungkin dilakukan (AどころかBも〜ない)."
   },
   {
     "id": "dokoro-de-wa-nai",
@@ -3604,13 +3604,13 @@
         "ja": "来週は試験なので、遊びに行くどころではない。",
         "furigana": "{来週|らいしゅう}は{試験|しけん}なので、{遊|あそ}びに{行|い}くどころではない。",
         "en": "I have exams next week, so this is no time to be going out.",
-        "id": "I have exams next week, so this is no time to be going out."
+        "id": "Minggu depan saya ada ujian, jadi sekarang bukan waktunya untuk pergi bersenang-senang."
       },
       {
         "ja": "引っ越しの準備に追われて、花見どころではなかった。",
         "furigana": "{引|ひ}っ{越|こ}しの{準備|じゅんび}に{追|お}われて、{花見|はなみ}どころではなかった。",
         "en": "I was so busy getting ready for the move that cherry blossom viewing was out of the question.",
-        "id": "I was so busy getting ready for the move that cherry blossom viewing was out of the question."
+        "id": "Saya sangat sibuk mempersiapkan pindahan sehingga tidak mungkin pergi melihat bunga sakura."
       }
     ],
     "tags": [
@@ -3618,9 +3618,9 @@
       "emphasis"
     ],
     "notes": "The circumstances make A impossible or unthinkable right now. Casual: 〜どころじゃない.",
-    "meaning_id": "bukan saatnya untuk ...; tidak mungkin membicarakan ...",
-    "formation_id": "Verb-dict / Noun + どころではない",
-    "notes_id": "The circumstances make A impossible or unthinkable right now. Casual: 〜どころじゃない."
+    "meaning_id": "bukan waktunya untuk; tidak mungkin dilakukan dalam keadaan ini",
+    "formation_id": "Kata kerja bentuk kamus / nomina + どころではない",
+    "notes_id": "Keadaan membuat A mustahil atau tidak terpikirkan untuk dilakukan saat ini. Bentuk santai: 〜どころじゃない."
   },
   {
     "id": "to-wa-kagiranai",
@@ -3635,13 +3635,13 @@
         "ja": "値段が高いからといって、品質がいいとは限らない。",
         "furigana": "{値段|ねだん}が{高|たか}いからといって、{品質|ひんしつ}がいいとは{限|かぎ}らない。",
         "en": "Just because something is expensive doesn't necessarily mean it's good quality.",
-        "id": "Just because something is expensive doesn't necessarily mean it's good quality."
+        "id": "Hanya karena sesuatu mahal, bukan berarti kualitasnya pasti bagus."
       },
       {
         "ja": "専門家の意見がいつも正しいとは限らない。",
         "furigana": "{専門|せんもん}{家|か}の{意見|いけん}がいつも{正|ただ}しいとは{限|かぎ}らない。",
         "en": "Experts' opinions are not always right.",
-        "id": "Experts' opinions are not always right."
+        "id": "Pendapat para ahli tidak selalu benar."
       }
     ],
     "tags": [
@@ -3649,9 +3649,9 @@
       "possibility"
     ],
     "notes": "Denies that something is always true; often with 必ずしも or 〜からといって.",
-    "meaning_id": "tidak selalu; belum tentu",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + とは限らない",
-    "notes_id": "Denies that something is always true; often with 必ずしも or 〜からといって."
+    "meaning_id": "belum tentu; tidak selalu",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + とは限らない",
+    "notes_id": "Menyangkal bahwa sesuatu selalu benar; sering digunakan bersama 必ずしも atau 〜からといって."
   },
   {
     "id": "to-iu-mono-da",
@@ -3665,19 +3665,19 @@
         "ja": "困っている人がいたら助ける。それが人情というものだ。",
         "furigana": "{困|こま}っている{人|ひと}がいたら{助|たす}ける。それが{人情|にんじょう}というものだ。",
         "en": "When someone's in trouble, you help them. That's what human kindness is.",
-        "id": "When someone's in trouble, you help them. That's what human kindness is."
+        "id": "Ketika seseorang sedang kesulitan, kita membantunya. Itulah yang disebut kebaikan hati manusia."
       },
       {
         "ja": "何の準備もせずに合格しようなんて、虫がよすぎるというものだ。",
         "furigana": "{何|なん}の{準備|じゅんび}もせずに{合格|ごうかく}しようなんて、{虫|むし}がよすぎるというものだ。",
         "en": "Expecting to pass without any preparation is just wishful thinking.",
-        "id": "Expecting to pass without any preparation is just wishful thinking."
+        "id": "Berharap lulus tanpa persiapan sama sekali hanyalah angan-angan."
       },
       {
         "ja": "一人で全部やろうとするのは無理というものだ。",
         "furigana": "{一人|ひとり}で{全部|ぜんぶ}やろうとするのは{無理|むり}というものだ。",
         "en": "Trying to do it all alone is simply unrealistic.",
-        "id": "Trying to do it all alone is simply unrealistic."
+        "id": "Mencoba melakukan semuanya sendirian benar-benar tidak realistis."
       }
     ],
     "tags": [
@@ -3685,9 +3685,9 @@
       "criticism"
     ],
     "notes": "A firm opinion about what something really is or how things naturally are. Often used to criticize an attitude.",
-    "meaning_id": "itulah yang disebut ...; memang begitulah ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + というものだ",
-    "notes_id": "A firm opinion about what something really is or how things naturally are. Often used to criticize an attitude."
+    "meaning_id": "itulah yang disebut; memang begitulah; benar-benar merupakan",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + というものだ",
+    "notes_id": "Pendapat tegas tentang hakikat sesuatu atau bagaimana keadaan sewajarnya. Sering digunakan untuk mengkritik suatu sikap."
   },
   {
     "id": "to-iu-mono-de-wa-nai",
@@ -3701,13 +3701,13 @@
         "ja": "練習は長くやればいいというものではない。",
         "furigana": "{練習|れんしゅう}は{長|なが}くやればいいというものではない。",
         "en": "Longer practice isn't automatically better practice.",
-        "id": "Longer practice isn't automatically better practice."
+        "id": "Latihan yang lebih lama tidak otomatis berarti latihan yang lebih baik."
       },
       {
         "ja": "お金さえあれば幸せになれるというものではない。",
         "furigana": "お{金|かね}さえあれば{幸|しあわ}せになれるというものではない。",
         "en": "It's not as if money alone can make you happy.",
-        "id": "It's not as if money alone can make you happy."
+        "id": "Bukan berarti uang saja bisa membuat seseorang bahagia."
       }
     ],
     "tags": [
@@ -3715,9 +3715,9 @@
       "criticism"
     ],
     "notes": "Rejects an oversimplified belief; often with 〜ばいい or 〜さえ〜ば. 〜というものでもない is a softer variant.",
-    "meaning_id": "bukan berarti bahwa ...; tidak selalu demikian",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + というものではない",
-    "notes_id": "Rejects an oversimplified belief; often with 〜ばいい or 〜さえ〜ば. 〜というものでもない is a softer variant."
+    "meaning_id": "bukan berarti; tidak selalu demikian; tidak otomatis",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + というものではない",
+    "notes_id": "Menolak keyakinan yang terlalu menyederhanakan sesuatu; sering digunakan bersama 〜ばいい atau 〜さえ〜ば. 〜というものでもない merupakan bentuk yang lebih lunak."
   },
   {
     "id": "to-itte-mo",
@@ -3731,13 +3731,13 @@
         "ja": "料理ができるといっても、簡単なものしか作れません。",
         "furigana": "{料理|りょうり}ができるといっても、{簡単|かんたん}なものしか{作|つく}れません。",
         "en": "I say I can cook, but I can only make simple things.",
-        "id": "I say I can cook, but I can only make simple things."
+        "id": "Saya memang mengatakan bisa memasak, tetapi saya hanya bisa membuat masakan sederhana."
       },
       {
         "ja": "海外に住んでいたといっても、たった半年のことだ。",
         "furigana": "{海外|かいがい}に{住|す}んでいたといっても、たった{半年|はんとし}のことだ。",
         "en": "I did live abroad, but only for six months.",
-        "id": "I did live abroad, but only for six months."
+        "id": "Saya memang pernah tinggal di luar negeri, tetapi hanya selama enam bulan."
       }
     ],
     "tags": [
@@ -3745,9 +3745,9 @@
       "limitation"
     ],
     "notes": "Corrects or limits what the listener might assume from the first statement. Often followed by たった, ただ or 〜しか〜ない.",
-    "meaning_id": "meskipun disebut ...; walaupun saya mengatakan ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + といっても",
-    "notes_id": "Corrects or limits what the listener might assume from the first statement. Often followed by たった, ただ or 〜しか〜ない."
+    "meaning_id": "meskipun saya mengatakan; walaupun disebut",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + といっても",
+    "notes_id": "Mengoreksi atau membatasi anggapan yang mungkin dibuat lawan bicara berdasarkan pernyataan pertama. Sering diikuti たった, ただ, atau 〜しか〜ない."
   },
   {
     "id": "to-ieba-to-iu-to",
@@ -3761,19 +3761,19 @@
         "ja": "日本の夏の風物詩といえば、やはり花火大会だろう。",
         "furigana": "{日本|にほん}の{夏|なつ}の{風物詩|ふうぶつし}といえば、やはり{花火|はなび}{大会|たいかい}だろう。",
         "en": "When you think of summer traditions in Japan, fireworks festivals come to mind first.",
-        "id": "When you think of summer traditions in Japan, fireworks festivals come to mind first."
+        "id": "Kalau berbicara tentang tradisi musim panas di Jepang, festival kembang api adalah hal pertama yang terlintas."
       },
       {
         "ja": "北海道というと、広い大地とおいしい海産物を思い浮かべる人が多い。",
         "furigana": "{北海道|ほっかいどう}というと、{広|ひろ}い{大地|だいち}とおいしい{海産物|かいさんぶつ}を{思|おも}い{浮|う}かべる{人|ひと}が{多|おお}い。",
         "en": "When people hear 'Hokkaido', many picture vast open land and delicious seafood.",
-        "id": "When people hear 'Hokkaido', many picture vast open land and delicious seafood."
+        "id": "Ketika orang mendengar 'Hokkaido', banyak yang membayangkan hamparan alam luas dan makanan laut lezat."
       },
       {
         "ja": "旅行といえば、来月の出張の件はどうなりましたか。",
         "furigana": "{旅行|りょこう}といえば、{来月|らいげつ}の{出張|しゅっちょう}の{件|けん}はどうなりましたか。",
         "en": "Speaking of travel, what happened with next month's business trip?",
-        "id": "Speaking of travel, what happened with next month's business trip?"
+        "id": "Berbicara tentang perjalanan, bagaimana dengan perjalanan dinas bulan depan?"
       }
     ],
     "tags": [
@@ -3781,9 +3781,9 @@
       "example"
     ],
     "notes": "Introduces something closely associated with a topic, or picks up a word just mentioned to shift the conversation. 〜といったら is a more emotional variant.",
-    "meaning_id": "berbicara tentang ...; kalau menyebut ...",
-    "formation_id": "Noun + といえば / Noun + というと",
-    "notes_id": "Introduces something closely associated with a topic, or picks up a word just mentioned to shift the conversation. 〜といったら is a more emotional variant."
+    "meaning_id": "berbicara tentang; kalau menyebut; ketika memikirkan",
+    "formation_id": "Nomina + といえば / nomina + というと",
+    "notes_id": "Memperkenalkan sesuatu yang erat kaitannya dengan suatu topik, atau mengangkat kata yang baru saja disebut untuk mengalihkan percakapan. 〜といったら merupakan bentuk yang lebih emosional."
   },
   {
     "id": "hoka-nai",
