@@ -11,19 +11,19 @@
         "ja": "私は学生です。",
         "furigana": "{私|わたし}は{学生|がくせい}です。",
         "en": "I am a student.",
-        "id": "Saya seorang pelajar."
+        "id": "I am a student."
       },
       {
         "ja": "今日は天気がいいです。",
         "furigana": "{今日|きょう}は{天気|てんき}がいいです。",
         "en": "The weather is nice today.",
-        "id": "Cuacanya bagus hari ini."
+        "id": "The weather is nice today."
       },
       {
         "ja": "この本はおもしろいです。",
         "furigana": "この{本|ほん}はおもしろいです。",
         "en": "This book is interesting.",
-        "id": "Buku ini menarik."
+        "id": "This book is interesting."
       }
     ],
     "tags": [
@@ -32,8 +32,8 @@
     ],
     "notes": "Written は but pronounced 'wa'. It sets up what the sentence is about; the key information comes after it.",
     "meaning_id": "menandai topik atau hal yang sedang dibicarakan",
-    "formation_id": "Kata benda + は",
-    "notes_id": "Ditulis は tetapi diucapkan 'wa'. Ini menentukan isi kalimatnya; informasi kunci muncul setelahnya."
+    "formation_id": "Noun + は",
+    "notes_id": "Written は but pronounced 'wa'. It sets up what the sentence is about; the key information comes after it."
   },
   {
     "id": "ga-subject",
@@ -47,19 +47,19 @@
         "ja": "雨が降っています。",
         "furigana": "{雨|あめ}が{降|ふ}っています。",
         "en": "It is raining.",
-        "id": "Sedang hujan."
+        "id": "It is raining."
       },
       {
         "ja": "だれが窓を開けましたか。",
         "furigana": "だれが{窓|まど}を{開|あ}けましたか。",
         "en": "Who opened the window?",
-        "id": "Siapa yang membuka jendela?"
+        "id": "Who opened the window?"
       },
       {
         "ja": "私が行きます。",
         "furigana": "{私|わたし}が{行|い}きます。",
         "en": "I'll be the one to go.",
-        "id": "Akulah yang berangkat."
+        "id": "I'll be the one to go."
       }
     ],
     "tags": [
@@ -67,8 +67,8 @@
     ],
     "notes": "Question words such as だれ and 何 take が, never は, when they are the subject. が is also used with 好き, ほしい, 上手 and わかる for the thing liked, wanted or understood.",
     "meaning_id": "menandai subjek; menekankan informasi baru atau tertentu",
-    "formation_id": "Kata benda + が",
-    "notes_id": "Kata tanya seperti だれ dan 何 ambil が, tidak pernah は, jika keduanya menjadi subjek. が juga digunakan dengan 好き, ほしい, 上手 dan わかる untuk hal yang disukai, diinginkan, atau dipahami."
+    "formation_id": "Noun + が",
+    "notes_id": "Question words such as だれ and 何 take が, never は, when they are the subject. が is also used with 好き, ほしい, 上手 and わかる for the thing liked, wanted or understood."
   },
   {
     "id": "o",
@@ -82,19 +82,19 @@
         "ja": "毎朝パンを食べます。",
         "furigana": "{毎朝|まいあさ}パンを{食|た}べます。",
         "en": "I eat bread every morning.",
-        "id": "Saya makan roti setiap pagi."
+        "id": "I eat bread every morning."
       },
       {
         "ja": "姉は新しいかばんを買いました。",
         "furigana": "{姉|あね}は{新|あたら}しいかばんを{買|か}いました。",
         "en": "My older sister bought a new bag.",
-        "id": "Kakak perempuan saya membeli tas baru."
+        "id": "My older sister bought a new bag."
       },
       {
         "ja": "公園を散歩しました。",
         "furigana": "{公園|こうえん}を{散歩|さんぽ}しました。",
         "en": "I took a walk in the park.",
-        "id": "Saya berjalan-jalan di taman."
+        "id": "I took a walk in the park."
       }
     ],
     "tags": [
@@ -102,8 +102,8 @@
     ],
     "notes": "Written を but pronounced 'o'. With movement verbs such as 歩く, 散歩する and 出る it marks the route or the place being left.",
     "meaning_id": "menandai objek langsung kata kerja; juga jalur atau tempat yang dilewati",
-    "formation_id": "Kata benda + を",
-    "notes_id": "Ditulis を tetapi diucapkan 'o'. Dengan kata kerja pergerakan seperti 歩く, 散歩する dan 出る menandai rute atau tempat yang ditinggalkan."
+    "formation_id": "Noun + を",
+    "notes_id": "Written を but pronounced 'o'. With movement verbs such as 歩く, 散歩する and 出る it marks the route or the place being left."
   },
   {
     "id": "ni-time",
@@ -117,19 +117,19 @@
         "ja": "毎朝7時に起きます。",
         "furigana": "{毎朝|まいあさ}7{時|じ}に{起|お}きます。",
         "en": "I get up at seven every morning.",
-        "id": "Saya bangun jam tujuh setiap pagi."
+        "id": "I get up at seven every morning."
       },
       {
         "ja": "日曜日に友達と会います。",
         "furigana": "{日曜日|にちようび}に{友達|ともだち}と{会|あ}います。",
         "en": "I'm meeting a friend on Sunday.",
-        "id": "Saya bertemu seorang teman pada hari Minggu."
+        "id": "I'm meeting a friend on Sunday."
       },
       {
         "ja": "8月に国へ帰ります。",
         "furigana": "8{月|がつ}に{国|くに}へ{帰|かえ}ります。",
         "en": "I'm going back to my country in August.",
-        "id": "Saya akan kembali ke negara saya pada bulan Agustus."
+        "id": "I'm going back to my country in August."
       }
     ],
     "tags": [
@@ -138,8 +138,8 @@
     ],
     "notes": "Used with clock times, dates, days of the week and months. Relative words such as 今日, 明日, 毎日 and 来週 take no に.",
     "meaning_id": "pada (waktu atau tanggal tertentu)",
-    "formation_id": "Kata Benda + に",
-    "notes_id": "Digunakan dengan waktu jam, tanggal, hari dalam seminggu dan bulan. Kata-kata yang relatif seperti 今日, 明日, 毎日 dan 来週 tidak memerlukan に."
+    "formation_id": "Noun + に",
+    "notes_id": "Used with clock times, dates, days of the week and months. Relative words such as 今日, 明日, 毎日 and 来週 take no に."
   },
   {
     "id": "ni-destination",
@@ -153,19 +153,19 @@
         "ja": "毎日バスで学校に行きます。",
         "furigana": "{毎日|まいにち}バスで{学校|がっこう}に{行|い}きます。",
         "en": "I go to school by bus every day.",
-        "id": "Saya pergi ke sekolah dengan bus setiap hari."
+        "id": "I go to school by bus every day."
       },
       {
         "ja": "夜10時に家に帰りました。",
         "furigana": "{夜|よる}10{時|じ}に{家|いえ}に{帰|かえ}りました。",
         "en": "I got home at 10 p.m.",
-        "id": "Saya sampai di rumah jam 10 malam."
+        "id": "I got home at 10 p.m."
       },
       {
         "ja": "来月、姉が日本に来ます。",
         "furigana": "{来月|らいげつ}、{姉|あね}が{日本|にほん}に{来|き}ます。",
         "en": "My older sister is coming to Japan next month.",
-        "id": "Kakak perempuan saya akan datang ke Jepang bulan depan."
+        "id": "My older sister is coming to Japan next month."
       }
     ],
     "tags": [
@@ -173,8 +173,8 @@
     ],
     "notes": "Close in meaning to へ. に puts the focus on the arrival point, へ on the direction.",
     "meaning_id": "ke; menuju tempat tujuan",
-    "formation_id": "Kata benda + に + 行く / 来る / 帰る",
-    "notes_id": "Dekat artinya dengan へ. に menempatkan fokus pada titik kedatangan, へ pada arah."
+    "formation_id": "Noun + に + 行く / 来る / 帰る",
+    "notes_id": "Close in meaning to へ. に puts the focus on the arrival point, へ on the direction."
   },
   {
     "id": "ni-location",
@@ -188,19 +188,19 @@
         "ja": "机の上に辞書があります。",
         "furigana": "{机|つくえ}の{上|うえ}に{辞書|じしょ}があります。",
         "en": "There is a dictionary on the desk.",
-        "id": "Ada kamus di meja."
+        "id": "There is a dictionary on the desk."
       },
       {
         "ja": "姉は東京に住んでいます。",
         "furigana": "{姉|あね}は{東京|とうきょう}に{住|す}んでいます。",
         "en": "My older sister lives in Tokyo.",
-        "id": "Kakak perempuan saya tinggal di Tokyo."
+        "id": "My older sister lives in Tokyo."
       },
       {
         "ja": "猫は今どこにいますか。",
         "furigana": "{猫|ねこ}は{今|いま}どこにいますか。",
         "en": "Where is the cat now?",
-        "id": "Dimana kucingnya sekarang?"
+        "id": "Where is the cat now?"
       }
     ],
     "tags": [
@@ -208,8 +208,8 @@
     ],
     "notes": "Used with ある, いる and 住む. For the place where an action happens (eat, study, play), use で instead.",
     "meaning_id": "di; pada (lokasi keberadaan seseorang atau benda)",
-    "formation_id": "Kata benda + に + ある / いる",
-    "notes_id": "Digunakan dengan ある, いる dan 住む. Untuk tempat terjadinya suatu tindakan (makan, belajar, bermain), gunakan で sebagai gantinya."
+    "formation_id": "Noun + に + ある / いる",
+    "notes_id": "Used with ある, いる and 住む. For the place where an action happens (eat, study, play), use で instead."
   },
   {
     "id": "ni-indirect-object",
@@ -223,19 +223,19 @@
         "ja": "母に手紙を書きます。",
         "furigana": "{母|はは}に{手紙|てがみ}を{書|か}きます。",
         "en": "I'm going to write a letter to my mother.",
-        "id": "Saya akan menulis surat untuk ibu saya."
+        "id": "I'm going to write a letter to my mother."
       },
       {
         "ja": "妹に本を貸しました。",
         "furigana": "{妹|いもうと}に{本|ほん}を{貸|か}しました。",
         "en": "I lent a book to my younger sister.",
-        "id": "Saya meminjamkan buku kepada adik perempuan saya."
+        "id": "I lent a book to my younger sister."
       },
       {
         "ja": "友達に電話をかけました。",
         "furigana": "{友達|ともだち}に{電話|でんわ}をかけました。",
         "en": "I called my friend.",
-        "id": "Saya menelepon teman saya."
+        "id": "I called my friend."
       }
     ],
     "tags": [
@@ -243,8 +243,8 @@
     ],
     "notes": "Common with あげる, 貸す, 教える, 見せる, 電話をかける and 会う. With もらう and 借りる, に marks the person you get something from.",
     "meaning_id": "kepada (penerima atau sasaran tindakan)",
-    "formation_id": "Kata benda + に",
-    "notes_id": "Umum dengan あげる, 貸す, 教える, 見せる, 電話をかける dan 会う. Dengan もらう dan 借りる, に menandai orang yang menerima sesuatu."
+    "formation_id": "Noun + に",
+    "notes_id": "Common with あげる, 貸す, 教える, 見せる, 電話をかける and 会う. With もらう and 借りる, に marks the person you get something from."
   },
   {
     "id": "ni-frequency",
@@ -258,19 +258,19 @@
         "ja": "一週間に二回、プールで泳ぎます。",
         "furigana": "{一週間|いっしゅうかん}に{二|に}{回|かい}、プールで{泳|およ}ぎます。",
         "en": "I swim in the pool twice a week.",
-        "id": "Saya berenang di kolam renang dua kali seminggu."
+        "id": "I swim in the pool twice a week."
       },
       {
         "ja": "母は一日に二回、犬の散歩をします。",
         "furigana": "{母|はは}は{一|いち}{日|にち}に{二|に}{回|かい}、{犬|いぬ}の{散歩|さんぽ}をします。",
         "en": "My mother walks the dog twice a day.",
-        "id": "Ibu saya mengajak anjing jalan-jalan dua kali sehari."
+        "id": "My mother walks the dog twice a day."
       },
       {
         "ja": "一年に一度、家族で旅行します。",
         "furigana": "{一|いち}{年|ねん}に{一|いち}{度|ど}、{家族|かぞく}で{旅行|りょこう}します。",
         "en": "Once a year, my family goes on a trip.",
-        "id": "Setahun sekali, keluarga saya melakukan perjalanan."
+        "id": "Once a year, my family goes on a trip."
       }
     ],
     "tags": [
@@ -279,8 +279,8 @@
     ],
     "notes": "The period comes first, then に, then the number of times: 月に一回 (once a month).",
     "meaning_id": "per (menyatakan frekuensi dalam suatu periode)",
-    "formation_id": "Kata Benda + に + Kata Benda",
-    "notes_id": "Periodenya didahulukan, lalu に, lalu berapa kali: 月に一回 (sebulan sekali)."
+    "formation_id": "Noun + に + Noun",
+    "notes_id": "The period comes first, then に, then the number of times: 月に一回 (once a month)."
   },
   {
     "id": "e",
@@ -294,19 +294,19 @@
         "ja": "夏休みに北海道へ行きます。",
         "furigana": "{夏休|なつやす}みに{北海道|ほっかいどう}へ{行|い}きます。",
         "en": "I'm going to Hokkaido during summer vacation.",
-        "id": "Saya akan ke Hokkaido selama liburan musim panas."
+        "id": "I'm going to Hokkaido during summer vacation."
       },
       {
         "ja": "来週、国へ帰ります。",
         "furigana": "{来週|らいしゅう}、{国|くに}へ{帰|かえ}ります。",
         "en": "I'm going back to my home country next week.",
-        "id": "Saya akan kembali ke negara asal saya minggu depan."
+        "id": "I'm going back to my home country next week."
       },
       {
         "ja": "どこへ行きますか。",
         "furigana": "どこへ{行|い}きますか。",
         "en": "Where are you going?",
-        "id": "Mau kemana?"
+        "id": "Where are you going?"
       }
     ],
     "tags": [
@@ -314,8 +314,8 @@
     ],
     "notes": "Written へ but pronounced 'e'. Usually interchangeable with に for destinations; へ stresses the direction a little more.",
     "meaning_id": "ke; menuju (arah pergerakan)",
-    "formation_id": "Kata benda + へ",
-    "notes_id": "Ditulis へ tetapi diucapkan 'e'. Biasanya dapat dipertukarkan dengan に untuk tujuan; へ sedikit lebih menekankan arah."
+    "formation_id": "Noun + へ",
+    "notes_id": "Written へ but pronounced 'e'. Usually interchangeable with に for destinations; へ stresses the direction a little more."
   },
   {
     "id": "de-place",
@@ -329,19 +329,19 @@
         "ja": "図書館で本を読みます。",
         "furigana": "{図書館|としょかん}で{本|ほん}を{読|よ}みます。",
         "en": "I read books at the library.",
-        "id": "Saya membaca buku di perpustakaan."
+        "id": "I read books at the library."
       },
       {
         "ja": "きのう、デパートでくつを買いました。",
         "furigana": "きのう、デパートでくつを{買|か}いました。",
         "en": "Yesterday I bought shoes at the department store.",
-        "id": "Kemarin saya membeli sepatu di department store."
+        "id": "Yesterday I bought shoes at the department store."
       },
       {
         "ja": "駅の前で友達を待ちました。",
         "furigana": "{駅|えき}の{前|まえ}で{友達|ともだち}を{待|ま}ちました。",
         "en": "I waited for my friend in front of the station.",
-        "id": "Aku menunggu temanku di depan stasiun."
+        "id": "I waited for my friend in front of the station."
       }
     ],
     "tags": [
@@ -349,8 +349,8 @@
     ],
     "notes": "Compare 教室にいます (being somewhere: に) with 教室で勉強します (doing something there: で).",
     "meaning_id": "di (tempat berlangsungnya kegiatan)",
-    "formation_id": "Kata Benda + で",
-    "notes_id": "Bandingkan 教室にいます (berada di suatu tempat: に) dengan 教室で勉強します (melakukan sesuatu di sana: で)."
+    "formation_id": "Noun + で",
+    "notes_id": "Compare 教室にいます (being somewhere: に) with 教室で勉強します (doing something there: で)."
   },
   {
     "id": "de-means",
@@ -364,19 +364,19 @@
         "ja": "毎日電車で会社へ行きます。",
         "furigana": "{毎日|まいにち}{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きます。",
         "en": "I go to work by train every day.",
-        "id": "Saya berangkat kerja dengan kereta api setiap hari."
+        "id": "I go to work by train every day."
       },
       {
         "ja": "はしでご飯を食べます。",
         "furigana": "はしでご{飯|はん}を{食|た}べます。",
         "en": "I eat my meals with chopsticks.",
-        "id": "Saya makan dengan sumpit."
+        "id": "I eat my meals with chopsticks."
       },
       {
         "ja": "日本語で手紙を書きました。",
         "furigana": "{日本語|にほんご}で{手紙|てがみ}を{書|か}きました。",
         "en": "I wrote a letter in Japanese.",
-        "id": "Saya menulis surat dalam bahasa Jepang."
+        "id": "I wrote a letter in Japanese."
       }
     ],
     "tags": [
@@ -385,8 +385,8 @@
     ],
     "notes": "To say 'on foot', use 歩いて行きます rather than で.",
     "meaning_id": "dengan; menggunakan; melalui (alat, cara, atau bahasa)",
-    "formation_id": "Kata Benda + で",
-    "notes_id": "Untuk mengucapkan 'berjalan kaki', gunakan 歩いて行きます, bukan で."
+    "formation_id": "Noun + で",
+    "notes_id": "To say 'on foot', use 歩いて行きます rather than で."
   },
   {
     "id": "to-and",
@@ -400,19 +400,19 @@
         "ja": "かばんの中にペンとノートがあります。",
         "furigana": "かばんの{中|なか}にペンとノートがあります。",
         "en": "There is a pen and a notebook in my bag.",
-        "id": "Ada pena dan buku catatan di tas saya."
+        "id": "There is a pen and a notebook in my bag."
       },
       {
         "ja": "朝ご飯にパンとたまごを食べました。",
         "furigana": "{朝|あさ}ご{飯|はん}にパンとたまごを{食|た}べました。",
         "en": "I had bread and eggs for breakfast.",
-        "id": "Saya makan roti dan telur untuk sarapan."
+        "id": "I had bread and eggs for breakfast."
       },
       {
         "ja": "父と母は銀行で働いています。",
         "furigana": "{父|ちち}と{母|はは}は{銀行|ぎんこう}で{働|はたら}いています。",
         "en": "My father and mother work at a bank.",
-        "id": "Ayah dan ibu saya bekerja di bank."
+        "id": "My father and mother work at a bank."
       }
     ],
     "tags": [
@@ -421,8 +421,8 @@
     ],
     "notes": "と lists every item; to give just some examples, use や. It joins nouns only, not verbs or adjectives.",
     "meaning_id": "dan (menggabungkan daftar kata benda)",
-    "formation_id": "Kata Benda + と + Kata Benda",
-    "notes_id": "と mencantumkan setiap item; untuk memberikan beberapa contoh saja, gunakan や. Ini hanya menggabungkan kata benda, bukan kata kerja atau kata sifat."
+    "formation_id": "Noun + と + Noun",
+    "notes_id": "と lists every item; to give just some examples, use や. It joins nouns only, not verbs or adjectives."
   },
   {
     "id": "to-with",
@@ -436,19 +436,19 @@
         "ja": "週末、友達と映画を見ました。",
         "furigana": "{週末|しゅうまつ}、{友達|ともだち}と{映画|えいが}を{見|み}ました。",
         "en": "I saw a movie with a friend on the weekend.",
-        "id": "Saya menonton film bersama seorang teman di akhir pekan."
+        "id": "I saw a movie with a friend on the weekend."
       },
       {
         "ja": "妹といっしょに買い物に行きます。",
         "furigana": "{妹|いもうと}といっしょに{買|か}い{物|もの}に{行|い}きます。",
         "en": "I'm going shopping with my younger sister.",
-        "id": "Saya akan berbelanja dengan adik perempuan saya."
+        "id": "I'm going shopping with my younger sister."
       },
       {
         "ja": "だれと昼ご飯を食べましたか。",
         "furigana": "だれと{昼|ひる}ご{飯|はん}を{食|た}べましたか。",
         "en": "Who did you have lunch with?",
-        "id": "Kamu makan siang dengan siapa?"
+        "id": "Who did you have lunch with?"
       }
     ],
     "tags": [
@@ -456,8 +456,8 @@
     ],
     "notes": "Often followed by いっしょに. With verbs like 話す, 会う and 結婚する, と marks the other person.",
     "meaning_id": "dengan; bersama (orang yang melakukan kegiatan)",
-    "formation_id": "Kata Benda + と",
-    "notes_id": "Sering diikuti oleh いっしょに. Dengan kata kerja seperti 話す, 会う dan 結婚する, と menandai orang lain."
+    "formation_id": "Noun + と",
+    "notes_id": "Often followed by いっしょに. With verbs like 話す, 会う and 結婚する, と marks the other person."
   },
   {
     "id": "ya",
@@ -471,13 +471,13 @@
         "ja": "机の上に本や雑誌があります。",
         "furigana": "{机|つくえ}の{上|うえ}に{本|ほん}や{雑誌|ざっし}があります。",
         "en": "On the desk there are books, magazines and so on.",
-        "id": "Di meja ada buku, majalah dan sebagainya."
+        "id": "On the desk there are books, magazines and so on."
       },
       {
         "ja": "スーパーで肉や野菜を買いました。",
         "furigana": "スーパーで{肉|にく}や{野菜|やさい}を{買|か}いました。",
         "en": "I bought meat, vegetables and other things at the supermarket.",
-        "id": "Saya membeli daging, sayuran, dan barang lainnya di supermarket."
+        "id": "I bought meat, vegetables and other things at the supermarket."
       }
     ],
     "tags": [
@@ -486,8 +486,8 @@
     ],
     "notes": "Suggests the list is not complete. Often ends with など: 本や雑誌など.",
     "meaning_id": "dan; dan sebagainya (menyebutkan beberapa contoh)",
-    "formation_id": "Kata Benda + や + Kata Benda",
-    "notes_id": "Menyarankan bahwa daftarnya belum lengkap. Sering diakhiri dengan など: 本や雑誌など."
+    "formation_id": "Noun + や + Noun",
+    "notes_id": "Suggests the list is not complete. Often ends with など: 本や雑誌など."
   },
   {
     "id": "ka-or",
@@ -501,19 +501,19 @@
         "ja": "飲み物はコーヒーか紅茶がいいです。",
         "furigana": "{飲|の}み{物|もの}はコーヒーか{紅茶|こうちゃ}がいいです。",
         "en": "For a drink, coffee or tea would be good.",
-        "id": "Untuk minuman, kopi atau teh cocok."
+        "id": "For a drink, coffee or tea would be good."
       },
       {
         "ja": "土曜日か日曜日に買い物に行きます。",
         "furigana": "{土曜日|どようび}か{日曜日|にちようび}に{買|か}い{物|もの}に{行|い}きます。",
         "en": "I'll go shopping on Saturday or Sunday.",
-        "id": "Saya akan pergi berbelanja pada hari Sabtu atau Minggu."
+        "id": "I'll go shopping on Saturday or Sunday."
       },
       {
         "ja": "駅までバスかタクシーで行きます。",
         "furigana": "{駅|えき}までバスかタクシーで{行|い}きます。",
         "en": "I'll go to the station by bus or taxi.",
-        "id": "Saya akan pergi ke stasiun dengan bus atau taksi."
+        "id": "I'll go to the station by bus or taxi."
       }
     ],
     "tags": [
@@ -521,8 +521,8 @@
     ],
     "notes": "Means one of the items is chosen. To list items together, use と or や.",
     "meaning_id": "atau (pilihan di antara kata benda)",
-    "formation_id": "Kata Benda + か + Kata Benda",
-    "notes_id": "Berarti salah satu item dipilih. Untuk membuat daftar item bersama-sama, gunakan と atau や."
+    "formation_id": "Noun + か + Noun",
+    "notes_id": "Means one of the items is chosen. To list items together, use と or や."
   },
   {
     "id": "mo",
@@ -536,19 +536,19 @@
         "ja": "私も学生です。",
         "furigana": "{私|わたし}も{学生|がくせい}です。",
         "en": "I'm a student too.",
-        "id": "Saya seorang pelajar juga."
+        "id": "I'm a student too."
       },
       {
         "ja": "兄はサッカーも好きです。",
         "furigana": "{兄|あに}はサッカーも{好|す}きです。",
         "en": "My older brother likes soccer too.",
-        "id": "Kakak laki-laki saya juga suka sepak bola."
+        "id": "My older brother likes soccer too."
       },
       {
         "ja": "肉も魚も食べません。",
         "furigana": "{肉|にく}も{魚|さかな}も{食|た}べません。",
         "en": "I eat neither meat nor fish.",
-        "id": "Saya tidak makan daging atau ikan."
+        "id": "I eat neither meat nor fish."
       }
     ],
     "tags": [
@@ -557,8 +557,8 @@
     ],
     "notes": "も replaces は, が and を, but comes after other particles: 京都にも行きました.",
     "meaning_id": "juga; pun; tidak ... juga dalam kalimat negatif",
-    "formation_id": "Kata benda + も",
-    "notes_id": "も menggantikan は, が dan を, tetapi muncul setelah partikel lain: 京都にも行きました."
+    "formation_id": "Noun + も",
+    "notes_id": "も replaces は, が and を, but comes after other particles: 京都にも行きました."
   },
   {
     "id": "no",
@@ -572,19 +572,19 @@
         "ja": "これは私のかさです。",
         "furigana": "これは{私|わたし}のかさです。",
         "en": "This is my umbrella.",
-        "id": "Ini payungku."
+        "id": "This is my umbrella."
       },
       {
         "ja": "日本語の先生はとてもやさしいです。",
         "furigana": "{日本語|にほんご}の{先生|せんせい}はとてもやさしいです。",
         "en": "The Japanese teacher is very kind.",
-        "id": "Guru bahasa Jepangnya sangat baik."
+        "id": "The Japanese teacher is very kind."
       },
       {
         "ja": "駅の近くに新しい店があります。",
         "furigana": "{駅|えき}の{近|ちか}くに{新|あたら}しい{店|みせ}があります。",
         "en": "There is a new shop near the station.",
-        "id": "Ada toko baru di dekat stasiun."
+        "id": "There is a new shop near the station."
       }
     ],
     "tags": [
@@ -592,8 +592,8 @@
     ],
     "notes": "The first noun describes the second: 日本の車 (a Japanese car). The second noun can be dropped when clear: それは私のです.",
     "meaning_id": "milik; dari (menyatakan kepemilikan atau hubungan)",
-    "formation_id": "Kata Benda + の + Kata Benda",
-    "notes_id": "Kata benda pertama mendeskripsikan kata benda kedua: 日本の車 (mobil Jepang). Kata benda kedua dapat dihilangkan jika sudah jelas: それは私のです."
+    "formation_id": "Noun + の + Noun",
+    "notes_id": "The first noun describes the second: 日本の車 (a Japanese car). The second noun can be dropped when clear: それは私のです."
   },
   {
     "id": "kara-from",
@@ -607,19 +607,19 @@
         "ja": "授業は9時からです。",
         "furigana": "{授業|じゅぎょう}は9{時|じ}からです。",
         "en": "Class starts at nine.",
-        "id": "Kelas dimulai pukul sembilan."
+        "id": "Class starts at nine."
       },
       {
         "ja": "学校から駅まで歩きます。",
         "furigana": "{学校|がっこう}から{駅|えき}まで{歩|ある}きます。",
         "en": "I walk from school to the station.",
-        "id": "Saya berjalan kaki dari sekolah ke stasiun."
+        "id": "I walk from school to the station."
       },
       {
         "ja": "私はブラジルから来ました。",
         "furigana": "{私|わたし}はブラジルから{来|き}ました。",
         "en": "I'm from Brazil.",
-        "id": "Saya dari Brasil."
+        "id": "I'm from Brazil."
       }
     ],
     "tags": [
@@ -629,8 +629,8 @@
     ],
     "notes": "Often paired with まで: 月曜日から金曜日まで (from Monday to Friday).",
     "meaning_id": "dari (titik awal tempat atau waktu)",
-    "formation_id": "Kata Benda + から",
-    "notes_id": "Sering dipasangkan dengan まで: 月曜日から金曜日まで (dari Senin sampai Jumat)."
+    "formation_id": "Noun + から",
+    "notes_id": "Often paired with まで: 月曜日から金曜日まで (from Monday to Friday)."
   },
   {
     "id": "made",
@@ -644,19 +644,19 @@
         "ja": "昼休みは1時までです。",
         "furigana": "{昼休|ひるやす}みは1{時|じ}までです。",
         "en": "Lunch break is until one o'clock.",
-        "id": "Istirahat makan siang sampai jam satu."
+        "id": "Lunch break is until one o'clock."
       },
       {
         "ja": "駅までいっしょに行きましょう。",
         "furigana": "{駅|えき}までいっしょに{行|い}きましょう。",
         "en": "Let's go together as far as the station.",
-        "id": "Mari kita pergi bersama-sama sampai ke stasiun."
+        "id": "Let's go together as far as the station."
       },
       {
         "ja": "きのうは夜11時まで勉強しました。",
         "furigana": "きのうは{夜|よる}11{時|じ}まで{勉強|べんきょう}しました。",
         "en": "Yesterday I studied until 11 p.m.",
-        "id": "Kemarin saya belajar sampai jam 11 malam."
+        "id": "Yesterday I studied until 11 p.m."
       }
     ],
     "tags": [
@@ -666,8 +666,8 @@
     ],
     "notes": "Marks the end point of something that continues. For a deadline ('by'), use までに (N4).",
     "meaning_id": "sampai; hingga; sejauh",
-    "formation_id": "Kata Benda + まで",
-    "notes_id": "Menandai titik akhir dari sesuatu yang berlanjut. Untuk tenggat waktu ('sebelum'), gunakan までに (N4)."
+    "formation_id": "Noun + まで",
+    "notes_id": "Marks the end point of something that continues. For a deadline ('by'), use までに (N4)."
   },
   {
     "id": "ka-question",
@@ -680,18 +680,18 @@
       {
         "ja": "これはあなたのかばんですか。",
         "en": "Is this your bag?",
-        "id": "Apakah ini tas Anda?"
+        "id": "Is this your bag?"
       },
       {
         "ja": "朝ご飯を食べましたか。",
         "furigana": "{朝|あさ}ご{飯|はん}を{食|た}べましたか。",
         "en": "Did you eat breakfast?",
-        "id": "Apakah Anda sudah sarapan?"
+        "id": "Did you eat breakfast?"
       },
       {
         "ja": "トイレはどこですか。",
         "en": "Where is the restroom?",
-        "id": "Dimana toiletnya?"
+        "id": "Where is the restroom?"
       }
     ],
     "tags": [
@@ -700,8 +700,8 @@
     ],
     "notes": "Polite questions end in か and are usually written with 。. In casual speech か is normally dropped and rising intonation is used instead.",
     "meaning_id": "partikel penanda pertanyaan",
-    "formation_id": "Kalimat + か",
-    "notes_id": "Pertanyaan sopan diakhiri dengan か dan biasanya ditulis dengan 。. Dalam percakapan santai か biasanya dihilangkan dan sebagai gantinya digunakan intonasi meninggi."
+    "formation_id": "Sentence + か",
+    "notes_id": "Polite questions end in か and are usually written with 。. In casual speech か is normally dropped and rising intonation is used instead."
   },
   {
     "id": "ne",
@@ -715,18 +715,18 @@
         "ja": "今日は暑いですね。",
         "furigana": "{今日|きょう}は{暑|あつ}いですね。",
         "en": "It's hot today, isn't it?",
-        "id": "Hari ini panas ya?"
+        "id": "It's hot today, isn't it?"
       },
       {
         "ja": "このケーキ、おいしいですね。",
         "en": "This cake is delicious, isn't it?",
-        "id": "Kue ini enak sekali ya?"
+        "id": "This cake is delicious, isn't it?"
       },
       {
         "ja": "明日のテストは10時からですね。",
         "furigana": "{明日|あした}のテストは10{時|じ}からですね。",
         "en": "Tomorrow's test starts at ten, right?",
-        "id": "Besok tesnya dimulai jam sepuluh ya?"
+        "id": "Tomorrow's test starts at ten, right?"
       }
     ],
     "tags": [
@@ -734,8 +734,8 @@
     ],
     "notes": "Used when the speaker expects the listener to share the same view or knowledge. Compare よ, which tells the listener something new.",
     "meaning_id": "ya kan?; bukan? (meminta persetujuan atau berbagi perasaan)",
-    "formation_id": "Kalimat + ね",
-    "notes_id": "Digunakan ketika pembicara mengharapkan pendengar berbagi pandangan atau pengetahuan yang sama. Bandingkan よ, yang memberi tahu pendengar sesuatu yang baru."
+    "formation_id": "Sentence + ね",
+    "notes_id": "Used when the speaker expects the listener to share the same view or knowledge. Compare よ, which tells the listener something new."
   },
   {
     "id": "yo",
@@ -748,19 +748,19 @@
       {
         "ja": "このラーメンはとてもおいしいですよ。",
         "en": "This ramen is really good, you know.",
-        "id": "Ramen ini enak banget lho."
+        "id": "This ramen is really good, you know."
       },
       {
         "ja": "かさを忘れていますよ。",
         "furigana": "かさを{忘|わす}れていますよ。",
         "en": "You're forgetting your umbrella.",
-        "id": "Anda lupa membawa payung."
+        "id": "You're forgetting your umbrella."
       },
       {
         "ja": "明日はテストがありますよ。",
         "furigana": "{明日|あした}はテストがありますよ。",
         "en": "There's a test tomorrow, you know.",
-        "id": "Besok ada ujian lho."
+        "id": "There's a test tomorrow, you know."
       }
     ],
     "tags": [
@@ -769,8 +769,8 @@
     ],
     "notes": "Tells the listener something they may not know. Overusing it with superiors can sound pushy.",
     "meaning_id": "lho; memberi informasi baru atau penekanan",
-    "formation_id": "Kalimat + よ",
-    "notes_id": "Memberi tahu pendengar sesuatu yang mungkin tidak mereka ketahui. Menggunakannya secara berlebihan dengan atasan bisa terdengar memaksa."
+    "formation_id": "Sentence + よ",
+    "notes_id": "Tells the listener something they may not know. Overusing it with superiors can sound pushy."
   },
   {
     "id": "yori",
@@ -784,19 +784,19 @@
         "ja": "今日はきのうより寒いです。",
         "furigana": "{今日|きょう}はきのうより{寒|さむ}いです。",
         "en": "Today is colder than yesterday.",
-        "id": "Hari ini lebih dingin dari kemarin."
+        "id": "Today is colder than yesterday."
       },
       {
         "ja": "電車はバスより速いです。",
         "furigana": "{電車|でんしゃ}はバスより{速|はや}いです。",
         "en": "Trains are faster than buses.",
-        "id": "Kereta lebih cepat dari bus."
+        "id": "Trains are faster than buses."
       },
       {
         "ja": "兄は父より背が高いです。",
         "furigana": "{兄|あに}は{父|ちち}より{背|せ}が{高|たか}いです。",
         "en": "My older brother is taller than my father.",
-        "id": "Kakak laki-laki saya lebih tinggi dari ayah saya."
+        "id": "My older brother is taller than my father."
       }
     ],
     "tags": [
@@ -805,8 +805,8 @@
     ],
     "notes": "In X は Y より + adjective, Y is the standard. Japanese adjectives have no '-er' form; より does that job.",
     "meaning_id": "daripada (membandingkan dua hal)",
-    "formation_id": "Kata Benda + より",
-    "notes_id": "Dalam X は Y より + kata sifat, Y adalah standarnya. Kata sifat bahasa Jepang tidak memiliki bentuk '-er'; より melakukan pekerjaan itu."
+    "formation_id": "Noun + より",
+    "notes_id": "In X は Y より + adjective, Y is the standard. Japanese adjectives have no '-er' form; より does that job."
   },
   {
     "id": "no-hou-ga-yori",
@@ -821,19 +821,19 @@
         "ja": "犬の方が猫より好きです。",
         "furigana": "{犬|いぬ}の{方|ほう}が{猫|ねこ}より{好|す}きです。",
         "en": "I like dogs more than cats.",
-        "id": "Saya lebih menyukai anjing daripada kucing."
+        "id": "I like dogs more than cats."
       },
       {
         "ja": "東京の方が大阪より人が多いです。",
         "furigana": "{東京|とうきょう}の{方|ほう}が{大阪|おおさか}より{人|ひと}が{多|おお}いです。",
         "en": "Tokyo has more people than Osaka.",
-        "id": "Tokyo memiliki lebih banyak penduduk daripada Osaka."
+        "id": "Tokyo has more people than Osaka."
       },
       {
         "ja": "夏より冬の方が好きです。",
         "furigana": "{夏|なつ}より{冬|ふゆ}の{方|ほう}が{好|す}きです。",
         "en": "I like winter better than summer.",
-        "id": "Saya lebih menyukai musim dingin daripada musim panas."
+        "id": "I like winter better than summer."
       }
     ],
     "tags": [
@@ -841,8 +841,8 @@
     ],
     "notes": "The two parts can come in either order. Often used to answer a どちら question.",
     "meaning_id": "X lebih ... daripada Y",
-    "formation_id": "Kata Benda + の方が + Kata Benda + より",
-    "notes_id": "Kedua bagian tersebut bisa muncul dalam urutan apa pun. Sering digunakan untuk menjawab pertanyaan どちら."
+    "formation_id": "Noun + の方が + Noun + より",
+    "notes_id": "The two parts can come in either order. Often used to answer a どちら question."
   },
   {
     "id": "to-to-dochira-ga",
@@ -856,19 +856,19 @@
         "ja": "コーヒーと紅茶とどちらが好きですか。",
         "furigana": "コーヒーと{紅茶|こうちゃ}とどちらが{好|す}きですか。",
         "en": "Which do you like better, coffee or tea?",
-        "id": "Mana yang lebih Anda sukai, kopi atau teh?"
+        "id": "Which do you like better, coffee or tea?"
       },
       {
         "ja": "電車とバスとどちらが安いですか。",
         "furigana": "{電車|でんしゃ}とバスとどちらが{安|やす}いですか。",
         "en": "Which is cheaper, the train or the bus?",
-        "id": "Mana yang lebih murah, kereta api atau bus?"
+        "id": "Which is cheaper, the train or the bus?"
       },
       {
         "ja": "「山と海とどちらがいいですか。」「海の方がいいです。」",
         "furigana": "「{山|やま}と{海|うみ}とどちらがいいですか。」「{海|うみ}の{方|ほう}がいいです。」",
         "en": "\"Which is better, the mountains or the sea?\" \"The sea is better.\"",
-        "id": "\"Mana yang lebih baik, gunung atau laut?\" “Lautnya lebih baik.”"
+        "id": "\"Which is better, the mountains or the sea?\" \"The sea is better.\""
       }
     ],
     "tags": [
@@ -877,8 +877,8 @@
     ],
     "notes": "Compares exactly two things. どっち is the casual form of どちら. Answer with 〜の方が.",
     "meaning_id": "mana yang lebih ..., X atau Y?",
-    "formation_id": "Kata Benda + と + Kata Benda + とどちらが",
-    "notes_id": "Membandingkan dua hal dengan tepat. どっち adalah bentuk kasual dari どちら. Jawab dengan 〜の方が."
+    "formation_id": "Noun + と + Noun + とどちらが",
+    "notes_id": "Compares exactly two things. どっち is the casual form of どちら. Answer with 〜の方が."
   },
   {
     "id": "no-naka-de-ga-ichiban",
@@ -893,19 +893,19 @@
         "ja": "果物の中でりんごが一番好きです。",
         "furigana": "{果物|くだもの}の{中|なか}でりんごが{一番|いちばん}{好|す}きです。",
         "en": "Of all fruits, I like apples the most.",
-        "id": "Dari semua buah, saya paling suka apel."
+        "id": "Of all fruits, I like apples the most."
       },
       {
         "ja": "クラスの中でだれが一番背が高いですか。",
         "furigana": "クラスの{中|なか}でだれが{一番|いちばん}{背|せ}が{高|たか}いですか。",
         "en": "Who is the tallest in the class?",
-        "id": "Siapa yang tertinggi di kelas?"
+        "id": "Who is the tallest in the class?"
       },
       {
         "ja": "家族の中で父が一番早く起きます。",
         "furigana": "{家族|かぞく}の{中|なか}で{父|ちち}が{一番|いちばん}{早|はや}く{起|お}きます。",
         "en": "In my family, my father gets up the earliest.",
-        "id": "Di keluarga saya, ayah saya bangun paling pagi."
+        "id": "In my family, my father gets up the earliest."
       }
     ],
     "tags": [
@@ -914,8 +914,8 @@
     ],
     "notes": "Used for three or more items. In questions use 何, だれ, どこ or いつ before が一番.",
     "meaning_id": "yang paling ... di antara/dalam ...",
-    "formation_id": "Kata Benda + の中で + Kata Benda + が一番",
-    "notes_id": "Digunakan untuk tiga item atau lebih. Dalam pertanyaan gunakan 何, だれ, どこ atau いつ sebelum が一番."
+    "formation_id": "Noun + の中で + Noun + が一番",
+    "notes_id": "Used for three or more items. In questions use 何, だれ, どこ or いつ before が一番."
   },
   {
     "id": "desu",
@@ -929,19 +929,19 @@
         "ja": "私はマリアです。",
         "furigana": "{私|わたし}はマリアです。",
         "en": "I'm Maria.",
-        "id": "Saya Maria."
+        "id": "I'm Maria."
       },
       {
         "ja": "今日は月曜日です。",
         "furigana": "{今日|きょう}は{月曜日|げつようび}です。",
         "en": "Today is Monday.",
-        "id": "Hari ini Senin."
+        "id": "Today is Monday."
       },
       {
         "ja": "この部屋はとても静かです。",
         "furigana": "この{部屋|へや}はとても{静|しず}かです。",
         "en": "This room is very quiet.",
-        "id": "Ruangan ini sangat sunyi."
+        "id": "This room is very quiet."
       }
     ],
     "tags": [
@@ -950,8 +950,8 @@
     ],
     "notes": "Forms: です, ではありません, でした, ではありませんでした. After an い-adjective, です only adds politeness: 高いです.",
     "meaning_id": "adalah; merupakan (bentuk sopan)",
-    "formation_id": "Kata Benda + です / na-Adj + です / i-Adj + です",
-    "notes_id": "Bentuk: です, ではありません, でした,ではありませんでした. Setelah kata sifat い, です hanya menambahkan kesopanan: 高いです."
+    "formation_id": "Noun + です / na-Adj + です / i-Adj + です",
+    "notes_id": "Forms: です, ではありません, でした, ではありませんでした. After an い-adjective, です only adds politeness: 高いです."
   },
   {
     "id": "da",
@@ -965,19 +965,19 @@
         "ja": "今日は日曜日だ。",
         "furigana": "{今日|きょう}は{日曜日|にちようび}だ。",
         "en": "Today is Sunday.",
-        "id": "Hari ini adalah hari Minggu."
+        "id": "Today is Sunday."
       },
       {
         "ja": "あの人は私の兄だ。",
         "furigana": "あの{人|ひと}は{私|わたし}の{兄|あに}だ。",
         "en": "That person is my older brother.",
-        "id": "Orang itu adalah kakak laki-lakiku."
+        "id": "That person is my older brother."
       },
       {
         "ja": "明日は休みだから、ゆっくり寝る。",
         "furigana": "{明日|あした}は{休|やす}みだから、ゆっくり{寝|ね}る。",
         "en": "Tomorrow is a day off, so I'll sleep in.",
-        "id": "Besok adalah hari libur, jadi aku akan tidur."
+        "id": "Tomorrow is a day off, so I'll sleep in."
       }
     ],
     "tags": [
@@ -986,8 +986,8 @@
     ],
     "notes": "Forms: だ, じゃない, だった, じゃなかった. Never used right after an い-adjective (高いだ is wrong). Often dropped in casual questions: 学生？",
     "meaning_id": "adalah; merupakan (bentuk biasa)",
-    "formation_id": "Kata Benda + だ / na-Adj + だ",
-    "notes_id": "Bentuk: だ, じゃない, だった, じゃなかった. Jangan pernah digunakan tepat setelah kata sifat い (高いだ salah). Sering kali dilontarkan dalam pertanyaan santai: 学生？"
+    "formation_id": "Noun + だ / na-Adj + だ",
+    "notes_id": "Forms: だ, じゃない, だった, じゃなかった. Never used right after an い-adjective (高いだ is wrong). Often dropped in casual questions: 学生？"
   },
   {
     "id": "de-wa-arimasen-ja-nai",
@@ -1001,19 +1001,19 @@
         "ja": "私は先生ではありません。学生です。",
         "furigana": "{私|わたし}は{先生|せんせい}ではありません。{学生|がくせい}です。",
         "en": "I'm not a teacher. I'm a student.",
-        "id": "Saya bukan seorang guru. Saya seorang pelajar."
+        "id": "I'm not a teacher. I'm a student."
       },
       {
         "ja": "今日は休みじゃない。",
         "furigana": "{今日|きょう}は{休|やす}みじゃない。",
         "en": "Today isn't a day off.",
-        "id": "Hari ini bukan hari libur."
+        "id": "Today isn't a day off."
       },
       {
         "ja": "この町はあまりにぎやかではありません。",
         "furigana": "この{町|まち}はあまりにぎやかではありません。",
         "en": "This town isn't very lively.",
-        "id": "Kota ini tidak terlalu ramai."
+        "id": "This town isn't very lively."
       }
     ],
     "tags": [
@@ -1022,8 +1022,8 @@
     ],
     "notes": "じゃありません and じゃないです are more conversational polite forms. Past: ではありませんでした / じゃなかった. い-adjectives use 〜くない instead.",
     "meaning_id": "bukan; tidak (bentuk negatif)",
-    "formation_id": "Kata Benda + ではありません / na-Adj + ではありません / Kata Benda + じゃない / na-Adj +じゃない",
-    "notes_id": "じゃありません dan じゃないです merupakan bentuk percakapan yang lebih sopan. Sebelumnya: ではありませんでした / じゃなかった. Kata sifat い menggunakan 〜くない sebagai gantinya."
+    "formation_id": "Noun + ではありません / na-Adj + ではありません / Noun + じゃない / na-Adj + じゃない",
+    "notes_id": "じゃありません and じゃないです are more conversational polite forms. Past: ではありませんでした / じゃなかった. い-adjectives use 〜くない instead."
   },
   {
     "id": "deshita",
@@ -1037,18 +1037,18 @@
         "ja": "きのうは私の誕生日でした。",
         "furigana": "きのうは{私|わたし}の{誕生|たんじょう}{日|び}でした。",
         "en": "Yesterday was my birthday.",
-        "id": "Kemarin adalah hari ulang tahunku."
+        "id": "Yesterday was my birthday."
       },
       {
         "ja": "子どものころ、野菜がきらいでした。",
         "furigana": "{子|こ}どものころ、{野菜|やさい}がきらいでした。",
         "en": "When I was a child, I didn't like vegetables.",
-        "id": "Ketika saya masih kecil, saya tidak suka sayur."
+        "id": "When I was a child, I didn't like vegetables."
       },
       {
         "ja": "テストはかんたんでした。",
         "en": "The test was easy.",
-        "id": "Tesnya mudah."
+        "id": "The test was easy."
       }
     ],
     "tags": [
@@ -1058,8 +1058,8 @@
     ],
     "notes": "Past negative: ではありませんでした. い-adjectives do not take でした: say 高かったです, not 高いでした.",
     "meaning_id": "dulu adalah; merupakan (bentuk lampau sopan)",
-    "formation_id": "Kata Benda + でした / na-Adj + でした",
-    "notes_id": "Bentuk lampau negatif: ではありませんでした. Kata sifat い tidak menggunakan でした: ucapkan 高かったです, bukan 高いでした."
+    "formation_id": "Noun + でした / na-Adj + でした",
+    "notes_id": "Past negative: ではありませんでした. い-adjectives do not take でした: say 高かったです, not 高いでした."
   },
   {
     "id": "masu",
@@ -1073,19 +1073,19 @@
         "ja": "毎朝コーヒーを飲みます。",
         "furigana": "{毎朝|まいあさ}コーヒーを{飲|の}みます。",
         "en": "I drink coffee every morning.",
-        "id": "Saya minum kopi setiap pagi."
+        "id": "I drink coffee every morning."
       },
       {
         "ja": "明日、京都へ行きます。",
         "furigana": "{明日|あした}、{京都|きょうと}へ{行|い}きます。",
         "en": "I'm going to Kyoto tomorrow.",
-        "id": "Saya akan ke Kyoto besok."
+        "id": "I'm going to Kyoto tomorrow."
       },
       {
         "ja": "弟は毎晩9時に寝ます。",
         "furigana": "{弟|おとうと}は{毎晩|まいばん}9{時|じ}に{寝|ね}ます。",
         "en": "My younger brother goes to bed at nine every night.",
-        "id": "Adik laki-laki saya tidur jam sembilan setiap malam."
+        "id": "My younger brother goes to bed at nine every night."
       }
     ],
     "tags": [
@@ -1094,8 +1094,8 @@
     ],
     "notes": "Covers habits and future actions. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます.",
     "meaning_id": "akhiran kata kerja bentuk sopan untuk nonlampau",
-    "formation_id": "Kata kerja + ます",
-    "notes_id": "Meliputi kebiasaan dan tindakan di masa depan. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます."
+    "formation_id": "Verb-stem + ます",
+    "notes_id": "Covers habits and future actions. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます."
   },
   {
     "id": "masen",
@@ -1109,19 +1109,19 @@
         "ja": "私はお酒を飲みません。",
         "furigana": "{私|わたし}はお{酒|さけ}を{飲|の}みません。",
         "en": "I don't drink alcohol.",
-        "id": "Saya tidak minum alkohol."
+        "id": "I don't drink alcohol."
       },
       {
         "ja": "日曜日は学校へ行きません。",
         "furigana": "{日曜日|にちようび}は{学校|がっこう}へ{行|い}きません。",
         "en": "I don't go to school on Sundays.",
-        "id": "Saya tidak pergi ke sekolah pada hari Minggu."
+        "id": "I don't go to school on Sundays."
       },
       {
         "ja": "今晩はテレビを見ません。",
         "furigana": "{今晩|こんばん}はテレビを{見|み}ません。",
         "en": "I won't watch TV tonight.",
-        "id": "Saya tidak akan menonton TV malam ini."
+        "id": "I won't watch TV tonight."
       }
     ],
     "tags": [
@@ -1131,8 +1131,8 @@
     ],
     "notes": "The plain equivalent is the ない-form: 飲みません = 飲まない.",
     "meaning_id": "tidak; tidak akan (bentuk negatif sopan)",
-    "formation_id": "Batang kata kerja + ません",
-    "notes_id": "Bentuk setaranya adalah ない: 飲みません = 飲まない."
+    "formation_id": "Verb-stem + ません",
+    "notes_id": "The plain equivalent is the ない-form: 飲みません = 飲まない."
   },
   {
     "id": "mashita",
@@ -1146,19 +1146,19 @@
         "ja": "きのう、友達に会いました。",
         "furigana": "きのう、{友達|ともだち}に{会|あ}いました。",
         "en": "I met a friend yesterday.",
-        "id": "Saya bertemu seorang teman kemarin."
+        "id": "I met a friend yesterday."
       },
       {
         "ja": "先週、新しいくつを買いました。",
         "furigana": "{先週|せんしゅう}、{新|あたら}しいくつを{買|か}いました。",
         "en": "I bought new shoes last week.",
-        "id": "Saya membeli sepatu baru minggu lalu."
+        "id": "I bought new shoes last week."
       },
       {
         "ja": "けさ、6時に起きました。",
         "furigana": "けさ、6{時|じ}に{起|お}きました。",
         "en": "I got up at six this morning.",
-        "id": "Saya bangun jam enam pagi ini."
+        "id": "I got up at six this morning."
       }
     ],
     "tags": [
@@ -1168,8 +1168,8 @@
     ],
     "notes": "The plain equivalent is the た-form: 会いました = 会った.",
     "meaning_id": "telah; sudah melakukan (bentuk lampau sopan)",
-    "formation_id": "Batang kata kerja + ました",
-    "notes_id": "Persamaan sederhananya adalah bentuk た: 会いました = 会った."
+    "formation_id": "Verb-stem + ました",
+    "notes_id": "The plain equivalent is the た-form: 会いました = 会った."
   },
   {
     "id": "masen-deshita",
@@ -1183,19 +1183,19 @@
         "ja": "けさは朝ご飯を食べませんでした。",
         "furigana": "けさは{朝|あさ}ご{飯|はん}を{食|た}べませんでした。",
         "en": "I didn't eat breakfast this morning.",
-        "id": "Saya tidak sarapan pagi ini."
+        "id": "I didn't eat breakfast this morning."
       },
       {
         "ja": "週末は宿題をしませんでした。",
         "furigana": "{週末|しゅうまつ}は{宿題|しゅくだい}をしませんでした。",
         "en": "I didn't do my homework over the weekend.",
-        "id": "Saya tidak mengerjakan pekerjaan rumah saya selama akhir pekan."
+        "id": "I didn't do my homework over the weekend."
       },
       {
         "ja": "きのうは雨でしたから、出かけませんでした。",
         "furigana": "きのうは{雨|あめ}でしたから、{出|で}かけませんでした。",
         "en": "It rained yesterday, so I didn't go out.",
-        "id": "Kemarin hujan, jadi saya tidak keluar."
+        "id": "It rained yesterday, so I didn't go out."
       }
     ],
     "tags": [
@@ -1205,8 +1205,8 @@
     ],
     "notes": "The plain equivalent is 〜なかった: 食べませんでした = 食べなかった.",
     "meaning_id": "tidak melakukan (bentuk lampau negatif sopan)",
-    "formation_id": "Kata kerja dasar + ませんでした",
-    "notes_id": "Persamaannya adalah 〜なかった: 食べませんでした = 食べなかった."
+    "formation_id": "Verb-stem + ませんでした",
+    "notes_id": "The plain equivalent is 〜なかった: 食べませんでした = 食べなかった."
   },
   {
     "id": "nai",
@@ -1220,19 +1220,19 @@
         "ja": "今日は学校へ行かない。",
         "furigana": "{今日|きょう}は{学校|がっこう}へ{行|い}かない。",
         "en": "I'm not going to school today.",
-        "id": "Saya tidak pergi ke sekolah hari ini."
+        "id": "I'm not going to school today."
       },
       {
         "ja": "兄は肉を食べない。",
         "furigana": "{兄|あに}は{肉|にく}を{食|た}べない。",
         "en": "My older brother doesn't eat meat.",
-        "id": "Kakak laki-laki saya tidak makan daging."
+        "id": "My older brother doesn't eat meat."
       },
       {
         "ja": "「コーヒー、飲む？」「ううん、飲まない。」",
         "furigana": "「コーヒー、{飲|の}む？」「ううん、{飲|の}まない。」",
         "en": "\"Are you having coffee?\" \"No, I'm not.\"",
-        "id": "\"Apakah kamu sedang minum kopi?\" \"Tidak, aku tidak.\""
+        "id": "\"Are you having coffee?\" \"No, I'm not.\""
       }
     ],
     "tags": [
@@ -1242,8 +1242,8 @@
     ],
     "notes": "う-verbs change the last -u sound to -a: 書く→書かない, 買う→買わない. る-verbs drop る: 食べない. する→しない, 来る→こない, ある→ない. Past: 〜なかった.",
     "meaning_id": "tidak; tidak akan (bentuk negatif biasa)",
-    "formation_id": "Kata kerja-nai batang + ない",
-    "notes_id": "う-kata kerja mengubah bunyi -u terakhir menjadi -a: 書く→書かない, 買う→買わない. る-kata kerja jatuhkan る: 食べない. する→しない, 来る→こない, ある→ない. Sebelumnya: 〜なかった."
+    "formation_id": "Verb-nai stem + ない",
+    "notes_id": "う-verbs change the last -u sound to -a: 書く→書かない, 買う→買わない. る-verbs drop る: 食べない. する→しない, 来る→こない, ある→ない. Past: 〜なかった."
   },
   {
     "id": "ta",
@@ -1257,19 +1257,19 @@
         "ja": "週末は家で映画を見た。",
         "furigana": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
         "en": "I watched a movie at home over the weekend.",
-        "id": "Saya menonton film di rumah selama akhir pekan."
+        "id": "I watched a movie at home over the weekend."
       },
       {
         "ja": "駅で先生に会った。",
         "furigana": "{駅|えき}で{先生|せんせい}に{会|あ}った。",
         "en": "I ran into my teacher at the station.",
-        "id": "Saya bertemu dengan guru saya di stasiun."
+        "id": "I ran into my teacher at the station."
       },
       {
         "ja": "「昼ご飯、食べた？」「うん、もう食べた。」",
         "furigana": "「{昼|ひる}ご{飯|はん}、{食|た}べた？」「うん、もう{食|た}べた。」",
         "en": "\"Did you eat lunch?\" \"Yeah, I already ate.\"",
-        "id": "\"Apakah kamu sudah makan siang?\" \"Ya, aku sudah makan.\""
+        "id": "\"Did you eat lunch?\" \"Yeah, I already ate.\""
       }
     ],
     "tags": [
@@ -1280,7 +1280,7 @@
     "notes": "Made exactly like the て-form, with て→た and で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Polite equivalent: 〜ました.",
     "meaning_id": "telah; sudah melakukan (bentuk lampau biasa)",
     "formation_id": "Verb-ta",
-    "notes_id": "Dibuat persis seperti bentuk て, dengan て→た dan で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Setara sopan: 〜ました."
+    "notes_id": "Made exactly like the て-form, with て→た and で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Polite equivalent: 〜ました."
   },
   {
     "id": "mashou",
@@ -1294,19 +1294,19 @@
         "ja": "いっしょに行きましょう。",
         "furigana": "いっしょに{行|い}きましょう。",
         "en": "Let's go together.",
-        "id": "Ayo pergi bersama."
+        "id": "Let's go together."
       },
       {
         "ja": "少し休みましょう。",
         "furigana": "{少|すこ}し{休|やす}みましょう。",
         "en": "Let's take a short break.",
-        "id": "Mari kita istirahat sejenak."
+        "id": "Let's take a short break."
       },
       {
         "ja": "駅の前で会いましょう。",
         "furigana": "{駅|えき}の{前|まえ}で{会|あ}いましょう。",
         "en": "Let's meet in front of the station.",
-        "id": "Mari kita bertemu di depan stasiun."
+        "id": "Let's meet in front of the station."
       }
     ],
     "tags": [
@@ -1315,8 +1315,8 @@
     ],
     "notes": "Used when the speaker expects the listener to agree. To invite more gently, use 〜ませんか.",
     "meaning_id": "mari; ayo (melakukan sesuatu)",
-    "formation_id": "Batang kata kerja + ましょう",
-    "notes_id": "Digunakan ketika pembicara mengharapkan pendengar untuk setuju. Untuk mengundang dengan lebih lembut, gunakan 〜ませんか."
+    "formation_id": "Verb-stem + ましょう",
+    "notes_id": "Used when the speaker expects the listener to agree. To invite more gently, use 〜ませんか."
   },
   {
     "id": "mashou-ka",
@@ -1330,19 +1330,19 @@
         "ja": "窓を開けましょうか。",
         "furigana": "{窓|まど}を{開|あ}けましょうか。",
         "en": "Shall I open the window?",
-        "id": "Haruskah saya membuka jendelanya?"
+        "id": "Shall I open the window?"
       },
       {
         "ja": "荷物を持ちましょうか。",
         "furigana": "{荷物|にもつ}を{持|も}ちましょうか。",
         "en": "Shall I carry your bags?",
-        "id": "Haruskah saya membawakan tas Anda?"
+        "id": "Shall I carry your bags?"
       },
       {
         "ja": "何時に会いましょうか。",
         "furigana": "{何|なん}{時|じ}に{会|あ}いましょうか。",
         "en": "What time shall we meet?",
-        "id": "Jam berapa kita bertemu?"
+        "id": "What time shall we meet?"
       }
     ],
     "tags": [
@@ -1351,8 +1351,8 @@
     ],
     "notes": "Offers to do something for the listener (shall I?) or asks them to decide something together (shall we?).",
     "meaning_id": "bagaimana kalau saya/kita ...?; boleh saya ...?",
-    "formation_id": "Kata kerja dasar + ましょうか",
-    "notes_id": "Menawarkan untuk melakukan sesuatu untuk pendengarnya (ya?) atau meminta mereka untuk memutuskan sesuatu bersama (ya?)."
+    "formation_id": "Verb-stem + ましょうか",
+    "notes_id": "Offers to do something for the listener (shall I?) or asks them to decide something together (shall we?)."
   },
   {
     "id": "masen-ka",
@@ -1366,19 +1366,19 @@
         "ja": "いっしょに昼ご飯を食べませんか。",
         "furigana": "いっしょに{昼|ひる}ご{飯|はん}を{食|た}べませんか。",
         "en": "Would you like to have lunch together?",
-        "id": "Apakah Anda ingin makan siang bersama?"
+        "id": "Would you like to have lunch together?"
       },
       {
         "ja": "日曜日にテニスをしませんか。",
         "furigana": "{日曜日|にちようび}にテニスをしませんか。",
         "en": "Would you like to play tennis on Sunday?",
-        "id": "Apakah Anda ingin bermain tenis pada hari Minggu?"
+        "id": "Would you like to play tennis on Sunday?"
       },
       {
         "ja": "明日、公園を散歩しませんか。",
         "furigana": "{明日|あした}、{公園|こうえん}を{散歩|さんぽ}しませんか。",
         "en": "How about a walk in the park tomorrow?",
-        "id": "Bagaimana kalau jalan-jalan di taman besok?"
+        "id": "How about a walk in the park tomorrow?"
       }
     ],
     "tags": [
@@ -1386,8 +1386,8 @@
     ],
     "notes": "Gentler than 〜ましょう because it leaves the listener room to decline. Accept with ええ、〜ましょう.",
     "meaning_id": "maukah ...?; bagaimana kalau ...? (ajakan sopan)",
-    "formation_id": "Batang kata kerja + ませんか",
-    "notes_id": "Lebih lembut dibandingkan 〜ましょう karena meninggalkan ruang bagi pendengar untuk menolak. Terima dengan ええ、〜ましょう."
+    "formation_id": "Verb-stem + ませんか",
+    "notes_id": "Gentler than 〜ましょう because it leaves the listener room to decline. Accept with ええ、〜ましょう."
   },
   {
     "id": "tai",
@@ -1401,19 +1401,19 @@
         "ja": "夏休みに沖縄へ行きたいです。",
         "furigana": "{夏休|なつやす}みに{沖縄|おきなわ}へ{行|い}きたいです。",
         "en": "I want to go to Okinawa during summer vacation.",
-        "id": "Saya ingin pergi ke Okinawa selama liburan musim panas."
+        "id": "I want to go to Okinawa during summer vacation."
       },
       {
         "ja": "冷たい水が飲みたいです。",
         "furigana": "{冷|つめ}たい{水|みず}が{飲|の}みたいです。",
         "en": "I want to drink some cold water.",
-        "id": "Saya ingin minum air dingin."
+        "id": "I want to drink some cold water."
       },
       {
         "ja": "何が食べたいですか。",
         "furigana": "{何|なに}が{食|た}べたいですか。",
         "en": "What do you want to eat?",
-        "id": "Kamu mau makan apa?"
+        "id": "What do you want to eat?"
       }
     ],
     "tags": [
@@ -1421,8 +1421,8 @@
     ],
     "notes": "Conjugates like an い-adjective: 〜たくない, 〜たかった. The object can take が or を. Not used to state another person's wishes directly.",
     "meaning_id": "ingin (melakukan sesuatu)",
-    "formation_id": "Kata kerja-batang + たい",
-    "notes_id": "Berkonjugasi seperti kata sifat い: 〜たくない, 〜たかった. Objeknya bisa mengambil が atau を. Tidak terbiasa menyatakan keinginan orang lain secara langsung."
+    "formation_id": "Verb-stem + たい",
+    "notes_id": "Conjugates like an い-adjective: 〜たくない, 〜たかった. The object can take が or を. Not used to state another person's wishes directly."
   },
   {
     "id": "ga-hoshii",
@@ -1436,19 +1436,19 @@
         "ja": "新しいパソコンがほしいです。",
         "furigana": "{新|あたら}しいパソコンがほしいです。",
         "en": "I want a new computer.",
-        "id": "Saya ingin komputer baru."
+        "id": "I want a new computer."
       },
       {
         "ja": "誕生日に何がほしいですか。",
         "furigana": "{誕生|たんじょう}{日|び}に{何|なに}がほしいですか。",
         "en": "What do you want for your birthday?",
-        "id": "Apa yang kamu inginkan untuk ulang tahunmu?"
+        "id": "What do you want for your birthday?"
       },
       {
         "ja": "今は何もほしくないです。",
         "furigana": "{今|いま}は{何|なに}もほしくないです。",
         "en": "I don't want anything right now.",
-        "id": "Saya tidak menginginkan apa pun saat ini."
+        "id": "I don't want anything right now."
       }
     ],
     "tags": [
@@ -1456,8 +1456,8 @@
     ],
     "notes": "For things, not actions (actions use 〜たい). Conjugates like an い-adjective: ほしくない, ほしかった.",
     "meaning_id": "menginginkan (suatu benda)",
-    "formation_id": "Kata benda + がほしい",
-    "notes_id": "Untuk benda, bukan tindakan (tindakan menggunakan 〜たい). Konjugasi seperti kata sifat い: ほしくない, ほしかった."
+    "formation_id": "Noun + がほしい",
+    "notes_id": "For things, not actions (actions use 〜たい). Conjugates like an い-adjective: ほしくない, ほしかった."
   },
   {
     "id": "o-kudasai",
@@ -1471,18 +1471,18 @@
         "ja": "すみません、水をください。",
         "furigana": "すみません、{水|みず}をください。",
         "en": "Excuse me, could I have some water?",
-        "id": "Permisi, bolehkah saya minta air?"
+        "id": "Excuse me, could I have some water?"
       },
       {
         "ja": "このりんごを三つください。",
         "furigana": "このりんごを{三|みっ}つください。",
         "en": "I'll take three of these apples, please.",
-        "id": "Saya akan ambil tiga buah apel ini."
+        "id": "I'll take three of these apples, please."
       },
       {
         "ja": "メニューをください。",
         "en": "Could I have the menu, please?",
-        "id": "Bisakah saya minta menunya?"
+        "id": "Could I have the menu, please?"
       }
     ],
     "tags": [
@@ -1490,8 +1490,8 @@
     ],
     "notes": "Used when shopping or ordering. A quantity goes after を with no particle: 切手を二枚ください.",
     "meaning_id": "tolong beri saya ...; saya pesan ...",
-    "formation_id": "Kata Benda + をください",
-    "notes_id": "Digunakan saat berbelanja atau memesan. Besaran setelah を tanpa partikel: 切手を二枚ください."
+    "formation_id": "Noun + をください",
+    "notes_id": "Used when shopping or ordering. A quantity goes after を with no particle: 切手を二枚ください."
   },
   {
     "id": "te-kudasai",
@@ -1505,18 +1505,18 @@
         "ja": "もう少しゆっくり話してください。",
         "furigana": "もう{少|すこ}しゆっくり{話|はな}してください。",
         "en": "Please speak a little more slowly.",
-        "id": "Tolong bicara sedikit lebih lambat."
+        "id": "Please speak a little more slowly."
       },
       {
         "ja": "ここでくつをぬいでください。",
         "en": "Please take off your shoes here.",
-        "id": "Silakan lepas sepatu Anda di sini."
+        "id": "Please take off your shoes here."
       },
       {
         "ja": "すみません、駅までの道を教えてください。",
         "furigana": "すみません、{駅|えき}までの{道|みち}を{教|おし}えてください。",
         "en": "Excuse me, could you tell me the way to the station?",
-        "id": "Permisi, bisakah Anda memberi tahu saya jalan menuju stasiun?"
+        "id": "Excuse me, could you tell me the way to the station?"
       }
     ],
     "tags": [
@@ -1526,7 +1526,7 @@
     "notes": "Polite, but still an instruction the speaker expects to be followed. Softer requests use 〜てくれませんか (N4).",
     "meaning_id": "silakan; tolong lakukan ...",
     "formation_id": "Verb-te + ください",
-    "notes_id": "Sopan, namun tetap merupakan instruksi yang diharapkan diikuti oleh pembicara. Permintaan yang lebih lembut menggunakan 〜てくれませんか (N4)."
+    "notes_id": "Polite, but still an instruction the speaker expects to be followed. Softer requests use 〜てくれませんか (N4)."
   },
   {
     "id": "naide-kudasai",
@@ -1540,19 +1540,19 @@
         "ja": "教室で食べないでください。",
         "furigana": "{教室|きょうしつ}で{食|た}べないでください。",
         "en": "Please don't eat in the classroom.",
-        "id": "Tolong jangan makan di dalam kelas."
+        "id": "Please don't eat in the classroom."
       },
       {
         "ja": "この部屋に入らないでください。",
         "furigana": "この{部屋|へや}に{入|はい}らないでください。",
         "en": "Please don't go into this room.",
-        "id": "Tolong jangan masuk ke ruangan ini."
+        "id": "Please don't go into this room."
       },
       {
         "ja": "心配しないでください。",
         "furigana": "{心配|しんぱい}しないでください。",
         "en": "Please don't worry.",
-        "id": "Tolong jangan khawatir."
+        "id": "Please don't worry."
       }
     ],
     "tags": [
@@ -1562,7 +1562,7 @@
     "notes": "Softer than 〜てはいけません. In casual speech ください is dropped: 見ないで.",
     "meaning_id": "tolong jangan ...",
     "formation_id": "Verb-nai + でください",
-    "notes_id": "Lebih lembut dari 〜てはいけません. Dalam percakapan santai ください dihilangkan: 見ないで."
+    "notes_id": "Softer than 〜てはいけません. In casual speech ください is dropped: 見ないで."
   },
   {
     "id": "te-mo-ii",
@@ -1576,18 +1576,18 @@
         "ja": "この辞書を使ってもいいですか。",
         "furigana": "この{辞書|じしょ}を{使|つか}ってもいいですか。",
         "en": "May I use this dictionary?",
-        "id": "Bolehkah saya menggunakan kamus ini?"
+        "id": "May I use this dictionary?"
       },
       {
         "ja": "今日は早く帰ってもいいです。",
         "furigana": "{今日|きょう}は{早|はや}く{帰|かえ}ってもいいです。",
         "en": "You may go home early today.",
-        "id": "Anda boleh pulang lebih awal hari ini."
+        "id": "You may go home early today."
       },
       {
         "ja": "ここにすわってもいいですか。",
         "en": "Is it all right if I sit here?",
-        "id": "Bolehkah aku duduk di sini?"
+        "id": "Is it all right if I sit here?"
       }
     ],
     "tags": [
@@ -1595,8 +1595,8 @@
     ],
     "notes": "Add ですか to ask for permission. A polite refusal is often just すみません、ちょっと….",
     "meaning_id": "boleh; tidak apa-apa jika ...",
-    "formation_id": "Kata kerja-te + もいい",
-    "notes_id": "Tambahkan ですか untuk meminta izin. Penolakan yang sopan seringkali hanya すみません、ちょっと…."
+    "formation_id": "Verb-te + もいい",
+    "notes_id": "Add ですか to ask for permission. A polite refusal is often just すみません、ちょっと…."
   },
   {
     "id": "te-wa-ikenai",
@@ -1610,19 +1610,19 @@
         "ja": "図書館で大きい声で話してはいけません。",
         "furigana": "{図書館|としょかん}で{大|おお}きい{声|こえ}で{話|はな}してはいけません。",
         "en": "You must not talk loudly in the library.",
-        "id": "Anda tidak boleh berbicara keras-keras di perpustakaan."
+        "id": "You must not talk loudly in the library."
       },
       {
         "ja": "子どもはこの川で泳いではいけません。",
         "furigana": "{子|こ}どもはこの{川|かわ}で{泳|およ}いではいけません。",
         "en": "Children must not swim in this river.",
-        "id": "Anak-anak tidak boleh berenang di sungai ini."
+        "id": "Children must not swim in this river."
       },
       {
         "ja": "ここでたばこを吸ってはいけません。",
         "furigana": "ここでたばこを{吸|す}ってはいけません。",
         "en": "You must not smoke here.",
-        "id": "Anda tidak boleh merokok di sini."
+        "id": "You must not smoke here."
       }
     ],
     "tags": [
@@ -1631,7 +1631,7 @@
     "notes": "A strong prohibition, often for rules. Polite form: 〜てはいけません. Casual contraction: 〜ちゃいけない / 〜じゃいけない.",
     "meaning_id": "tidak boleh; dilarang ...",
     "formation_id": "Verb-te + はいけない",
-    "notes_id": "Larangan yang kuat, seringkali untuk aturan. Bentuk sopan: 〜てはいけません. Kontraksi biasa: 〜ちゃいけない / 〜じゃいけない."
+    "notes_id": "A strong prohibition, often for rules. Polite form: 〜てはいけません. Casual contraction: 〜ちゃいけない / 〜じゃいけない."
   },
   {
     "id": "nakereba-naranai-nakute-wa-ikenai",
@@ -1645,19 +1645,19 @@
         "ja": "明日は6時に起きなければなりません。",
         "furigana": "{明日|あした}は6{時|じ}に{起|お}きなければなりません。",
         "en": "I have to get up at six tomorrow.",
-        "id": "Saya harus bangun jam enam besok."
+        "id": "I have to get up at six tomorrow."
       },
       {
         "ja": "今日は早く家に帰らなくてはいけません。",
         "furigana": "{今日|きょう}は{早|はや}く{家|いえ}に{帰|かえ}らなくてはいけません。",
         "en": "I have to go home early today.",
-        "id": "Saya harus pulang lebih awal hari ini."
+        "id": "I have to go home early today."
       },
       {
         "ja": "日本では、家に入る前にくつをぬがなければなりません。",
         "furigana": "{日本|にほん}では、{家|いえ}に{入|はい}る{前|まえ}にくつをぬがなければなりません。",
         "en": "In Japan, you have to take off your shoes before going into a house.",
-        "id": "Di Jepang, Anda harus melepas sepatu sebelum masuk ke dalam rumah."
+        "id": "In Japan, you have to take off your shoes before going into a house."
       }
     ],
     "tags": [
@@ -1665,8 +1665,8 @@
     ],
     "notes": "Polite forms end in なりません / いけません. The two mean the same; なければならない sounds slightly more formal.",
     "meaning_id": "harus; wajib ...",
-    "formation_id": "Batang kata kerja-nai + なければならない / Batang kata kerja-nai + なくてはいけない",
-    "notes_id": "Bentuk sopan diakhiri dengan なりません /いけません. Keduanya memiliki arti yang sama; なければならない terdengar sedikit lebih formal."
+    "formation_id": "Verb-nai stem + なければならない / Verb-nai stem + なくてはいけない",
+    "notes_id": "Polite forms end in なりません / いけません. The two mean the same; なければならない sounds slightly more formal."
   },
   {
     "id": "nakute-mo-ii",
@@ -1680,19 +1680,19 @@
         "ja": "明日は学校へ来なくてもいいです。",
         "furigana": "{明日|あした}は{学校|がっこう}へ{来|こ}なくてもいいです。",
         "en": "You don't have to come to school tomorrow.",
-        "id": "Kamu tidak perlu datang ke sekolah besok."
+        "id": "You don't have to come to school tomorrow."
       },
       {
         "ja": "名前は書かなくてもいいです。",
         "furigana": "{名前|なまえ}は{書|か}かなくてもいいです。",
         "en": "You don't need to write your name.",
-        "id": "Anda tidak perlu menulis nama Anda."
+        "id": "You don't need to write your name."
       },
       {
         "ja": "今日は料理をしなくてもいいですよ。",
         "furigana": "{今日|きょう}は{料理|りょうり}をしなくてもいいですよ。",
         "en": "You don't have to cook today.",
-        "id": "Anda tidak perlu memasak hari ini."
+        "id": "You don't have to cook today."
       }
     ],
     "tags": [
@@ -1701,8 +1701,8 @@
     ],
     "notes": "The opposite of 〜なければならない. Ask with 〜なくてもいいですか (Is it all right if I don't ...?).",
     "meaning_id": "tidak perlu; tidak harus ...",
-    "formation_id": "Kata kerja-nai batang + なくてもいい",
-    "notes_id": "Kebalikan dari 〜なければならない. Tanyakan dengan 〜なくてもいいですか (Bolehkah kalau saya tidak melakukannya...?)."
+    "formation_id": "Verb-nai stem + なくてもいい",
+    "notes_id": "The opposite of 〜なければならない. Ask with 〜なくてもいいですか (Is it all right if I don't ...?)."
   },
   {
     "id": "te-iru",
@@ -1716,19 +1716,19 @@
         "ja": "弟は今、部屋でゲームをしています。",
         "furigana": "{弟|おとうと}は{今|いま}、{部屋|へや}でゲームをしています。",
         "en": "My younger brother is playing a game in his room now.",
-        "id": "Adikku sedang bermain game di kamarnya sekarang."
+        "id": "My younger brother is playing a game in his room now."
       },
       {
         "ja": "姉は結婚しています。",
         "furigana": "{姉|あね}は{結婚|けっこん}しています。",
         "en": "My older sister is married.",
-        "id": "Kakak perempuan saya sudah menikah."
+        "id": "My older sister is married."
       },
       {
         "ja": "窓が開いています。",
         "furigana": "{窓|まど}が{開|あ}いています。",
         "en": "The window is open.",
-        "id": "Jendela terbuka."
+        "id": "The window is open."
       }
     ],
     "tags": [
@@ -1736,8 +1736,8 @@
     ],
     "notes": "With action verbs (食べる, 読む) it shows an action in progress; with change verbs (結婚する, 開く, 知る) it shows the resulting state. Polite: 〜ています.",
     "meaning_id": "sedang melakukan; berada dalam keadaan hasil perubahan; melakukan secara rutin",
-    "formation_id": "Kata kerja-te + いる",
-    "notes_id": "Dengan kata kerja tindakan (食べる, 読む) menunjukkan tindakan yang sedang berlangsung; dengan kata kerja perubahan (結婚する, 開く, 知る) menunjukkan keadaan yang dihasilkan. Sopan: 〜ています."
+    "formation_id": "Verb-te + いる",
+    "notes_id": "With action verbs (食べる, 読む) it shows an action in progress; with change verbs (結婚する, 開く, 知る) it shows the resulting state. Polite: 〜ています."
   },
   {
     "id": "te",
@@ -1751,19 +1751,19 @@
         "ja": "朝起きて、顔を洗います。",
         "furigana": "{朝|あさ}{起|お}きて、{顔|かお}を{洗|あら}います。",
         "en": "I get up in the morning and wash my face.",
-        "id": "Saya bangun di pagi hari dan mencuci muka."
+        "id": "I get up in the morning and wash my face."
       },
       {
         "ja": "デパートへ行って、セーターを買いました。",
         "furigana": "デパートへ{行|い}って、セーターを{買|か}いました。",
         "en": "I went to the department store and bought a sweater.",
-        "id": "Saya pergi ke department store dan membeli sweter."
+        "id": "I went to the department store and bought a sweater."
       },
       {
         "ja": "家に帰って、晩ご飯を食べて、寝ました。",
         "furigana": "{家|いえ}に{帰|かえ}って、{晩|ばん}ご{飯|はん}を{食|た}べて、{寝|ね}ました。",
         "en": "I went home, ate dinner and went to bed.",
-        "id": "Saya pulang ke rumah, makan malam dan pergi tidur."
+        "id": "I went home, ate dinner and went to bed."
       }
     ],
     "tags": [
@@ -1771,8 +1771,8 @@
     ],
     "notes": "The final verb sets the tense for the whole sentence. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (irregular).",
     "meaning_id": "menghubungkan tindakan yang berurutan: lalu; dan",
-    "formation_id": "Verb-te + Kalimat",
-    "notes_id": "Kata kerja terakhir menentukan tense untuk keseluruhan kalimat. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (tidak beraturan)."
+    "formation_id": "Verb-te + Sentence",
+    "notes_id": "The final verb sets the tense for the whole sentence. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (irregular)."
   },
   {
     "id": "te-kara",
@@ -1786,19 +1786,19 @@
         "ja": "手を洗ってから、ご飯を食べましょう。",
         "furigana": "{手|て}を{洗|あら}ってから、ご{飯|はん}を{食|た}べましょう。",
         "en": "Let's wash our hands and then eat.",
-        "id": "Ayo cuci tangan lalu makan."
+        "id": "Let's wash our hands and then eat."
       },
       {
         "ja": "宿題をしてから、テレビを見ます。",
         "furigana": "{宿題|しゅくだい}をしてから、テレビを{見|み}ます。",
         "en": "I'll watch TV after I do my homework.",
-        "id": "Saya akan menonton TV setelah saya mengerjakan pekerjaan rumah saya."
+        "id": "I'll watch TV after I do my homework."
       },
       {
         "ja": "日本に来てから、毎日日本語を勉強しています。",
         "furigana": "{日本|にほん}に{来|き}てから、{毎日|まいにち}{日本語|にほんご}を{勉強|べんきょう}しています。",
         "en": "Since coming to Japan, I've been studying Japanese every day.",
-        "id": "Sejak datang ke Jepang, saya belajar bahasa Jepang setiap hari."
+        "id": "Since coming to Japan, I've been studying Japanese every day."
       }
     ],
     "tags": [
@@ -1808,7 +1808,7 @@
     "notes": "Stresses that A is finished before B starts, more clearly than a plain て. With ている in the main clause it often means 'since'.",
     "meaning_id": "setelah melakukan ...; kemudian; sejak",
     "formation_id": "Verb-te + から",
-    "notes_id": "Menekankan bahwa A selesai sebelum B dimulai, lebih jelas daripada て biasa. Dengan ている di klausa utama sering kali berarti 'sejak'."
+    "notes_id": "Stresses that A is finished before B starts, more clearly than a plain て. With ている in the main clause it often means 'since'."
   },
   {
     "id": "tari-tari-suru",
@@ -1822,19 +1822,19 @@
         "ja": "日曜日はそうじをしたり、洗濯をしたりします。",
         "furigana": "{日曜日|にちようび}はそうじをしたり、{洗濯|せんたく}をしたりします。",
         "en": "On Sundays I do things like cleaning and laundry.",
-        "id": "Pada hari Minggu saya melakukan hal-hal seperti membersihkan dan mencuci."
+        "id": "On Sundays I do things like cleaning and laundry."
       },
       {
         "ja": "休みの日は本を読んだり、音楽を聞いたりします。",
         "furigana": "{休|やす}みの{日|ひ}は{本|ほん}を{読|よ}んだり、{音楽|おんがく}を{聞|き}いたりします。",
         "en": "On my days off I read books, listen to music and so on.",
-        "id": "Di hari libur saya membaca buku, mendengarkan musik dan sebagainya."
+        "id": "On my days off I read books, listen to music and so on."
       },
       {
         "ja": "夏休みは海で泳いだり、山に登ったりしました。",
         "furigana": "{夏休|なつやす}みは{海|うみ}で{泳|およ}いだり、{山|やま}に{登|のぼ}ったりしました。",
         "en": "During summer vacation I swam in the sea, climbed mountains and so on.",
-        "id": "Selama liburan musim panas saya berenang di laut, mendaki gunung dan sebagainya."
+        "id": "During summer vacation I swam in the sea, climbed mountains and so on."
       }
     ],
     "tags": [
@@ -1843,7 +1843,7 @@
     "notes": "Picks out a few actions from many. Tense and politeness go on the final する: 〜たりしました.",
     "meaning_id": "melakukan hal-hal seperti A dan B; kadang A, kadang B",
     "formation_id": "Verb-ta + り + Verb-ta + りする",
-    "notes_id": "Memilih beberapa tindakan dari banyak tindakan. Ketegangan dan kesopanan berlanjut di akhir する: 〜たりしました."
+    "notes_id": "Picks out a few actions from many. Tense and politeness go on the final する: 〜たりしました."
   },
   {
     "id": "ta-koto-ga-aru",
@@ -1857,19 +1857,19 @@
         "ja": "富士山に登ったことがあります。",
         "furigana": "{富士山|ふじさん}に{登|のぼ}ったことがあります。",
         "en": "I have climbed Mt. Fuji.",
-        "id": "Saya telah mendaki Gunung Fuji."
+        "id": "I have climbed Mt. Fuji."
       },
       {
         "ja": "日本の映画を見たことがありますか。",
         "furigana": "{日本|にほん}の{映画|えいが}を{見|み}たことがありますか。",
         "en": "Have you ever seen a Japanese movie?",
-        "id": "Pernahkah Anda menonton film Jepang?"
+        "id": "Have you ever seen a Japanese movie?"
       },
       {
         "ja": "私は馬に乗ったことがありません。",
         "furigana": "{私|わたし}は{馬|うま}に{乗|の}ったことがありません。",
         "en": "I have never ridden a horse.",
-        "id": "Saya belum pernah menunggang kuda."
+        "id": "I have never ridden a horse."
       }
     ],
     "tags": [
@@ -1877,8 +1877,8 @@
     ],
     "notes": "Talks about life experience, not something just done: きのう食べたことがある is wrong. Negative 〜たことがありません means 'have never'.",
     "meaning_id": "pernah melakukan; memiliki pengalaman melakukan",
-    "formation_id": "Kata Kerja-ta + ことがある",
-    "notes_id": "Berbicara tentang pengalaman hidup, bukan sesuatu yang baru saja dilakukan: きのう食べたことがある salah. 〜たことがありません negatif berarti 'belum pernah'."
+    "formation_id": "Verb-ta + ことがある",
+    "notes_id": "Talks about life experience, not something just done: きのう食べたことがある is wrong. Negative 〜たことがありません means 'have never'."
   },
   {
     "id": "mae-ni",
@@ -1893,19 +1893,19 @@
         "ja": "寝る前に歯をみがきます。",
         "furigana": "{寝|ね}る{前|まえ}に{歯|は}をみがきます。",
         "en": "I brush my teeth before going to bed.",
-        "id": "Saya menyikat gigi sebelum tidur."
+        "id": "I brush my teeth before going to bed."
       },
       {
         "ja": "授業の前にコーヒーを飲みます。",
         "furigana": "{授業|じゅぎょう}の{前|まえ}にコーヒーを{飲|の}みます。",
         "en": "I drink coffee before class.",
-        "id": "Saya minum kopi sebelum kelas."
+        "id": "I drink coffee before class."
       },
       {
         "ja": "3年前に日本へ来ました。",
         "furigana": "3{年|ねん}{前|まえ}に{日本|にほん}へ{来|き}ました。",
         "en": "I came to Japan three years ago.",
-        "id": "Saya datang ke Jepang tiga tahun lalu."
+        "id": "I came to Japan three years ago."
       }
     ],
     "tags": [
@@ -1915,7 +1915,7 @@
     "notes": "The verb before 前に is always in dictionary form, even when talking about the past. With a length of time there is no の: 3年前に (three years ago).",
     "meaning_id": "sebelum melakukan; sebelum suatu peristiwa; yang lalu (waktu)",
     "formation_id": "Verb-dict + 前に / Noun + の + 前に",
-    "notes_id": "Kata kerja sebelum 前に selalu dalam bentuk kamus, bahkan ketika berbicara tentang masa lalu. Dengan lamanya waktu tidak ada の : 3年前に (tiga tahun yang lalu)."
+    "notes_id": "The verb before 前に is always in dictionary form, even when talking about the past. With a length of time there is no の: 3年前に (three years ago)."
   },
   {
     "id": "ato-de",
@@ -1930,19 +1930,19 @@
         "ja": "晩ご飯を食べた後で、散歩をします。",
         "furigana": "{晩|ばん}ご{飯|はん}を{食|た}べた{後|あと}で、{散歩|さんぽ}をします。",
         "en": "I take a walk after eating dinner.",
-        "id": "Saya berjalan-jalan setelah makan malam."
+        "id": "I take a walk after eating dinner."
       },
       {
         "ja": "仕事の後で、いっしょに飲みに行きませんか。",
         "furigana": "{仕事|しごと}の{後|あと}で、いっしょに{飲|の}みに{行|い}きませんか。",
         "en": "Would you like to go for a drink after work?",
-        "id": "Apakah Anda ingin pergi minum setelah bekerja?"
+        "id": "Would you like to go for a drink after work?"
       },
       {
         "ja": "テストが終わった後で、友達と遊びました。",
         "furigana": "テストが{終|お}わった{後|あと}で、{友達|ともだち}と{遊|あそ}びました。",
         "en": "After the test was over, I hung out with friends.",
-        "id": "Setelah tes selesai, saya berkumpul dengan teman-teman."
+        "id": "After the test was over, I hung out with friends."
       }
     ],
     "tags": [
@@ -1951,8 +1951,8 @@
     ],
     "notes": "The verb before 後で is always in た-form, even for future plans. On its own, 後で means 'later'.",
     "meaning_id": "setelah melakukan; sesudah suatu peristiwa",
-    "formation_id": "Kata Kerja-ta + 後で / Kata Benda + の + 後で",
-    "notes_id": "Kata kerja sebelum 後で selalu dalam bentuk た, bahkan untuk rencana masa depan. Dengan sendirinya, 後で berarti 'nanti'."
+    "formation_id": "Verb-ta + 後で / Noun + の + 後で",
+    "notes_id": "The verb before 後で is always in た-form, even for future plans. On its own, 後で means 'later'."
   },
   {
     "id": "nagara",
@@ -1966,19 +1966,19 @@
         "ja": "音楽を聞きながら勉強します。",
         "furigana": "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
         "en": "I study while listening to music.",
-        "id": "Saya belajar sambil mendengarkan musik."
+        "id": "I study while listening to music."
       },
       {
         "ja": "父はいつも新聞を読みながら朝ご飯を食べます。",
         "furigana": "{父|ちち}はいつも{新聞|しんぶん}を{読|よ}みながら{朝|あさ}ご{飯|はん}を{食|た}べます。",
         "en": "My father always eats breakfast while reading the newspaper.",
-        "id": "Ayah saya selalu sarapan sambil membaca koran."
+        "id": "My father always eats breakfast while reading the newspaper."
       },
       {
         "ja": "コーヒーを飲みながら話しましょう。",
         "furigana": "コーヒーを{飲|の}みながら{話|はな}しましょう。",
         "en": "Let's talk over coffee.",
-        "id": "Mari kita ngobrol sambil minum kopi."
+        "id": "Let's talk over coffee."
       }
     ],
     "tags": [
@@ -1986,8 +1986,8 @@
     ],
     "notes": "Both actions are done by the same person. The main action comes last: in A-ながら B, B is the main activity.",
     "meaning_id": "sambil (melakukan dua kegiatan bersamaan)",
-    "formation_id": "Kata kerja dasar + ながら",
-    "notes_id": "Kedua tindakan tersebut dilakukan oleh orang yang sama. Tindakan utama dilakukan terakhir: pada A-ながら B, B adalah aktivitas utama."
+    "formation_id": "Verb-stem + ながら",
+    "notes_id": "Both actions are done by the same person. The main action comes last: in A-ながら B, B is the main activity."
   },
   {
     "id": "ni-iku",
@@ -2002,19 +2002,19 @@
         "ja": "デパートへ服を買いに行きます。",
         "furigana": "デパートへ{服|ふく}を{買|か}いに{行|い}きます。",
         "en": "I'm going to the department store to buy clothes.",
-        "id": "Saya pergi ke department store untuk membeli pakaian."
+        "id": "I'm going to the department store to buy clothes."
       },
       {
         "ja": "週末、海へ泳ぎに行きました。",
         "furigana": "{週末|しゅうまつ}、{海|うみ}へ{泳|およ}ぎに{行|い}きました。",
         "en": "I went to the beach to swim on the weekend.",
-        "id": "Saya pergi ke pantai untuk berenang di akhir pekan."
+        "id": "I went to the beach to swim on the weekend."
       },
       {
         "ja": "友達がうちへ遊びに来ました。",
         "furigana": "{友達|ともだち}がうちへ{遊|あそ}びに{来|き}ました。",
         "en": "A friend came over to my place to hang out.",
-        "id": "Seorang teman datang ke tempat saya untuk nongkrong."
+        "id": "A friend came over to my place to hang out."
       }
     ],
     "tags": [
@@ -2022,8 +2022,8 @@
     ],
     "notes": "来る and 帰る work the same way: 遊びに来る. With する-nouns the noun can come directly: 買い物に行く, 散歩に行く.",
     "meaning_id": "pergi ke suatu tempat untuk melakukan ...",
-    "formation_id": "Batang kata kerja + に行く / Kata Benda + に行く",
-    "notes_id": "来る dan 帰る bekerja dengan cara yang sama: 遊びに来る. Dengan kata benda する, kata benda dapat muncul secara langsung: 買い物に行く, 散歩に行く."
+    "formation_id": "Verb-stem + に行く / Noun + に行く",
+    "notes_id": "来る and 帰る work the same way: 遊びに来る. With する-nouns the noun can come directly: 買い物に行く, 散歩に行く."
   },
   {
     "id": "ga-suki-ga-kirai",
@@ -2038,19 +2038,19 @@
         "ja": "私は甘いものが好きです。",
         "furigana": "{私|わたし}は{甘|あま}いものが{好|す}きです。",
         "en": "I like sweet things.",
-        "id": "Saya suka hal-hal manis."
+        "id": "I like sweet things."
       },
       {
         "ja": "弟は野菜が嫌いです。",
         "furigana": "{弟|おとうと}は{野菜|やさい}が{嫌|きら}いです。",
         "en": "My younger brother doesn't like vegetables.",
-        "id": "Adikku tidak suka sayur."
+        "id": "My younger brother doesn't like vegetables."
       },
       {
         "ja": "母は料理をするのが好きです。",
         "furigana": "{母|はは}は{料理|りょうり}をするのが{好|す}きです。",
         "en": "My mother likes cooking.",
-        "id": "Ibuku suka memasak."
+        "id": "My mother likes cooking."
       }
     ],
     "tags": [
@@ -2058,8 +2058,8 @@
     ],
     "notes": "好き and 嫌い are な-adjectives, so the thing liked takes が, not を. 大好き and 大嫌い are stronger. 嫌い can sound blunt; あまり好きじゃない is softer.",
     "meaning_id": "suka; tidak suka",
-    "formation_id": "Kata benda + が好き / Kata benda + が嫌い / Kata kerja-dikte + の + が好き",
-    "notes_id": "好き dan 嫌い merupakan kata sifat な, jadi yang disukai memerlukan が, bukan を. 大好き dan 大嫌い lebih kuat. 嫌い bisa terdengar blak-blakan; あまり好きじゃない lebih lembut."
+    "formation_id": "Noun + が好き / Noun + が嫌い / Verb-dict + の + が好き",
+    "notes_id": "好き and 嫌い are な-adjectives, so the thing liked takes が, not を. 大好き and 大嫌い are stronger. 嫌い can sound blunt; あまり好きじゃない is softer."
   },
   {
     "id": "ga-jouzu-ga-heta",
@@ -2074,19 +2074,19 @@
         "ja": "姉はピアノが上手です。",
         "furigana": "{姉|あね}はピアノが{上手|じょうず}です。",
         "en": "My older sister is good at the piano.",
-        "id": "Kakak perempuan saya pandai bermain piano."
+        "id": "My older sister is good at the piano."
       },
       {
         "ja": "私は歌が下手です。",
         "furigana": "{私|わたし}は{歌|うた}が{下手|へた}です。",
         "en": "I'm bad at singing.",
-        "id": "Aku buruk dalam menyanyi."
+        "id": "I'm bad at singing."
       },
       {
         "ja": "マイクさんは日本語が上手ですね。",
         "furigana": "マイクさんは{日本語|にほんご}が{上手|じょうず}ですね。",
         "en": "Mike, your Japanese is really good.",
-        "id": "Mike, bahasa Jepangmu sangat bagus."
+        "id": "Mike, your Japanese is really good."
       }
     ],
     "tags": [
@@ -2094,8 +2094,8 @@
     ],
     "notes": "Mostly used about other people; calling yourself 上手 can sound like bragging. Both are な-adjectives: 料理が上手な人.",
     "meaning_id": "pandai; kurang mahir",
-    "formation_id": "Kata Benda + が上手 / Kata Benda + が下手",
-    "notes_id": "Sering digunakan untuk orang lain; menyebut diri Anda 上手 terdengar seperti menyombongkan diri. Keduanya merupakan kata sifat な: 料理が上手な人."
+    "formation_id": "Noun + が上手 / Noun + が下手",
+    "notes_id": "Mostly used about other people; calling yourself 上手 can sound like bragging. Both are な-adjectives: 料理が上手な人."
   },
   {
     "id": "ga-aru-ga-iru",
@@ -2109,19 +2109,19 @@
         "ja": "公園に大きい木があります。",
         "furigana": "{公園|こうえん}に{大|おお}きい{木|き}があります。",
         "en": "There is a big tree in the park.",
-        "id": "Ada pohon besar di taman."
+        "id": "There is a big tree in the park."
       },
       {
         "ja": "私は妹が一人います。",
         "furigana": "{私|わたし}は{妹|いもうと}が{一人|ひとり}います。",
         "en": "I have one younger sister.",
-        "id": "Saya mempunyai seorang adik perempuan."
+        "id": "I have one younger sister."
       },
       {
         "ja": "明日、日本語のテストがあります。",
         "furigana": "{明日|あした}、{日本語|にほんご}のテストがあります。",
         "en": "There's a Japanese test tomorrow.",
-        "id": "Besok ada tes bahasa Jepang."
+        "id": "There's a Japanese test tomorrow."
       }
     ],
     "tags": [
@@ -2129,8 +2129,8 @@
     ],
     "notes": "ある is for things, plants and events; いる is for people and animals. Negatives: ない / いない (polite: ありません / いません).",
     "meaning_id": "ada; terdapat; mempunyai (ある untuk benda, いる untuk orang/hewan)",
-    "formation_id": "Kata Benda + がある / Kata Benda + がいる",
-    "notes_id": "ある untuk benda, tanaman, dan acara; いる adalah untuk manusia dan hewan. Negatif: ない / いない (sopan: ありません / いません)."
+    "formation_id": "Noun + がある / Noun + がいる",
+    "notes_id": "ある is for things, plants and events; いる is for people and animals. Negatives: ない / いない (polite: ありません / いません)."
   },
   {
     "id": "kara-reason",
@@ -2144,19 +2144,19 @@
         "ja": "今日は寒いから、コートを着ます。",
         "furigana": "{今日|きょう}は{寒|さむ}いから、コートを{着|き}ます。",
         "en": "It's cold today, so I'll wear a coat.",
-        "id": "Hari ini dingin, jadi saya akan memakai mantel."
+        "id": "It's cold today, so I'll wear a coat."
       },
       {
         "ja": "時間がありませんから、タクシーで行きましょう。",
         "furigana": "{時間|じかん}がありませんから、タクシーで{行|い}きましょう。",
         "en": "We don't have time, so let's take a taxi.",
-        "id": "Kita tidak punya waktu, jadi ayo naik taksi."
+        "id": "We don't have time, so let's take a taxi."
       },
       {
         "ja": "「どうして休みましたか。」「頭が痛かったからです。」",
         "furigana": "「どうして{休|やす}みましたか。」「{頭|あたま}が{痛|いた}かったからです。」",
         "en": "\"Why were you absent?\" \"Because I had a headache.\"",
-        "id": "\"Mengapa kamu tidak hadir?\" “Karena aku sakit kepala.”"
+        "id": "\"Why were you absent?\" \"Because I had a headache.\""
       }
     ],
     "tags": [
@@ -2164,8 +2164,8 @@
     ],
     "notes": "The reason comes first: A から B (A, so B). Answer どうして with 〜からです. Nouns and な-adjectives need だ: 雨だから.",
     "meaning_id": "karena; sebab",
-    "formation_id": "Kalimat + から",
-    "notes_id": "Alasannya didahulukan: A から B (A, jadi B). Jawab どうして dengan 〜からです. Kata benda dan kata sifat な membutuhkan だ: 雨だから."
+    "formation_id": "Sentence + から",
+    "notes_id": "The reason comes first: A から B (A, so B). Answer どうして with 〜からです. Nouns and な-adjectives need だ: 雨だから."
   },
   {
     "id": "ga-but",
@@ -2179,19 +2179,19 @@
         "ja": "この店は安いですが、あまりおいしくないです。",
         "furigana": "この{店|みせ}は{安|やす}いですが、あまりおいしくないです。",
         "en": "This restaurant is cheap, but the food isn't very good.",
-        "id": "Restoran ini murah, tapi makanannya tidak terlalu enak."
+        "id": "This restaurant is cheap, but the food isn't very good."
       },
       {
         "ja": "日本語は難しいですが、おもしろいです。",
         "furigana": "{日本語|にほんご}は{難|むずか}しいですが、おもしろいです。",
         "en": "Japanese is difficult, but interesting.",
-        "id": "Bahasa Jepang itu sulit, tapi menarik."
+        "id": "Japanese is difficult, but interesting."
       },
       {
         "ja": "すみませんが、ちょっと静かにしてください。",
         "furigana": "すみませんが、ちょっと{静|しず}かにしてください。",
         "en": "Excuse me, but please be a little quieter.",
-        "id": "Maaf, tapi harap sedikit lebih tenang."
+        "id": "Excuse me, but please be a little quieter."
       }
     ],
     "tags": [
@@ -2200,8 +2200,8 @@
     ],
     "notes": "Also used just to soften a request or lead into a topic: すみませんが…. A little more formal than けど (N4).",
     "meaning_id": "tetapi; namun; meskipun",
-    "formation_id": "Kalimat + が",
-    "notes_id": "Juga digunakan hanya untuk memperhalus permintaan atau mengarahkan ke suatu topik: すみませんが…. Sedikit lebih formal daripada けど (N4)."
+    "formation_id": "Sentence + が",
+    "notes_id": "Also used just to soften a request or lead into a topic: すみませんが…. A little more formal than けど (N4)."
   },
   {
     "id": "deshou",
@@ -2215,18 +2215,18 @@
         "ja": "明日は雨が降るでしょう。",
         "furigana": "{明日|あした}は{雨|あめ}が{降|ふ}るでしょう。",
         "en": "It will probably rain tomorrow.",
-        "id": "Besok mungkin akan hujan."
+        "id": "It will probably rain tomorrow."
       },
       {
         "ja": "山の上は寒いでしょう。",
         "furigana": "{山|やま}の{上|うえ}は{寒|さむ}いでしょう。",
         "en": "It's probably cold at the top of the mountain.",
-        "id": "Mungkin dingin di puncak gunung."
+        "id": "It's probably cold at the top of the mountain."
       },
       {
         "ja": "このかばん、かわいいでしょう？",
         "en": "This bag is cute, isn't it?",
-        "id": "Tasnya lucu kan?"
+        "id": "This bag is cute, isn't it?"
       }
     ],
     "tags": [
@@ -2234,8 +2234,8 @@
     ],
     "notes": "Typical of weather forecasts. Said with rising intonation, it asks the listener to agree. Plain form: だろう (N4).",
     "meaning_id": "mungkin; sepertinya; ..., bukan?",
-    "formation_id": "Kata kerja-polos / i-Adj / na-Adj / Kata Benda + でしょう",
-    "notes_id": "Tipikal prakiraan cuaca. Dikatakan dengan intonasi meninggi, meminta pendengar untuk menyetujuinya. Bentuk biasa: だろう (N4)."
+    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + でしょう",
+    "notes_id": "Typical of weather forecasts. Said with rising intonation, it asks the listener to agree. Plain form: だろう (N4)."
   },
   {
     "id": "ku-naru-ni-naru",
@@ -2248,19 +2248,19 @@
       {
         "ja": "あたたかくなりましたね。",
         "en": "It's gotten warmer, hasn't it?",
-        "id": "Semakin hangat, bukan?"
+        "id": "It's gotten warmer, hasn't it?"
       },
       {
         "ja": "部屋がきれいになりました。",
         "furigana": "{部屋|へや}がきれいになりました。",
         "en": "The room has become clean.",
-        "id": "Ruangan menjadi bersih."
+        "id": "The room has become clean."
       },
       {
         "ja": "兄は来年、医者になります。",
         "furigana": "{兄|あに}は{来年|らいねん}、{医者|いしゃ}になります。",
         "en": "My older brother will become a doctor next year.",
-        "id": "Kakak laki-laki saya akan menjadi dokter tahun depan."
+        "id": "My older brother will become a doctor next year."
       }
     ],
     "tags": [
@@ -2268,8 +2268,8 @@
     ],
     "notes": "いい becomes よくなる. Often used in the past to describe a change that has happened: 大きくなりました.",
     "meaning_id": "menjadi; berubah menjadi",
-    "formation_id": "i-Adj-ku + なる / na-Adj + になる / Kata Benda + になる",
-    "notes_id": "いい menjadi よくなる. Sering digunakan di masa lalu untuk menggambarkan perubahan yang telah terjadi: 大きくなりました."
+    "formation_id": "i-Adj-ku + なる / na-Adj + になる / Noun + になる",
+    "notes_id": "いい becomes よくなる. Often used in the past to describe a change that has happened: 大きくなりました."
   },
   {
     "id": "ni-suru",
@@ -2283,19 +2283,19 @@
         "ja": "私はカレーにします。",
         "furigana": "{私|わたし}はカレーにします。",
         "en": "I'll have the curry.",
-        "id": "Saya pesan karinya."
+        "id": "I'll have the curry."
       },
       {
         "ja": "飲み物は何にしますか。",
         "furigana": "{飲|の}み{物|もの}は{何|なに}にしますか。",
         "en": "What would you like to drink?",
-        "id": "Apa yang ingin kamu minum?"
+        "id": "What would you like to drink?"
       },
       {
         "ja": "旅行は来月にしましょう。",
         "furigana": "{旅行|りょこう}は{来月|らいげつ}にしましょう。",
         "en": "Let's plan the trip for next month.",
-        "id": "Ayo rencanakan perjalanan bulan depan."
+        "id": "Let's plan the trip for next month."
       }
     ],
     "tags": [
@@ -2303,8 +2303,8 @@
     ],
     "notes": "Common when ordering food or picking from options. Past: 〜にしました (I decided on ...).",
     "meaning_id": "memutuskan; memilih (sesuatu)",
-    "formation_id": "Kata benda + にする",
-    "notes_id": "Biasa terjadi saat memesan makanan atau memilih dari pilihan. Sebelumnya: 〜にしました (Saya memutuskan ...)."
+    "formation_id": "Noun + にする",
+    "notes_id": "Common when ordering food or picking from options. Past: 〜にしました (I decided on ...)."
   },
   {
     "id": "mada-te-inai",
@@ -2318,19 +2318,19 @@
         "ja": "まだ昼ご飯を食べていません。",
         "furigana": "まだ{昼|ひる}ご{飯|はん}を{食|た}べていません。",
         "en": "I haven't eaten lunch yet.",
-        "id": "Saya belum makan siang."
+        "id": "I haven't eaten lunch yet."
       },
       {
         "ja": "「宿題はもうしましたか。」「いいえ、まだしていません。」",
         "furigana": "「{宿題|しゅくだい}はもうしましたか。」「いいえ、まだしていません。」",
         "en": "\"Have you done your homework yet?\" \"No, not yet.\"",
-        "id": "\"Apakah kamu sudah menyelesaikan pekerjaan rumahmu?\" \"Tidak, belum.\""
+        "id": "\"Have you done your homework yet?\" \"No, not yet.\""
       },
       {
         "ja": "電車はまだ来ていません。",
         "furigana": "{電車|でんしゃ}はまだ{来|き}ていません。",
         "en": "The train hasn't come yet.",
-        "id": "Keretanya belum juga datang."
+        "id": "The train hasn't come yet."
       }
     ],
     "tags": [
@@ -2340,7 +2340,7 @@
     "notes": "Use ていない, not ませんでした, for something that may still happen. The short answer is いいえ、まだです.",
     "meaning_id": "belum (melakukan sesuatu)",
     "formation_id": "まだ + Verb-te + いない / まだ + Verb-te + いません",
-    "notes_id": "Gunakan ていない, bukan ませんでした, untuk sesuatu yang mungkin masih terjadi. Jawaban singkatnya adalah いいえ、まだです."
+    "notes_id": "Use ていない, not ませんでした, for something that may still happen. The short answer is いいえ、まだです."
   },
   {
     "id": "mou-ta",
@@ -2354,19 +2354,19 @@
         "ja": "「もう晩ご飯を食べましたか。」「はい、もう食べました。」",
         "furigana": "「もう{晩|ばん}ご{飯|はん}を{食|た}べましたか。」「はい、もう{食|た}べました。」",
         "en": "\"Have you eaten dinner yet?\" \"Yes, I already have.\"",
-        "id": "\"Apakah kamu sudah makan malam?\" \"Ya, aku sudah melakukannya.\""
+        "id": "\"Have you eaten dinner yet?\" \"Yes, I already have.\""
       },
       {
         "ja": "妹はもう寝ました。",
         "furigana": "{妹|いもうと}はもう{寝|ね}ました。",
         "en": "My younger sister has already gone to bed.",
-        "id": "Adik perempuanku sudah tidur."
+        "id": "My younger sister has already gone to bed."
       },
       {
         "ja": "映画はもう始まりましたよ。",
         "furigana": "{映画|えいが}はもう{始|はじ}まりましたよ。",
         "en": "The movie has already started.",
-        "id": "Film telah dimulai."
+        "id": "The movie has already started."
       }
     ],
     "tags": [
@@ -2376,7 +2376,7 @@
     "notes": "In questions もう means 'yet'. With a negative verb, もう means 'no longer': もう食べません.",
     "meaning_id": "sudah (melakukan sesuatu); dalam pertanyaan: sudah ... belum?",
     "formation_id": "もう + Verb-ta / もう + Verb-stem + ました",
-    "notes_id": "Dalam pertanyaan もう berarti 'belum'. Dengan kata kerja negatif, もう berarti 'tidak lagi': もう食べません."
+    "notes_id": "In questions もう means 'yet'. With a negative verb, もう means 'no longer': もう食べません."
   },
   {
     "id": "amari-nai",
@@ -2390,19 +2390,19 @@
         "ja": "私はあまりテレビを見ません。",
         "furigana": "{私|わたし}はあまりテレビを{見|み}ません。",
         "en": "I don't watch much TV.",
-        "id": "Saya tidak banyak menonton TV."
+        "id": "I don't watch much TV."
       },
       {
         "ja": "このりんごはあまり甘くないです。",
         "furigana": "このりんごはあまり{甘|あま}くないです。",
         "en": "This apple isn't very sweet.",
-        "id": "Apel ini tidak terlalu manis."
+        "id": "This apple isn't very sweet."
       },
       {
         "ja": "今日はあまり忙しくありません。",
         "furigana": "{今日|きょう}はあまり{忙|いそが}しくありません。",
         "en": "I'm not very busy today.",
-        "id": "Saya tidak terlalu sibuk hari ini."
+        "id": "I'm not very busy today."
       }
     ],
     "tags": [
@@ -2412,7 +2412,7 @@
     "notes": "Always followed by a negative form. あまり好きじゃない is a softer way to say you dislike something.",
     "meaning_id": "tidak terlalu; tidak banyak; jarang",
     "formation_id": "あまり + Verb-nai / あまり + i-Adj-ku + ない / あまり + na-Adj + じゃない",
-    "notes_id": "Selalu diikuti dengan bentuk negatif. あまり好きじゃない adalah cara yang lebih lembut untuk mengatakan Anda tidak menyukai sesuatu."
+    "notes_id": "Always followed by a negative form. あまり好きじゃない is a softer way to say you dislike something."
   },
   {
     "id": "zenzen-nai",
@@ -2427,19 +2427,19 @@
         "ja": "この問題は全然わかりません。",
         "furigana": "この{問題|もんだい}は{全然|ぜんぜん}わかりません。",
         "en": "I don't understand this question at all.",
-        "id": "Saya tidak mengerti pertanyaan ini sama sekali."
+        "id": "I don't understand this question at all."
       },
       {
         "ja": "今日は全然寒くないです。",
         "furigana": "{今日|きょう}は{全然|ぜんぜん}{寒|さむ}くないです。",
         "en": "It's not cold at all today.",
-        "id": "Hari ini tidak dingin sama sekali."
+        "id": "It's not cold at all today."
       },
       {
         "ja": "弟は全然勉強しません。",
         "furigana": "{弟|おとうと}は{全然|ぜんぜん}{勉強|べんきょう}しません。",
         "en": "My younger brother doesn't study at all.",
-        "id": "Adikku tidak belajar sama sekali."
+        "id": "My younger brother doesn't study at all."
       }
     ],
     "tags": [
@@ -2449,7 +2449,7 @@
     "notes": "Stronger than あまり〜ない. In casual speech 全然 is sometimes used with positive words (全然大丈夫), but with a negative is the standard use.",
     "meaning_id": "sama sekali tidak",
     "formation_id": "全然 + Verb-nai / 全然 + i-Adj-ku + ない / 全然 + na-Adj + じゃない",
-    "notes_id": "Lebih kuat dari あまり〜ない. Dalam percakapan biasa 全然 terkadang digunakan dengan kata-kata positif (全然大丈夫), tetapi penggunaan standarnya adalah dengan kata negatif."
+    "notes_id": "Stronger than あまり〜ない. In casual speech 全然 is sometimes used with positive words (全然大丈夫), but with a negative is the standard use."
   },
   {
     "id": "dake",
@@ -2463,19 +2463,19 @@
         "ja": "財布に100円だけあります。",
         "furigana": "{財布|さいふ}に100{円|えん}だけあります。",
         "en": "I only have 100 yen in my wallet.",
-        "id": "Saya hanya punya 100 yen di dompet saya."
+        "id": "I only have 100 yen in my wallet."
       },
       {
         "ja": "朝はコーヒーだけ飲みます。",
         "furigana": "{朝|あさ}はコーヒーだけ{飲|の}みます。",
         "en": "In the morning I only have coffee.",
-        "id": "Di pagi hari saya hanya minum kopi."
+        "id": "In the morning I only have coffee."
       },
       {
         "ja": "日曜日だけ休みです。",
         "furigana": "{日曜日|にちようび}だけ{休|やす}みです。",
         "en": "Sunday is my only day off.",
-        "id": "Minggu adalah satu-satunya hari liburku."
+        "id": "Sunday is my only day off."
       }
     ],
     "tags": [
@@ -2483,8 +2483,8 @@
     ],
     "notes": "Neutral in tone. Compare しか〜ない (N4), which stresses that the amount is small.",
     "meaning_id": "hanya; sebatas",
-    "formation_id": "Kata Benda + だけ / Kata Kerja + だけ",
-    "notes_id": "Nadanya netral. Bandingkan しか〜ない (N4) yang menekankan bahwa jumlahnya kecil."
+    "formation_id": "Noun + だけ / Verb-dict + だけ",
+    "notes_id": "Neutral in tone. Compare しか〜ない (N4), which stresses that the amount is small."
   },
   {
     "id": "kurai-gurai",
@@ -2498,19 +2498,19 @@
         "ja": "駅まで歩いて10分ぐらいです。",
         "furigana": "{駅|えき}まで{歩|ある}いて10{分|ぷん}ぐらいです。",
         "en": "It's about a ten-minute walk to the station.",
-        "id": "Sekitar sepuluh menit berjalan kaki ke stasiun."
+        "id": "It's about a ten-minute walk to the station."
       },
       {
         "ja": "毎日2時間くらい勉強します。",
         "furigana": "{毎日|まいにち}2{時間|じかん}くらい{勉強|べんきょう}します。",
         "en": "I study for about two hours every day.",
-        "id": "Saya belajar sekitar dua jam setiap hari."
+        "id": "I study for about two hours every day."
       },
       {
         "ja": "このかばんは5000円ぐらいでした。",
         "furigana": "このかばんは5000{円|えん}ぐらいでした。",
         "en": "This bag was about 5,000 yen.",
-        "id": "Tas ini harganya sekitar 5.000 yen."
+        "id": "This bag was about 5,000 yen."
       }
     ],
     "tags": [
@@ -2519,8 +2519,8 @@
     ],
     "notes": "Used with amounts and durations. For a point in time (around three o'clock), use ごろ: 3時ごろ.",
     "meaning_id": "sekitar; kira-kira (jumlah atau durasi)",
-    "formation_id": "Kata Benda + くらい / Kata Benda + ぐらい",
-    "notes_id": "Digunakan dengan jumlah dan jangka waktu. Untuk waktu tertentu (sekitar jam tiga), gunakan ごろ: 3時ごろ."
+    "formation_id": "Noun + くらい / Noun + ぐらい",
+    "notes_id": "Used with amounts and durations. For a point in time (around three o'clock), use ごろ: 3時ごろ."
   },
   {
     "id": "goro",
@@ -2534,19 +2534,19 @@
         "ja": "毎晩11時ごろ寝ます。",
         "furigana": "{毎晩|まいばん}11{時|じ}ごろ{寝|ね}ます。",
         "en": "I go to bed around eleven every night.",
-        "id": "Saya tidur sekitar jam sebelas setiap malam."
+        "id": "I go to bed around eleven every night."
       },
       {
         "ja": "4月ごろ、桜が咲きます。",
         "furigana": "4{月|がつ}ごろ、{桜|さくら}が{咲|さ}きます。",
         "en": "The cherry blossoms bloom around April.",
-        "id": "Bunga sakura mekar sekitar bulan April."
+        "id": "The cherry blossoms bloom around April."
       },
       {
         "ja": "夕方6時ごろに家に帰ります。",
         "furigana": "{夕方|ゆうがた}6{時|じ}ごろに{家|いえ}に{帰|かえ}ります。",
         "en": "I get home around six in the evening.",
-        "id": "Saya sampai di rumah sekitar jam enam sore."
+        "id": "I get home around six in the evening."
       }
     ],
     "tags": [
@@ -2554,8 +2554,8 @@
     ],
     "notes": "Attaches to clock times, dates and months. に after ごろ is optional: 7時ごろ(に)起きます.",
     "meaning_id": "sekitar; kira-kira (waktu tertentu)",
-    "formation_id": "Kata Benda + ごろ",
-    "notes_id": "Menempel pada waktu jam, tanggal dan bulan. に setelah ごろ bersifat opsional: 7時ごろ(に)起きます."
+    "formation_id": "Noun + ごろ",
+    "notes_id": "Attaches to clock times, dates and months. に after ごろ is optional: 7時ごろ(に)起きます."
   },
   {
     "id": "nani-mo-nai-dare-mo-nai",
@@ -2570,19 +2570,19 @@
         "ja": "けさは何も食べませんでした。",
         "furigana": "けさは{何|なに}も{食|た}べませんでした。",
         "en": "I didn't eat anything this morning.",
-        "id": "Saya tidak makan apa pun pagi ini."
+        "id": "I didn't eat anything this morning."
       },
       {
         "ja": "教室にはだれもいません。",
         "furigana": "{教室|きょうしつ}にはだれもいません。",
         "en": "There's nobody in the classroom.",
-        "id": "Tidak ada seorang pun di kelas."
+        "id": "There's nobody in the classroom."
       },
       {
         "ja": "冷蔵庫の中には何もありません。",
         "furigana": "{冷蔵庫|れいぞうこ}の{中|なか}には{何|なに}もありません。",
         "en": "There's nothing in the fridge.",
-        "id": "Tidak ada apa pun di lemari es."
+        "id": "There's nothing in the fridge."
       }
     ],
     "tags": [
@@ -2590,8 +2590,8 @@
     ],
     "notes": "With places, a particle comes before も: どこにも / どこへも行きません (go nowhere). 誰 is often written in hiragana: だれ.",
     "meaning_id": "tidak ada apa-apa; tidak seorang pun",
-    "formation_id": "何も + Kata Kerja-nai / 誰も + Kata Kerja-nai",
-    "notes_id": "Untuk tempat, sebuah partikel muncul sebelum も: どこにも / どこへも行きません (tidak kemana-mana). 誰 sering ditulis dalam hiragana: だれ."
+    "formation_id": "何も + Verb-nai / 誰も + Verb-nai",
+    "notes_id": "With places, a particle comes before も: どこにも / どこへも行きません (go nowhere). 誰 is often written in hiragana: だれ."
   },
   {
     "id": "nani-ka-dare-ka-doko-ka",
@@ -2606,19 +2606,19 @@
         "ja": "何か飲みますか。",
         "furigana": "{何|なに}か{飲|の}みますか。",
         "en": "Would you like something to drink?",
-        "id": "Apakah Anda ingin minum sesuatu?"
+        "id": "Would you like something to drink?"
       },
       {
         "ja": "だれか来ましたよ。",
         "furigana": "だれか{来|き}ましたよ。",
         "en": "Someone's here.",
-        "id": "Seseorang di sini."
+        "id": "Someone's here."
       },
       {
         "ja": "夏休みにどこかへ行きましたか。",
         "furigana": "{夏休|なつやす}みにどこかへ{行|い}きましたか。",
         "en": "Did you go anywhere during summer vacation?",
-        "id": "Apakah Anda pergi ke suatu tempat selama liburan musim panas?"
+        "id": "Did you go anywhere during summer vacation?"
       }
     ],
     "tags": [
@@ -2626,8 +2626,8 @@
     ],
     "notes": "Question word + か gives 'some-' words; question word + も + negative gives 'no-' words. が and を after 何か / だれか are often dropped.",
     "meaning_id": "sesuatu; seseorang; suatu tempat",
-    "formation_id": "Kata tanya + か",
-    "notes_id": "Kata tanya + か menghasilkan kata 'beberapa-'; kata tanya + も + negatif menghasilkan kata 'tidak-'. が dan を setelah 何か / だれか sering dihilangkan."
+    "formation_id": "Question word + か",
+    "notes_id": "Question word + か gives 'some-' words; question word + も + negative gives 'no-' words. が and を after 何か / だれか are often dropped."
   },
   {
     "id": "kore-sore-are-dore",
@@ -2641,18 +2641,18 @@
         "ja": "これは私の辞書です。",
         "furigana": "これは{私|わたし}の{辞書|じしょ}です。",
         "en": "This is my dictionary.",
-        "id": "Ini adalah kamus saya."
+        "id": "This is my dictionary."
       },
       {
         "ja": "それは何ですか。",
         "furigana": "それは{何|なに}ですか。",
         "en": "What is that?",
-        "id": "Apa itu?"
+        "id": "What is that?"
       },
       {
         "ja": "「あなたのかさはどれですか。」「あれです。」",
         "en": "\"Which one is your umbrella?\" \"That one over there.\"",
-        "id": "\"Payungmu yang mana?\" \"Yang di sana.\""
+        "id": "\"Which one is your umbrella?\" \"That one over there.\""
       }
     ],
     "tags": [
@@ -2661,7 +2661,7 @@
     "notes": "こ = near the speaker, そ = near the listener, あ = away from both, ど = question. They stand alone; as a subject どれ takes が, not は.",
     "meaning_id": "ini; itu (dekat lawan bicara); itu (jauh); yang mana",
     "formation_id": "これ / それ / あれ / どれ",
-    "notes_id": "こ = dekat pembicara, そ = dekat pendengar, あ = jauh dari keduanya, ど = pertanyaan. Mereka berdiri sendiri; sebagai subjek どれ mengambil が, bukan は."
+    "notes_id": "こ = near the speaker, そ = near the listener, あ = away from both, ど = question. They stand alone; as a subject どれ takes が, not は."
   },
   {
     "id": "kono-sono-ano-dono",
@@ -2674,19 +2674,19 @@
       {
         "ja": "このケーキはおいしいです。",
         "en": "This cake is delicious.",
-        "id": "Kue ini enak."
+        "id": "This cake is delicious."
       },
       {
         "ja": "その本はだれのですか。",
         "furigana": "その{本|ほん}はだれのですか。",
         "en": "Whose book is that?",
-        "id": "Buku siapa itu?"
+        "id": "Whose book is that?"
       },
       {
         "ja": "「どの人が先生ですか。」「あの人です。」",
         "furigana": "「どの{人|ひと}が{先生|せんせい}ですか。」「あの{人|ひと}です。」",
         "en": "\"Which person is the teacher?\" \"That person over there.\"",
-        "id": "\"Orang yang mana gurunya?\" \"Orang di sana itu.\""
+        "id": "\"Which person is the teacher?\" \"That person over there.\""
       }
     ],
     "tags": [
@@ -2694,8 +2694,8 @@
     ],
     "notes": "Always followed by a noun: この本, never この alone. これ / それ / あれ / どれ are used when there is no noun.",
     "meaning_id": "ini; itu (dekat lawan bicara); itu (jauh); yang mana (di depan kata benda)",
-    "formation_id": "この / その / あの / どの + Kata Benda",
-    "notes_id": "Selalu diikuti oleh kata benda: この本, tidak pernah この sendirian. これ / それ / あれ / どれ digunakan ketika tidak ada kata benda."
+    "formation_id": "この / その / あの / どの + Noun",
+    "notes_id": "Always followed by a noun: この本, never この alone. これ / それ / あれ / どれ are used when there is no noun."
   },
   {
     "id": "koko-soko-asoko-doko",
@@ -2709,18 +2709,18 @@
         "ja": "ここは私の学校です。",
         "furigana": "ここは{私|わたし}の{学校|がっこう}です。",
         "en": "This is my school.",
-        "id": "Ini sekolahku."
+        "id": "This is my school."
       },
       {
         "ja": "トイレはあそこです。",
         "en": "The restroom is over there.",
-        "id": "Toiletnya ada di sana."
+        "id": "The restroom is over there."
       },
       {
         "ja": "すみません、駅はどこですか。",
         "furigana": "すみません、{駅|えき}はどこですか。",
         "en": "Excuse me, where is the station?",
-        "id": "Permisi, dimana stasiunnya?"
+        "id": "Excuse me, where is the station?"
       }
     ],
     "tags": [
@@ -2729,7 +2729,7 @@
     "notes": "こちら / そちら / あちら / どちら are politer versions: お国はどちらですか (Where are you from?).",
     "meaning_id": "di sini; di situ; di sana; di mana",
     "formation_id": "ここ / そこ / あそこ / どこ",
-    "notes_id": "こちら / そちら / あちら / どちら adalah versi yang lebih sopan: お国はどちらですか (Dari mana asalmu?)."
+    "notes_id": "こちら / そちら / あちら / どちら are politer versions: お国はどちらですか (Where are you from?)."
   },
   {
     "id": "ku-nai-katta-ku-nakatta",
@@ -2743,19 +2743,19 @@
         "ja": "この部屋はあまり広くないです。",
         "furigana": "この{部屋|へや}はあまり{広|ひろ}くないです。",
         "en": "This room isn't very big.",
-        "id": "Ruangan ini tidak terlalu besar."
+        "id": "This room isn't very big."
       },
       {
         "ja": "きのうのテストは難しかったです。",
         "furigana": "きのうのテストは{難|むずか}しかったです。",
         "en": "Yesterday's test was difficult.",
-        "id": "Ujian kemarin sulit."
+        "id": "Yesterday's test was difficult."
       },
       {
         "ja": "先週見た映画はおもしろくなかったです。",
         "furigana": "{先週|せんしゅう}{見|み}た{映画|えいが}はおもしろくなかったです。",
         "en": "The movie I saw last week wasn't interesting.",
-        "id": "Film yang saya tonton minggu lalu tidak menarik."
+        "id": "The movie I saw last week wasn't interesting."
       }
     ],
     "tags": [
@@ -2765,8 +2765,8 @@
     ],
     "notes": "高い→高くない, 高かった, 高くなかった. Add です to be polite. いい is irregular: よくない, よかった, よくなかった.",
     "meaning_id": "bentuk negatif dan lampau kata sifat-i",
-    "formation_id": "i-Adj batang + くない / i-Adj batang + かった / i-Adj batang + くなかった",
-    "notes_id": "高い→高くない, 高かった,高くなかった. Tambahkan です untuk bersikap sopan. いい tidak beraturan: よくない, よかった, よくなかった."
+    "formation_id": "i-Adj stem + くない / i-Adj stem + かった / i-Adj stem + くなかった",
+    "notes_id": "高い→高くない, 高かった, 高くなかった. Add です to be polite. いい is irregular: よくない, よかった, よくなかった."
   },
   {
     "id": "na-na-adjective",
@@ -2780,19 +2780,19 @@
         "ja": "京都は有名な町です。",
         "furigana": "{京都|きょうと}は{有名|ゆうめい}な{町|まち}です。",
         "en": "Kyoto is a famous city.",
-        "id": "Kyoto adalah kota yang terkenal."
+        "id": "Kyoto is a famous city."
       },
       {
         "ja": "きのうは暇でした。",
         "furigana": "きのうは{暇|ひま}でした。",
         "en": "I was free yesterday.",
-        "id": "Saya bebas kemarin."
+        "id": "I was free yesterday."
       },
       {
         "ja": "この部屋はあまり静かではありません。",
         "furigana": "この{部屋|へや}はあまり{静|しず}かではありません。",
         "en": "This room isn't very quiet.",
-        "id": "Ruangan ini tidak terlalu sepi."
+        "id": "This room isn't very quiet."
       }
     ],
     "tags": [
@@ -2800,8 +2800,8 @@
     ],
     "notes": "Before a noun, add な: 静かな部屋. At the end of a sentence they change like nouns. きれい and きらい end in い but are な-adjectives.",
     "meaning_id": "kata sifat-na: menggunakan な sebelum kata benda dan です/だ di akhir kalimat",
-    "formation_id": "na-Adj + な + Kata Benda / na-Adj + です / na-Adj + ではありません / na-Adj + でした",
-    "notes_id": "Sebelum kata benda, tambahkan な: 静かな部屋. Di akhir kalimat mereka berubah seperti kata benda. きれい dan きらい diakhiri dengan い tetapi merupakan kata sifat な."
+    "formation_id": "na-Adj + な + Noun / na-Adj + です / na-Adj + ではありません / na-Adj + でした",
+    "notes_id": "Before a noun, add な: 静かな部屋. At the end of a sentence they change like nouns. きれい and きらい end in い but are な-adjectives."
   },
   {
     "id": "kute-de",
@@ -2815,19 +2815,19 @@
         "ja": "この店は安くておいしいです。",
         "furigana": "この{店|みせ}は{安|やす}くておいしいです。",
         "en": "This restaurant is cheap and good.",
-        "id": "Restoran ini murah dan bagus."
+        "id": "This restaurant is cheap and good."
       },
       {
         "ja": "私の町は静かできれいです。",
         "furigana": "{私|わたし}の{町|まち}は{静|しず}かできれいです。",
         "en": "My town is quiet and clean.",
-        "id": "Kota saya tenang dan bersih."
+        "id": "My town is quiet and clean."
       },
       {
         "ja": "兄は大学生で、妹は高校生です。",
         "furigana": "{兄|あに}は{大学生|だいがくせい}で、{妹|いもうと}は{高校生|こうこうせい}です。",
         "en": "My older brother is a university student, and my younger sister is a high school student.",
-        "id": "Kakak laki-laki saya adalah seorang mahasiswa, dan adik perempuan saya adalah seorang siswa SMA."
+        "id": "My older brother is a university student, and my younger sister is a high school student."
       }
     ],
     "tags": [
@@ -2836,8 +2836,8 @@
     ],
     "notes": "いい becomes よくて. Join qualities that point the same way (both good or both bad); for a contrast, use が instead.",
     "meaning_id": "dan (menghubungkan kata sifat atau kata benda)",
-    "formation_id": "i-Adj-ku + て / na-Adj + で / Kata Benda + で",
-    "notes_id": "いい menjadi よくて. Gabungkan kualitas-kualitas yang menunjukkan hal yang sama (baik atau keduanya buruk); sebaliknya, gunakan が sebagai gantinya."
+    "formation_id": "i-Adj-ku + て / na-Adj + で / Noun + で",
+    "notes_id": "いい becomes よくて. Join qualities that point the same way (both good or both bad); for a contrast, use が instead."
   },
   {
     "id": "to-iu-named",
@@ -2851,19 +2851,19 @@
         "ja": "これは「すきやき」という料理です。",
         "furigana": "これは「すきやき」という{料理|りょうり}です。",
         "en": "This is a dish called sukiyaki.",
-        "id": "Ini adalah hidangan yang disebut sukiyaki."
+        "id": "This is a dish called sukiyaki."
       },
       {
         "ja": "「さくら」という店でアルバイトをしています。",
         "furigana": "「さくら」という{店|みせ}でアルバイトをしています。",
         "en": "I work part-time at a shop called Sakura.",
-        "id": "Saya bekerja paruh waktu di sebuah toko bernama Sakura."
+        "id": "I work part-time at a shop called Sakura."
       },
       {
         "ja": "山田さんという人から電話がありました。",
         "furigana": "{山田|やまだ}さんという{人|ひと}から{電話|でんわ}がありました。",
         "en": "There was a call from someone named Yamada.",
-        "id": "Ada telepon dari seseorang bernama Yamada."
+        "id": "There was a call from someone named Yamada."
       }
     ],
     "tags": [
@@ -2871,7 +2871,7 @@
     ],
     "notes": "Introduces a name the listener may not know.",
     "meaning_id": "bernama; yang disebut",
-    "formation_id": "Kata Benda + という + Kata Benda",
-    "notes_id": "Memperkenalkan nama yang mungkin tidak diketahui pendengar."
+    "formation_id": "Noun + という + Noun",
+    "notes_id": "Introduces a name the listener may not know."
   }
 ]
