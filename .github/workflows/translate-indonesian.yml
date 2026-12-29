@@ -1,0 +1,32 @@
+name: Complete Indonesian translations
+on:
+  push:
+    branches: [upgrade-indonesia-kanji-grammar]
+    paths:
+      - 'scripts/translate_indonesian.py'
+      - '.github/workflows/translate-indonesian.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  translate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Generate Indonesian fields
+        run: python scripts/translate_indonesian.py
+      - name: Commit translated data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add n1.json n2.json n3.json n4.json n5.json data/grammar
+          if git diff --cached --quiet; then
+            echo "No translation changes"
+          else
+            git commit -m "Complete Indonesian vocabulary and grammar translations"
+            git push
+          fi
