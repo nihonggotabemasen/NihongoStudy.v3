@@ -1801,19 +1801,19 @@
         "ja": "もう少しゆっくり話してほしいです。",
         "furigana": "もう{少|すこ}しゆっくり{話|はな}してほしいです。",
         "en": "I'd like you to speak a little more slowly.",
-        "id": "I'd like you to speak a little more slowly."
+        "id": "Saya ingin kamu berbicara sedikit lebih pelan."
       },
       {
         "ja": "この話は誰にも言わないでほしい。",
         "furigana": "この{話|はなし}は{誰|だれ}にも{言|い}わないでほしい。",
         "en": "I don't want you to tell anyone about this.",
-        "id": "I don't want you to tell anyone about this."
+        "id": "Saya tidak ingin kamu memberi tahu siapa pun tentang hal ini."
       },
       {
         "ja": "早く春が来てほしいなあ。",
         "furigana": "{早|はや}く{春|はる}が{来|き}てほしいなあ。",
         "en": "I wish spring would hurry up and come.",
-        "id": "I wish spring would hurry up and come."
+        "id": "Saya berharap musim semi segera datang."
       }
     ],
     "tags": [
@@ -1822,8 +1822,8 @@
     ],
     "notes": "The person you want to act is marked with に. Said to a superior it can sound demanding; 〜ていただきたいです is more polite.",
     "meaning_id": "ingin orang lain melakukan sesuatu",
-    "formation_id": "Verb-te + ほしい / Verb-nai + で + ほしい",
-    "notes_id": "The person you want to act is marked with に. Said to a superior it can sound demanding; 〜ていただきたいです is more polite."
+    "formation_id": "Kata kerja bentuk て + ほしい / kata kerja bentuk ない + で + ほしい",
+    "notes_id": "Orang yang diharapkan melakukan tindakan ditandai dengan partikel に. Jika diucapkan kepada atasan, pola ini dapat terdengar menuntut. Bentuk yang lebih sopan adalah 〜ていただきたいです."
   },
   {
     "id": "tagaru",
@@ -1837,19 +1837,19 @@
         "ja": "子どもたちは外で遊びたがっている。",
         "furigana": "{子|こ}どもたちは{外|そと}で{遊|あそ}びたがっている。",
         "en": "The children want to play outside.",
-        "id": "The children want to play outside."
+        "id": "Anak-anak ingin bermain di luar."
       },
       {
         "ja": "弟はいつも私のゲームをやりたがる。",
         "furigana": "{弟|おとうと}はいつも{私|わたし}のゲームをやりたがる。",
         "en": "My little brother always wants to play my games.",
-        "id": "My little brother always wants to play my games."
+        "id": "Adik laki-laki saya selalu ingin memainkan permainan saya."
       },
       {
         "ja": "犬が散歩に行きたがっています。",
         "furigana": "{犬|いぬ}が{散歩|さんぽ}に{行|い}きたがっています。",
         "en": "The dog wants to go for a walk.",
-        "id": "The dog wants to go for a walk."
+        "id": "Anjing itu ingin diajak jalan-jalan."
       }
     ],
     "tags": [
@@ -1857,8 +1857,8 @@
     ],
     "notes": "Used for other people, since you can't directly know their wishes. Current wishes are usually expressed with 〜たがっている.",
     "meaning_id": "menunjukkan keinginan orang lain untuk melakukan sesuatu",
-    "formation_id": "Verb-stem + たがる",
-    "notes_id": "Used for other people, since you can't directly know their wishes. Current wishes are usually expressed with 〜たがっている."
+    "formation_id": "Akar kata kerja + たがる",
+    "notes_id": "Digunakan untuk menyatakan keinginan orang lain karena kita tidak dapat mengetahui keinginan mereka secara langsung. Keinginan yang sedang dirasakan biasanya dinyatakan dengan 〜たがっている."
   },
   {
     "id": "garu",
@@ -1872,19 +1872,19 @@
         "ja": "妹は暗い所を怖がる。",
         "furigana": "{妹|いもうと}は{暗|くら}い{所|ところ}を{怖|こわ}がる。",
         "en": "My little sister is scared of dark places.",
-        "id": "My little sister is scared of dark places."
+        "id": "Adik perempuan saya takut tempat yang gelap."
       },
       {
         "ja": "祖母は孫に会えなくて寂しがっている。",
         "furigana": "{祖母|そぼ}は{孫|まご}に{会|あ}えなくて{寂|さび}しがっている。",
         "en": "My grandmother is lonely because she can't see her grandchildren.",
-        "id": "My grandmother is lonely because she can't see her grandchildren."
+        "id": "Nenek saya kesepian karena tidak bisa bertemu cucu-cucunya."
       },
       {
         "ja": "息子は新しい自転車をほしがっている。",
         "furigana": "{息子|むすこ}は{新|あたら}しい{自転車|じてんしゃ}をほしがっている。",
         "en": "My son wants a new bicycle.",
-        "id": "My son wants a new bicycle."
+        "id": "Anak laki-laki saya menginginkan sepeda baru."
       }
     ],
     "tags": [
@@ -1893,8 +1893,8 @@
     ],
     "notes": "Turns feeling adjectives (怖い, 寂しい, ほしい) into verbs describing how others seem to feel. The object of the feeling takes を.",
     "meaning_id": "menunjukkan atau memperlihatkan perasaan tertentu",
-    "formation_id": "i-Adj stem / na-Adj + がる",
-    "notes_id": "Turns feeling adjectives (怖い, 寂しい, ほしい) into verbs describing how others seem to feel. The object of the feeling takes を."
+    "formation_id": "Akar kata sifat-i / kata sifat-na + がる",
+    "notes_id": "Mengubah kata sifat yang menyatakan perasaan, seperti 怖い (takut), 寂しい (kesepian), dan ほしい (menginginkan), menjadi kata kerja untuk menggambarkan perasaan orang lain. Objek perasaan menggunakan partikel を."
   },
   {
     "id": "kamo-shirenai",
@@ -1908,19 +1908,19 @@
         "ja": "午後から雨が降るかもしれません。",
         "furigana": "{午後|ごご}から{雨|あめ}が{降|ふ}るかもしれません。",
         "en": "It might rain in the afternoon.",
-        "id": "It might rain in the afternoon."
+        "id": "Mungkin sore nanti akan turun hujan."
       },
       {
         "ja": "かぎがない。電車の中で落としたかもしれない。",
         "furigana": "かぎがない。{電車|でんしゃ}の{中|なか}で{落|お}としたかもしれない。",
         "en": "My keys are gone. I might have dropped them on the train.",
-        "id": "My keys are gone. I might have dropped them on the train."
+        "id": "Kunci saya hilang. Mungkin terjatuh di kereta."
       },
       {
         "ja": "その話は本当かもしれない。",
         "furigana": "その{話|はなし}は{本当|ほんとう}かもしれない。",
         "en": "That story might be true.",
-        "id": "That story might be true."
+        "id": "Cerita itu mungkin benar."
       }
     ],
     "tags": [
@@ -1929,8 +1929,8 @@
     ],
     "notes": "About 50% certainty or less. In casual speech it is often shortened to かも.",
     "meaning_id": "mungkin; barangkali; bisa jadi",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + かもしれない",
-    "notes_id": "About 50% certainty or less. In casual speech it is often shortened to かも."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + かもしれない",
+    "notes_id": "Menunjukkan kemungkinan dengan tingkat kepastian sekitar 50% atau kurang. Dalam percakapan santai sering disingkat menjadi かも."
   },
   {
     "id": "darou",
@@ -1944,19 +1944,19 @@
         "ja": "明日はたぶん晴れるだろう。",
         "furigana": "{明日|あした}はたぶん{晴|は}れるだろう。",
         "en": "It will probably be sunny tomorrow.",
-        "id": "It will probably be sunny tomorrow."
+        "id": "Besok kemungkinan besar cuacanya cerah."
       },
       {
         "ja": "彼女はもう家に着いただろう。",
         "furigana": "{彼女|かのじょ}はもう{家|いえ}に{着|つ}いただろう。",
         "en": "She has probably gotten home by now.",
-        "id": "She has probably gotten home by now."
+        "id": "Dia mungkin sudah sampai di rumah sekarang."
       },
       {
         "ja": "この問題は子どもには難しいだろうと思います。",
         "furigana": "この{問題|もんだい}は{子|こ}どもには{難|むずか}しいだろうと{思|おも}います。",
         "en": "I think this problem is probably too hard for children.",
-        "id": "I think this problem is probably too hard for children."
+        "id": "Saya pikir soal ini mungkin terlalu sulit untuk anak-anak."
       }
     ],
     "tags": [
@@ -1964,8 +1964,8 @@
     ],
     "notes": "Common in writing and in men's casual speech; でしょう is the polite form. Often used with たぶん or きっと, or as 〜だろうと思う.",
     "meaning_id": "mungkin; kurasa; bentuk biasa dari でしょう",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + だろう",
-    "notes_id": "Common in writing and in men's casual speech; でしょう is the polite form. Often used with たぶん or きっと, or as 〜だろうと思う."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + だろう",
+    "notes_id": "Umum digunakan dalam tulisan dan percakapan santai laki-laki; bentuk sopannya adalah でしょう. Sering digunakan bersama たぶん atau きっと, atau dalam pola 〜だろうと思う."
   },
   {
     "id": "hazu-da",
@@ -1979,19 +1979,19 @@
         "ja": "荷物は明日届くはずです。",
         "furigana": "{荷物|にもつ}は{明日|あした}{届|とど}くはずです。",
         "en": "The package should arrive tomorrow.",
-        "id": "The package should arrive tomorrow."
+        "id": "Paket itu seharusnya tiba besok."
       },
       {
         "ja": "彼は十年もアメリカに住んでいたから、英語が上手なはずだ。",
         "furigana": "{彼|かれ}は{十|じゅう}{年|ねん}もアメリカに{住|す}んでいたから、{英語|えいご}が{上手|じょうず}なはずだ。",
         "en": "He lived in America for ten years, so his English should be good.",
-        "id": "He lived in America for ten years, so his English should be good."
+        "id": "Dia pernah tinggal di Amerika selama sepuluh tahun, jadi bahasa Inggrisnya seharusnya bagus."
       },
       {
         "ja": "おかしいな。かぎはここに置いたはずなのに。",
         "furigana": "おかしいな。かぎはここに{置|お}いたはずなのに。",
         "en": "That's strange. I'm sure I put the keys here.",
-        "id": "That's strange. I'm sure I put the keys here."
+        "id": "Aneh. Saya yakin tadi meletakkan kunci di sini."
       }
     ],
     "tags": [
@@ -1999,8 +1999,8 @@
     ],
     "notes": "A confident expectation based on facts or logic, not a guess. It does not mean 'should' as a duty.",
     "meaning_id": "seharusnya; mestinya (berdasarkan alasan atau perkiraan)",
-    "formation_id": "Verb-plain / i-Adj + はずだ / na-Adj + な + はずだ / Noun + の + はずだ",
-    "notes_id": "A confident expectation based on facts or logic, not a guess. It does not mean 'should' as a duty."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + はずだ / kata sifat-na + な + はずだ / nomina + の + はずだ",
+    "notes_id": "Menyatakan harapan atau dugaan yang cukup yakin berdasarkan fakta atau logika, bukan sekadar tebakan. Tidak berarti 'seharusnya' dalam konteks kewajiban."
   },
   {
     "id": "hazu-ga-nai",
@@ -2014,19 +2014,19 @@
         "ja": "あんなにまじめな人がうそをつくはずがない。",
         "furigana": "あんなにまじめな{人|ひと}がうそをつくはずがない。",
         "en": "There's no way someone that earnest would lie.",
-        "id": "There's no way someone that earnest would lie."
+        "id": "Tidak mungkin orang yang begitu tulus berbohong."
       },
       {
         "ja": "今日は日曜日だから、銀行が開いているはずがない。",
         "furigana": "{今日|きょう}は{日曜日|にちようび}だから、{銀行|ぎんこう}が{開|あ}いているはずがない。",
         "en": "It's Sunday, so the bank can't be open.",
-        "id": "It's Sunday, so the bank can't be open."
+        "id": "Hari ini hari Minggu, jadi bank tidak mungkin buka."
       },
       {
         "ja": "かぎはちゃんとかけたから、ドアが開いているはずがない。",
         "furigana": "かぎはちゃんとかけたから、ドアが{開|あ}いているはずがない。",
         "en": "I definitely locked it, so there's no way the door is open.",
-        "id": "I definitely locked it, so there's no way the door is open."
+        "id": "Saya yakin sudah menguncinya, jadi tidak mungkin pintunya terbuka."
       }
     ],
     "tags": [
@@ -2035,8 +2035,8 @@
     ],
     "notes": "Strong denial based on reasoning. 〜ないはずだ ('should not be') is a milder expectation.",
     "meaning_id": "tidak mungkin; mustahil",
-    "formation_id": "Verb-plain / i-Adj + はずがない / na-Adj + な + はずがない / Noun + の + はずがない",
-    "notes_id": "Strong denial based on reasoning. 〜ないはずだ ('should not be') is a milder expectation."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + はずがない / kata sifat-na + な + はずがない / nomina + の + はずがない",
+    "notes_id": "Menyatakan penyangkalan kuat berdasarkan alasan atau logika. 〜ないはずだ ('seharusnya tidak') merupakan dugaan yang lebih lunak."
   },
   {
     "id": "n-desu-no-desu",
@@ -2050,19 +2050,19 @@
         "ja": "どうしたんですか。顔色が悪いですよ。",
         "furigana": "どうしたんですか。{顔色|かおいろ}が{悪|わる}いですよ。",
         "en": "What's the matter? You look pale.",
-        "id": "What's the matter? You look pale."
+        "id": "Ada apa? Wajahmu terlihat pucat."
       },
       {
         "ja": "すみません、遅れました。電車が止まっていたんです。",
         "furigana": "すみません、{遅|おく}れました。{電車|でんしゃ}が{止|と}まっていたんです。",
         "en": "Sorry I'm late. The trains had stopped.",
-        "id": "Sorry I'm late. The trains had stopped."
+        "id": "Maaf saya terlambat. Keretanya tadi berhenti beroperasi."
       },
       {
         "ja": "日本語で手紙を書きたいんですが、手伝ってくれませんか。",
         "furigana": "{日本語|にほんご}で{手紙|てがみ}を{書|か}きたいんですが、{手伝|てつだ}ってくれませんか。",
         "en": "I want to write a letter in Japanese. Could you help me?",
-        "id": "I want to write a letter in Japanese. Could you help me?"
+        "id": "Saya ingin menulis surat dalam bahasa Jepang. Bisakah kamu membantu saya?"
       }
     ],
     "tags": [
@@ -2071,8 +2071,8 @@
     ],
     "notes": "Adds a sense of explaining a situation or asking for the background. Casual forms are 〜んだ and 〜の. Overusing it can sound pushy.",
     "meaning_id": "sebenarnya ...; digunakan untuk menjelaskan atau meminta penjelasan",
-    "formation_id": "Verb-plain / i-Adj + んです / na-Adj + な + んです / Noun + な + んです",
-    "notes_id": "Adds a sense of explaining a situation or asking for the background. Casual forms are 〜んだ and 〜の. Overusing it can sound pushy."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + んです / kata sifat-na + な + んです / nomina + な + んです",
+    "notes_id": "Memberi nuansa penjelasan tentang suatu keadaan atau meminta penjelasan latar belakang. Bentuk santainya adalah 〜んだ dan 〜の. Jika terlalu sering digunakan, pembicara dapat terdengar memaksa."
   },
   {
     "id": "ka-dou-ka",
@@ -2086,19 +2086,19 @@
         "ja": "明日行けるかどうか、まだ分かりません。",
         "furigana": "{明日|あした}{行|い}けるかどうか、まだ{分|わ}かりません。",
         "en": "I don't know yet whether I can go tomorrow.",
-        "id": "I don't know yet whether I can go tomorrow."
+        "id": "Saya belum tahu apakah besok bisa pergi atau tidak."
       },
       {
         "ja": "この服が似合うかどうか、ちょっと着てみます。",
         "furigana": "この{服|ふく}が{似合|にあ}うかどうか、ちょっと{着|き}てみます。",
         "en": "I'll try this on to see whether it suits me.",
-        "id": "I'll try this on to see whether it suits me."
+        "id": "Saya akan mencoba pakaian ini untuk melihat apakah cocok atau tidak."
       },
       {
         "ja": "そのレストランがおいしいかどうか、友達に聞いてみよう。",
         "furigana": "そのレストランがおいしいかどうか、{友達|ともだち}に{聞|き}いてみよう。",
         "en": "I'll ask my friend whether that restaurant is any good.",
-        "id": "I'll ask my friend whether that restaurant is any good."
+        "id": "Saya akan bertanya kepada teman apakah restoran itu bagus atau tidak."
       }
     ],
     "tags": [
@@ -2106,8 +2106,8 @@
     ],
     "notes": "Embeds a yes-no question in a sentence. For questions with a question word, use 〜か alone (何時に来るか).",
     "meaning_id": "apakah ... atau tidak",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + かどうか",
-    "notes_id": "Embeds a yes-no question in a sentence. For questions with a question word, use 〜か alone (何時に来るか)."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + かどうか",
+    "notes_id": "Menyisipkan pertanyaan ya-atau-tidak ke dalam sebuah kalimat. Untuk pertanyaan yang memakai kata tanya, gunakan 〜か saja, misalnya 何時に来るか (jam berapa datang)."
   },
   {
     "id": "ka-embedded-question",
@@ -2121,19 +2121,19 @@
         "ja": "会議が何時に始まるか、教えてください。",
         "furigana": "{会議|かいぎ}が{何|なん}{時|じ}に{始|はじ}まるか、{教|おし}えてください。",
         "en": "Please tell me what time the meeting starts.",
-        "id": "Please tell me what time the meeting starts."
+        "id": "Tolong beri tahu saya rapat dimulai pukul berapa."
       },
       {
         "ja": "どこで財布をなくしたか、覚えていません。",
         "furigana": "どこで{財布|さいふ}をなくしたか、{覚|おぼ}えていません。",
         "en": "I don't remember where I lost my wallet.",
-        "id": "I don't remember where I lost my wallet."
+        "id": "Saya tidak ingat di mana saya kehilangan dompet."
       },
       {
         "ja": "誰が窓を割ったか、知っていますか。",
         "furigana": "{誰|だれ}が{窓|まど}を{割|わ}ったか、{知|し}っていますか。",
         "en": "Do you know who broke the window?",
-        "id": "Do you know who broke the window?"
+        "id": "Apakah kamu tahu siapa yang memecahkan jendela?"
       }
     ],
     "tags": [
@@ -2141,8 +2141,8 @@
     ],
     "notes": "After a noun or na-adjective, だ is dropped (誰の傘か知らない).",
     "meaning_id": "kata tanya tidak langsung: apa, di mana, siapa, dan sebagainya",
-    "formation_id": "Question word + ... + Verb-plain / i-Adj / na-Adj / Noun + か",
-    "notes_id": "After a noun or na-adjective, だ is dropped (誰の傘か知らない)."
+    "formation_id": "Kata tanya + ... + kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + か",
+    "notes_id": "Setelah nomina atau kata sifat-na, partikel だ dihilangkan, misalnya 誰の傘か知らない (saya tidak tahu payung milik siapa)."
   },
   {
     "id": "to-omou",
