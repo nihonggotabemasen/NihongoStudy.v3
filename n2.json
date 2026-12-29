@@ -46,7 +46,8 @@
         "en": "You look as healthy as ever.",
         "tatoeba_id": 177085
       }
-    ]
+    ],
+    "meaning_id": "seperti biasa; seperti biasanya;"
   },
   {
     "id": "79169045a2",
@@ -152,7 +153,8 @@
         "en": "What an ambiguous expression!",
         "tatoeba_id": 187855
       }
-    ]
+    ],
+    "meaning_id": "yang sama tidak jelas;"
   },
   {
     "id": "5b1dbc60e6",
@@ -435,7 +437,8 @@
         "en": "I am amazed at your audacity.",
         "tatoeba_id": 178341
       }
-    ]
+    ],
+    "meaning_id": "yang ambigu membuat takjub; kaget"
   },
   {
     "id": "f4f844d9b9",
@@ -564,7 +567,8 @@
         "en": "I suppressed a yawn.",
         "tatoeba_id": 161863
       }
-    ]
+    ],
+    "meaning_id": "menguap"
   },
   {
     "id": "a542a76c28",
@@ -1317,7 +1321,8 @@
         "en": "It is quite natural that he should be angry.",
         "tatoeba_id": 119615
       }
-    ]
+    ],
+    "meaning_id": "seperti biasa; umum;"
   },
   {
     "id": "18818a506e",
@@ -1589,7 +1594,8 @@
         "en": "The same is true of Japan.",
         "tatoeba_id": 123698
       }
-    ]
+    ],
+    "meaning_id": "biasa untuk diterapkan; untuk berada di bawah (suatu kategori); untuk memenuhi"
   },
   {
     "id": "a5a037fa3e",
@@ -1634,7 +1640,8 @@
         "en": "He applied this theory to his case.",
         "tatoeba_id": 113705
       }
-    ]
+    ],
+    "meaning_id": "untuk melamar; untuk mengadaptasi"
   },
   {
     "id": "f87fab18b5",
@@ -1779,7 +1786,8 @@
         "en": "He dried his wet clothes by the fire.",
         "tatoeba_id": 101399
       }
-    ]
+    ],
+    "meaning_id": "untuk menghanguskan"
   },
   {
     "id": "3365ac796d",
@@ -1829,7 +1837,8 @@
         "en": "The town was full of activity.",
         "tatoeba_id": 211688
       }
-    ]
+    ],
+    "meaning_id": "hingga banjir; meluap; untuk memenuhi garis besar"
   },
   {
     "id": "0823382f19",
@@ -2355,7 +2364,8 @@
           "uk"
         ]
       }
-    ]
+    ],
+    "meaning_id": "; ringkasan"
   },
   {
     "id": "2c37f1e65a",
@@ -2756,7 +2766,8 @@
         "en": "Tom watched them hurry through the doors, a disagreeable expression on his face.",
         "tatoeba_id": 199963
       }
-    ]
+    ],
+    "meaning_id": "sibuk; keburu; bingung; membuat"
   },
   {
     "id": "dedd8df548",
@@ -2813,7 +2824,8 @@
         "en": "The stout man got into a cab in haste.",
         "tatoeba_id": 138226
       }
-    ]
+    ],
+    "meaning_id": "menjadi bingung"
   },
   {
     "id": "9b0fdc64d8",
@@ -3730,7 +3742,8 @@
         "en": "He finds faults with everything I do.",
         "tatoeba_id": 105936
       }
-    ]
+    ],
+    "meaning_id": "satu per satu; secara terpisah"
   },
   {
     "id": "99ff21adbb",
@@ -3832,7 +3845,8 @@
         "en": "You're much prettier than I remember.",
         "tatoeba_id": 3368827
       }
-    ]
+    ],
+    "meaning_id": "lebih besar; lagi; lebih jauh; masih banyak lagi"
   },
   {
     "id": "9299dcd9c4",
@@ -4143,7 +4157,8 @@
       "see you later",
       "take care (said to someone leaving home)"
     ],
-    "level": "N2"
+    "level": "N2",
+    "meaning_id": "sampai jumpa lagi; hati-hati (berkata kepada seseorang yang meninggalkan rumah)"
   },
   {
     "id": "b36e55026a",
@@ -4174,7 +4189,8 @@
           "pol"
         ]
       }
-    ]
+    ],
+    "meaning_id": "selamat tinggal; aku berangkat; sampai jumpa lagi"
   },
   {
     "id": "b95d04294a",
@@ -4219,7 +4235,8 @@
         "en": "Oh, OK. See you. But drive carefully.",
         "tatoeba_id": 76652
       }
-    ]
+    ],
+    "meaning_id": "semoga harimu menyenangkan; Hati-hati; sampai jumpa"
   },
   {
     "id": "8c9eb6e298",
@@ -4264,7 +4281,8 @@
         "en": "Bob went out before I knew it.",
         "tatoeba_id": 228807
       }
-    ]
+    ],
+    "meaning_id": "sebelum ada yang tahu; tanpa disadari; tidak sadar"
   },
   {
     "id": "2c3f94c2e7",
@@ -8243,7 +8261,8 @@
         "en": "Roughly speaking, there were about 30 people in the bus.",
         "tatoeba_id": 137537
       }
-    ]
+    ],
+    "meaning_id": "kasar (tidak presisi); luas;"
   },
   {
     "id": "395598d52e",
@@ -8534,7 +8553,8 @@
         "en": "Please have a seat here.",
         "tatoeba_id": 2691523
       }
-    ]
+    ],
+    "meaning_id": "yang samar, silakan duduk; silakan duduk"
   },
   {
     "id": "a3e381631c",
@@ -8599,7 +8619,8 @@
         "en": "I'm fine, thank you.",
         "tatoeba_id": 227762
       }
-    ]
+    ],
+    "meaning_id": "Terima kasih kepada Tuhan; terima kasih kepada Anda"
   },
   {
     "id": "286e536eba",
@@ -8872,7 +8893,8 @@
         "en": "That's too bad. Please take care of yourself.",
         "tatoeba_id": 205528
       }
-    ]
+    ],
+    "meaning_id": "simpati saya; itu sayang sekali; saya turut berbela sungkawa"
   },
   {
     "id": "df8ac0dd2f",
@@ -8963,7 +8985,8 @@
         "en": "She came up to me and said \"How are you?\"",
         "tatoeba_id": 237047
       }
-    ]
+    ],
+    "meaning_id": "hati-hati; tetap sehat (diucapkan saat berpisah)"
   },
   {
     "id": "ca8c4f4dbf",
@@ -9204,7 +9227,8 @@
         "en": "Go ahead!",
         "tatoeba_id": 201380
       }
-    ]
+    ],
+    "meaning_id": "sebelumnya; di depan; sebelumnya"
   },
   {
     "id": "758801b3ed",
@@ -9737,7 +9761,8 @@
         "en": "Hello, sorry for any trouble.",
         "tatoeba_id": 13117622
       }
-    ]
+    ],
+    "meaning_id": "Maaf mengganggu Anda"
   },
   {
     "id": "2b78635457",
@@ -9815,7 +9840,8 @@
         "en": "You're very stylish today.",
         "tatoeba_id": 171989
       }
-    ]
+    ],
+    "meaning_id": "berpakaian rapi; seseorang berpakaian rapi;"
   },
   {
     "id": "acbef70f9e",
@@ -9899,7 +9925,8 @@
         "en": "Please take care of yourself.",
         "tatoeba_id": 201342
       }
-    ]
+    ],
+    "meaning_id": "yang sadar mode Jaga dirimu"
   },
   {
     "id": "6985ce368b",
@@ -10150,7 +10177,8 @@
         "en": "Don't scare me like that!",
         "tatoeba_id": 180084
       }
-    ]
+    ],
+    "meaning_id": "untuk mengancam; untuk memaksa"
   },
   {
     "id": "449d9624b4",
@@ -10256,7 +10284,8 @@
         "en": "She has a gentle disposition.",
         "tatoeba_id": 93123
       }
-    ]
+    ],
+    "meaning_id": "patuh; jinak; tenang"
   },
   {
     "id": "2f1d00b80b",
@@ -10488,7 +10517,8 @@
         "en": "Thank you for waiting. One kid's meal and an ice cream soda.",
         "tatoeba_id": 75345
       }
-    ]
+    ],
+    "meaning_id": "Maaf telah membuat Anda menunggu"
   },
   {
     "id": "321ba5716a",
@@ -10506,7 +10536,8 @@
         "en": "Hold on a minute, please.",
         "tatoeba_id": 146661
       }
-    ]
+    ],
+    "meaning_id": "Mohon tunggu sebentar"
   },
   {
     "id": "e236e8a099",
@@ -10537,7 +10568,8 @@
         "en": "I'm sorry to have kept you waiting.",
         "tatoeba_id": 13714037
       }
-    ]
+    ],
+    "meaning_id": "Maaf telah membuat Anda menunggu"
   },
   {
     "id": "616698b578",
@@ -10601,7 +10633,8 @@
         "en": "You must be very naive to be taken in by such a story.",
         "tatoeba_id": 204018
       }
-    ]
+    ],
+    "meaning_id": "acara bahagia; masalah ucapan selamat; acara yang menguntungkan; kehamilan"
   },
   {
     "id": "8fda5b92a3",
@@ -10957,7 +10990,8 @@
         "en": "She kissed her mother good night.",
         "tatoeba_id": 93067
       }
-    ]
+    ],
+    "meaning_id": "liburan; ketiadaan; istirahat; Selamat malam"
   },
   {
     "id": "bf64a8fbb8",
@@ -13935,7 +13969,8 @@
         "en": "All right, sir. The salad bar is over there.",
         "tatoeba_id": 226414
       }
-    ]
+    ],
+    "meaning_id": "tentunya!"
   },
   {
     "id": "fa1d819e71",
@@ -14316,7 +14351,8 @@
         "en": "She's still dependent on her parents.",
         "tatoeba_id": 91473
       }
-    ]
+    ],
+    "meaning_id": "untuk dikunyah; untuk menggigit (pada); untuk menggerogoti; untuk menggigit"
   },
   {
     "id": "621870e04f",
@@ -16427,7 +16463,8 @@
         "en": "My eyes feel itchy.",
         "tatoeba_id": 80024
       }
-    ]
+    ],
+    "meaning_id": "yang gatal; gatal"
   },
   {
     "id": "a6be7f8124",
@@ -16882,7 +16919,8 @@
         "en": "My father loved me no less deeply than my mother.",
         "tatoeba_id": 84317
       }
-    ]
+    ],
+    "meaning_id": "untuk mencintai; menjadi"
   },
   {
     "id": "496afac866",
@@ -21336,7 +21374,8 @@
         "en": "I don't dare ask such a silly question.",
         "tatoeba_id": 217487
       }
-    ]
+    ],
+    "meaning_id": "yang penyayang dan tidak berguna; bodoh; remeh;"
   },
   {
     "id": "921ddcb04e",
@@ -21613,7 +21652,8 @@
         "en": "That child was clinging to his mother.",
         "tatoeba_id": 210115
       }
-    ]
+    ],
+    "meaning_id": "yang tidak berharga untuk dipatuhi; untuk tetap dekat"
   },
   {
     "id": "d277aebba1",
@@ -27008,7 +27048,8 @@
         "en": "Thank you for your trouble.",
         "tatoeba_id": 217173
       }
-    ]
+    ],
+    "meaning_id": "Terima kasih banyak atas...."
   },
   {
     "id": "99058f76ab",
@@ -27493,7 +27534,8 @@
         "en": "He ran into debt.",
         "tatoeba_id": 104615
       }
-    ]
+    ],
+    "meaning_id": "yang Anda buat; untuk memproduksi"
   },
   {
     "id": "fa011c8770",
@@ -27678,7 +27720,8 @@
         "en": "Do you know this part of the city very well?",
         "tatoeba_id": 219872
       }
-    ]
+    ],
+    "meaning_id": "tahukah anda? (kehormatan)"
   },
   {
     "id": "1652de8d6b",
@@ -28072,7 +28115,8 @@
         "en": "I lost my camera the other day.",
         "tatoeba_id": 162222
       }
-    ]
+    ],
+    "meaning_id": "beberapa hari yang lalu; akhir-akhir ini; baru-baru ini"
   },
   {
     "id": "5f1431a28b",
@@ -28259,7 +28303,8 @@
         "en": "I burst into tears.",
         "tatoeba_id": 182442
       }
-    ]
+    ],
+    "meaning_id": "meluap; untuk menumpahkan"
   },
   {
     "id": "f65e7b378c",
@@ -28593,7 +28638,8 @@
         "en": "She smiled, not being able to help it.",
         "tatoeba_id": 92850
       }
-    ]
+    ],
+    "meaning_id": "untuk ditanggung; untuk berdiri; untuk bertahan; untuk memasang"
   },
   {
     "id": "56a3bbe2fa",
@@ -29895,7 +29941,8 @@
           "adv"
         ]
       }
-    ]
+    ],
+    "meaning_id": "dua hari sebelum kemarin"
   },
   {
     "id": "9ceb4a9826",
@@ -31597,7 +31644,8 @@
         "en": "Cool fall is here.",
         "tatoeba_id": 216632
       }
-    ]
+    ],
+    "meaning_id": "segar; menyegarkan; menyegarkan"
   },
   {
     "id": "4bd8d92e08",
@@ -31958,7 +32006,8 @@
         "en": "The meeting was postponed to three days from today.",
         "tatoeba_id": 13714031
       }
-    ]
+    ],
+    "meaning_id": "dua hari lusa"
   },
   {
     "id": "c3e11ec5cd",
@@ -32146,7 +32195,8 @@
         "en": "He died of cancer.",
         "tatoeba_id": 117164
       }
-    ]
+    ],
+    "meaning_id": "diam (seperti kuburan); (mematikan) ekor"
   },
   {
     "id": "43664d2055",
@@ -33731,7 +33781,8 @@
         "en": "A puppy followed me wagging its tail.",
         "tatoeba_id": 168400
       }
-    ]
+    ],
+    "meaning_id": "yang tenang (hewan)"
   },
   {
     "id": "5a2539354a",
@@ -34201,7 +34252,8 @@
         "en": "My right hand is numb.",
         "tatoeba_id": 189908
       }
-    ]
+    ],
+    "meaning_id": "menjadi mati rasa; untuk pergi tidur (yaitu, anggota tubuh)"
   },
   {
     "id": "994a31701f",
@@ -34297,7 +34349,8 @@
         "en": "The long spell of hot weather withered up the plants.",
         "tatoeba_id": 147440
       }
-    ]
+    ],
+    "meaning_id": "menjadi layu; memudar (menjauh); menyusut; untuk melayu karpet"
   },
   {
     "id": "74cbfdc674",
@@ -35850,7 +35903,8 @@
         "en": "We want a new carpet.",
         "tatoeba_id": 145489
       }
-    ]
+    ],
+    "meaning_id": ""
   },
   {
     "id": "8ec94d8573",
@@ -40471,7 +40525,8 @@
         "en": "How dare you say such a thing!",
         "tatoeba_id": 192818
       }
-    ]
+    ],
+    "meaning_id": "kurang ajar;"
   },
   {
     "id": "d41d1a3e3a",
@@ -40935,7 +40990,8 @@
         "en": "He washes his car at least once a week.",
         "tatoeba_id": 104082
       }
-    ]
+    ],
+    "meaning_id": "yang tidak tahu malu setidaknya"
   },
   {
     "id": "ae0de59adb",
@@ -41335,7 +41391,8 @@
         "en": "Lemons are sour.",
         "tatoeba_id": 192323
       }
-    ]
+    ],
+    "meaning_id": "asam; asam"
   },
   {
     "id": "4f7250c237",
@@ -41901,7 +41958,8 @@
         "en": "Excuse me, but I'm tied up now.",
         "tatoeba_id": 214318
       }
-    ]
+    ],
+    "meaning_id": "maaf (frasa)"
   },
   {
     "id": "3db08b983b",
@@ -42477,7 +42535,8 @@
         "en": "I passed a boy in the street.",
         "tatoeba_id": 125658
       }
-    ]
+    ],
+    "meaning_id": "berpapasan satu sama lain; untuk tidak setuju"
   },
   {
     "id": "67d18b4d8e",
@@ -44104,7 +44163,8 @@
         "en": "I want to execute the plan by all means.",
         "tatoeba_id": 155583
       }
-    ]
+    ],
+    "meaning_id": "dengan segala cara (dengan perasaan tidak menerima jawaban tidak)"
   },
   {
     "id": "102e6b2f3d",
@@ -45219,7 +45279,8 @@
         "en": "Come to think of it, I did see Taro.",
         "tatoeba_id": 213906
       }
-    ]
+    ],
+    "meaning_id": "yang mengingatkan saya.."
   },
   {
     "id": "850c31cdbc",
@@ -46285,7 +46346,8 @@
         "en": "This book is interesting and, what is more, very instructive.",
         "tatoeba_id": 219716
       }
-    ]
+    ],
+    "meaning_id": "sebagai tambahan; selanjutnya"
   },
   {
     "id": "35ac47806f",
@@ -46333,7 +46395,8 @@
         "en": "She was then more beautiful than she is now.",
         "tatoeba_id": 92604
       }
-    ]
+    ],
+    "meaning_id": "pada waktu itu; pada masa itu; pada saat itu; lalu"
   },
   {
     "id": "d11bb9a972",
@@ -46372,7 +46435,8 @@
         "en": "For that reason, temporary workers are working under inferior conditions.",
         "tatoeba_id": 74289
       }
-    ]
+    ],
+    "meaning_id": "karenanya; oleh karena itu"
   },
   {
     "id": "84fe109bdf",
@@ -46443,7 +46507,8 @@
         "en": "I bought butter, cheese, eggs and what not.",
         "tatoeba_id": 159104
       }
-    ]
+    ],
+    "meaning_id": "jika tidak"
   },
   {
     "id": "5f30ae15e7",
@@ -47140,7 +47205,8 @@
         "en": "Write your name, first of all.",
         "tatoeba_id": 195639
       }
-    ]
+    ],
+    "meaning_id": "terlebih dahulu;"
   },
   {
     "id": "1d147ab185",
@@ -49406,7 +49472,8 @@
         "en": "She was taken in by the salesman.",
         "tatoeba_id": 92655
       }
-    ]
+    ],
+    "meaning_id": "yang paling utama untuk ditipu; untuk menipu; untuk menipu"
   },
   {
     "id": "b74458a2d2",
@@ -49579,7 +49646,8 @@
         "en": "He hesitated before answering.",
         "tatoeba_id": 101720
       }
-    ]
+    ],
+    "meaning_id": "untuk ragu"
   },
   {
     "id": "d938167f7c",
@@ -49993,7 +50061,8 @@
         "en": "She decided to japan her old dresser to match the new decor in her room.",
         "tatoeba_id": 12600620
       }
-    ]
+    ],
+    "meaning_id": "lemari berlaci"
   },
   {
     "id": "b476dd050d",
@@ -50638,7 +50707,8 @@
         "en": "Let's shred your wings into small pieces and throw them away.",
         "tatoeba_id": 347211
       }
-    ]
+    ],
+    "meaning_id": "untuk memotong halus; untuk memetik (buah) peluang"
   },
   {
     "id": "1dd7773559",
@@ -52670,7 +52740,8 @@
         "en": "While you are about it, please make a cup of coffee for me, too.",
         "tatoeba_id": 233963
       }
-    ]
+    ],
+    "meaning_id": "; kesempatan"
   },
   {
     "id": "d11ea557fa",
@@ -54836,7 +54907,8 @@
         "en": "I tripped on a stone, twisting my ankle.",
         "tatoeba_id": 155527
       }
-    ]
+    ],
+    "meaning_id": "tersandung; untuk menyandung ucapan"
   },
   {
     "id": "afb774a77e",
@@ -56558,7 +56630,8 @@
         "en": "He fired a shot at random.",
         "tatoeba_id": 111832
       }
-    ]
+    ],
+    "meaning_id": "yang tidak bertanggung jawab; omong kosong; tidak masuk akal;"
   },
   {
     "id": "a2b35e78c0",
@@ -59929,7 +60002,8 @@
         "en": "Don't shout at the crying child. It only adds fuel to the fire.",
         "tatoeba_id": 182397
       }
-    ]
+    ],
+    "meaning_id": "acak untuk berteriak; berteriak"
   },
   {
     "id": "a06ce5662f",
@@ -61400,7 +61474,8 @@
         "en": "I don't blame you for hitting him.",
         "tatoeba_id": 95938
       }
-    ]
+    ],
+    "meaning_id": "untuk menyerang; untuk mencapai"
   },
   {
     "id": "49a74a09d2",
@@ -61712,7 +61787,8 @@
         "en": "I'm still single.",
         "tatoeba_id": 199101
       }
-    ]
+    ],
+    "meaning_id": "bagaimanapun caranya; bagaimanapun; Bagaimanapun; dalam hal apapun"
   },
   {
     "id": "a19d9e358c",
@@ -62235,7 +62311,8 @@
         "en": "I sort of understand.",
         "tatoeba_id": 187763
       }
-    ]
+    ],
+    "meaning_id": "entah bagaimana; untuk beberapa alasan atau lainnya"
   },
   {
     "id": "c4ac694960",
@@ -62292,7 +62369,8 @@
         "en": "He thinks nothing of poverty.",
         "tatoeba_id": 100491
       }
-    ]
+    ],
+    "meaning_id": "tidak ada (dengan kata kerja neg.); lumayan; tidak sedikit pun"
   },
   {
     "id": "e2c4b62726",
@@ -64286,7 +64364,8 @@
         "en": "My father cut wood with a saw.",
         "tatoeba_id": 84675
       }
-    ]
+    ],
+    "meaning_id": "melihat"
   },
   {
     "id": "7c2c754f5f",
@@ -65661,7 +65740,8 @@
         "en": "I had my thumbnail torn off.",
         "tatoeba_id": 144797
       }
-    ]
+    ],
+    "meaning_id": "terkoyak; untuk mengelupas; untuk merobek"
   },
   {
     "id": "1d12a649ce",
@@ -65703,7 +65783,8 @@
         "en": "She got rattled by the stupid question.",
         "tatoeba_id": 87569
       }
-    ]
+    ],
+    "meaning_id": ""
   },
   {
     "id": "9d9cfcda72",
@@ -70258,7 +70339,8 @@
         "en": "Tom speaks French as fluently as a native speaker, and he also speaks passable English.",
         "tatoeba_id": 10559323
       }
-    ]
+    ],
+    "meaning_id": "yang absurd untuk saat ini; sekali; secara garis besar"
   },
   {
     "id": "7283639663",
@@ -70436,7 +70518,8 @@
         "en": "The door opened by itself.",
         "tatoeba_id": 174545
       }
-    ]
+    ],
+    "meaning_id": "dengan sendirinya; secara otomatis; tentu saja ensiklopedia"
   },
   {
     "id": "6398ff89a6",
@@ -71076,7 +71159,8 @@
         "en": "He is what is called a walking encyclopedia.",
         "tatoeba_id": 114361
       }
-    ]
+    ],
+    "meaning_id": ""
   },
   {
     "id": "576d64fbe4",
@@ -74064,7 +74148,8 @@
         "en": "He has a camera around his neck.",
         "tatoeba_id": 13714026
       }
-    ]
+    ],
+    "meaning_id": "untuk digantung; untuk menangguhkan; untuk menjuntai; untuk mengayunkan pusar"
   },
   {
     "id": "0aa9e30a0b",
@@ -75667,7 +75752,8 @@
         "en": "She bitterly regretted having said something that displeased her mother-in-law.",
         "tatoeba_id": 75748
       }
-    ]
+    ],
+    "meaning_id": ";"
   },
   {
     "id": "a2d96b6d4b",
@@ -77434,7 +77520,8 @@
         "en": "I loosened my shoelaces.",
         "tatoeba_id": 157512
       }
-    ]
+    ],
+    "meaning_id": "pusar untuk melepaskan"
   },
   {
     "id": "1a3e85188c",
@@ -79083,7 +79170,8 @@
         "en": "I'll never set foot in this house again.",
         "tatoeba_id": 123029
       }
-    ]
+    ],
+    "meaning_id": "untuk mengangkangi"
   },
   {
     "id": "a0ae194568",
@@ -79823,7 +79911,8 @@
         "en": "Dad looked at Mom shyly.",
         "tatoeba_id": 84660
       }
-    ]
+    ],
+    "meaning_id": "yang mempesona; kelopak mata"
   },
   {
     "id": "5cf71aab8a",
@@ -79868,7 +79957,8 @@
         "en": "My eyelid feels hot.",
         "tatoeba_id": 195323
       }
-    ]
+    ],
+    "meaning_id": "yang bersinar"
   },
   {
     "id": "f49b31d33f",
@@ -80604,7 +80694,8 @@
         "en": "I am quite unhappy about it.",
         "tatoeba_id": 191848
       }
-    ]
+    ],
+    "meaning_id": "(kuno) sedih; menyedihkan;"
   },
   {
     "id": "90c68d3dba",
@@ -82825,7 +82916,8 @@
         "en": "Today is extremely hot.",
         "tatoeba_id": 3943611
       }
-    ]
+    ],
+    "meaning_id": "yang malang tidak masuk akal; tidak masuk akal; berlebihan; kacau; dimanja; mendatangkan pusing"
   },
   {
     "id": "8093d21731",
@@ -83034,7 +83126,8 @@
         "en": "I suddenly stood up and felt faint and light-headed.",
         "tatoeba_id": 182444
       }
-    ]
+    ],
+    "meaning_id": "; rasa pusing"
   },
   {
     "id": "1782d38488",
@@ -83906,7 +83999,8 @@
         "en": "After all that effort to build it up, you're already going to knock it down? What a waste!",
         "tatoeba_id": 10771189
       }
-    ]
+    ],
+    "meaning_id": "terlalu bagus; lebih dari yang layak diterima seseorang; boros; asusila; tidak layak untuk"
   },
   {
     "id": "cea0736426",
@@ -84730,7 +84824,8 @@
         "en": "He is not very strict about it.",
         "tatoeba_id": 112791
       }
-    ]
+    ],
+    "meaning_id": "berisik; ketat;"
   },
   {
     "id": "b3718fbb1d",
@@ -85305,7 +85400,8 @@
         "en": "Even if it's delicious, make sure you don't overeat.",
         "tatoeba_id": 10357544
       }
-    ]
+    ],
+    "meaning_id": "yang rewel secara acak; secara serampangan; secara membabi buta"
   },
   {
     "id": "0d6665ee3b",
@@ -85416,7 +85512,8 @@
         "en": "We practiced very hard to beat them.",
         "tatoeba_id": 95994
       }
-    ]
+    ],
+    "meaning_id": "untuk menyerang (musuh); untuk mengalahkan; untuk menyingkirkan; untuk menyelesaikan"
   },
   {
     "id": "ead095a7d5",
@@ -85710,7 +85807,8 @@
         "en": "She couldn't help but be a little vague.",
         "tatoeba_id": 88689
       }
-    ]
+    ],
+    "meaning_id": "mau bagaimana lagi;"
   },
   {
     "id": "83501678de",
@@ -86376,7 +86474,8 @@
         "en": "Boil the eggs hard.",
         "tatoeba_id": 78488
       }
-    ]
+    ],
+    "meaning_id": "yang tidak dapat dihindari untuk merebus romanisasi"
   },
   {
     "id": "c305d4a6e1",
@@ -89575,7 +89674,8 @@
         "en": "When you type in Japanese, are you using hiragana input, or romaji input?",
         "tatoeba_id": 10780607
       }
-    ]
+    ],
+    "meaning_id": "; huruf Romawi"
   },
   {
     "id": "ee39a2f4d5",
@@ -90069,7 +90169,8 @@
         "en": "Twenty-five years from now there will be one retired person for each two working.",
         "tatoeba_id": 172875
       }
-    ]
+    ],
+    "meaning_id": "relatif"
   },
   {
     "id": "4383ca8dd3",
