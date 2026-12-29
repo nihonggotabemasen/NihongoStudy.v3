@@ -1103,19 +1103,19 @@
         "ja": "弟は遊んでばかりいて、とうとう単位が足りずに留年する始末だ。",
         "furigana": "{弟|おとうと}は{遊|あそ}んでばかりいて、とうとう{単位|たんい}が{足|た}りずに{留年|りゅうねん}する{始末|しまつ}だ。",
         "en": "My brother did nothing but play, and he ended up having to repeat a year for lack of credits.",
-        "id": "My brother did nothing but play, and he ended up having to repeat a year for lack of credits."
+        "id": "Adik laki-laki saya hanya bermain-main dan akhirnya harus mengulang tahun ajaran karena kekurangan kredit."
       },
       {
         "ja": "何度注意しても聞かず、ついには客の前で居眠りをする始末だった。",
         "furigana": "{何|なん}{度|ど}{注意|ちゅうい}しても{聞|き}かず、ついには{客|きゃく}の{前|まえ}で{居眠|いねむ}りをする{始末|しまつ}だった。",
         "en": "He never listened to our warnings, and in the end he even dozed off in front of a client.",
-        "id": "He never listened to our warnings, and in the end he even dozed off in front of a client."
+        "id": "Dia tidak pernah mendengarkan peringatan kami, dan akhirnya bahkan tertidur di depan klien."
       },
       {
         "ja": "あれだけ準備は万全だと言っていたのに、この始末だ。",
         "furigana": "あれだけ{準備|じゅんび}は{万全|ばんぜん}だと{言|い}っていたのに、この{始末|しまつ}だ。",
         "en": "After all that talk about being fully prepared, look at this mess.",
-        "id": "After all that talk about being fully prepared, look at this mess."
+        "id": "Setelah banyak bicara tentang persiapan yang matang, lihatlah kekacauan ini."
       }
     ],
     "tags": [
@@ -1123,9 +1123,9 @@
       "criticism"
     ],
     "notes": "A bad outcome after a series of events, told with exasperation. Often with とうとう, ついには, 挙げ句の果てに.",
-    "meaning_id": "berakhir dengan keadaan buruk; sampai-sampai menjadi ...",
-    "formation_id": "Verb-dict + 始末だ / この + 始末だ",
-    "notes_id": "A bad outcome after a series of events, told with exasperation. Often with とうとう, ついには, 挙げ句の果てに."
+    "meaning_id": "berakhir dengan (keadaan buruk); akhirnya sampai pada keadaan ...",
+    "formation_id": "Kata kerja bentuk kamus + 始末だ / この + 始末だ",
+    "notes_id": "Hasil buruk setelah serangkaian peristiwa, diceritakan dengan rasa kesal. Sering digunakan bersama とうとう, ついには, atau 挙げ句の果てに."
   },
   {
     "id": "zu-jimai",
@@ -1139,19 +1139,19 @@
         "ja": "旅行中は雨続きで、楽しみにしていた山には登らずじまいだった。",
         "furigana": "{旅行|りょこう}{中|ちゅう}は{雨|あめ}{続|つづ}きで、{楽|たの}しみにしていた{山|やま}には{登|のぼ}らずじまいだった。",
         "en": "It rained throughout the trip, so I never got to climb the mountain I'd been looking forward to.",
-        "id": "It rained throughout the trip, so I never got to climb the mountain I'd been looking forward to."
+        "id": "Hujan turun sepanjang perjalanan, jadi saya tidak sempat mendaki gunung yang sudah lama ingin saya kunjungi."
       },
       {
         "ja": "忙しさに追われ、結局恩師にお礼を言わずじまいになってしまった。",
         "furigana": "{忙|いそが}しさに{追|お}われ、{結局|けっきょく}{恩師|おんし}にお{礼|れい}を{言|い}わずじまいになってしまった。",
         "en": "Swamped with work, I ended up never thanking my former teacher.",
-        "id": "Swamped with work, I ended up never thanking my former teacher."
+        "id": "Karena terlalu sibuk dengan pekerjaan, saya akhirnya tidak sempat berterima kasih kepada mantan guru saya."
       },
       {
         "ja": "彼女の本当の気持ちは、とうとう聞けずじまいだった。",
         "furigana": "{彼女|かのじょ}の{本当|ほんとう}の{気持|きも}ちは、とうとう{聞|き}けずじまいだった。",
         "en": "In the end, I never got to hear how she really felt.",
-        "id": "In the end, I never got to hear how she really felt."
+        "id": "Pada akhirnya, saya tidak pernah sempat mendengar perasaan dia yang sebenarnya."
       }
     ],
     "tags": [
@@ -1160,9 +1160,9 @@
       "negation"
     ],
     "notes": "Regret that an intended action never happened before the chance passed. Usually 〜ずじまいだった / 〜ずじまいになった.",
-    "meaning_id": "akhirnya tidak jadi melakukan; tidak pernah sempat melakukan",
-    "formation_id": "Verb-nai stem + ずじまい (する → せずじまい)",
-    "notes_id": "Regret that an intended action never happened before the chance passed. Usually 〜ずじまいだった / 〜ずじまいになった."
+    "meaning_id": "akhirnya tidak jadi melakukan; tidak sempat melakukan",
+    "formation_id": "Akar kata kerja bentuk ない + ずじまい (する → せずじまい)",
+    "notes_id": "Menyatakan penyesalan karena tindakan yang direncanakan tidak pernah terlaksana sebelum kesempatannya berlalu. Biasanya digunakan sebagai 〜ずじまいだった / 〜ずじまいになった."
   },
   {
     "id": "zu-ni-wa-okanai-nai-de-wa-okanai",
@@ -1176,19 +1176,19 @@
         "ja": "彼女の力強い歌声は、聴く者の心を揺さぶらずにはおかない。",
         "furigana": "{彼女|かのじょ}の{力強|ちからづよ}い{歌声|うたごえ}は、{聴|き}く{者|もの}の{心|こころ}を{揺|ゆ}さぶらずにはおかない。",
         "en": "Her powerful voice cannot fail to move the hearts of those who hear it.",
-        "id": "Her powerful voice cannot fail to move the hearts of those who hear it."
+        "id": "Suaranya yang kuat pasti akan menyentuh hati siapa pun yang mendengarnya."
       },
       {
         "ja": "今度という今度は、真相を突き止めずにはおかないぞ。",
         "furigana": "{今度|こんど}という{今度|こんど}は、{真相|しんそう}を{突|つ}き{止|と}めずにはおかないぞ。",
         "en": "This time I'm going to get to the bottom of it, no matter what.",
-        "id": "This time I'm going to get to the bottom of it, no matter what."
+        "id": "Kali ini saya akan mengungkap kebenaran sampai tuntas, apa pun yang terjadi."
       },
       {
         "ja": "政府の今回の決定は、国民の反発を招かずにはおかないだろう。",
         "furigana": "{政府|せいふ}の{今回|こんかい}の{決定|けってい}は、{国民|こくみん}の{反発|はんぱつ}を{招|まね}かずにはおかないだろう。",
         "en": "The government's decision is bound to provoke a public backlash.",
-        "id": "The government's decision is bound to provoke a public backlash."
+        "id": "Keputusan pemerintah itu pasti akan memicu reaksi penolakan dari masyarakat."
       }
     ],
     "tags": [
@@ -1197,9 +1197,9 @@
       "result"
     ],
     "notes": "Two uses: firm resolve, or something that inevitably causes a feeling or reaction. Compare 〜ずにはいられない (N2), one's own irresistible urge.",
-    "meaning_id": "pasti akan; tidak mungkin tidak menimbulkan ...",
-    "formation_id": "Verb-nai stem + ずにはおかない (する → せずにはおかない) / Verb-nai + ではおかない",
-    "notes_id": "Two uses: firm resolve, or something that inevitably causes a feeling or reaction. Compare 〜ずにはいられない (N2), one's own irresistible urge."
+    "meaning_id": "pasti akan (melakukan); pasti menimbulkan reaksi",
+    "formation_id": "Akar kata kerja bentuk ない + ずにはおかない (する → せずにはおかない) / kata kerja bentuk ない + ではおかない",
+    "notes_id": "Dua penggunaan: tekad yang kuat, atau sesuatu yang pasti menimbulkan perasaan maupun reaksi. Bandingkan dengan 〜ずにはいられない (N2) yang menyatakan dorongan tak tertahankan dari diri sendiri."
   },
   {
     "id": "zu-ni-wa-sumanai-nai-de-wa-sumanai",
@@ -1213,19 +1213,19 @@
         "ja": "大切な花瓶を割ってしまったのだから、弁償せずにはすまないだろう。",
         "furigana": "{大切|たいせつ}な{花瓶|かびん}を{割|わ}ってしまったのだから、{弁償|べんしょう}せずにはすまないだろう。",
         "en": "Since I broke that precious vase, I won't get away without paying for it.",
-        "id": "Since I broke that precious vase, I won't get away without paying for it."
+        "id": "Karena saya memecahkan vas berharga itu, saya tidak bisa lepas dari kewajiban untuk menggantinya."
       },
       {
         "ja": "これほどの不祥事となれば、社長が責任を取らずにはすまない。",
         "furigana": "これほどの{不祥事|ふしょうじ}となれば、{社長|しゃちょう}が{責任|せきにん}を{取|と}らずにはすまない。",
         "en": "With a scandal of this scale, the president will have to take responsibility.",
-        "id": "With a scandal of this scale, the president will have to take responsibility."
+        "id": "Dengan skandal sebesar ini, presiden harus bertanggung jawab."
       },
       {
         "ja": "取引先に迷惑をかけた以上、直接謝りに行かないではすまない。",
         "furigana": "{取引|とりひき}{先|さき}に{迷惑|めいわく}をかけた{以上|いじょう}、{直接|ちょくせつ}{謝|あやま}りに{行|い}かないではすまない。",
         "en": "Since we caused our client trouble, we have to go and apologize in person.",
-        "id": "Since we caused our client trouble, we have to go and apologize in person."
+        "id": "Karena telah merepotkan klien, kita harus datang dan meminta maaf secara langsung."
       }
     ],
     "tags": [
@@ -1233,9 +1233,9 @@
       "necessity"
     ],
     "notes": "The obligation comes from social norms or the situation, not personal desire. 〜ずには済まされない is a stronger variant.",
-    "meaning_id": "harus melakukan; tidak bisa lolos tanpa ...",
-    "formation_id": "Verb-nai stem + ずにはすまない (する → せずにはすまない) / Verb-nai + ではすまない",
-    "notes_id": "The obligation comes from social norms or the situation, not personal desire. 〜ずには済まされない is a stronger variant."
+    "meaning_id": "harus; tidak bisa lepas dari kewajiban melakukan",
+    "formation_id": "Akar kata kerja bentuk ない + ずにはすまない (する → せずにはすまない) / kata kerja bentuk ない + ではすまない",
+    "notes_id": "Kewajiban muncul karena norma sosial atau situasi, bukan keinginan pribadi. 〜ずには済まされない merupakan bentuk yang lebih tegas."
   },
   {
     "id": "soba-kara",
@@ -1249,19 +1249,19 @@
         "ja": "片付けるそばから、子どもたちがおもちゃを散らかしていく。",
         "furigana": "{片付|かたづ}けるそばから、{子|こ}どもたちがおもちゃを{散|ち}らかしていく。",
         "en": "As soon as I tidy up, the kids scatter their toys around again.",
-        "id": "As soon as I tidy up, the kids scatter their toys around again."
+        "id": "Begitu saya selesai merapikan, anak-anak kembali mengacak-acak mainannya."
       },
       {
         "ja": "新しい単語は、覚えたそばから忘れてしまう。",
         "furigana": "{新|あたら}しい{単語|たんご}は、{覚|おぼ}えたそばから{忘|わす}れてしまう。",
         "en": "New words slip away as soon as I learn them.",
-        "id": "New words slip away as soon as I learn them."
+        "id": "Kosakata baru langsung terlupakan begitu saya menghafalnya."
       },
       {
         "ja": "母がクッキーを焼くそばから、弟がつまみ食いしてしまう。",
         "furigana": "{母|はは}がクッキーを{焼|や}くそばから、{弟|おとうと}がつまみ{食|ぐ}いしてしまう。",
         "en": "No sooner does my mother bake cookies than my little brother snacks on them.",
-        "id": "No sooner does my mother bake cookies than my little brother snacks on them."
+        "id": "Begitu ibu memanggang kue, adik laki-laki saya langsung memakannya sebagai camilan."
       }
     ],
     "tags": [
@@ -1269,9 +1269,9 @@
       "tendency"
     ],
     "notes": "A repeated pattern where the second action undoes the first, often with frustration. Unlike 〜や否や or 〜なり, it is not used for a single one-off event.",
-    "meaning_id": "begitu selesai ... langsung ... lagi (berulang)",
-    "formation_id": "Verb-dict / Verb-ta + そばから",
-    "notes_id": "A repeated pattern where the second action undoes the first, often with frustration. Unlike 〜や否や or 〜なり, it is not used for a single one-off event."
+    "meaning_id": "begitu selesai ... langsung terjadi lagi; berulang kali segera setelah",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た + そばから",
+    "notes_id": "Pola berulang ketika tindakan kedua membatalkan hasil tindakan pertama, sering disertai rasa frustrasi. Berbeda dengan 〜や否や atau 〜なり, pola ini tidak digunakan untuk satu peristiwa tunggal."
   },
   {
     "id": "tari-tomo",
@@ -1285,19 +1285,19 @@
         "ja": "税金を一円たりとも無駄にしてはならない。",
         "furigana": "{税金|ぜいきん}を{一|いち}{円|えん}たりとも{無駄|むだ}にしてはならない。",
         "en": "Not a single yen of tax money must be wasted.",
-        "id": "Not a single yen of tax money must be wasted."
+        "id": "Tidak boleh satu yen pun dari uang pajak disia-siakan."
       },
       {
         "ja": "手術中は、一瞬たりとも気を抜くことができない。",
         "furigana": "{手術|しゅじゅつ}{中|ちゅう}は、{一瞬|いっしゅん}たりとも{気|き}を{抜|ぬ}くことができない。",
         "en": "During an operation, you can't let your guard down for even an instant.",
-        "id": "During an operation, you can't let your guard down for even an instant."
+        "id": "Selama operasi, kita tidak boleh lengah bahkan untuk sesaat pun."
       },
       {
         "ja": "故郷で待つ家族のことを、一日たりとも忘れたことはない。",
         "furigana": "{故郷|こきょう}で{待|ま}つ{家族|かぞく}のことを、{一|いち}{日|にち}たりとも{忘|わす}れたことはない。",
         "en": "I have never forgotten, even for a single day, the family waiting for me back home.",
-        "id": "I have never forgotten, even for a single day, the family waiting for me back home."
+        "id": "Saya tidak pernah melupakan keluarga yang menunggu saya di kampung halaman, bahkan untuk satu hari pun."
       }
     ],
     "tags": [
@@ -1306,9 +1306,9 @@
       "quantity"
     ],
     "notes": "Attaches to 一 + counter (一円, 一日, 一人, 一瞬) and is followed by a negative or prohibition. Also 何人たりとも 'no one whatsoever'.",
-    "meaning_id": "bahkan satu pun tidak; tidak satu ... pun",
-    "formation_id": "Noun (一 + counter) + たりとも",
-    "notes_id": "Attaches to 一 + counter (一円, 一日, 一人, 一瞬) and is followed by a negative or prohibition. Also 何人たりとも 'no one whatsoever'."
+    "meaning_id": "bahkan satu pun; tidak satu ... pun",
+    "formation_id": "Nomina (一 + kata bantu bilangan) + たりとも",
+    "notes_id": "Melekat pada 一 + kata bantu bilangan (一円, 一日, 一人, 一瞬) dan diikuti bentuk negatif atau larangan. Juga ada 何人たりとも yang berarti 'siapa pun tanpa terkecuali'."
   },
   {
     "id": "dani",
@@ -1322,19 +1322,19 @@
         "ja": "あの事故の瞬間は、思い出すだに身震いがする。",
         "furigana": "あの{事故|じこ}の{瞬間|しゅんかん}は、{思|おも}い{出|だ}すだに{身震|みぶる}いがする。",
         "en": "Just recalling the moment of that accident makes me shudder.",
-        "id": "Just recalling the moment of that accident makes me shudder."
+        "id": "Bahkan hanya mengingat saat kecelakaan itu membuat saya merinding."
       },
       {
         "ja": "衛兵は一時間、微動だにせず立ち続けた。",
         "furigana": "{衛兵|えいへい}は{一|いち}{時間|じかん}、{微動|びどう}だにせず{立|た}ち{続|つづ}けた。",
         "en": "The guard stood for an hour without moving a muscle.",
-        "id": "The guard stood for an hour without moving a muscle."
+        "id": "Petugas keamanan berdiri selama satu jam tanpa bergerak sedikit pun."
       },
       {
         "ja": "自分の書いた小説が映画化されるとは、想像だにしなかった。",
         "furigana": "{自分|じぶん}の{書|か}いた{小説|しょうせつ}が{映画|えいが}{化|か}されるとは、{想像|そうぞう}だにしなかった。",
         "en": "I never even imagined that a novel I wrote would be made into a film.",
-        "id": "I never even imagined that a novel I wrote would be made into a film."
+        "id": "Saya sama sekali tidak pernah membayangkan bahwa novel yang saya tulis akan diangkat menjadi film."
       }
     ],
     "tags": [
@@ -1342,9 +1342,9 @@
       "written"
     ],
     "notes": "Archaic; survives mainly in set phrases: 想像するだに / 考えるだに ('just thinking about it'), 微動だにしない, 想像だにしない / 夢想だにしない ('never even imagine').",
-    "meaning_id": "bahkan; sekadar ... pun",
-    "formation_id": "Verb-dict + だに / Noun + だに",
-    "notes_id": "Archaic; survives mainly in set phrases: 想像するだに / 考えるだに ('just thinking about it'), 微動だにしない, 想像だにしない / 夢想だにしない ('never even imagine')."
+    "meaning_id": "bahkan; bahkan hanya (bentuk kuno)",
+    "formation_id": "Kata kerja bentuk kamus + だに / nomina + だに",
+    "notes_id": "Bentuk kuno yang terutama bertahan dalam ungkapan tetap: 想像するだに / 考えるだに ('bahkan hanya membayangkannya'), 微動だにしない, 想像だにしない / 夢想だにしない ('sama sekali tidak pernah membayangkan')."
   },
   {
     "id": "taru",
@@ -1358,19 +1358,19 @@
         "ja": "教師たる者、生徒の前で模範を示さなければならない。",
         "furigana": "{教師|きょうし}たる{者|もの}、{生徒|せいと}の{前|まえ}で{模範|もはん}を{示|しめ}さなければならない。",
         "en": "Anyone who is a teacher must set an example in front of the students.",
-        "id": "Anyone who is a teacher must set an example in front of the students."
+        "id": "Siapa pun yang berprofesi sebagai guru harus memberikan teladan di hadapan murid-muridnya."
       },
       {
         "ja": "一国の首相たる人物が、このような軽率な発言をするとは嘆かわしい。",
         "furigana": "{一国|いっこく}の{首相|しゅしょう}たる{人物|じんぶつ}が、このような{軽率|けいそつ}な{発言|はつげん}をするとは{嘆|なげ}かわしい。",
         "en": "It is deplorable that the prime minister of a nation would make such a careless remark.",
-        "id": "It is deplorable that the prime minister of a nation would make such a careless remark."
+        "id": "Sangat disayangkan bahwa perdana menteri suatu negara mengeluarkan pernyataan yang begitu ceroboh."
       },
       {
         "ja": "王者たる風格が、彼の立ち姿から漂っていた。",
         "furigana": "{王者|おうじゃ}たる{風格|ふうかく}が、{彼|かれ}の{立|た}ち{姿|すがた}から{漂|ただよ}っていた。",
         "en": "His very stance radiated the dignity of a true champion.",
-        "id": "His very stance radiated the dignity of a true champion."
+        "id": "Sikapnya sendiri memancarkan martabat seorang juara sejati."
       }
     ],
     "tags": [
@@ -1379,9 +1379,9 @@
       "written"
     ],
     "notes": "Stresses the duties or dignity expected of a role. 〜たる者 / 〜たるもの is followed by what such a person should (not) do.",
-    "meaning_id": "sebagai; yang pantas bagi seseorang dalam kedudukan ...",
-    "formation_id": "Noun + たる + Noun / Noun + たるもの",
-    "notes_id": "Stresses the duties or dignity expected of a role. 〜たる者 / 〜たるもの is followed by what such a person should (not) do."
+    "meaning_id": "sebagai (orang yang memegang jabatan); pantas sebagai",
+    "formation_id": "Nomina + たる + nomina / nomina + たるもの",
+    "notes_id": "Menekankan kewajiban atau martabat yang diharapkan dari suatu peran. 〜たる者 / 〜たるもの diikuti hal yang seharusnya (tidak) dilakukan oleh orang tersebut."
   },
   {
     "id": "tsu-tsu",
@@ -1395,19 +1395,19 @@
         "ja": "近所の人たちとは、持ちつ持たれつの関係でやってきた。",
         "furigana": "{近所|きんじょ}の{人|ひと}たちとは、{持|も}ちつ{持|も}たれつの{関係|かんけい}でやってきた。",
         "en": "My neighbors and I have always helped each other out.",
-        "id": "My neighbors and I have always helped each other out."
+        "id": "Saya dan tetangga saya selalu saling membantu."
       },
       {
         "ja": "彼は決心がつかず、店の前を行きつ戻りつしていた。",
         "furigana": "{彼|かれ}は{決心|けっしん}がつかず、{店|みせ}の{前|まえ}を{行|い}きつ{戻|もど}りつしていた。",
         "en": "Unable to make up his mind, he kept pacing back and forth in front of the shop.",
-        "id": "Unable to make up his mind, he kept pacing back and forth in front of the shop."
+        "id": "Karena tidak bisa mengambil keputusan, dia terus mondar-mandir di depan toko."
       },
       {
         "ja": "ゴール直前まで、二台の車は抜きつ抜かれつの接戦を繰り広げた。",
         "furigana": "ゴール{直前|ちょくぜん}まで、{二|に}{台|だい}の{車|くるま}は{抜|ぬ}きつ{抜|ぬ}かれつの{接戦|せっせん}を{繰|く}り{広|ひろ}げた。",
         "en": "Right up to the finish, the two cars battled neck and neck, overtaking each other again and again.",
-        "id": "Right up to the finish, the two cars battled neck and neck, overtaking each other again and again."
+        "id": "Hingga garis finis, kedua mobil saling bersaing ketat dan berkali-kali saling mendahului."
       }
     ],
     "tags": [
@@ -1415,9 +1415,9 @@
       "simultaneity"
     ],
     "notes": "Only in set phrases with opposite verbs or active/passive pairs: 行きつ戻りつ, 持ちつ持たれつ, 抜きつ抜かれつ, 浮きつ沈みつ.",
-    "meaning_id": "saling bergantian; bolak-balik melakukan A dan B",
-    "formation_id": "Verb-stem + つ + Verb-stem + つ",
-    "notes_id": "Only in set phrases with opposite verbs or active/passive pairs: 行きつ戻りつ, 持ちつ持たれつ, 抜きつ抜かれつ, 浮きつ沈みつ."
+    "meaning_id": "melakukan A dan B secara bergantian; bolak-balik",
+    "formation_id": "Akar kata kerja + つ + akar kata kerja + つ",
+    "notes_id": "Hanya digunakan dalam ungkapan tetap dengan kata kerja berlawanan atau pasangan aktif/pasif: 行きつ戻りつ, 持ちつ持たれつ, 抜きつ抜かれつ, 浮きつ沈みつ."
   },
   {
     "id": "de-are-de-are-de-are",
@@ -1431,19 +1431,19 @@
         "ja": "理由が何であれ、暴力は決して許されない。",
         "furigana": "{理由|りゆう}が{何|なん}であれ、{暴力|ぼうりょく}は{決|けっ}して{許|ゆる}されない。",
         "en": "Whatever the reason, violence is never acceptable.",
-        "id": "Whatever the reason, violence is never acceptable."
+        "id": "Apa pun alasannya, kekerasan tidak pernah dapat dibenarkan."
       },
       {
         "ja": "相手が誰であれ、礼儀をわきまえて接するべきだ。",
         "furigana": "{相手|あいて}が{誰|だれ}であれ、{礼儀|れいぎ}をわきまえて{接|せっ}するべきだ。",
         "en": "Whoever you're dealing with, you should treat them with proper courtesy.",
-        "id": "Whoever you're dealing with, you should treat them with proper courtesy."
+        "id": "Siapa pun orang yang sedang kamu hadapi, kamu harus memperlakukannya dengan sopan."
       },
       {
         "ja": "正社員であれアルバイトであれ、安全研修は全員が受けなければならない。",
         "furigana": "{正社員|せいしゃいん}であれアルバイトであれ、{安全|あんぜん}{研修|けんしゅう}は{全員|ぜんいん}が{受|う}けなければならない。",
         "en": "Whether full-time or part-time, everyone must take the safety training.",
-        "id": "Whether full-time or part-time, everyone must take the safety training."
+        "id": "Baik karyawan tetap maupun paruh waktu, semuanya wajib mengikuti pelatihan keselamatan."
       }
     ],
     "tags": [
@@ -1452,8 +1452,8 @@
     ],
     "notes": "Written equivalent of 〜でも / 〜だろうと. 〜であろうと and 〜であろうが are close variants.",
     "meaning_id": "apa pun; siapa pun; baik A maupun B",
-    "formation_id": "Noun + であれ / Question word + であれ / Noun + であれ + Noun + であれ",
-    "notes_id": "Written equivalent of 〜でも / 〜だろうと. 〜であろうと and 〜であろうが are close variants."
+    "formation_id": "Nomina + であれ / kata tanya + であれ / nomina + であれ + nomina + であれ",
+    "notes_id": "Padanan tulisan dari 〜でも / 〜だろうと. 〜であろうと dan 〜であろうが merupakan variasi yang mirip."
   },
   {
     "id": "te-shikaru-beki-da",
