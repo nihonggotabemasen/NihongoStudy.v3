@@ -55,8 +55,8 @@ for level in ["n1", "n2", "n3", "n4", "n5"]:
         for i, example in enumerate(item.get("examples", [])):
             if example.get("en") and (not example.get("id") or example.get("id","").strip().lower()==example.get("en","").strip().lower()):
                 tasks.append((item, i, example["en"]))
-    for start in range(0, len(tasks), 35):
-        batch = tasks[start:start+35]
+    for start in range(0, len(tasks), 25):
+        batch = tasks[start:start+25]
         translated = translate_batch([x[2] for x in batch])
         for (item, index, _), value in zip(batch, translated):
             item["examples"][index]["id"] = value
@@ -70,8 +70,8 @@ for level in ["n5","n4","n3","n2","n1"]:
     rows=json.loads(path.read_text(encoding="utf-8"))
     tasks=[]
     for g in rows:
-        if g.get("meaning") and (not g.get("meaning_id") or g.get("meaning_id","").strip().lower()==g.get("meaning","").strip().lower()): g["_translation_tasks"].append(("meaning_id",g["meaning"]))
         g["_translation_tasks"]=[]
+        if g.get("meaning") and (not g.get("meaning_id") or g.get("meaning_id","").strip().lower()==g.get("meaning","").strip().lower()): g["_translation_tasks"].append(("meaning_id",g["meaning"]))
         if g.get("formation") and (not g.get("formation_id") or g.get("formation_id","").strip().lower()==g.get("formation","").strip().lower()): g["_translation_tasks"].append(("formation_id",g["formation"]))
         if g.get("notes") and (not g.get("notes_id") or g.get("notes_id","").strip().lower()==g.get("notes","").strip().lower()): g["_translation_tasks"].append(("notes_id",g["notes"]))
         for i,e in enumerate(g.get("examples",[])):
