@@ -1821,19 +1821,19 @@
         "ja": "今日は外で食べる代わりに、家でカレーを作った。",
         "furigana": "{今日|きょう}は{外|そと}で{食|た}べる{代|か}わりに、{家|いえ}でカレーを{作|つく}った。",
         "en": "Instead of eating out today, I made curry at home.",
-        "id": "Instead of eating out today, I made curry at home."
+        "id": "Sebagai pengganti makan di luar hari ini, saya membuat kari di rumah."
       },
       {
         "ja": "友達に英語を教える代わりに、ギターを教えてもらっている。",
         "furigana": "{友達|ともだち}に{英語|えいご}を{教|おし}える{代|か}わりに、ギターを{教|おし}えてもらっている。",
         "en": "In exchange for teaching my friend English, I'm getting guitar lessons.",
-        "id": "In exchange for teaching my friend English, I'm getting guitar lessons."
+        "id": "Sebagai imbalan mengajari teman saya bahasa Inggris, saya mendapat pelajaran gitar."
       },
       {
         "ja": "このアパートは駅から遠い代わりに、家賃が安い。",
         "furigana": "このアパートは{駅|えき}から{遠|とお}い{代|か}わりに、{家賃|やちん}が{安|やす}い。",
         "en": "This apartment is far from the station, but to make up for it, the rent is cheap.",
-        "id": "This apartment is far from the station, but to make up for it, the rent is cheap."
+        "id": "Apartemen ini jauh dari stasiun, tetapi sebagai gantinya biaya sewanya murah."
       }
     ],
     "tags": [
@@ -1841,9 +1841,9 @@
       "relation"
     ],
     "notes": "Three uses: substitution (instead of), exchange (in return for), and compensation (a downside balanced by an upside).",
-    "meaning_id": "sebagai pengganti; sebagai imbalan; sebagai kompensasi",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + 代わりに",
-    "notes_id": "Three uses: substitution (instead of), exchange (in return for), and compensation (a downside balanced by an upside)."
+    "meaning_id": "sebagai pengganti; sebagai imbalan; untuk mengimbangi",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + 代わりに",
+    "notes_id": "Tiga penggunaan: penggantian (sebagai pengganti), pertukaran (sebagai imbalan), dan kompensasi (kekurangan yang diimbangi kelebihan)."
   },
   {
     "id": "ni-shitagatte",
@@ -1858,19 +1858,19 @@
         "ja": "係の人の指示に従って、落ち着いて避難してください。",
         "furigana": "{係|かかり}の{人|ひと}の{指示|しじ}に{従|したが}って、{落|お}ち{着|つ}いて{避難|ひなん}してください。",
         "en": "Please evacuate calmly, following the staff's instructions.",
-        "id": "Please evacuate calmly, following the staff's instructions."
+        "id": "Silakan mengungsi dengan tenang mengikuti instruksi petugas."
       },
       {
         "ja": "高く登るに従って、気温が下がっていった。",
         "furigana": "{高|たか}く{登|のぼ}るに{従|したが}って、{気温|きおん}が{下|さ}がっていった。",
         "en": "The higher we climbed, the lower the temperature dropped.",
-        "id": "The higher we climbed, the lower the temperature dropped."
+        "id": "Semakin tinggi kami mendaki, suhu semakin rendah."
       },
       {
         "ja": "町が大きくなるに従って、交通の問題も増えてきた。",
         "furigana": "{町|まち}が{大|おお}きくなるに{従|したが}って、{交通|こうつう}の{問題|もんだい}も{増|ふ}えてきた。",
         "en": "As the town grew, traffic problems increased too.",
-        "id": "As the town grew, traffic problems increased too."
+        "id": "Seiring berkembangnya kota, masalah lalu lintas juga meningkat."
       }
     ],
     "tags": [
@@ -1878,9 +1878,9 @@
       "change"
     ],
     "notes": "With nouns such as rules or instructions: 'following, obeying'. With Verb-dict: proportional change like 〜につれて, in a more formal tone.",
-    "meaning_id": "seiring dengan; sesuai dengan; mengikuti",
-    "formation_id": "Noun + に従って / Verb-dict + に従って",
-    "notes_id": "With nouns such as rules or instructions: 'following, obeying'. With Verb-dict: proportional change like 〜につれて, in a more formal tone."
+    "meaning_id": "sesuai dengan; mengikuti; seiring dengan",
+    "formation_id": "Nomina + に従って / kata kerja bentuk kamus + に従って",
+    "notes_id": "Dengan nomina seperti aturan atau petunjuk, artinya 'mengikuti atau menaati'. Dengan kata kerja bentuk kamus, menunjukkan perubahan yang sebanding seperti 〜につれて, tetapi bernuansa lebih formal."
   },
   {
     "id": "ni-tsurete",
@@ -1894,19 +1894,19 @@
         "ja": "年をとるにつれて、朝早く目が覚めるようになった。",
         "furigana": "{年|とし}をとるにつれて、{朝|あさ}{早|はや}く{目|め}が{覚|さ}めるようになった。",
         "en": "As I've gotten older, I've started waking up early in the morning.",
-        "id": "As I've gotten older, I've started waking up early in the morning."
+        "id": "Seiring bertambahnya usia, saya mulai terbiasa bangun pagi."
       },
       {
         "ja": "日本での生活に慣れるにつれて、友達も増えていった。",
         "furigana": "{日本|にほん}での{生活|せいかつ}に{慣|な}れるにつれて、{友達|ともだち}も{増|ふ}えていった。",
         "en": "As I got used to life in Japan, I made more and more friends.",
-        "id": "As I got used to life in Japan, I made more and more friends."
+        "id": "Semakin saya terbiasa hidup di Jepang, semakin banyak teman yang saya dapatkan."
       },
       {
         "ja": "時間がたつにつれて、その事故のことは忘れられていった。",
         "furigana": "{時間|じかん}がたつにつれて、その{事故|じこ}のことは{忘|わす}れられていった。",
         "en": "As time passed, the accident was gradually forgotten.",
-        "id": "As time passed, the accident was gradually forgotten."
+        "id": "Seiring berjalannya waktu, kecelakaan itu perlahan-lahan terlupakan."
       }
     ],
     "tags": [
@@ -1914,9 +1914,9 @@
       "relation"
     ],
     "notes": "Both halves describe gradual change. The main clause can't be a request or the speaker's intention. Close to 〜に従って and 〜とともに.",
-    "meaning_id": "seiring ...; semakin ... maka ...",
-    "formation_id": "Verb-dict / Noun + につれて",
-    "notes_id": "Both halves describe gradual change. The main clause can't be a request or the speaker's intention. Close to 〜に従って and 〜とともに."
+    "meaning_id": "seiring dengan; ketika ... berubah, hal lain juga berubah",
+    "formation_id": "Kata kerja bentuk kamus / nomina + につれて",
+    "notes_id": "Kedua bagian kalimat menggambarkan perubahan bertahap. Klausa utama tidak dapat berupa permintaan atau niat pembicara. Mirip dengan 〜に従って dan 〜とともに."
   },
   {
     "id": "to-tomo-ni",
@@ -1930,19 +1930,19 @@
         "ja": "社長は、社員とともに新しい工場の完成を喜んだ。",
         "furigana": "{社長|しゃちょう}は、{社員|しゃいん}とともに{新|あたら}しい{工場|こうじょう}の{完成|かんせい}を{喜|よろこ}んだ。",
         "en": "The company president celebrated the completion of the new factory together with the staff.",
-        "id": "The company president celebrated the completion of the new factory together with the staff."
+        "id": "Presiden direktur perusahaan merayakan selesainya pembangunan pabrik baru bersama para staf."
       },
       {
         "ja": "経済の発展とともに、人々の生活も大きく変わった。",
         "furigana": "{経済|けいざい}の{発展|はってん}とともに、{人々|ひとびと}の{生活|せいかつ}も{大|おお}きく{変|か}わった。",
         "en": "Along with economic development, people's lives changed greatly too.",
-        "id": "Along with economic development, people's lives changed greatly too."
+        "id": "Seiring dengan perkembangan ekonomi, kehidupan masyarakat juga berubah secara signifikan."
       },
       {
         "ja": "ベルが鳴るとともに、学生たちは教室を飛び出した。",
         "furigana": "ベルが{鳴|な}るとともに、{学生|がくせい}たちは{教室|きょうしつ}を{飛|と}び{出|だ}した。",
         "en": "The moment the bell rang, the students rushed out of the classroom.",
-        "id": "The moment the bell rang, the students rushed out of the classroom."
+        "id": "Begitu bel berbunyi, para siswa bergegas keluar dari ruang kelas."
       }
     ],
     "tags": [
@@ -1951,9 +1951,9 @@
       "formal"
     ],
     "notes": "Formal version of 〜と一緒に. Also marks events happening at the same moment, or proportional change like 〜につれて.",
-    "meaning_id": "bersama dengan; seiring; pada saat yang sama",
-    "formation_id": "Noun + とともに / Verb-dict + とともに",
-    "notes_id": "Formal version of 〜と一緒に. Also marks events happening at the same moment, or proportional change like 〜につれて."
+    "meaning_id": "bersama dengan; seiring dengan; pada saat yang sama",
+    "formation_id": "Nomina + とともに / kata kerja bentuk kamus + とともに",
+    "notes_id": "Bentuk formal dari 〜と一緒に. Juga menandai peristiwa yang terjadi pada saat bersamaan atau perubahan sebanding seperti 〜につれて."
   },
   {
     "id": "tabi-ni",
@@ -1967,19 +1967,19 @@
         "ja": "この写真を見るたびに、大学時代を思い出す。",
         "furigana": "この{写真|しゃしん}を{見|み}るたびに、{大学|だいがく}{時代|じだい}を{思|おも}い{出|だ}す。",
         "en": "Every time I look at this photo, I remember my university days.",
-        "id": "Every time I look at this photo, I remember my university days."
+        "id": "Setiap kali melihat foto ini, saya teringat masa-masa kuliah."
       },
       {
         "ja": "姉は出張のたびに、お土産を買ってきてくれる。",
         "furigana": "{姉|あね}は{出張|しゅっちょう}のたびに、お{土産|みやげ}を{買|か}ってきてくれる。",
         "en": "My older sister brings me a souvenir every time she goes on a business trip.",
-        "id": "My older sister brings me a souvenir every time she goes on a business trip."
+        "id": "Kakak perempuan saya selalu membawakan oleh-oleh setiap kali melakukan perjalanan bisnis."
       },
       {
         "ja": "この川は、大雨が降るたびにあふれて、道が通れなくなる。",
         "furigana": "この{川|かわ}は、{大雨|おおあめ}が{降|ふ}るたびにあふれて、{道|みち}が{通|とお}れなくなる。",
         "en": "Every time there's heavy rain, this river overflows and the road becomes impassable.",
-        "id": "Every time there's heavy rain, this river overflows and the road becomes impassable."
+        "id": "Setiap kali hujan deras, sungai ini meluap dan jalan menjadi tidak bisa dilewati."
       }
     ],
     "tags": [
@@ -1987,9 +1987,9 @@
       "tendency"
     ],
     "notes": "Each time A happens, B happens too. More emphatic than 〜と or 〜ときはいつも.",
-    "meaning_id": "setiap kali; tiap kali",
-    "formation_id": "Verb-dict / Noun + の + たびに",
-    "notes_id": "Each time A happens, B happens too. More emphatic than 〜と or 〜ときはいつも."
+    "meaning_id": "setiap kali; setiap kali ... terjadi",
+    "formation_id": "Kata kerja bentuk kamus / nomina + の + たびに",
+    "notes_id": "Setiap kali A terjadi, B juga terjadi. Lebih menekankan pengulangan dibandingkan 〜と atau 〜ときはいつも."
   },
   {
     "id": "goto-ni",
@@ -2003,19 +2003,19 @@
         "ja": "このバスは十五分ごとに出ています。",
         "furigana": "このバスは{十|じゅう}{五|ご}{分|ふん}ごとに{出|で}ています。",
         "en": "This bus leaves every fifteen minutes.",
-        "id": "This bus leaves every fifteen minutes."
+        "id": "Bus ini berangkat setiap lima belas menit."
       },
       {
         "ja": "季節ごとに、店の飾りが変わる。",
         "furigana": "{季節|きせつ}ごとに、{店|みせ}の{飾|かざ}りが{変|か}わる。",
         "en": "The shop's decorations change with each season.",
-        "id": "The shop's decorations change with each season."
+        "id": "Dekorasi toko berubah setiap pergantian musim."
       },
       {
         "ja": "一回使うごとにポイントがたまるカードです。",
         "furigana": "{一回|いっかい}{使|つか}うごとにポイントがたまるカードです。",
         "en": "It's a card that earns you points every time you use it.",
-        "id": "It's a card that earns you points every time you use it."
+        "id": "Ini adalah kartu yang memberikan poin setiap kali digunakan."
       }
     ],
     "tags": [
@@ -2023,9 +2023,9 @@
       "quantity"
     ],
     "notes": "Regular repetition, or each unit in turn. With Verb-dict it's close to 〜たびに. Careful: 一日ごとに = every day, but 一日おきに (N4) = every other day.",
-    "meaning_id": "setiap; tiap-tiap; pada setiap selang",
-    "formation_id": "Noun + ごとに / Verb-dict + ごとに",
-    "notes_id": "Regular repetition, or each unit in turn. With Verb-dict it's close to 〜たびに. Careful: 一日ごとに = every day, but 一日おきに (N4) = every other day."
+    "meaning_id": "setiap; masing-masing; dengan selang waktu",
+    "formation_id": "Nomina + ごとに / kata kerja bentuk kamus + ごとに",
+    "notes_id": "Menunjukkan pengulangan teratur atau setiap unit secara bergiliran. Dengan kata kerja bentuk kamus, maknanya mirip dengan 〜たびに. Perhatikan: 一日ごとに berarti 'setiap hari', sedangkan 一日おきに (N4) berarti 'selang sehari'."
   },
   {
     "id": "saichuu-ni",
@@ -2040,19 +2040,19 @@
         "ja": "大事な会議の最中に、携帯電話が鳴ってしまった。",
         "furigana": "{大事|だいじ}な{会議|かいぎ}の{最中|さいちゅう}に、{携帯|けいたい}{電話|でんわ}が{鳴|な}ってしまった。",
         "en": "My cell phone went off right in the middle of an important meeting.",
-        "id": "My cell phone went off right in the middle of an important meeting."
+        "id": "Ponsel saya berdering tepat di tengah rapat penting."
       },
       {
         "ja": "料理をしている最中に、停電になった。",
         "furigana": "{料理|りょうり}をしている{最中|さいちゅう}に、{停電|ていでん}になった。",
         "en": "The power went out right in the middle of my cooking.",
-        "id": "The power went out right in the middle of my cooking."
+        "id": "Listrik padam tepat ketika saya sedang memasak."
       },
       {
         "ja": "今、試験の最中だから、廊下では静かにしてください。",
         "furigana": "{今|いま}、{試験|しけん}の{最中|さいちゅう}だから、{廊下|ろうか}では{静|しず}かにしてください。",
         "en": "An exam is in progress right now, so please be quiet in the hallway.",
-        "id": "An exam is in progress right now, so please be quiet in the hallway."
+        "id": "Ujian sedang berlangsung sekarang, jadi harap tenang di koridor."
       }
     ],
     "tags": [
@@ -2060,9 +2060,9 @@
       "simultaneity"
     ],
     "notes": "Stresses the height of an activity, usually when something unexpected interrupts it. Stronger than 〜中に or 〜ている間に. Also 〜最中だ.",
-    "meaning_id": "tepat di tengah-tengah; saat sedang sibuk melakukan ...",
-    "formation_id": "Verb-te + いる / Noun + の + 最中に",
-    "notes_id": "Stresses the height of an activity, usually when something unexpected interrupts it. Stronger than 〜中に or 〜ている間に. Also 〜最中だ."
+    "meaning_id": "tepat di tengah-tengah; saat sedang sibuk melakukan",
+    "formation_id": "Kata kerja bentuk て + いる / nomina + の + 最中に",
+    "notes_id": "Menekankan puncak suatu aktivitas, biasanya ketika sesuatu yang tidak terduga menyela. Lebih kuat daripada 〜中に atau 〜ている間に. Bentuk lain: 〜最中だ."
   },
   {
     "id": "tsuide-ni",
@@ -2076,19 +2076,19 @@
         "ja": "郵便局へ行くついでに、この手紙も出してきてくれる？",
         "furigana": "{郵便|ゆうびん}{局|きょく}へ{行|い}くついでに、この{手紙|てがみ}も{出|だ}してきてくれる？",
         "en": "Since you're going to the post office, could you mail this letter too?",
-        "id": "Since you're going to the post office, could you mail this letter too?"
+        "id": "Karena kamu akan pergi ke kantor pos, bisakah sekalian mengirim surat ini?"
       },
       {
         "ja": "京都へ出張したついでに、昔の友達に会ってきた。",
         "furigana": "{京都|きょうと}へ{出張|しゅっちょう}したついでに、{昔|むかし}の{友達|ともだち}に{会|あ}ってきた。",
         "en": "While I was on a business trip to Kyoto, I took the chance to see an old friend.",
-        "id": "While I was on a business trip to Kyoto, I took the chance to see an old friend."
+        "id": "Saat melakukan perjalanan bisnis ke Kyoto, saya sekalian menyempatkan diri bertemu teman lama."
       },
       {
         "ja": "買い物のついでに、図書館に本を返した。",
         "furigana": "{買|か}い{物|もの}のついでに、{図書館|としょかん}に{本|ほん}を{返|かえ}した。",
         "en": "I returned some books to the library while I was out shopping.",
-        "id": "I returned some books to the library while I was out shopping."
+        "id": "Saat keluar berbelanja, saya sekalian mengembalikan beberapa buku ke perpustakaan."
       }
     ],
     "tags": [
@@ -2096,9 +2096,9 @@
       "addition"
     ],
     "notes": "The main action happens anyway; the second is added because it's convenient. Compare N1 〜がてら.",
-    "meaning_id": "sekalian; mumpung; sambil melakukan hal lain",
-    "formation_id": "Verb-dict / Verb-ta / Noun + の + ついでに",
-    "notes_id": "The main action happens anyway; the second is added because it's convenient. Compare N1 〜がてら."
+    "meaning_id": "selagi; sekalian; mumpung sedang melakukan sesuatu",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た / nomina + の + ついでに",
+    "notes_id": "Tindakan utama memang akan dilakukan; tindakan kedua ditambahkan karena kebetulan praktis. Bandingkan dengan pola N1 〜がてら."
   },
   {
     "id": "okage-de",
@@ -2112,19 +2112,19 @@
         "ja": "先輩が手伝ってくれたおかげで、仕事が早く終わった。",
         "furigana": "{先輩|せんぱい}が{手伝|てつだ}ってくれたおかげで、{仕事|しごと}が{早|はや}く{終|お}わった。",
         "en": "Thanks to my senior colleague's help, the work was finished early.",
-        "id": "Thanks to my senior colleague's help, the work was finished early."
+        "id": "Berkat bantuan rekan senior, pekerjaan selesai lebih awal."
       },
       {
         "ja": "薬が効いたおかげで、熱が下がった。",
         "furigana": "{薬|くすり}が{効|き}いたおかげで、{熱|ねつ}が{下|さ}がった。",
         "en": "Thanks to the medicine, my fever went down.",
-        "id": "Thanks to the medicine, my fever went down."
+        "id": "Berkat obat itu, demam saya turun."
       },
       {
         "ja": "駅が近いおかげで、雨の日も楽に通勤できる。",
         "furigana": "{駅|えき}が{近|ちか}いおかげで、{雨|あめ}の{日|ひ}も{楽|らく}に{通勤|つうきん}できる。",
         "en": "Because the station is close by, commuting is easy even on rainy days.",
-        "id": "Because the station is close by, commuting is easy even on rainy days."
+        "id": "Karena stasiun dekat, perjalanan ke kantor mudah bahkan pada hari hujan."
       }
     ],
     "tags": [
@@ -2133,9 +2133,9 @@
       "emotion"
     ],
     "notes": "Cause of a good result, with a feeling of gratitude. Sometimes used sarcastically for a bad result (君のおかげで遅刻したよ). Compare 〜せいで (blame).",
-    "meaning_id": "berkat; karena (menghasilkan akibat baik)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + おかげで",
-    "notes_id": "Cause of a good result, with a feeling of gratitude. Sometimes used sarcastically for a bad result (君のおかげで遅刻したよ). Compare 〜せいで (blame)."
+    "meaning_id": "berkat; berkat adanya (hasil yang baik)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + おかげで",
+    "notes_id": "Menyatakan penyebab hasil yang baik dengan nuansa rasa terima kasih. Terkadang digunakan secara sarkastis untuk hasil buruk (君のおかげで遅刻したよ). Bandingkan dengan 〜せいで yang menyalahkan sesuatu."
   },
   {
     "id": "sei-de",
@@ -2149,19 +2149,19 @@
         "ja": "電車が遅れたせいで、面接に遅刻してしまった。",
         "furigana": "{電車|でんしゃ}が{遅|おく}れたせいで、{面接|めんせつ}に{遅刻|ちこく}してしまった。",
         "en": "Because the train was delayed, I was late for my interview.",
-        "id": "Because the train was delayed, I was late for my interview."
+        "id": "Karena kereta terlambat, saya terlambat untuk wawancara."
       },
       {
         "ja": "夜中に犬がうるさかったせいで、ほとんど眠れなかった。",
         "furigana": "{夜中|よなか}に{犬|いぬ}がうるさかったせいで、ほとんど{眠|ねむ}れなかった。",
         "en": "Because the dog was so noisy in the middle of the night, I could barely sleep.",
-        "id": "Because the dog was so noisy in the middle of the night, I could barely sleep."
+        "id": "Karena anjing itu sangat berisik di tengah malam, saya hampir tidak bisa tidur."
       },
       {
         "ja": "私が道を間違えたせいで、みんなを待たせてしまった。",
         "furigana": "{私|わたし}が{道|みち}を{間違|まちが}えたせいで、みんなを{待|ま}たせてしまった。",
         "en": "Because I took a wrong turn, I kept everyone waiting.",
-        "id": "Because I took a wrong turn, I kept everyone waiting."
+        "id": "Karena salah belok, saya membuat semua orang menunggu."
       }
     ],
     "tags": [
@@ -2170,9 +2170,9 @@
       "criticism"
     ],
     "notes": "Cause of a bad result, placing blame. 〜のせいにする = 'blame something on'. The opposite feeling of 〜おかげで.",
-    "meaning_id": "gara-gara; akibat (menghasilkan akibat buruk atau menyalahkan)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + せいで",
-    "notes_id": "Cause of a bad result, placing blame. 〜のせいにする = 'blame something on'. The opposite feeling of 〜おかげで."
+    "meaning_id": "gara-gara; karena (hasil buruk atau menyalahkan)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + せいで",
+    "notes_id": "Menyatakan penyebab hasil buruk dengan menyalahkan sesuatu. 〜のせいにする berarti 'menyalahkan sesuatu'. Nuansanya berlawanan dengan 〜おかげで."
   },
   {
     "id": "ta-totan-ta-totan-ni",
