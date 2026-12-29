@@ -12,19 +12,19 @@
         "ja": "新製品の発売に際して、記者会見が開かれた。",
         "furigana": "{新|しん}{製品|せいひん}の{発売|はつばい}に{際|さい}して、{記者|きしゃ}{会見|かいけん}が{開|ひら}かれた。",
         "en": "A press conference was held on the occasion of the new product's launch.",
-        "id": "A press conference was held on the occasion of the new product's launch."
+        "id": "Konferensi pers diadakan pada kesempatan peluncuran produk baru."
       },
       {
         "ja": "海外へ渡航するに際しては、現地の安全情報を必ず確認してください。",
         "furigana": "{海外|かいがい}へ{渡航|とこう}するに{際|さい}しては、{現地|げんち}の{安全|あんぜん}{情報|じょうほう}を{必|かなら}ず{確認|かくにん}してください。",
         "en": "When traveling abroad, be sure to check the local safety information.",
-        "id": "When traveling abroad, be sure to check the local safety information."
+        "id": "Saat bepergian ke luar negeri, pastikan untuk memeriksa informasi keselamatan setempat."
       },
       {
         "ja": "契約の更新に際しての注意事項をまとめました。",
         "furigana": "{契約|けいやく}の{更新|こうしん}に{際|さい}しての{注意|ちゅうい}{事項|じこう}をまとめました。",
         "en": "We have summarized the points to note when renewing the contract.",
-        "id": "We have summarized the points to note when renewing the contract."
+        "id": "Kami telah merangkum hal-hal yang perlu diperhatikan ketika memperpanjang kontrak."
       }
     ],
     "tags": [
@@ -32,9 +32,9 @@
       "formal"
     ],
     "notes": "Formal; for special, one-off occasions (ceremonies, departures, contracts). Near-synonym of 〜にあたって, which adds a sense of preparing for or facing the event; に際して simply marks the occasion.",
-    "meaning_id": "pada saat; ketika; dalam kesempatan ...",
-    "formation_id": "Noun + に際して / Verb-dict + に際して / Noun + に際しての + Noun",
-    "notes_id": "Formal; for special, one-off occasions (ceremonies, departures, contracts). Near-synonym of 〜にあたって, which adds a sense of preparing for or facing the event; に際して simply marks the occasion."
+    "meaning_id": "pada kesempatan; saat; ketika",
+    "formation_id": "Nomina + に際して / kata kerja bentuk kamus + に際して / nomina + に際しての + nomina",
+    "notes_id": "Bentuk formal yang digunakan untuk kesempatan khusus dan biasanya hanya terjadi sekali, seperti upacara, keberangkatan, atau kontrak. Mirip dengan 〜にあたって yang menambahkan nuansa persiapan atau menghadapi suatu peristiwa; に際して hanya menandai kesempatan tersebut."
   },
   {
     "id": "ni-tomonatte",
@@ -49,19 +49,19 @@
         "ja": "高齢化に伴って、医療費は年々増加している。",
         "furigana": "{高齢|こうれい}{化|か}に{伴|ともな}って、{医療|いりょう}{費|ひ}は{年々|ねんねん}{増加|ぞうか}している。",
         "en": "Along with the aging of the population, medical costs are rising year by year.",
-        "id": "Along with the aging of the population, medical costs are rising year by year."
+        "id": "Seiring dengan bertambahnya populasi lansia, biaya medis meningkat dari tahun ke tahun."
       },
       {
         "ja": "工場の移転に伴い、約二百人の従業員が転勤することになった。",
         "furigana": "{工場|こうじょう}の{移転|いてん}に{伴|ともな}い、{約|やく}{二|に}{百|ひゃく}{人|にん}の{従業|じゅうぎょう}{員|いん}が{転勤|てんきん}することになった。",
         "en": "With the relocation of the factory, about two hundred employees are to be transferred.",
-        "id": "With the relocation of the factory, about two hundred employees are to be transferred."
+        "id": "Seiring dengan pemindahan pabrik, sekitar dua ratus karyawan akan dipindahkan tugasnya."
       },
       {
         "ja": "台風の接近に伴う大雨に注意してください。",
         "furigana": "{台風|たいふう}の{接近|せっきん}に{伴|ともな}う{大雨|おおあめ}に{注意|ちゅうい}してください。",
         "en": "Please watch out for heavy rain accompanying the approaching typhoon.",
-        "id": "Please watch out for heavy rain accompanying the approaching typhoon."
+        "id": "Harap waspada terhadap hujan lebat yang menyertai topan yang mendekat."
       }
     ],
     "tags": [
@@ -70,9 +70,9 @@
       "formal"
     ],
     "notes": "〜に伴い is the more written form. Like 〜につれて it can describe gradual change, but it also covers one-off events that bring about another (e.g. a relocation).",
-    "meaning_id": "seiring dengan; bersamaan dengan; mengikuti perubahan ...",
-    "formation_id": "Noun + に伴って / Verb-dict + の + に伴って / Noun + に伴う + Noun",
-    "notes_id": "〜に伴い is the more written form. Like 〜につれて it can describe gradual change, but it also covers one-off events that bring about another (e.g. a relocation)."
+    "meaning_id": "seiring dengan; bersamaan dengan; disertai oleh",
+    "formation_id": "Nomina + に伴って / kata kerja bentuk kamus + の + に伴って / nomina + に伴う + nomina",
+    "notes_id": "〜に伴い merupakan bentuk yang lebih umum dalam tulisan. Seperti 〜につれて, pola ini dapat menggambarkan perubahan bertahap, tetapi juga mencakup peristiwa satu kali yang menyebabkan hal lain, misalnya relokasi."
   },
   {
     "id": "ni-oujite",
@@ -87,19 +87,19 @@
         "ja": "この奨学金は、家庭の収入に応じて支給額が変わる。",
         "furigana": "この{奨学|しょうがく}{金|きん}は、{家庭|かてい}の{収入|しゅうにゅう}に{応|おう}じて{支給|しきゅう}{額|がく}が{変|か}わる。",
         "en": "The amount of this scholarship varies according to household income.",
-        "id": "The amount of this scholarship varies according to household income."
+        "id": "Jumlah beasiswa ini berbeda-beda sesuai dengan pendapatan rumah tangga."
       },
       {
         "ja": "お客様のご予算に応じたプランをご提案いたします。",
         "furigana": "お{客様|きゃくさま}のご{予算|よさん}に{応|おう}じたプランをご{提案|ていあん}いたします。",
         "en": "We will propose a plan that suits your budget.",
-        "id": "We will propose a plan that suits your budget."
+        "id": "Kami akan mengusulkan rencana yang sesuai dengan anggaran Anda."
       },
       {
         "ja": "会社は社員の要望に応じて、在宅勤務の制度を導入した。",
         "furigana": "{会社|かいしゃ}は{社員|しゃいん}の{要望|ようぼう}に{応|おう}じて、{在宅|ざいたく}{勤務|きんむ}の{制度|せいど}を{導入|どうにゅう}した。",
         "en": "In response to employees' requests, the company introduced a work-from-home system.",
-        "id": "In response to employees' requests, the company introduced a work-from-home system."
+        "id": "Sebagai tanggapan atas permintaan karyawan, perusahaan memperkenalkan sistem kerja dari rumah."
       }
     ],
     "tags": [
@@ -108,8 +108,8 @@
     ],
     "notes": "B is adjusted to match A (ability, budget, season, requests). Compare 〜次第で, which stresses that the outcome is decided entirely by A.",
     "meaning_id": "sesuai dengan; bergantung pada; sebagai tanggapan terhadap",
-    "formation_id": "Noun + に応じて / Noun + に応じた + Noun",
-    "notes_id": "B is adjusted to match A (ability, budget, season, requests). Compare 〜次第で, which stresses that the outcome is decided entirely by A."
+    "formation_id": "Nomina + に応じて / nomina + に応じた + nomina",
+    "notes_id": "B disesuaikan agar sesuai dengan A, seperti kemampuan, anggaran, musim, atau permintaan. Bandingkan dengan 〜次第で yang menekankan bahwa hasil sepenuhnya ditentukan oleh A."
   },
   {
     "id": "ni-hanshite",
@@ -124,19 +124,19 @@
         "ja": "大方の予想に反して、無名の新人が優勝した。",
         "furigana": "{大方|おおかた}の{予想|よそう}に{反|はん}して、{無名|むめい}の{新人|しんじん}が{優勝|ゆうしょう}した。",
         "en": "Contrary to most people's predictions, an unknown newcomer won the championship.",
-        "id": "Contrary to most people's predictions, an unknown newcomer won the championship."
+        "id": "Bertentangan dengan prediksi kebanyakan orang, pendatang baru yang tidak dikenal berhasil menjadi juara."
       },
       {
         "ja": "本人の意思に反して、彼は地方の支店に異動させられた。",
         "furigana": "{本人|ほんにん}の{意思|いし}に{反|はん}して、{彼|かれ}は{地方|ちほう}の{支店|してん}に{異動|いどう}させられた。",
         "en": "Against his own wishes, he was transferred to a regional branch.",
-        "id": "Against his own wishes, he was transferred to a regional branch."
+        "id": "Berlawanan dengan keinginannya sendiri, dia dipindahkan ke cabang daerah."
       },
       {
         "ja": "たとえ上司の指示であっても、法律に反することはすべきではない。",
         "furigana": "たとえ{上司|じょうし}の{指示|しじ}であっても、{法律|ほうりつ}に{反|はん}することはすべきではない。",
         "en": "Even if your boss tells you to, you shouldn't do anything that goes against the law.",
-        "id": "Even if your boss tells you to, you shouldn't do anything that goes against the law."
+        "id": "Sekalipun atasan menyuruhmu, kamu tidak boleh melakukan sesuatu yang melanggar hukum."
       }
     ],
     "tags": [
@@ -145,8 +145,8 @@
     ],
     "notes": "Used with nouns like 予想, 期待, 意思, 規則. With a rule or law as the noun, it means 'in violation of'.",
     "meaning_id": "bertentangan dengan; melawan; melanggar",
-    "formation_id": "Noun + に反して / Noun + に反する + Noun / Noun + に反した + Noun",
-    "notes_id": "Used with nouns like 予想, 期待, 意思, 規則. With a rule or law as the noun, it means 'in violation of'."
+    "formation_id": "Nomina + に反して / nomina + に反する + nomina / nomina + に反した + nomina",
+    "notes_id": "Digunakan bersama nomina seperti 予想 (prediksi), 期待 (harapan), 意思 (kehendak), dan 規則 (peraturan). Jika nomina yang digunakan adalah aturan atau hukum, artinya menjadi 'melanggar'."
   },
   {
     "id": "ni-motozuite",
@@ -161,19 +161,19 @@
         "ja": "この映画は実際に起きた事件に基づいて制作された。",
         "furigana": "この{映画|えいが}は{実際|じっさい}に{起|お}きた{事件|じけん}に{基|もと}づいて{制作|せいさく}された。",
         "en": "This film was made based on an incident that actually happened.",
-        "id": "This film was made based on an incident that actually happened."
+        "id": "Film ini dibuat berdasarkan insiden yang benar-benar terjadi."
       },
       {
         "ja": "アンケートの結果に基づき、来年度の計画を見直すことにした。",
         "furigana": "アンケートの{結果|けっか}に{基|もと}づき、{来年度|らいねんど}の{計画|けいかく}を{見直|みなお}すことにした。",
         "en": "Based on the survey results, we decided to revise next year's plan.",
-        "id": "Based on the survey results, we decided to revise next year's plan."
+        "id": "Berdasarkan hasil survei, kami memutuskan untuk merevisi rencana tahun depan."
       },
       {
         "ja": "科学的な根拠に基づいた判断が求められている。",
         "furigana": "{科学|かがく}{的|てき}な{根拠|こんきょ}に{基|もと}づいた{判断|はんだん}が{求|もと}められている。",
         "en": "Decisions grounded in scientific evidence are called for.",
-        "id": "Decisions grounded in scientific evidence are called for."
+        "id": "Keputusan yang berlandaskan bukti ilmiah sangat diperlukan."
       }
     ],
     "tags": [
@@ -182,8 +182,8 @@
     ],
     "notes": "The basis is a firm standard such as data, law, facts or experience, and B follows it closely. Compare 〜をもとに, used for material from which something new is created.",
     "meaning_id": "berdasarkan; dengan berlandaskan",
-    "formation_id": "Noun + に基づいて / Noun + に基づく + Noun / Noun + に基づいた + Noun",
-    "notes_id": "The basis is a firm standard such as data, law, facts or experience, and B follows it closely. Compare 〜をもとに, used for material from which something new is created."
+    "formation_id": "Nomina + に基づいて / nomina + に基づく + nomina / nomina + に基づいた + nomina",
+    "notes_id": "Dasarnya merupakan standar yang kuat, seperti data, hukum, fakta, atau pengalaman, dan B mengikutinya dengan saksama. Bandingkan dengan 〜をもとに yang digunakan untuk bahan dasar penciptaan sesuatu yang baru."
   },
   {
     "id": "ni-watatte",
@@ -197,19 +197,19 @@
         "ja": "工事は三か月にわたって行われる予定だ。",
         "furigana": "{工事|こうじ}は{三|さん}か{月|げつ}にわたって{行|おこな}われる{予定|よてい}だ。",
         "en": "The construction is scheduled to take place over three months.",
-        "id": "The construction is scheduled to take place over three months."
+        "id": "Pembangunan dijadwalkan berlangsung selama tiga bulan."
       },
       {
         "ja": "昨夜の大雪で、関東地方の広い範囲にわたって交通が乱れた。",
         "furigana": "{昨夜|さくや}の{大雪|おおゆき}で、{関東|かんとう}{地方|ちほう}の{広|ひろ}い{範囲|はんい}にわたって{交通|こうつう}が{乱|みだ}れた。",
         "en": "Last night's heavy snow disrupted transportation over a wide area of the Kanto region.",
-        "id": "Last night's heavy snow disrupted transportation over a wide area of the Kanto region."
+        "id": "Salju lebat tadi malam mengganggu transportasi di wilayah Kanto yang luas."
       },
       {
         "ja": "両国の首脳は、二日間にわたる会談を終えた。",
         "furigana": "{両国|りょうこく}の{首脳|しゅのう}は、{二日間|ふつかかん}にわたる{会談|かいだん}を{終|お}えた。",
         "en": "The leaders of the two countries concluded two days of talks.",
-        "id": "The leaders of the two countries concluded two days of talks."
+        "id": "Para pemimpin kedua negara menyelesaikan pembicaraan selama dua hari."
       }
     ],
     "tags": [
@@ -218,9 +218,9 @@
       "formal"
     ],
     "notes": "Stresses the full extent of a long period, a wide area or many items (多岐にわたる). Not used for short or small spans.",
-    "meaning_id": "selama; sepanjang; mencakup seluruh rentang waktu atau wilayah",
-    "formation_id": "Noun + にわたって / Noun + にわたる + Noun",
-    "notes_id": "Stresses the full extent of a long period, a wide area or many items (多岐にわたる). Not used for short or small spans."
+    "meaning_id": "selama; sepanjang; mencakup (seluruh periode atau wilayah)",
+    "formation_id": "Nomina + にわたって / nomina + にわたる + nomina",
+    "notes_id": "Menekankan keseluruhan rentang waktu yang panjang, wilayah yang luas, atau banyak hal (多岐にわたる). Tidak digunakan untuk rentang yang singkat atau kecil."
   },
   {
     "id": "ni-sotte",
@@ -235,19 +235,19 @@
         "ja": "川に沿って桜並木が二キロほど続いている。",
         "furigana": "{川|かわ}に{沿|そ}って{桜|さくら}{並木|なみき}が{二|に}キロほど{続|つづ}いている。",
         "en": "A row of cherry trees stretches for about two kilometers along the river.",
-        "id": "A row of cherry trees stretches for about two kilometers along the river."
+        "id": "Deretan pohon sakura membentang sekitar dua kilometer di sepanjang sungai."
       },
       {
         "ja": "マニュアルに沿って作業を進めてください。",
         "furigana": "マニュアルに{沿|そ}って{作業|さぎょう}を{進|すす}めてください。",
         "en": "Please proceed with the work according to the manual.",
-        "id": "Please proceed with the work according to the manual."
+        "id": "Silakan lanjutkan pekerjaan sesuai dengan buku petunjuk."
       },
       {
         "ja": "お客様のご要望に沿ったデザインを考えます。",
         "furigana": "お{客様|きゃくさま}のご{要望|ようぼう}に{沿|そ}ったデザインを{考|かんが}えます。",
         "en": "We will come up with a design that meets the customer's wishes.",
-        "id": "We will come up with a design that meets the customer's wishes."
+        "id": "Kami akan membuat desain yang sesuai dengan keinginan pelanggan."
       }
     ],
     "tags": [
@@ -256,8 +256,8 @@
     ],
     "notes": "Literal use: along a road, river or coast. Abstract use: following a plan, policy, or someone's wishes.",
     "meaning_id": "sepanjang; sesuai dengan; mengikuti",
-    "formation_id": "Noun + に沿って / Noun + に沿った + Noun",
-    "notes_id": "Literal use: along a road, river or coast. Abstract use: following a plan, policy, or someone's wishes."
+    "formation_id": "Nomina + に沿って / nomina + に沿った + nomina",
+    "notes_id": "Makna harfiah: sepanjang jalan, sungai, atau pantai. Makna abstrak: mengikuti rencana, kebijakan, atau keinginan seseorang."
   },
   {
     "id": "ni-kuwaete",
@@ -272,13 +272,13 @@
         "ja": "今年は猛暑に加えて雨不足が続き、野菜の価格が高騰している。",
         "furigana": "{今年|ことし}は{猛暑|もうしょ}に{加|くわ}えて{雨不足|あめぶそく}が{続|つづ}き、{野菜|やさい}の{価格|かかく}が{高騰|こうとう}している。",
         "en": "This year, on top of the extreme heat, there has been a prolonged lack of rain, and vegetable prices have soared.",
-        "id": "This year, on top of the extreme heat, there has been a prolonged lack of rain, and vegetable prices have soared."
+        "id": "Tahun ini, selain panas yang ekstrem, tidak turun hujan dalam waktu lama sehingga harga sayuran melonjak."
       },
       {
         "ja": "この仕事には、語学力に加えて交渉力も必要だ。",
         "furigana": "この{仕事|しごと}には、{語学|ごがく}{力|りょく}に{加|くわ}えて{交渉|こうしょう}{力|りょく}も{必要|ひつよう}だ。",
         "en": "This job requires negotiating skills in addition to language ability.",
-        "id": "This job requires negotiating skills in addition to language ability."
+        "id": "Pekerjaan ini membutuhkan kemampuan negosiasi selain kemampuan bahasa."
       }
     ],
     "tags": [
@@ -286,9 +286,9 @@
       "formal"
     ],
     "notes": "Somewhat formal; 〜に加え is the written form. The added item is often marked with も.",
-    "meaning_id": "selain itu; ditambah dengan",
-    "formation_id": "Noun + に加えて",
-    "notes_id": "Somewhat formal; 〜に加え is the written form. The added item is often marked with も."
+    "meaning_id": "selain; di samping; ditambah dengan",
+    "formation_id": "Nomina + に加えて",
+    "notes_id": "Sedikit formal; 〜に加え merupakan bentuk tulisan. Hal yang ditambahkan sering ditandai dengan も."
   },
   {
     "id": "o-megutte",
@@ -302,19 +302,19 @@
         "ja": "新しい空港の建設をめぐって、住民の意見が二つに分かれている。",
         "furigana": "{新|あたら}しい{空港|くうこう}の{建設|けんせつ}をめぐって、{住民|じゅうみん}の{意見|いけん}が{二|ふた}つに{分|わ}かれている。",
         "en": "Residents are divided over the construction of a new airport.",
-        "id": "Residents are divided over the construction of a new airport."
+        "id": "Warga terpecah pendapat mengenai pembangunan bandara baru."
       },
       {
         "ja": "父の遺産をめぐって、兄弟の間でもめごとが起きた。",
         "furigana": "{父|ちち}の{遺産|いさん}をめぐって、{兄弟|きょうだい}の{間|あいだ}でもめごとが{起|お}きた。",
         "en": "A dispute broke out between the siblings over their father's inheritance.",
-        "id": "A dispute broke out between the siblings over their father's inheritance."
+        "id": "Perselisihan pecah di antara saudara kandung mengenai warisan ayah mereka."
       },
       {
         "ja": "首相の発言をめぐる議論は、今も続いている。",
         "furigana": "{首相|しゅしょう}の{発言|はつげん}をめぐる{議論|ぎろん}は、{今|いま}も{続|つづ}いている。",
         "en": "The debate surrounding the prime minister's remarks is still going on.",
-        "id": "The debate surrounding the prime minister's remarks is still going on."
+        "id": "Perdebatan seputar pernyataan perdana menteri masih berlangsung."
       }
     ],
     "tags": [
@@ -322,9 +322,9 @@
       "relation"
     ],
     "notes": "The verb that follows is about debate, conflict or competition (議論する, 対立する, 争う). Unlike 〜について, it isn't used for simply explaining a topic.",
-    "meaning_id": "mengenai; seputar (isu yang diperdebatkan)",
-    "formation_id": "Noun + をめぐって / Noun + をめぐる + Noun",
-    "notes_id": "The verb that follows is about debate, conflict or competition (議論する, 対立する, 争う). Unlike 〜について, it isn't used for simply explaining a topic."
+    "meaning_id": "mengenai; seputar; terkait (isu yang diperdebatkan)",
+    "formation_id": "Nomina + をめぐって / nomina + をめぐる + nomina",
+    "notes_id": "Kata kerja yang mengikutinya berkaitan dengan perdebatan, konflik, atau persaingan, seperti 議論する, 対立する, dan 争う. Berbeda dengan 〜について, pola ini tidak digunakan hanya untuk menjelaskan suatu topik."
   },
   {
     "id": "o-tsuujite-o-tooshite",
@@ -339,19 +339,19 @@
         "ja": "共通の友人を通じて、今の妻と知り合った。",
         "furigana": "{共通|きょうつう}の{友人|ゆうじん}を{通|つう}じて、{今|いま}の{妻|つま}と{知|し}り{合|あ}った。",
         "en": "I got to know my wife through a mutual friend.",
-        "id": "I got to know my wife through a mutual friend."
+        "id": "Saya berkenalan dengan istri saya melalui seorang teman yang sama."
       },
       {
         "ja": "ボランティア活動を通して、地域の人々とのつながりが深まった。",
         "furigana": "ボランティア{活動|かつどう}を{通|とお}して、{地域|ちいき}の{人々|ひとびと}とのつながりが{深|ふか}まった。",
         "en": "Through volunteer work, my ties with people in the community grew stronger.",
-        "id": "Through volunteer work, my ties with people in the community grew stronger."
+        "id": "Melalui kegiatan sukarela, hubungan saya dengan masyarakat sekitar menjadi semakin erat."
       },
       {
         "ja": "この地域は一年を通じて雨が少ない。",
         "furigana": "この{地域|ちいき}は{一|いち}{年|ねん}を{通|つう}じて{雨|あめ}が{少|すく}ない。",
         "en": "This region gets little rain throughout the year.",
-        "id": "This region gets little rain throughout the year."
+        "id": "Wilayah ini hanya menerima sedikit hujan sepanjang tahun."
       }
     ],
     "tags": [
@@ -359,9 +359,9 @@
       "time"
     ],
     "notes": "Largely interchangeable. 〜を通して tends to stress a deliberate process or experience; 〜を通じて is a little more formal and common with media, contacts and periods (一年を通じて).",
-    "meaning_id": "melalui; lewat; sepanjang suatu periode",
-    "formation_id": "Noun + を通じて / Noun + を通して",
-    "notes_id": "Largely interchangeable. 〜を通して tends to stress a deliberate process or experience; 〜を通じて is a little more formal and common with media, contacts and periods (一年を通じて)."
+    "meaning_id": "melalui; lewat; dengan perantaraan; sepanjang (suatu periode)",
+    "formation_id": "Nomina + を通じて / nomina + を通して",
+    "notes_id": "Keduanya sebagian besar dapat dipertukarkan. 〜を通して cenderung menekankan proses atau pengalaman yang disengaja; 〜を通じて sedikit lebih formal dan umum digunakan bersama media, hubungan, serta periode waktu (一年を通じて)."
   },
   {
     "id": "o-kikkake-ni",
