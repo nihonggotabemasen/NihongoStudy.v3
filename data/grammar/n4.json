@@ -728,19 +728,19 @@
         "ja": "父は今、電話中です。",
         "furigana": "{父|ちち}は{今|いま}、{電話|でんわ}{中|ちゅう}です。",
         "en": "My father is on the phone right now.",
-        "id": "My father is on the phone right now."
+        "id": "Ayah sedang menelepon sekarang."
       },
       {
         "ja": "昨日は一日中雨が降っていた。",
         "furigana": "{昨日|きのう}は{一日中|いちにちじゅう}{雨|あめ}が{降|ふ}っていた。",
         "en": "It rained all day yesterday.",
-        "id": "It rained all day yesterday."
+        "id": "Kemarin hujan sepanjang hari."
       },
       {
         "ja": "この歌は世界中で知られている。",
         "furigana": "この{歌|うた}は{世界中|せかいじゅう}で{知|し}られている。",
         "en": "This song is known all over the world.",
-        "id": "This song is known all over the world."
+        "id": "Lagu ini dikenal di seluruh dunia."
       }
     ],
     "tags": [
@@ -749,8 +749,8 @@
     ],
     "notes": "ちゅう marks an ongoing activity or a period (会議中, 午前中, 今週中); じゅう means 'throughout' a time or place (一日中, 世界中).",
     "meaning_id": "sedang berlangsung; selama; sepanjang; di seluruh",
-    "formation_id": "Noun + 中",
-    "notes_id": "ちゅう marks an ongoing activity or a period (会議中, 午前中, 今週中); じゅう means 'throughout' a time or place (一日中, 世界中)."
+    "formation_id": "Nomina + 中",
+    "notes_id": "ちゅう menandai aktivitas yang sedang berlangsung atau suatu periode waktu, misalnya 会議中 (sedang rapat), 午前中 (sepanjang pagi), 今週中 (dalam minggu ini). じゅう berarti 'sepanjang' suatu waktu atau 'di seluruh' tempat, misalnya 一日中 (sepanjang hari), 世界中 (di seluruh dunia)."
   },
   {
     "id": "tsumori",
@@ -764,19 +764,19 @@
         "ja": "夏休みは北海道を旅行するつもりです。",
         "furigana": "{夏休|なつやす}みは{北海道|ほっかいどう}を{旅行|りょこう}するつもりです。",
         "en": "I intend to travel around Hokkaido during the summer break.",
-        "id": "I intend to travel around Hokkaido during the summer break."
+        "id": "Saya berniat berkeliling Hokkaido selama liburan musim panas."
       },
       {
         "ja": "今日はお酒を飲まないつもりです。",
         "furigana": "{今日|きょう}はお{酒|さけ}を{飲|の}まないつもりです。",
         "en": "I intend not to drink alcohol today.",
-        "id": "I intend not to drink alcohol today."
+        "id": "Hari ini saya berniat untuk tidak minum alkohol."
       },
       {
         "ja": "大学を出たら、どうするつもりですか。",
         "furigana": "{大学|だいがく}を{出|で}たら、どうするつもりですか。",
         "en": "What do you plan to do after you graduate from university?",
-        "id": "What do you plan to do after you graduate from university?"
+        "id": "Apa rencanamu setelah lulus dari universitas?"
       }
     ],
     "tags": [
@@ -784,8 +784,8 @@
     ],
     "notes": "States a firm personal intention. 〜つもりはない means 'have no intention of'. Asking a superior 〜つもりですか can sound blunt.",
     "meaning_id": "berniat; bermaksud; berencana",
-    "formation_id": "Verb-dict / Verb-nai + つもり",
-    "notes_id": "States a firm personal intention. 〜つもりはない means 'have no intention of'. Asking a superior 〜つもりですか can sound blunt."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + つもり",
+    "notes_id": "Menyatakan niat pribadi yang sudah mantap. 〜つもりはない berarti 'tidak berniat'. Jika menanyakan 〜つもりですか kepada atasan, pertanyaan tersebut dapat terdengar terlalu terus terang."
   },
   {
     "id": "yotei",
@@ -800,19 +800,19 @@
         "ja": "来月、大阪に引っ越す予定です。",
         "furigana": "{来月|らいげつ}、{大阪|おおさか}に{引|ひ}っ{越|こ}す{予定|よてい}です。",
         "en": "I'm planning to move to Osaka next month.",
-        "id": "I'm planning to move to Osaka next month."
+        "id": "Saya berencana pindah ke Osaka bulan depan."
       },
       {
         "ja": "会議は三時に終わる予定です。",
         "furigana": "{会議|かいぎ}は{三|さん}{時|じ}に{終|お}わる{予定|よてい}です。",
         "en": "The meeting is scheduled to end at three.",
-        "id": "The meeting is scheduled to end at three."
+        "id": "Rapat dijadwalkan selesai pukul tiga."
       },
       {
         "ja": "出発は朝八時の予定です。",
         "furigana": "{出発|しゅっぱつ}は{朝|あさ}{八|はち}{時|じ}の{予定|よてい}です。",
         "en": "Departure is scheduled for eight in the morning.",
-        "id": "Departure is scheduled for eight in the morning."
+        "id": "Keberangkatan dijadwalkan pukul delapan pagi."
       }
     ],
     "tags": [
@@ -821,8 +821,8 @@
     ],
     "notes": "Refers to a fixed schedule or arrangement, often involving other people; more objective than つもり.",
     "meaning_id": "rencana; dijadwalkan",
-    "formation_id": "Verb-dict + 予定 / Noun + の + 予定",
-    "notes_id": "Refers to a fixed schedule or arrangement, often involving other people; more objective than つもり."
+    "formation_id": "Kata kerja bentuk kamus + 予定 / nomina + の + 予定",
+    "notes_id": "Mengacu pada jadwal atau rencana yang sudah ditetapkan, sering kali melibatkan orang lain. Maknanya lebih objektif dibandingkan つもり."
   },
   {
     "id": "koto-ni-suru",
@@ -836,19 +836,19 @@
         "ja": "健康のために、毎朝歩くことにした。",
         "furigana": "{健康|けんこう}のために、{毎朝|まいあさ}{歩|ある}くことにした。",
         "en": "I decided to walk every morning for my health.",
-        "id": "I decided to walk every morning for my health."
+        "id": "Saya memutuskan untuk berjalan kaki setiap pagi demi kesehatan."
       },
       {
         "ja": "高かったので、買わないことにしました。",
         "furigana": "{高|たか}かったので、{買|か}わないことにしました。",
         "en": "It was expensive, so I decided not to buy it.",
-        "id": "It was expensive, so I decided not to buy it."
+        "id": "Karena mahal, saya memutuskan untuk tidak membelinya."
       },
       {
         "ja": "もう遅いから、タクシーで帰ることにしよう。",
         "furigana": "もう{遅|おそ}いから、タクシーで{帰|かえ}ることにしよう。",
         "en": "It's already late, so let's take a taxi home.",
-        "id": "It's already late, so let's take a taxi home."
+        "id": "Sudah larut, jadi mari pulang naik taksi."
       }
     ],
     "tags": [
@@ -856,8 +856,8 @@
     ],
     "notes": "A decision made by the speaker; compare 〜ことになる. 〜ことにしている (N3) means 'make it a rule to'.",
     "meaning_id": "memutuskan untuk melakukan sesuatu",
-    "formation_id": "Verb-dict / Verb-nai + ことにする",
-    "notes_id": "A decision made by the speaker; compare 〜ことになる. 〜ことにしている (N3) means 'make it a rule to'."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + ことにする",
+    "notes_id": "Menyatakan keputusan yang dibuat oleh pembicara sendiri. Bandingkan dengan 〜ことになる. Pola 〜ことにしている (materi N3) berarti 'menjadikannya kebiasaan/aturan'."
   },
   {
     "id": "koto-ni-naru",
@@ -871,19 +871,19 @@
         "ja": "来年の春から、名古屋の店で働くことになりました。",
         "furigana": "{来年|らいねん}の{春|はる}から、{名古屋|なごや}の{店|みせ}で{働|はたら}くことになりました。",
         "en": "It's been decided that I'll work at the Nagoya store from next spring.",
-        "id": "It's been decided that I'll work at the Nagoya store from next spring."
+        "id": "Sudah diputuskan bahwa mulai musim semi tahun depan saya akan bekerja di toko Nagoya."
       },
       {
         "ja": "今度の日曜日、クラスのみんなでバーベキューをすることになった。",
         "furigana": "{今度|こんど}の{日曜日|にちようび}、クラスのみんなでバーベキューをすることになった。",
         "en": "It's been settled that the whole class will have a barbecue this Sunday.",
-        "id": "It's been settled that the whole class will have a barbecue this Sunday."
+        "id": "Sudah ditetapkan bahwa seluruh kelas akan mengadakan pesta barbeku hari Minggu ini."
       },
       {
         "ja": "友達の結婚式で、私がスピーチをすることになりました。",
         "furigana": "{友達|ともだち}の{結婚式|けっこんしき}で、{私|わたし}がスピーチをすることになりました。",
         "en": "It turns out I'll be giving a speech at my friend's wedding.",
-        "id": "It turns out I'll be giving a speech at my friend's wedding."
+        "id": "Ternyata saya akan menyampaikan pidato di pesta pernikahan teman saya."
       }
     ],
     "tags": [
@@ -892,8 +892,8 @@
     ],
     "notes": "Presents a decision as made by others or by circumstances. People also use it for their own decisions to sound less assertive.",
     "meaning_id": "telah diputuskan bahwa; akhirnya menjadi/terjadi bahwa",
-    "formation_id": "Verb-dict / Verb-nai + ことになる",
-    "notes_id": "Presents a decision as made by others or by circumstances. People also use it for their own decisions to sound less assertive."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + ことになる",
+    "notes_id": "Menyampaikan keputusan yang dibuat oleh orang lain atau karena keadaan. Pola ini juga dipakai untuk keputusan sendiri agar terdengar tidak terlalu tegas."
   },
   {
     "id": "koto-ga-dekiru",
@@ -907,19 +907,19 @@
         "ja": "この図書館では、本を二週間借りることができます。",
         "furigana": "この{図書館|としょかん}では、{本|ほん}を{二|に}{週間|しゅうかん}{借|か}りることができます。",
         "en": "At this library, you can borrow books for two weeks.",
-        "id": "At this library, you can borrow books for two weeks."
+        "id": "Di perpustakaan ini, kamu dapat meminjam buku selama dua minggu."
       },
       {
         "ja": "妹はピアノを弾くことができる。",
         "furigana": "{妹|いもうと}はピアノを{弾|ひ}くことができる。",
         "en": "My little sister can play the piano.",
-        "id": "My little sister can play the piano."
+        "id": "Adik perempuan saya bisa bermain piano."
       },
       {
         "ja": "ここからは富士山を見ることができません。",
         "furigana": "ここからは{富士山|ふじさん}を{見|み}ることができません。",
         "en": "You can't see Mt. Fuji from here.",
-        "id": "You can't see Mt. Fuji from here."
+        "id": "Dari sini kamu tidak bisa melihat Gunung Fuji."
       }
     ],
     "tags": [
@@ -928,8 +928,8 @@
     ],
     "notes": "A bit more formal than the potential form. Also used for what is possible or allowed (ここでたばこを吸うことはできません).",
     "meaning_id": "bisa; mampu; dapat dilakukan",
-    "formation_id": "Verb-dict + ことができる",
-    "notes_id": "A bit more formal than the potential form. Also used for what is possible or allowed (ここでたばこを吸うことはできません)."
+    "formation_id": "Kata kerja bentuk kamus + ことができる",
+    "notes_id": "Sedikit lebih formal dibandingkan bentuk potensial kata kerja. Juga digunakan untuk menyatakan sesuatu yang memungkinkan atau diizinkan, misalnya ここでたばこを吸うことはできません (Tidak boleh merokok di sini)."
   },
   {
     "id": "eru-rareru-potential",
@@ -943,19 +943,19 @@
         "ja": "私は漢字が二百ぐらい読めます。",
         "furigana": "{私|わたし}は{漢字|かんじ}が{二|に}{百|ひゃく}ぐらい{読|よ}めます。",
         "en": "I can read about two hundred kanji.",
-        "id": "I can read about two hundred kanji."
+        "id": "Saya bisa membaca sekitar dua ratus kanji."
       },
       {
         "ja": "兄は辛い料理が食べられない。",
         "furigana": "{兄|あに}は{辛|から}い{料理|りょうり}が{食|た}べられない。",
         "en": "My older brother can't eat spicy food.",
-        "id": "My older brother can't eat spicy food."
+        "id": "Kakak laki-laki saya tidak bisa makan makanan pedas."
       },
       {
         "ja": "明日のパーティーに来られますか。",
         "furigana": "{明日|あした}のパーティーに{来|こ}られますか。",
         "en": "Can you come to the party tomorrow?",
-        "id": "Can you come to the party tomorrow?"
+        "id": "Bisakah kamu datang ke pesta besok?"
       }
     ],
     "tags": [
@@ -964,8 +964,8 @@
     ],
     "notes": "Irregular: する → できる, 来る → 来られる. The object often takes が instead of を. In casual speech Group 2 verbs often drop ら (見れる).",
     "meaning_id": "bisa; mampu melakukan (bentuk potensial)",
-    "formation_id": "Verb-dict (Group 1: final u → e) + る / Verb-nai stem + られる (Group 2)",
-    "notes_id": "Irregular: する → できる, 来る → 来られる. The object often takes が instead of を. In casual speech Group 2 verbs often drop ら (見れる)."
+    "formation_id": "Kata kerja bentuk kamus (kelompok 1: akhiran u berubah menjadi e) + る / akar kata kerja bentuk ない + られる (kelompok 2)",
+    "notes_id": "Bentuk tidak beraturan: する → できる, 来る → 来られる. Objek sering menggunakan partikel が sebagai pengganti を. Dalam percakapan santai, kata kerja kelompok 2 sering menghilangkan ら, misalnya 見れる."
   },
   {
     "id": "reru-rareru-passive",
@@ -979,19 +979,19 @@
         "ja": "先生に作文をほめられました。",
         "furigana": "{先生|せんせい}に{作文|さくぶん}をほめられました。",
         "en": "My essay was praised by my teacher.",
-        "id": "My essay was praised by my teacher."
+        "id": "Karangan saya dipuji oleh guru."
       },
       {
         "ja": "電車の中で足を踏まれた。",
         "furigana": "{電車|でんしゃ}の{中|なか}で{足|あし}を{踏|ふ}まれた。",
         "en": "Someone stepped on my foot on the train.",
-        "id": "Someone stepped on my foot on the train."
+        "id": "Kaki saya terinjak seseorang di kereta."
       },
       {
         "ja": "この寺は六百年前に建てられました。",
         "furigana": "この{寺|てら}は{六百|ろっぴゃく}{年|ねん}{前|まえ}に{建|た}てられました。",
         "en": "This temple was built six hundred years ago.",
-        "id": "This temple was built six hundred years ago."
+        "id": "Kuil ini dibangun enam ratus tahun yang lalu."
       }
     ],
     "tags": [
@@ -1000,8 +1000,8 @@
     ],
     "notes": "Irregular: する → される, 来る → 来られる. The doer is marked with に. Often shows that the subject was troubled by someone's action (雨に降られた).",
     "meaning_id": "dikenai tindakan; bentuk pasif",
-    "formation_id": "Verb-nai stem + れる (Group 1) / Verb-nai stem + られる (Group 2)",
-    "notes_id": "Irregular: する → される, 来る → 来られる. The doer is marked with に. Often shows that the subject was troubled by someone's action (雨に降られた)."
+    "formation_id": "Akar kata kerja bentuk ない + れる (kelompok 1) / akar kata kerja bentuk ない + られる (kelompok 2)",
+    "notes_id": "Bentuk tidak beraturan: する → される, 来る → 来られる. Pelaku tindakan ditandai dengan partikel に. Sering digunakan untuk menunjukkan bahwa subjek merasa dirugikan atau terganggu oleh tindakan seseorang, misalnya 雨に降られた (kehujanan)."
   },
   {
     "id": "seru-saseru",
@@ -1015,19 +1015,19 @@
         "ja": "母は毎日弟に野菜を食べさせる。",
         "furigana": "{母|はは}は{毎日|まいにち}{弟|おとうと}に{野菜|やさい}を{食|た}べさせる。",
         "en": "My mother makes my little brother eat vegetables every day.",
-        "id": "My mother makes my little brother eat vegetables every day."
+        "id": "Ibu menyuruh adik laki-laki saya makan sayur setiap hari."
       },
       {
         "ja": "コーチは毎日、選手たちを走らせた。",
         "furigana": "コーチは{毎日|まいにち}、{選手|せんしゅ}たちを{走|はし}らせた。",
         "en": "The coach made the players run every day.",
-        "id": "The coach made the players run every day."
+        "id": "Pelatih menyuruh para pemain berlari setiap hari."
       },
       {
         "ja": "息子が行きたいと言ったので、一人で旅行に行かせました。",
         "furigana": "{息子|むすこ}が{行|い}きたいと{言|い}ったので、{一人|ひとり}で{旅行|りょこう}に{行|い}かせました。",
         "en": "My son said he wanted to go, so I let him travel on his own.",
-        "id": "My son said he wanted to go, so I let him travel on his own."
+        "id": "Anak laki-laki saya berkata ingin pergi, jadi saya mengizinkannya bepergian sendiri."
       }
     ],
     "tags": [
@@ -1036,8 +1036,8 @@
     ],
     "notes": "Irregular: する → させる, 来る → 来させる. With intransitive verbs the person takes を; with transitive verbs, に. Context decides 'make' or 'let'.",
     "meaning_id": "menyuruh seseorang melakukan; mengizinkan seseorang melakukan",
-    "formation_id": "Verb-nai stem + せる (Group 1) / Verb-nai stem + させる (Group 2)",
-    "notes_id": "Irregular: する → させる, 来る → 来させる. With intransitive verbs the person takes を; with transitive verbs, に. Context decides 'make' or 'let'."
+    "formation_id": "Akar kata kerja bentuk ない + せる (kelompok 1) / akar kata kerja bentuk ない + させる (kelompok 2)",
+    "notes_id": "Bentuk tidak beraturan: する → させる, 来る → 来させる. Dengan kata kerja intransitif, orang yang dikenai tindakan menggunakan を; dengan kata kerja transitif menggunakan に. Arti 'menyuruh' atau 'mengizinkan' ditentukan oleh konteks."
   },
   {
     "id": "serareru-saserareru",
@@ -1051,19 +1051,19 @@
         "ja": "子どものころ、母に毎日ピアノを練習させられた。",
         "furigana": "{子|こ}どものころ、{母|はは}に{毎日|まいにち}ピアノを{練習|れんしゅう}させられた。",
         "en": "When I was a child, my mother made me practice the piano every day.",
-        "id": "When I was a child, my mother made me practice the piano every day."
+        "id": "Ketika kecil, saya dipaksa ibu berlatih piano setiap hari."
       },
       {
         "ja": "駅で三十分も待たされました。",
         "furigana": "{駅|えき}で{三十分|さんじゅっぷん}も{待|ま}たされました。",
         "en": "I was kept waiting at the station for a whole thirty minutes.",
-        "id": "I was kept waiting at the station for a whole thirty minutes."
+        "id": "Saya dibuat menunggu di stasiun selama tiga puluh menit penuh."
       },
       {
         "ja": "会社の飲み会で歌を歌わされた。",
         "furigana": "{会社|かいしゃ}の{飲|の}み{会|かい}で{歌|うた}を{歌|うた}わされた。",
         "en": "I was made to sing at the company drinking party.",
-        "id": "I was made to sing at the company drinking party."
+        "id": "Saya dipaksa bernyanyi di acara minum-minum perusahaan."
       }
     ],
     "tags": [
@@ -1072,8 +1072,8 @@
     ],
     "notes": "Irregular: する → させられる, 来る → 来させられる. The short Group 1 form (待たされる) is common in speech, but not with verbs ending in す (話させられる).",
     "meaning_id": "dipaksa melakukan sesuatu",
-    "formation_id": "Verb-nai stem + せられる (Group 1; short form される) / Verb-nai stem + させられる (Group 2)",
-    "notes_id": "Irregular: する → させられる, 来る → 来させられる. The short Group 1 form (待たされる) is common in speech, but not with verbs ending in す (話させられる)."
+    "formation_id": "Akar kata kerja bentuk ない + せられる (kelompok 1; bentuk singkat される) / akar kata kerja bentuk ない + させられる (kelompok 2)",
+    "notes_id": "Bentuk tidak beraturan: する → させられる, 来る → 来させられる. Bentuk singkat kelompok 1, misalnya 待たされる, umum dalam percakapan, tetapi tidak digunakan untuk kata kerja yang berakhiran す (話させられる)."
   },
   {
     "id": "ou-you",
