@@ -784,19 +784,19 @@
         "ja": "今日はきのうより寒いです。",
         "furigana": "{今日|きょう}はきのうより{寒|さむ}いです。",
         "en": "Today is colder than yesterday.",
-        "id": "Today is colder than yesterday."
+        "id": "Hari ini lebih dingin daripada kemarin."
       },
       {
         "ja": "電車はバスより速いです。",
         "furigana": "{電車|でんしゃ}はバスより{速|はや}いです。",
         "en": "Trains are faster than buses.",
-        "id": "Trains are faster than buses."
+        "id": "Kereta lebih cepat daripada bus."
       },
       {
         "ja": "兄は父より背が高いです。",
         "furigana": "{兄|あに}は{父|ちち}より{背|せ}が{高|たか}いです。",
         "en": "My older brother is taller than my father.",
-        "id": "My older brother is taller than my father."
+        "id": "Kakak laki-laki saya lebih tinggi daripada ayah."
       }
     ],
     "tags": [
@@ -804,9 +804,9 @@
       "comparison"
     ],
     "notes": "In X は Y より + adjective, Y is the standard. Japanese adjectives have no '-er' form; より does that job.",
-    "meaning_id": "daripada (membandingkan dua hal)",
-    "formation_id": "Noun + より",
-    "notes_id": "In X は Y より + adjective, Y is the standard. Japanese adjectives have no '-er' form; より does that job."
+    "meaning_id": "daripada (menunjukkan standar perbandingan)",
+    "formation_id": "Kata benda + より",
+    "notes_id": "Dalam pola X は Y より + kata sifat, Y menjadi standar pembanding. Bahasa Jepang tidak mengubah kata sifat menjadi bentuk komparatif seperti '-lebih' dalam bahasa Indonesia; fungsi perbandingan dinyatakan dengan より."
   },
   {
     "id": "no-hou-ga-yori",
@@ -821,19 +821,19 @@
         "ja": "犬の方が猫より好きです。",
         "furigana": "{犬|いぬ}の{方|ほう}が{猫|ねこ}より{好|す}きです。",
         "en": "I like dogs more than cats.",
-        "id": "I like dogs more than cats."
+        "id": "Saya lebih suka anjing daripada kucing."
       },
       {
         "ja": "東京の方が大阪より人が多いです。",
         "furigana": "{東京|とうきょう}の{方|ほう}が{大阪|おおさか}より{人|ひと}が{多|おお}いです。",
         "en": "Tokyo has more people than Osaka.",
-        "id": "Tokyo has more people than Osaka."
+        "id": "Jumlah penduduk Tokyo lebih banyak daripada Osaka."
       },
       {
         "ja": "夏より冬の方が好きです。",
         "furigana": "{夏|なつ}より{冬|ふゆ}の{方|ほう}が{好|す}きです。",
         "en": "I like winter better than summer.",
-        "id": "I like winter better than summer."
+        "id": "Saya lebih suka musim dingin daripada musim panas."
       }
     ],
     "tags": [
@@ -841,8 +841,8 @@
     ],
     "notes": "The two parts can come in either order. Often used to answer a どちら question.",
     "meaning_id": "X lebih ... daripada Y",
-    "formation_id": "Noun + の方が + Noun + より",
-    "notes_id": "The two parts can come in either order. Often used to answer a どちら question."
+    "formation_id": "Kata benda + の方が + kata benda + より",
+    "notes_id": "Kedua bagian pola ini dapat muncul dalam urutan yang berbeda. Pola ini sering digunakan untuk menjawab pertanyaan yang memakai どちら (yang mana di antara dua pilihan)."
   },
   {
     "id": "to-to-dochira-ga",
@@ -856,19 +856,19 @@
         "ja": "コーヒーと紅茶とどちらが好きですか。",
         "furigana": "コーヒーと{紅茶|こうちゃ}とどちらが{好|す}きですか。",
         "en": "Which do you like better, coffee or tea?",
-        "id": "Which do you like better, coffee or tea?"
+        "id": "Kamu lebih suka kopi atau teh?"
       },
       {
         "ja": "電車とバスとどちらが安いですか。",
         "furigana": "{電車|でんしゃ}とバスとどちらが{安|やす}いですか。",
         "en": "Which is cheaper, the train or the bus?",
-        "id": "Which is cheaper, the train or the bus?"
+        "id": "Mana yang lebih murah, kereta atau bus?"
       },
       {
         "ja": "「山と海とどちらがいいですか。」「海の方がいいです。」",
         "furigana": "「{山|やま}と{海|うみ}とどちらがいいですか。」「{海|うみ}の{方|ほう}がいいです。」",
         "en": "\"Which is better, the mountains or the sea?\" \"The sea is better.\"",
-        "id": "\"Which is better, the mountains or the sea?\" \"The sea is better.\""
+        "id": "“Mana yang lebih bagus, gunung atau laut?” “Menurut saya laut lebih bagus.”"
       }
     ],
     "tags": [
@@ -876,9 +876,9 @@
       "question"
     ],
     "notes": "Compares exactly two things. どっち is the casual form of どちら. Answer with 〜の方が.",
-    "meaning_id": "mana yang lebih ..., X atau Y?",
-    "formation_id": "Noun + と + Noun + とどちらが",
-    "notes_id": "Compares exactly two things. どっち is the casual form of どちら. Answer with 〜の方が."
+    "meaning_id": "mana yang lebih ... , X atau Y?",
+    "formation_id": "Kata benda + と + kata benda + とどちらが",
+    "notes_id": "Digunakan untuk membandingkan tepat dua hal. どっち adalah bentuk percakapan santai dari どちら. Jawaban biasanya menggunakan pola 〜の方が."
   },
   {
     "id": "no-naka-de-ga-ichiban",
@@ -893,19 +893,19 @@
         "ja": "果物の中でりんごが一番好きです。",
         "furigana": "{果物|くだもの}の{中|なか}でりんごが{一番|いちばん}{好|す}きです。",
         "en": "Of all fruits, I like apples the most.",
-        "id": "Of all fruits, I like apples the most."
+        "id": "Di antara semua buah, saya paling suka apel."
       },
       {
         "ja": "クラスの中でだれが一番背が高いですか。",
         "furigana": "クラスの{中|なか}でだれが{一番|いちばん}{背|せ}が{高|たか}いですか。",
         "en": "Who is the tallest in the class?",
-        "id": "Who is the tallest in the class?"
+        "id": "Siapa yang paling tinggi di kelas?"
       },
       {
         "ja": "家族の中で父が一番早く起きます。",
         "furigana": "{家族|かぞく}の{中|なか}で{父|ちち}が{一番|いちばん}{早|はや}く{起|お}きます。",
         "en": "In my family, my father gets up the earliest.",
-        "id": "In my family, my father gets up the earliest."
+        "id": "Di keluarga saya, ayah bangun paling pagi."
       }
     ],
     "tags": [
@@ -913,9 +913,9 @@
       "range"
     ],
     "notes": "Used for three or more items. In questions use 何, だれ, どこ or いつ before が一番.",
-    "meaning_id": "yang paling ... di antara/dalam ...",
-    "formation_id": "Noun + の中で + Noun + が一番",
-    "notes_id": "Used for three or more items. In questions use 何, だれ, どこ or いつ before が一番."
+    "meaning_id": "yang paling ... di antara ...",
+    "formation_id": "Kata benda + の中で + kata benda + が一番",
+    "notes_id": "Digunakan untuk membandingkan tiga hal atau lebih. Dalam pertanyaan, kata tanya seperti 何 (apa), だれ (siapa), どこ (di mana), atau いつ (kapan) diletakkan sebelum が一番."
   },
   {
     "id": "desu",
@@ -929,19 +929,19 @@
         "ja": "私はマリアです。",
         "furigana": "{私|わたし}はマリアです。",
         "en": "I'm Maria.",
-        "id": "I'm Maria."
+        "id": "Saya Maria."
       },
       {
         "ja": "今日は月曜日です。",
         "furigana": "{今日|きょう}は{月曜日|げつようび}です。",
         "en": "Today is Monday.",
-        "id": "Today is Monday."
+        "id": "Hari ini hari Senin."
       },
       {
         "ja": "この部屋はとても静かです。",
         "furigana": "この{部屋|へや}はとても{静|しず}かです。",
         "en": "This room is very quiet.",
-        "id": "This room is very quiet."
+        "id": "Kamar ini sangat tenang."
       }
     ],
     "tags": [
@@ -949,9 +949,9 @@
       "politeness"
     ],
     "notes": "Forms: です, ではありません, でした, ではありませんでした. After an い-adjective, です only adds politeness: 高いです.",
-    "meaning_id": "adalah; merupakan (bentuk sopan)",
-    "formation_id": "Noun + です / na-Adj + です / i-Adj + です",
-    "notes_id": "Forms: です, ではありません, でした, ではありませんでした. After an い-adjective, です only adds politeness: 高いです."
+    "meaning_id": "adalah; merupakan (kopula bentuk sopan)",
+    "formation_id": "Kata benda + です / kata sifat-na + です / kata sifat-i + です",
+    "notes_id": "Bentuk yang umum: です (sekarang/akan datang), ではありません (negatif), でした (lampau), dan ではありませんでした (negatif lampau). Setelah kata sifat-i, です hanya menambahkan kesopanan. Contoh: 高いです (mahal/tinggi)."
   },
   {
     "id": "da",
@@ -965,19 +965,19 @@
         "ja": "今日は日曜日だ。",
         "furigana": "{今日|きょう}は{日曜日|にちようび}だ。",
         "en": "Today is Sunday.",
-        "id": "Today is Sunday."
+        "id": "Hari ini hari Minggu."
       },
       {
         "ja": "あの人は私の兄だ。",
         "furigana": "あの{人|ひと}は{私|わたし}の{兄|あに}だ。",
         "en": "That person is my older brother.",
-        "id": "That person is my older brother."
+        "id": "Orang itu adalah kakak laki-laki saya."
       },
       {
         "ja": "明日は休みだから、ゆっくり寝る。",
         "furigana": "{明日|あした}は{休|やす}みだから、ゆっくり{寝|ね}る。",
         "en": "Tomorrow is a day off, so I'll sleep in.",
-        "id": "Tomorrow is a day off, so I'll sleep in."
+        "id": "Besok libur, jadi saya akan tidur lebih lama."
       }
     ],
     "tags": [
@@ -985,9 +985,9 @@
       "casual"
     ],
     "notes": "Forms: だ, じゃない, だった, じゃなかった. Never used right after an い-adjective (高いだ is wrong). Often dropped in casual questions: 学生？",
-    "meaning_id": "adalah; merupakan (bentuk biasa)",
-    "formation_id": "Noun + だ / na-Adj + だ",
-    "notes_id": "Forms: だ, じゃない, だった, じゃなかった. Never used right after an い-adjective (高いだ is wrong). Often dropped in casual questions: 学生？"
+    "meaning_id": "adalah; merupakan (kopula bentuk biasa/santai)",
+    "formation_id": "Kata benda + だ / kata sifat-na + だ",
+    "notes_id": "Bentuknya meliputi だ, じゃない, だった, dan じゃなかった. Jangan gunakan だ langsung setelah kata sifat-i; bentuk 高いだ tidak benar. Dalam pertanyaan santai, だ sering dihilangkan, misalnya 学生？ (Pelajar?)"
   },
   {
     "id": "de-wa-arimasen-ja-nai",
@@ -1001,19 +1001,19 @@
         "ja": "私は先生ではありません。学生です。",
         "furigana": "{私|わたし}は{先生|せんせい}ではありません。{学生|がくせい}です。",
         "en": "I'm not a teacher. I'm a student.",
-        "id": "I'm not a teacher. I'm a student."
+        "id": "Saya bukan guru. Saya seorang pelajar."
       },
       {
         "ja": "今日は休みじゃない。",
         "furigana": "{今日|きょう}は{休|やす}みじゃない。",
         "en": "Today isn't a day off.",
-        "id": "Today isn't a day off."
+        "id": "Hari ini bukan hari libur."
       },
       {
         "ja": "この町はあまりにぎやかではありません。",
         "furigana": "この{町|まち}はあまりにぎやかではありません。",
         "en": "This town isn't very lively.",
-        "id": "This town isn't very lively."
+        "id": "Kota ini tidak terlalu ramai."
       }
     ],
     "tags": [
@@ -1021,9 +1021,9 @@
       "negation"
     ],
     "notes": "じゃありません and じゃないです are more conversational polite forms. Past: ではありませんでした / じゃなかった. い-adjectives use 〜くない instead.",
-    "meaning_id": "bukan; tidak (bentuk negatif)",
-    "formation_id": "Noun + ではありません / na-Adj + ではありません / Noun + じゃない / na-Adj + じゃない",
-    "notes_id": "じゃありません and じゃないです are more conversational polite forms. Past: ではありませんでした / じゃなかった. い-adjectives use 〜くない instead."
+    "meaning_id": "bukan; tidak (bentuk negatif dari kopula)",
+    "formation_id": "Kata benda + ではありません / kata sifat-na + ではありません; bentuk santai: kata benda atau kata sifat-na + じゃない",
+    "notes_id": "じゃありません dan じゃないです merupakan bentuk sopan yang lebih sering digunakan dalam percakapan. Bentuk lampau negatifnya adalah ではありませんでした atau じゃなかった. Kata sifat-i menggunakan 〜くない, bukan pola ini."
   },
   {
     "id": "deshita",
@@ -1037,18 +1037,18 @@
         "ja": "きのうは私の誕生日でした。",
         "furigana": "きのうは{私|わたし}の{誕生|たんじょう}{日|び}でした。",
         "en": "Yesterday was my birthday.",
-        "id": "Yesterday was my birthday."
+        "id": "Kemarin adalah hari ulang tahun saya."
       },
       {
         "ja": "子どものころ、野菜がきらいでした。",
         "furigana": "{子|こ}どものころ、{野菜|やさい}がきらいでした。",
         "en": "When I was a child, I didn't like vegetables.",
-        "id": "When I was a child, I didn't like vegetables."
+        "id": "Ketika masih kecil, saya tidak suka sayuran."
       },
       {
         "ja": "テストはかんたんでした。",
         "en": "The test was easy.",
-        "id": "The test was easy."
+        "id": "Ujiannya mudah."
       }
     ],
     "tags": [
@@ -1057,9 +1057,9 @@
       "politeness"
     ],
     "notes": "Past negative: ではありませんでした. い-adjectives do not take でした: say 高かったです, not 高いでした.",
-    "meaning_id": "dulu adalah; merupakan (bentuk lampau sopan)",
-    "formation_id": "Noun + でした / na-Adj + でした",
-    "notes_id": "Past negative: ではありませんでした. い-adjectives do not take でした: say 高かったです, not 高いでした."
+    "meaning_id": "dulu adalah; dahulu merupakan (kopula lampau bentuk sopan)",
+    "formation_id": "Kata benda + でした / kata sifat-na + でした",
+    "notes_id": "Bentuk negatif lampau adalah ではありませんでした. Kata sifat-i tidak langsung diikuti でした. Ucapkan 高かったです, bukan 高いでした."
   },
   {
     "id": "masu",
@@ -1073,19 +1073,19 @@
         "ja": "毎朝コーヒーを飲みます。",
         "furigana": "{毎朝|まいあさ}コーヒーを{飲|の}みます。",
         "en": "I drink coffee every morning.",
-        "id": "I drink coffee every morning."
+        "id": "Saya minum kopi setiap pagi."
       },
       {
         "ja": "明日、京都へ行きます。",
         "furigana": "{明日|あした}、{京都|きょうと}へ{行|い}きます。",
         "en": "I'm going to Kyoto tomorrow.",
-        "id": "I'm going to Kyoto tomorrow."
+        "id": "Besok saya akan pergi ke Kyoto."
       },
       {
         "ja": "弟は毎晩9時に寝ます。",
         "furigana": "{弟|おとうと}は{毎晩|まいばん}9{時|じ}に{寝|ね}ます。",
         "en": "My younger brother goes to bed at nine every night.",
-        "id": "My younger brother goes to bed at nine every night."
+        "id": "Adik laki-laki saya tidur pukul sembilan setiap malam."
       }
     ],
     "tags": [
@@ -1093,9 +1093,9 @@
       "politeness"
     ],
     "notes": "Covers habits and future actions. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます.",
-    "meaning_id": "akhiran kata kerja bentuk sopan untuk nonlampau",
-    "formation_id": "Verb-stem + ます",
-    "notes_id": "Covers habits and future actions. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます."
+    "meaning_id": "akhiran kata kerja bentuk sopan untuk kebiasaan atau kegiatan nonlampau (melakukan; akan melakukan)",
+    "formation_id": "Batang kata kerja + ます",
+    "notes_id": "Digunakan untuk menyatakan kebiasaan dan tindakan yang akan dilakukan. Contoh perubahan: 飲む menjadi 飲みます, 食べる menjadi 食べます, する menjadi します, dan 来る menjadi 来ます."
   },
   {
     "id": "masen",
@@ -1109,19 +1109,19 @@
         "ja": "私はお酒を飲みません。",
         "furigana": "{私|わたし}はお{酒|さけ}を{飲|の}みません。",
         "en": "I don't drink alcohol.",
-        "id": "I don't drink alcohol."
+        "id": "Saya tidak minum minuman beralkohol."
       },
       {
         "ja": "日曜日は学校へ行きません。",
         "furigana": "{日曜日|にちようび}は{学校|がっこう}へ{行|い}きません。",
         "en": "I don't go to school on Sundays.",
-        "id": "I don't go to school on Sundays."
+        "id": "Saya tidak pergi ke sekolah pada hari Minggu."
       },
       {
         "ja": "今晩はテレビを見ません。",
         "furigana": "{今晩|こんばん}はテレビを{見|み}ません。",
         "en": "I won't watch TV tonight.",
-        "id": "I won't watch TV tonight."
+        "id": "Malam ini saya tidak akan menonton televisi."
       }
     ],
     "tags": [
@@ -1131,8 +1131,8 @@
     ],
     "notes": "The plain equivalent is the ない-form: 飲みません = 飲まない.",
     "meaning_id": "tidak; tidak akan (bentuk negatif sopan)",
-    "formation_id": "Verb-stem + ません",
-    "notes_id": "The plain equivalent is the ない-form: 飲みません = 飲まない."
+    "formation_id": "Batang kata kerja + ません",
+    "notes_id": "Bentuk biasa atau santainya adalah bentuk ない. Contoh: 飲みません memiliki arti yang sama dengan 飲まない."
   },
   {
     "id": "mashita",
@@ -1146,19 +1146,19 @@
         "ja": "きのう、友達に会いました。",
         "furigana": "きのう、{友達|ともだち}に{会|あ}いました。",
         "en": "I met a friend yesterday.",
-        "id": "I met a friend yesterday."
+        "id": "Kemarin saya bertemu teman."
       },
       {
         "ja": "先週、新しいくつを買いました。",
         "furigana": "{先週|せんしゅう}、{新|あたら}しいくつを{買|か}いました。",
         "en": "I bought new shoes last week.",
-        "id": "I bought new shoes last week."
+        "id": "Minggu lalu saya membeli sepatu baru."
       },
       {
         "ja": "けさ、6時に起きました。",
         "furigana": "けさ、6{時|じ}に{起|お}きました。",
         "en": "I got up at six this morning.",
-        "id": "I got up at six this morning."
+        "id": "Tadi pagi saya bangun pukul enam."
       }
     ],
     "tags": [
@@ -1168,8 +1168,8 @@
     ],
     "notes": "The plain equivalent is the た-form: 会いました = 会った.",
     "meaning_id": "telah; sudah melakukan (bentuk lampau sopan)",
-    "formation_id": "Verb-stem + ました",
-    "notes_id": "The plain equivalent is the た-form: 会いました = 会った."
+    "formation_id": "Batang kata kerja + ました",
+    "notes_id": "Bentuk biasa atau santainya adalah bentuk た. Contoh: 会いました memiliki arti yang sama dengan 会った."
   },
   {
     "id": "masen-deshita",
@@ -1183,19 +1183,19 @@
         "ja": "けさは朝ご飯を食べませんでした。",
         "furigana": "けさは{朝|あさ}ご{飯|はん}を{食|た}べませんでした。",
         "en": "I didn't eat breakfast this morning.",
-        "id": "I didn't eat breakfast this morning."
+        "id": "Tadi pagi saya tidak sarapan."
       },
       {
         "ja": "週末は宿題をしませんでした。",
         "furigana": "{週末|しゅうまつ}は{宿題|しゅくだい}をしませんでした。",
         "en": "I didn't do my homework over the weekend.",
-        "id": "I didn't do my homework over the weekend."
+        "id": "Akhir pekan lalu saya tidak mengerjakan PR."
       },
       {
         "ja": "きのうは雨でしたから、出かけませんでした。",
         "furigana": "きのうは{雨|あめ}でしたから、{出|で}かけませんでした。",
         "en": "It rained yesterday, so I didn't go out.",
-        "id": "It rained yesterday, so I didn't go out."
+        "id": "Kemarin hujan, jadi saya tidak pergi keluar."
       }
     ],
     "tags": [
@@ -1204,9 +1204,9 @@
       "negation"
     ],
     "notes": "The plain equivalent is 〜なかった: 食べませんでした = 食べなかった.",
-    "meaning_id": "tidak melakukan (bentuk lampau negatif sopan)",
-    "formation_id": "Verb-stem + ませんでした",
-    "notes_id": "The plain equivalent is 〜なかった: 食べませんでした = 食べなかった."
+    "meaning_id": "tidak melakukan (bentuk negatif lampau sopan)",
+    "formation_id": "Batang kata kerja + ませんでした",
+    "notes_id": "Bentuk biasa atau santainya adalah 〜なかった. Contoh: 食べませんでした memiliki arti yang sama dengan 食べなかった."
   },
   {
     "id": "nai",
@@ -1220,19 +1220,19 @@
         "ja": "今日は学校へ行かない。",
         "furigana": "{今日|きょう}は{学校|がっこう}へ{行|い}かない。",
         "en": "I'm not going to school today.",
-        "id": "I'm not going to school today."
+        "id": "Hari ini saya tidak pergi ke sekolah."
       },
       {
         "ja": "兄は肉を食べない。",
         "furigana": "{兄|あに}は{肉|にく}を{食|た}べない。",
         "en": "My older brother doesn't eat meat.",
-        "id": "My older brother doesn't eat meat."
+        "id": "Kakak laki-laki saya tidak makan daging."
       },
       {
         "ja": "「コーヒー、飲む？」「ううん、飲まない。」",
         "furigana": "「コーヒー、{飲|の}む？」「ううん、{飲|の}まない。」",
         "en": "\"Are you having coffee?\" \"No, I'm not.\"",
-        "id": "\"Are you having coffee?\" \"No, I'm not.\""
+        "id": "“Mau minum kopi?” “Tidak, saya tidak mau.”"
       }
     ],
     "tags": [
@@ -1241,9 +1241,9 @@
       "casual"
     ],
     "notes": "う-verbs change the last -u sound to -a: 書く→書かない, 買う→買わない. る-verbs drop る: 食べない. する→しない, 来る→こない, ある→ない. Past: 〜なかった.",
-    "meaning_id": "tidak; tidak akan (bentuk negatif biasa)",
-    "formation_id": "Verb-nai stem + ない",
-    "notes_id": "う-verbs change the last -u sound to -a: 書く→書かない, 買う→買わない. る-verbs drop る: 食べない. する→しない, 来る→こない, ある→ない. Past: 〜なかった."
+    "meaning_id": "tidak; tidak akan (bentuk negatif biasa dari kata kerja)",
+    "formation_id": "Batang kata kerja bentuk ない + ない",
+    "notes_id": "Kata kerja kelompok-u mengubah bunyi akhir -u menjadi -a: 書く menjadi 書かない, 買う menjadi 買わない. Kata kerja kelompok-ru menghilangkan る: 食べる menjadi 食べない. Bentuk khusus: する menjadi しない, 来る menjadi こない, dan ある menjadi ない. Bentuk lampau negatifnya adalah 〜なかった."
   },
   {
     "id": "ta",
