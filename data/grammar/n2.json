@@ -375,13 +375,13 @@
         "ja": "大学時代の留学をきっかけに、国際協力の仕事に興味を持つようになった。",
         "furigana": "{大学|だいがく}{時代|じだい}の{留学|りゅうがく}をきっかけに、{国際|こくさい}{協力|きょうりょく}の{仕事|しごと}に{興味|きょうみ}を{持|も}つようになった。",
         "en": "Studying abroad in college got me interested in international cooperation work.",
-        "id": "Studying abroad in college got me interested in international cooperation work."
+        "id": "Pengalaman belajar di luar negeri saat kuliah membuat saya tertarik pada pekerjaan kerja sama internasional."
       },
       {
         "ja": "引っ越したのをきっかけに、家具をすべて買い替えた。",
         "furigana": "{引|ひ}っ{越|こ}したのをきっかけに、{家具|かぐ}をすべて{買|か}い{替|か}えた。",
         "en": "I took the move as a chance to replace all my furniture.",
-        "id": "I took the move as a chance to replace all my furniture."
+        "id": "Saya memanfaatkan kesempatan pindah rumah untuk mengganti semua furnitur."
       }
     ],
     "tags": [
@@ -389,9 +389,9 @@
       "change"
     ],
     "notes": "Marks an event that led to a new start or change. The formal equivalent 〜を契機に is common in writing.",
-    "meaning_id": "berawal dari; dipicu oleh; dengan memanfaatkan kesempatan ...",
-    "formation_id": "Noun + をきっかけに / Noun + をきっかけとして / Verb-plain + の + をきっかけに",
-    "notes_id": "Marks an event that led to a new start or change. The formal equivalent 〜を契機に is common in writing."
+    "meaning_id": "dengan mengambil kesempatan; dipicu oleh; berawal dari",
+    "formation_id": "Nomina + をきっかけに / nomina + をきっかけとして / kata kerja bentuk biasa + の + をきっかけに",
+    "notes_id": "Menandai suatu peristiwa yang menjadi awal dari perubahan atau permulaan baru. Bentuk formal 〜を契機に umum digunakan dalam tulisan."
   },
   {
     "id": "o-nozoite",
@@ -406,19 +406,19 @@
         "ja": "年末年始を除いて、図書館は毎日開いている。",
         "furigana": "{年末年始|ねんまつねんし}を{除|のぞ}いて、{図書館|としょかん}は{毎日|まいにち}{開|あ}いている。",
         "en": "The library is open every day except during the New Year holidays.",
-        "id": "The library is open every day except during the New Year holidays."
+        "id": "Perpustakaan buka setiap hari kecuali selama libur Tahun Baru."
       },
       {
         "ja": "一部の地域を除き、明日は全国的に晴れるでしょう。",
         "furigana": "{一部|いちぶ}の{地域|ちいき}を{除|のぞ}き、{明日|あした}は{全国|ぜんこく}{的|てき}に{晴|は}れるでしょう。",
         "en": "Except for some areas, it will be sunny nationwide tomorrow.",
-        "id": "Except for some areas, it will be sunny nationwide tomorrow."
+        "id": "Kecuali di beberapa wilayah, besok cuaca akan cerah di seluruh negeri."
       },
       {
         "ja": "この件について知っているのは、私を除いて三人しかいない。",
         "furigana": "この{件|けん}について{知|し}っているのは、{私|わたし}を{除|のぞ}いて{三|さん}{人|にん}しかいない。",
         "en": "Apart from me, only three people know about this.",
-        "id": "Apart from me, only three people know about this."
+        "id": "Selain saya, hanya ada tiga orang yang mengetahui hal ini."
       }
     ],
     "tags": [
@@ -426,9 +426,9 @@
       "formal"
     ],
     "notes": "More formal than 〜以外. 〜を除き is the written form.",
-    "meaning_id": "kecuali; selain; tidak termasuk",
-    "formation_id": "Noun + を除いて / Noun + を除き / Noun + を除く + Noun",
-    "notes_id": "More formal than 〜以外. 〜を除き is the written form."
+    "meaning_id": "kecuali; tidak termasuk; selain",
+    "formation_id": "Nomina + を除いて / nomina + を除き / nomina + を除く + nomina",
+    "notes_id": "Lebih formal daripada 〜以外. 〜を除き merupakan bentuk tulisan."
   },
   {
     "id": "ka-no-you-da",
@@ -442,19 +442,19 @@
         "ja": "彼はまるで何も知らないかのような顔をしていた。",
         "furigana": "{彼|かれ}はまるで{何|なに}も{知|し}らないかのような{顔|かお}をしていた。",
         "en": "He wore a look as if he knew nothing at all.",
-        "id": "He wore a look as if he knew nothing at all."
+        "id": "Dia memasang ekspresi seolah-olah sama sekali tidak tahu apa-apa."
       },
       {
         "ja": "三月なのに、真冬に戻ったかのような寒さだ。",
         "furigana": "{三月|さんがつ}なのに、{真冬|まふゆ}に{戻|もど}ったかのような{寒|さむ}さだ。",
         "en": "It's March, yet it's so cold it feels as if we'd gone back to midwinter.",
-        "id": "It's March, yet it's so cold it feels as if we'd gone back to midwinter."
+        "id": "Sekarang bulan Maret, tetapi sangat dingin seakan-akan kita kembali ke pertengahan musim dingin."
       },
       {
         "ja": "その記者は、うわさをまるで事実であるかのように報じた。",
         "furigana": "その{記者|きしゃ}は、うわさをまるで{事実|じじつ}であるかのように{報|ほう}じた。",
         "en": "The reporter reported the rumor as though it were fact.",
-        "id": "The reporter reported the rumor as though it were fact."
+        "id": "Reporter itu memberitakan rumor tersebut seolah-olah merupakan fakta."
       }
     ],
     "tags": [
@@ -462,9 +462,9 @@
       "written"
     ],
     "notes": "More literary than 〜ようだ and clearly signals that the comparison is not literally true. Often paired with まるで. Also 〜かのように / 〜かのような.",
-    "meaning_id": "seolah-olah; seakan-akan",
-    "formation_id": "Verb-plain / i-Adj + かのようだ / na-Adj + である + かのようだ / Noun + である + かのようだ",
-    "notes_id": "More literary than 〜ようだ and clearly signals that the comparison is not literally true. Often paired with まるで. Also 〜かのように / 〜かのような."
+    "meaning_id": "seolah-olah; seakan-akan (padahal sebenarnya tidak demikian)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + かのようだ / kata sifat-na + である + かのようだ / nomina + である + かのようだ",
+    "notes_id": "Lebih bernuansa sastra daripada 〜ようだ dan dengan jelas menunjukkan bahwa perbandingannya tidak benar-benar terjadi. Sering dipasangkan dengan まるで. Bentuk lain: 〜かのように / 〜かのような."
   },
   {
     "id": "kanenai",
@@ -478,19 +478,19 @@
         "ja": "そんな無理な運転をしていたら、大事故を起こしかねない。",
         "furigana": "そんな{無理|むり}な{運転|うんてん}をしていたら、{大|だい}{事故|じこ}を{起|お}こしかねない。",
         "en": "If you keep driving that recklessly, you could end up causing a serious accident.",
-        "id": "If you keep driving that recklessly, you could end up causing a serious accident."
+        "id": "Jika terus mengemudi dengan ceroboh seperti itu, kamu bisa menyebabkan kecelakaan serius."
       },
       {
         "ja": "不用意な一言が、会社の信用を失うことにつながりかねない。",
         "furigana": "{不用意|ふようい}な{一言|ひとこと}が、{会社|かいしゃ}の{信用|しんよう}を{失|うしな}うことにつながりかねない。",
         "en": "A careless remark could end up costing the company its credibility.",
-        "id": "A careless remark could end up costing the company its credibility."
+        "id": "Ucapan yang tidak dipikirkan dapat membuat perusahaan kehilangan kredibilitas."
       },
       {
         "ja": "あの人なら、平気でうそをつきかねない。",
         "furigana": "あの{人|ひと}なら、{平気|へいき}でうそをつきかねない。",
         "en": "He's just the kind of person who might lie without batting an eye.",
-        "id": "He's just the kind of person who might lie without batting an eye."
+        "id": "Dia tipe orang yang bisa saja berbohong tanpa merasa bersalah."
       }
     ],
     "tags": [
@@ -498,9 +498,9 @@
       "conjecture"
     ],
     "notes": "Only for undesirable outcomes. Despite the ない, the meaning is positive: 'there's a real risk that ...'. Don't confuse with 〜かねる (cannot).",
-    "meaning_id": "bisa saja terjadi; berpotensi mengakibatkan hal buruk",
-    "formation_id": "Verb-stem + かねない",
-    "notes_id": "Only for undesirable outcomes. Despite the ない, the meaning is positive: 'there's a real risk that ...'. Don't confuse with 〜かねる (cannot)."
+    "meaning_id": "berisiko; bisa saja berujung pada (hasil buruk)",
+    "formation_id": "Akar kata kerja + かねない",
+    "notes_id": "Hanya digunakan untuk hasil yang tidak diinginkan. Meskipun mengandung ない, maknanya positif dalam arti 'ada risiko nyata bahwa ...'. Jangan tertukar dengan 〜かねる (tidak dapat)."
   },
   {
     "id": "kaneru",
@@ -514,19 +514,19 @@
         "ja": "申し訳ございませんが、そのご質問にはお答えしかねます。",
         "furigana": "{申|もう}し{訳|わけ}ございませんが、そのご{質問|しつもん}にはお{答|こた}えしかねます。",
         "en": "I'm very sorry, but I'm unable to answer that question.",
-        "id": "I'm very sorry, but I'm unable to answer that question."
+        "id": "Mohon maaf, tetapi saya tidak dapat menjawab pertanyaan tersebut."
       },
       {
         "ja": "個人情報に関するお問い合わせには、お電話では対応いたしかねます。",
         "furigana": "{個人|こじん}{情報|じょうほう}に{関|かん}するお{問|と}い{合|あ}わせには、お{電話|でんわ}では{対応|たいおう}いたしかねます。",
         "en": "We are unable to respond to inquiries about personal information by phone.",
-        "id": "We are unable to respond to inquiries about personal information by phone."
+        "id": "Kami tidak dapat menanggapi pertanyaan mengenai informasi pribadi melalui telepon."
       },
       {
         "ja": "彼のやり方には、どうしても賛成しかねる。",
         "furigana": "{彼|かれ}のやり{方|かた}には、どうしても{賛成|さんせい}しかねる。",
         "en": "I just can't bring myself to agree with his methods.",
-        "id": "I just can't bring myself to agree with his methods."
+        "id": "Saya benar-benar sulit menyetujui cara yang dia gunakan."
       }
     ],
     "tags": [
@@ -536,8 +536,8 @@
     ],
     "notes": "A soft, formal way to decline, very common in customer service. It expresses reluctance or difficulty for the speaker, not physical inability.",
     "meaning_id": "tidak dapat; sulit untuk (penolakan sopan)",
-    "formation_id": "Verb-stem + かねる",
-    "notes_id": "A soft, formal way to decline, very common in customer service. It expresses reluctance or difficulty for the speaker, not physical inability."
+    "formation_id": "Akar kata kerja + かねる",
+    "notes_id": "Cara menolak yang halus dan formal, sangat umum dalam layanan pelanggan. Menyatakan keengganan atau kesulitan dari pihak pembicara, bukan ketidakmampuan secara fisik."
   },
   {
     "id": "zu-ni-wa-irarenai",
@@ -551,19 +551,19 @@
         "ja": "あまりにひどいニュースに、怒りを感じずにはいられなかった。",
         "furigana": "あまりにひどいニュースに、{怒|いか}りを{感|かん}じずにはいられなかった。",
         "en": "I couldn't help feeling angry at such terrible news.",
-        "id": "I couldn't help feeling angry at such terrible news."
+        "id": "Saya tidak bisa menahan rasa marah mendengar berita buruk seperti itu."
       },
       {
         "ja": "彼女の苦労話を聞いて、泣かずにはいられなかった。",
         "furigana": "{彼女|かのじょ}の{苦労|くろう}{話|ばなし}を{聞|き}いて、{泣|な}かずにはいられなかった。",
         "en": "Hearing about the hardships she'd been through, I couldn't help crying.",
-        "id": "Hearing about the hardships she'd been through, I couldn't help crying."
+        "id": "Setelah mendengar kesulitan yang pernah dialaminya, saya tidak bisa menahan tangis."
       },
       {
         "ja": "このシリーズは、一度読み始めたら最後まで読まずにはいられない。",
         "furigana": "このシリーズは、{一度|いちど}{読|よ}み{始|はじ}めたら{最後|さいご}まで{読|よ}まずにはいられない。",
         "en": "Once you start this series, you can't stop until you've read it to the end.",
-        "id": "Once you start this series, you can't stop until you've read it to the end."
+        "id": "Begitu mulai membaca seri ini, kamu tidak akan bisa berhenti sampai selesai."
       }
     ],
     "tags": [
@@ -571,9 +571,9 @@
       "emphasis"
     ],
     "notes": "する becomes せずにはいられない. 〜ないではいられない is a slightly more conversational equivalent. An inner urge, unlike 〜ざるを得ない (forced by circumstances).",
-    "meaning_id": "tidak bisa menahan diri untuk tidak ...",
-    "formation_id": "Verb-nai stem + ずにはいられない",
-    "notes_id": "する becomes せずにはいられない. 〜ないではいられない is a slightly more conversational equivalent. An inner urge, unlike 〜ざるを得ない (forced by circumstances)."
+    "meaning_id": "tidak bisa menahan diri untuk; mau tidak mau melakukan",
+    "formation_id": "Akar kata kerja bentuk ない + ずにはいられない",
+    "notes_id": "する berubah menjadi せずにはいられない. 〜ないではいられない merupakan bentuk yang sedikit lebih umum dalam percakapan. Menyatakan dorongan batin, berbeda dengan 〜ざるを得ない yang dipaksakan oleh keadaan."
   },
   {
     "id": "zaru-o-enai",
@@ -588,19 +588,19 @@
         "ja": "予算が足りないので、計画を縮小せざるを得ない。",
         "furigana": "{予算|よさん}が{足|た}りないので、{計画|けいかく}を{縮小|しゅくしょう}せざるを{得|え}ない。",
         "en": "The budget is insufficient, so we have no choice but to scale back the plan.",
-        "id": "The budget is insufficient, so we have no choice but to scale back the plan."
+        "id": "Anggaran tidak mencukupi, jadi kami tidak punya pilihan selain mengurangi skala rencana."
       },
       {
         "ja": "上司の命令だったので、気が進まなくても行かざるを得なかった。",
         "furigana": "{上司|じょうし}の{命令|めいれい}だったので、{気|き}が{進|すす}まなくても{行|い}かざるを{得|え}なかった。",
         "en": "It was my boss's order, so I had to go even though I didn't feel like it.",
-        "id": "It was my boss's order, so I had to go even though I didn't feel like it."
+        "id": "Itu perintah atasan saya, jadi saya terpaksa pergi meskipun tidak ingin."
       },
       {
         "ja": "彼の努力だけは認めざるを得ない。",
         "furigana": "{彼|かれ}の{努力|どりょく}だけは{認|みと}めざるを{得|え}ない。",
         "en": "I have to admit, at least, that he made an effort.",
-        "id": "I have to admit, at least, that he made an effort."
+        "id": "Setidaknya saya harus mengakui bahwa dia sudah berusaha."
       }
     ],
     "tags": [
@@ -609,8 +609,8 @@
     ],
     "notes": "Circumstances force an action the speaker doesn't really want to take. する becomes せざるを得ない. More formal than 〜しかない.",
     "meaning_id": "tidak punya pilihan selain; terpaksa harus",
-    "formation_id": "Verb-nai stem + ざるを得ない",
-    "notes_id": "Circumstances force an action the speaker doesn't really want to take. する becomes せざるを得ない. More formal than 〜しかない."
+    "formation_id": "Akar kata kerja bentuk ない + ざるを得ない",
+    "notes_id": "Keadaan memaksa pembicara melakukan sesuatu yang sebenarnya tidak ingin dilakukan. する berubah menjadi せざるを得ない. Lebih formal daripada 〜しかない."
   },
   {
     "id": "te-wa-irarenai",
@@ -624,13 +624,13 @@
         "ja": "締め切りが迫っているので、のんびりしてはいられない。",
         "furigana": "{締|し}め{切|き}りが{迫|せま}っているので、のんびりしてはいられない。",
         "en": "The deadline is approaching, so I can't afford to take it easy.",
-        "id": "The deadline is approaching, so I can't afford to take it easy."
+        "id": "Tenggat waktu semakin dekat, jadi saya tidak bisa bersantai."
       },
       {
         "ja": "困っている人を見ると、黙ってはいられない性格だ。",
         "furigana": "{困|こま}っている{人|ひと}を{見|み}ると、{黙|だま}ってはいられない{性格|せいかく}だ。",
         "en": "I'm the type who can't stay quiet when I see someone in trouble.",
-        "id": "I'm the type who can't stay quiet when I see someone in trouble."
+        "id": "Saya tipe orang yang tidak bisa diam ketika melihat seseorang dalam kesulitan."
       }
     ],
     "tags": [
@@ -638,9 +638,9 @@
       "necessity"
     ],
     "notes": "The situation doesn't allow one to stay in state A, so one feels pushed to act. Casual: 〜ちゃいられない / 〜てらんない.",
-    "meaning_id": "tidak bisa terus ...; tidak boleh membuang waktu untuk ...",
-    "formation_id": "Verb-te + はいられない",
-    "notes_id": "The situation doesn't allow one to stay in state A, so one feels pushed to act. Casual: 〜ちゃいられない / 〜てらんない."
+    "meaning_id": "tidak bisa terus; tidak bisa hanya diam atau tetap melakukan",
+    "formation_id": "Kata kerja bentuk て + はいられない",
+    "notes_id": "Situasi tidak memungkinkan seseorang terus berada dalam keadaan A, sehingga merasa harus bertindak. Bentuk santai: 〜ちゃいられない / 〜てらんない."
   },
   {
     "id": "mono-ka",
@@ -654,19 +654,19 @@
         "ja": "あんな失礼な店には、二度と行くものか。",
         "furigana": "あんな{失礼|しつれい}な{店|みせ}には、{二度|にど}と{行|い}くものか。",
         "en": "No way am I ever going to that rude shop again.",
-        "id": "No way am I ever going to that rude shop again."
+        "id": "Tidak mungkin saya akan pergi lagi ke toko yang tidak sopan itu."
       },
       {
         "ja": "一度や二度失敗したくらいで、諦めるもんか。",
         "furigana": "{一|いち}{度|ど}や{二|に}{度|ど}{失敗|しっぱい}したくらいで、{諦|あきら}めるもんか。",
         "en": "As if I'd give up just because I failed once or twice.",
-        "id": "As if I'd give up just because I failed once or twice."
+        "id": "Mana mungkin saya menyerah hanya karena gagal sekali atau dua kali."
       },
       {
         "ja": "あの人の気持ちなんて、君に分かるものか。",
         "furigana": "あの{人|ひと}の{気持|きも}ちなんて、{君|きみ}に{分|わ}かるものか。",
         "en": "As if you could understand how she feels.",
-        "id": "As if you could understand how she feels."
+        "id": "Seolah-olah kamu bisa memahami perasaannya."
       }
     ],
     "tags": [
@@ -675,9 +675,9 @@
       "emotion"
     ],
     "notes": "Strong emotional denial or refusal; not a real question. Conversational form: 〜もんか; polite/feminine: 〜ものですか.",
-    "meaning_id": "mana mungkin!; tidak akan pernah ...",
-    "formation_id": "Verb-dict / i-Adj / na-Adj + な + ものか",
-    "notes_id": "Strong emotional denial or refusal; not a real question. Conversational form: 〜もんか; polite/feminine: 〜ものですか."
+    "meaning_id": "tidak mungkin; mana mungkin; saya tidak akan pernah",
+    "formation_id": "Kata kerja bentuk kamus / kata sifat-i / kata sifat-na + な + ものか",
+    "notes_id": "Penyangkalan atau penolakan emosional yang kuat; bukan pertanyaan sungguhan. Bentuk percakapan: 〜もんか; bentuk sopan/feminin: 〜ものですか."
   },
   {
     "id": "mono-no",
@@ -691,19 +691,19 @@
         "ja": "免許は取ったものの、怖くてまだ一度も運転していない。",
         "furigana": "{免許|めんきょ}は{取|と}ったものの、{怖|こわ}くてまだ{一|いち}{度|ど}も{運転|うんてん}していない。",
         "en": "Although I got my license, I'm too scared and still haven't driven once.",
-        "id": "Although I got my license, I'm too scared and still haven't driven once."
+        "id": "Meskipun sudah mendapatkan SIM, saya masih terlalu takut dan belum pernah mengemudi sekalipun."
       },
       {
         "ja": "新しい制度は導入されたものの、十分に活用されていないのが現状だ。",
         "furigana": "{新|あたら}しい{制度|せいど}は{導入|どうにゅう}されたものの、{十分|じゅうぶん}に{活用|かつよう}されていないのが{現状|げんじょう}だ。",
         "en": "Although the new system has been introduced, the reality is that it isn't being fully used.",
-        "id": "Although the new system has been introduced, the reality is that it isn't being fully used."
+        "id": "Meskipun sistem baru telah diperkenalkan, kenyataannya sistem itu belum digunakan sepenuhnya."
       },
       {
         "ja": "この部屋は駅から近いものの、日当たりが悪いのが難点だ。",
         "furigana": "この{部屋|へや}は{駅|えき}から{近|ちか}いものの、{日当|ひあ}たりが{悪|わる}いのが{難点|なんてん}だ。",
         "en": "This apartment is close to the station, but its drawback is that it gets little sunlight.",
-        "id": "This apartment is close to the station, but its drawback is that it gets little sunlight."
+        "id": "Apartemen ini dekat dengan stasiun, tetapi kekurangannya adalah hanya mendapat sedikit sinar matahari."
       }
     ],
     "tags": [
@@ -711,9 +711,9 @@
       "written"
     ],
     "notes": "Admits the first fact, then says things didn't go as it would suggest. More written than 〜けれども.",
-    "meaning_id": "meskipun; walaupun (hasilnya tidak sesuai harapan)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / na-Adj + である / Noun + である + ものの",
-    "notes_id": "Admits the first fact, then says things didn't go as it would suggest. More written than 〜けれども."
+    "meaning_id": "meskipun; walaupun (hasil yang diharapkan tidak terjadi)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / kata sifat-na + である / nomina + である + ものの",
+    "notes_id": "Mengakui fakta pertama, lalu menyatakan bahwa keadaan tidak berjalan seperti yang seharusnya diharapkan. Lebih umum dalam tulisan daripada 〜けれども."
   },
   {
     "id": "mono-nara",
