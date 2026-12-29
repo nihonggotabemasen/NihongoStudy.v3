@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate Indonesian fallbacks for unmatched vocabulary and enrich JLPT grammar data.
+"""Generate Indonesian fallbacks for unmatched vocabulary and enrich JLPT grammar data using Argos.
 Translations are machine-generated; review before treating as authoritative.
 """
 import json, pathlib, time, re, sys
