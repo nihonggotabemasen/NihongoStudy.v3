@@ -12,6 +12,10 @@ Database kosakata, kanji, pola tata bahasa, dan contoh kalimat JLPT N5–N1 meng
 
 Atribusi: Contains data from OpenJLPT (https://github.com/evanclan/OpenJLPT), licensed under CC BY-SA 4.0, using JMdict and KANJIDIC2 (EDRDG), Jonathan Waller's JLPT lists, and Tatoeba.
 
+## Terjemahan tata bahasa bahasa Indonesia
+
+Seluruh 526 pola tata bahasa N5–N1 telah dilengkapi terjemahan Indonesia untuk arti, rumus pembentukan, catatan penggunaan, dan 1.526 contoh kalimat. Terjemahan disusun manual berdasarkan penjelasan sumber berbahasa Inggris. Terjemahan ini belum melalui penyuntingan profesional atau peninjauan penutur asli, sehingga tetap perlu proofreading.
+
 ## Kamus Jepang–Indonesia
 
 Rencana integrasi terjemahan kosakata menggunakan [Jitendex JP-ID](https://github.com/philiaspaceai/jitendex-jp-id), CC BY-SA 4.0. Atribusi dan lisensi akan dipertahankan apabila data tersebut berhasil diproses dan disertakan.
