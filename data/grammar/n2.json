@@ -1404,22 +1404,22 @@
         "ja": "立地からいうと、駅前のマンションのほうが便利だ。",
         "furigana": "{立地|りっち}からいうと、{駅前|えきまえ}のマンションのほうが{便利|べんり}だ。",
         "en": "In terms of location, the apartment in front of the station is more convenient.",
-        "id": "In terms of location, the apartment in front of the station is more convenient."
+        "id": "Dari segi lokasi, apartemen di depan stasiun lebih praktis."
       },
       {
         "ja": "これまでの経験からいって、この計画はうまくいかないと思う。",
         "furigana": "これまでの{経験|けいけん}からいって、この{計画|けいかく}はうまくいかないと{思|おも}う。",
         "en": "Judging from past experience, I don't think this plan will work.",
-        "id": "Judging from past experience, I don't think this plan will work."
+        "id": "Berdasarkan pengalaman sebelumnya, saya rasa rencana ini tidak akan berhasil."
       }
     ],
     "tags": [
       "standpoint"
     ],
     "notes": "The noun is a criterion or viewpoint (立場, 経験, 値段), not a person: say 親からすると, not ×親からいうと. 〜からいえば is also used.",
-    "meaning_id": "dari segi; jika ditinjau dari",
-    "formation_id": "Noun + からいうと / Noun + からいって",
-    "notes_id": "The noun is a criterion or viewpoint (立場, 経験, 値段), not a person: say 親からすると, not ×親からいうと. 〜からいえば is also used."
+    "meaning_id": "dari segi; berdasarkan; jika dinilai dari",
+    "formation_id": "Nomina + からいうと / nomina + からいって",
+    "notes_id": "Nomina yang digunakan merupakan kriteria atau sudut pandang (立場, 経験, 値段), bukan orang. Untuk orang, gunakan 親からすると, bukan ×親からいうと. Bentuk 〜からいえば juga digunakan."
   },
   {
     "id": "sai-ni",
@@ -1434,19 +1434,19 @@
         "ja": "お降りの際は、お忘れ物のないようご注意ください。",
         "furigana": "お{降|ふ}りの{際|さい}は、お{忘|わす}れ{物|もの}のないようご{注意|ちゅうい}ください。",
         "en": "When getting off, please make sure you don't leave anything behind.",
-        "id": "When getting off, please make sure you don't leave anything behind."
+        "id": "Saat turun, pastikan tidak ada barang yang tertinggal."
       },
       {
         "ja": "以前京都を訪れた際に、この寺にも立ち寄った。",
         "furigana": "{以前|いぜん}{京都|きょうと}を{訪|おとず}れた{際|さい}に、この{寺|てら}にも{立|た}ち{寄|よ}った。",
         "en": "When I visited Kyoto before, I also stopped by this temple.",
-        "id": "When I visited Kyoto before, I also stopped by this temple."
+        "id": "Ketika berkunjung ke Kyoto sebelumnya, saya juga mampir ke kuil ini."
       },
       {
         "ja": "パスポートを申請する際には、写真と本人確認書類が必要です。",
         "furigana": "パスポートを{申請|しんせい}する{際|さい}には、{写真|しゃしん}と{本人|ほんにん}{確認|かくにん}{書類|しょるい}が{必要|ひつよう}です。",
         "en": "When you apply for a passport, you need a photo and proof of identity.",
-        "id": "When you apply for a passport, you need a photo and proof of identity."
+        "id": "Saat mengajukan paspor, Anda memerlukan foto dan bukti identitas."
       }
     ],
     "tags": [
@@ -1455,8 +1455,8 @@
     ],
     "notes": "A formal version of 〜とき, common in announcements and instructions. Unlike 〜に際して, it's fine for everyday occasions.",
     "meaning_id": "ketika; pada saat; dalam kesempatan",
-    "formation_id": "Verb-dict / Verb-ta / Noun + の + 際（に）",
-    "notes_id": "A formal version of 〜とき, common in announcements and instructions. Unlike 〜に際して, it's fine for everyday occasions."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た / nomina + の + 際（に）",
+    "notes_id": "Bentuk formal dari 〜とき, umum digunakan dalam pengumuman dan instruksi. Berbeda dengan 〜に際して, pola ini juga cocok untuk kejadian sehari-hari."
   },
   {
     "id": "shidai",
@@ -1471,19 +1471,19 @@
         "ja": "詳しい日程が決まり次第、皆様にご連絡いたします。",
         "furigana": "{詳|くわ}しい{日程|にってい}が{決|き}まり{次第|しだい}、{皆様|みなさま}にご{連絡|れんらく}いたします。",
         "en": "We will contact everyone as soon as the detailed schedule is decided.",
-        "id": "We will contact everyone as soon as the detailed schedule is decided."
+        "id": "Kami akan menghubungi semua orang segera setelah jadwal terperinci ditetapkan."
       },
       {
         "ja": "資料が届き次第、内容を確認してお返事します。",
         "furigana": "{資料|しりょう}が{届|とど}き{次第|しだい}、{内容|ないよう}を{確認|かくにん}してお{返事|へんじ}します。",
         "en": "As soon as the materials arrive, I'll check them and get back to you.",
-        "id": "As soon as the materials arrive, I'll check them and get back to you."
+        "id": "Begitu bahan-bahannya tiba, saya akan memeriksanya dan menghubungi Anda kembali."
       },
       {
         "ja": "定員になり次第、受付を締め切らせていただきます。",
         "furigana": "{定員|ていいん}になり{次第|しだい}、{受付|うけつけ}を{締|し}め{切|き}らせていただきます。",
         "en": "Registration will close as soon as capacity is reached.",
-        "id": "Registration will close as soon as capacity is reached."
+        "id": "Pendaftaran akan ditutup segera setelah kapasitas terpenuhi."
       }
     ],
     "tags": [
@@ -1492,9 +1492,9 @@
       "formal"
     ],
     "notes": "Formal, for a planned future action that follows right after A (contacting, starting). Not used when the main clause is in the past. Compare 〜次第で (depending on).",
-    "meaning_id": "segera setelah; begitu ... maka langsung ...",
-    "formation_id": "Verb-stem + 次第 / Noun + 次第",
-    "notes_id": "Formal, for a planned future action that follows right after A (contacting, starting). Not used when the main clause is in the past. Compare 〜次第で (depending on)."
+    "meaning_id": "segera setelah; begitu ... maka langsung",
+    "formation_id": "Akar kata kerja + 次第 / nomina + 次第",
+    "notes_id": "Bentuk formal untuk tindakan masa depan yang direncanakan segera setelah A, seperti menghubungi atau memulai sesuatu. Tidak digunakan jika klausa utama berbentuk lampau. Bandingkan dengan 〜次第で ('bergantung pada')."
   },
   {
     "id": "shidai-da-shidai-de",
@@ -1509,19 +1509,19 @@
         "ja": "合格できるかどうかは、これからの努力次第だ。",
         "furigana": "{合格|ごうかく}できるかどうかは、これからの{努力|どりょく}{次第|しだい}だ。",
         "en": "Whether you pass depends on your efforts from now on.",
-        "id": "Whether you pass depends on your efforts from now on."
+        "id": "Kelulusanmu bergantung pada usaha yang kamu lakukan mulai sekarang."
       },
       {
         "ja": "天気次第で、明日の予定を変えるかもしれない。",
         "furigana": "{天気|てんき}{次第|しだい}で、{明日|あした}の{予定|よてい}を{変|か}えるかもしれない。",
         "en": "Depending on the weather, we may change tomorrow's plans.",
-        "id": "Depending on the weather, we may change tomorrow's plans."
+        "id": "Bergantung pada cuaca, rencana kita besok mungkin berubah."
       },
       {
         "ja": "考え方次第では、失敗も貴重な経験になる。",
         "furigana": "{考|かんが}え{方|かた}{次第|しだい}では、{失敗|しっぱい}も{貴重|きちょう}な{経験|けいけん}になる。",
         "en": "Depending on how you look at it, even failure can be a valuable experience.",
-        "id": "Depending on how you look at it, even failure can be a valuable experience."
+        "id": "Bergantung pada cara memandangnya, kegagalan pun bisa menjadi pengalaman berharga."
       }
     ],
     "tags": [
@@ -1529,9 +1529,9 @@
       "relation"
     ],
     "notes": "The outcome is decided by A. 〜次第では points to one possible outcome among several.",
-    "meaning_id": "bergantung pada; tergantung bagaimana ...",
-    "formation_id": "Noun + 次第だ / Noun + 次第で / Noun + 次第では",
-    "notes_id": "The outcome is decided by A. 〜次第では points to one possible outcome among several."
+    "meaning_id": "bergantung pada; hasilnya ditentukan oleh",
+    "formation_id": "Nomina + 次第だ / nomina + 次第で / nomina + 次第では",
+    "notes_id": "Hasil ditentukan oleh A. 〜次第では menunjukkan salah satu kemungkinan hasil di antara beberapa kemungkinan."
   },
   {
     "id": "sue-ni",
@@ -1546,19 +1546,19 @@
         "ja": "半年にわたる交渉の末、両社はようやく合意に達した。",
         "furigana": "{半年|はんとし}にわたる{交渉|こうしょう}の{末|すえ}、{両社|りょうしゃ}はようやく{合意|ごうい}に{達|たっ}した。",
         "en": "After six months of negotiations, the two companies finally reached an agreement.",
-        "id": "After six months of negotiations, the two companies finally reached an agreement."
+        "id": "Setelah enam bulan negosiasi, kedua perusahaan akhirnya mencapai kesepakatan."
       },
       {
         "ja": "散々悩んだ末に、彼は留学をあきらめることにした。",
         "furigana": "{散々|さんざん}{悩|なや}んだ{末|すえ}に、{彼|かれ}は{留学|りゅうがく}をあきらめることにした。",
         "en": "After much agonizing, he decided to give up studying abroad.",
-        "id": "After much agonizing, he decided to give up studying abroad."
+        "id": "Setelah banyak pertimbangan, dia memutuskan untuk menyerah belajar di luar negeri."
       },
       {
         "ja": "試行錯誤の末に完成したのが、この新しいエンジンだ。",
         "furigana": "{試行錯誤|しこうさくご}の{末|すえ}に{完成|かんせい}したのが、この{新|あたら}しいエンジンだ。",
         "en": "What we finally completed after much trial and error is this new engine.",
-        "id": "What we finally completed after much trial and error is this new engine."
+        "id": "Hasil yang akhirnya kami selesaikan setelah banyak percobaan dan kesalahan adalah mesin baru ini."
       }
     ],
     "tags": [
@@ -1567,9 +1567,9 @@
       "written"
     ],
     "notes": "Neutral: the outcome may be good or bad and is often a decision or conclusion. Use 〜あげく when the result is negative or frustrating.",
-    "meaning_id": "setelah melalui ...; akhirnya; pada akhir ...",
-    "formation_id": "Verb-ta + 末（に） / Noun + の + 末（に）",
-    "notes_id": "Neutral: the outcome may be good or bad and is often a decision or conclusion. Use 〜あげく when the result is negative or frustrating."
+    "meaning_id": "setelah melalui; pada akhirnya; setelah proses panjang",
+    "formation_id": "Kata kerja bentuk た + 末（に） / nomina + の + 末（に）",
+    "notes_id": "Bersifat netral: hasilnya bisa baik atau buruk dan sering berupa keputusan atau kesimpulan. Gunakan 〜あげく jika hasilnya negatif atau membuat frustrasi."
   },
   {
     "id": "ta-tokoro-de",
@@ -1583,19 +1583,19 @@
         "ja": "今から急いだところで、終電には間に合わないだろう。",
         "furigana": "{今|いま}から{急|いそ}いだところで、{終電|しゅうでん}には{間|ま}に{合|あ}わないだろう。",
         "en": "Even if we hurry now, we probably won't make the last train.",
-        "id": "Even if we hurry now, we probably won't make the last train."
+        "id": "Sekalipun kita bergegas sekarang, kemungkinan besar kita tidak akan sempat naik kereta terakhir."
       },
       {
         "ja": "いくら説明したところで、あの人は聞く耳を持たない。",
         "furigana": "いくら{説明|せつめい}したところで、あの{人|ひと}は{聞|き}く{耳|みみ}を{持|も}たない。",
         "en": "No matter how much you explain, he just won't listen.",
-        "id": "No matter how much you explain, he just won't listen."
+        "id": "Seberapa banyak pun kamu menjelaskan, dia tetap tidak mau mendengarkan."
       },
       {
         "ja": "失敗したところで、失うものは何もない。",
         "furigana": "{失敗|しっぱい}したところで、{失|うしな}うものは{何|なに}もない。",
         "en": "Even if we fail, we have nothing to lose.",
-        "id": "Even if we fail, we have nothing to lose."
+        "id": "Sekalipun kita gagal, kita tidak akan kehilangan apa pun."
       }
     ],
     "tags": [
@@ -1603,9 +1603,9 @@
       "condition"
     ],
     "notes": "The main clause says the effort is useless or the result wouldn't matter much. Often with いくら, どんなに, 今さら. Different from 〜たところ (when I did, I found).",
-    "meaning_id": "sekalipun ...; percuma meskipun ...",
-    "formation_id": "Verb-ta + ところで",
-    "notes_id": "The main clause says the effort is useless or the result wouldn't matter much. Often with いくら, どんなに, 今さら. Different from 〜たところ (when I did, I found)."
+    "meaning_id": "sekalipun; meskipun (usaha akan sia-sia)",
+    "formation_id": "Kata kerja bentuk た + ところで",
+    "notes_id": "Klausa utama menyatakan bahwa usaha tersebut sia-sia atau hasilnya tidak akan banyak berubah. Sering digunakan bersama いくら, どんなに, atau 今さら. Berbeda dengan 〜たところ ('ketika saya melakukan ..., ternyata ...')."
   },
   {
     "id": "ta-tokoro",
@@ -1619,13 +1619,13 @@
         "ja": "駅の窓口で問い合わせたところ、その電車は運休しているとのことだった。",
         "furigana": "{駅|えき}の{窓口|まどぐち}で{問|と}い{合|あ}わせたところ、その{電車|でんしゃ}は{運休|うんきゅう}しているとのことだった。",
         "en": "When I asked at the station window, I was told that the train wasn't running.",
-        "id": "When I asked at the station window, I was told that the train wasn't running."
+        "id": "Ketika saya bertanya di loket stasiun, saya diberi tahu bahwa kereta tidak beroperasi."
       },
       {
         "ja": "試しに新しい肥料を使ってみたところ、トマトがよく育った。",
         "furigana": "{試|ため}しに{新|あたら}しい{肥料|ひりょう}を{使|つか}ってみたところ、トマトがよく{育|そだ}った。",
         "en": "When I tried using a new fertilizer, the tomatoes grew very well.",
-        "id": "When I tried using a new fertilizer, the tomatoes grew very well."
+        "id": "Ketika saya mencoba menggunakan pupuk baru, tomat tumbuh dengan sangat baik."
       }
     ],
     "tags": [
@@ -1633,9 +1633,9 @@
       "result"
     ],
     "notes": "Reports what turned out after an action, often a discovery. The result is a past fact beyond the speaker's control. More formal than 〜たら.",
-    "meaning_id": "ketika selesai melakukan ..., ternyata ...; setelah melakukan ...",
-    "formation_id": "Verb-ta + ところ",
-    "notes_id": "Reports what turned out after an action, often a discovery. The result is a past fact beyond the speaker's control. More formal than 〜たら."
+    "meaning_id": "ketika melakukan ... ternyata; setelah melakukan",
+    "formation_id": "Kata kerja bentuk た + ところ",
+    "notes_id": "Melaporkan hasil yang diketahui setelah suatu tindakan, sering berupa penemuan. Hasilnya merupakan fakta masa lalu yang berada di luar kendali pembicara. Lebih formal daripada 〜たら."
   },
   {
     "id": "bakari-ka",
@@ -1649,19 +1649,19 @@
         "ja": "彼は約束の時間に遅れたばかりか、謝りもしなかった。",
         "furigana": "{彼|かれ}は{約束|やくそく}の{時間|じかん}に{遅|おく}れたばかりか、{謝|あやま}りもしなかった。",
         "en": "Not only was he late, he didn't even apologize.",
-        "id": "Not only was he late, he didn't even apologize."
+        "id": "Dia bukan hanya terlambat, tetapi bahkan tidak meminta maaf."
       },
       {
         "ja": "この薬は効果がないばかりか、副作用まであるそうだ。",
         "furigana": "この{薬|くすり}は{効果|こうか}がないばかりか、{副作用|ふくさよう}まであるそうだ。",
         "en": "I hear this medicine not only doesn't work but even has side effects.",
-        "id": "I hear this medicine not only doesn't work but even has side effects."
+        "id": "Katanya obat ini bukan hanya tidak manjur, tetapi juga memiliki efek samping."
       },
       {
         "ja": "その歌手は国内ばかりか、アジア各国でも人気がある。",
         "furigana": "その{歌手|かしゅ}は{国内|こくない}ばかりか、アジア{各国|かっこく}でも{人気|にんき}がある。",
         "en": "That singer is popular not only in Japan but all over Asia.",
-        "id": "That singer is popular not only in Japan but all over Asia."
+        "id": "Penyanyi itu populer bukan hanya di Jepang, tetapi juga di seluruh Asia."
       }
     ],
     "tags": [
@@ -1669,9 +1669,9 @@
       "emphasis"
     ],
     "notes": "Stronger than 〜だけでなく; the second item is often more surprising and marked by も, まで or さえ. Unlike 〜だけでなく, it isn't followed by commands or requests.",
-    "meaning_id": "bukan hanya ... tetapi juga ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + ばかりか",
-    "notes_id": "Stronger than 〜だけでなく; the second item is often more surprising and marked by も, まで or さえ. Unlike 〜だけでなく, it isn't followed by commands or requests."
+    "meaning_id": "tidak hanya ... tetapi juga",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + ばかりか",
+    "notes_id": "Lebih kuat daripada 〜だけでなく; hal kedua sering kali lebih mengejutkan dan ditandai dengan も, まで, atau さえ. Berbeda dengan 〜だけでなく, pola ini tidak diikuti perintah atau permintaan."
   },
   {
     "id": "bakari-ni",
@@ -1685,19 +1685,19 @@
         "ja": "確認を一つ怠ったばかりに、大きな損害を出してしまった。",
         "furigana": "{確認|かくにん}を{一|ひと}つ{怠|おこた}ったばかりに、{大|おお}きな{損害|そんがい}を{出|だ}してしまった。",
         "en": "Simply because I skipped one check, I ended up causing heavy losses.",
-        "id": "Simply because I skipped one check, I ended up causing heavy losses."
+        "id": "Hanya karena saya melewatkan satu pemeriksaan, akhirnya saya menyebabkan kerugian besar."
       },
       {
         "ja": "正直に話したばかりに、かえって彼女を傷つけてしまった。",
         "furigana": "{正直|しょうじき}に{話|はな}したばかりに、かえって{彼女|かのじょ}を{傷|きず}つけてしまった。",
         "en": "Just because I told the truth, I ended up hurting her instead.",
-        "id": "Just because I told the truth, I ended up hurting her instead."
+        "id": "Hanya karena saya mengatakan yang sebenarnya, akhirnya saya justru menyakiti perasaannya."
       },
       {
         "ja": "英語ができないばかりに、せっかくのチャンスを逃した。",
         "furigana": "{英語|えいご}ができないばかりに、せっかくのチャンスを{逃|のが}した。",
         "en": "Just because I can't speak English, I missed a great opportunity.",
-        "id": "Just because I can't speak English, I missed a great opportunity."
+        "id": "Hanya karena saya tidak bisa berbahasa Inggris, saya kehilangan kesempatan besar."
       }
     ],
     "tags": [
@@ -1706,9 +1706,9 @@
       "result"
     ],
     "notes": "The main clause is an unwanted result, often with regret. The set form 〜たいばかりに ('just because one wanted to') explains a strong motive.",
-    "meaning_id": "hanya karena ...; gara-gara ... (berakibat buruk)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / na-Adj + である / Noun + である + ばかりに",
-    "notes_id": "The main clause is an unwanted result, often with regret. The set form 〜たいばかりに ('just because one wanted to') explains a strong motive."
+    "meaning_id": "hanya karena; semata-mata karena (berakhir dengan hasil buruk)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / kata sifat-na + である / nomina + である + ばかりに",
+    "notes_id": "Klausa utama menyatakan hasil yang tidak diinginkan, sering disertai penyesalan. Bentuk tetap 〜たいばかりに ('hanya karena ingin ...') menjelaskan motif yang kuat."
   },
   {
     "id": "bakari-da",
@@ -1722,13 +1722,13 @@
         "ja": "駅前の商店街は、客が減るばかりだ。",
         "furigana": "{駅前|えきまえ}の{商店|しょうてん}{街|がい}は、{客|きゃく}が{減|へ}るばかりだ。",
         "en": "The shopping street in front of the station just keeps losing customers.",
-        "id": "The shopping street in front of the station just keeps losing customers."
+        "id": "Pertokoan di depan stasiun terus kehilangan pelanggan."
       },
       {
         "ja": "薬を飲んでいるのに、症状は悪くなるばかりだ。",
         "furigana": "{薬|くすり}を{飲|の}んでいるのに、{症状|しょうじょう}は{悪|わる}くなるばかりだ。",
         "en": "Even though I'm taking medicine, my symptoms just keep getting worse.",
-        "id": "Even though I'm taking medicine, my symptoms just keep getting worse."
+        "id": "Meskipun saya minum obat, gejala saya justru semakin memburuk."
       }
     ],
     "tags": [
@@ -1736,9 +1736,9 @@
       "tendency"
     ],
     "notes": "Change continuing in one direction, almost always for the worse. 〜一方だ (N3) is similar but can also describe neutral or good trends.",
-    "meaning_id": "terus semakin ...; hanya terus ...",
-    "formation_id": "Verb-dict + ばかりだ",
-    "notes_id": "Change continuing in one direction, almost always for the worse. 〜一方だ (N3) is similar but can also describe neutral or good trends."
+    "meaning_id": "terus saja; semakin lama semakin (memburuk)",
+    "formation_id": "Kata kerja bentuk kamus + ばかりだ",
+    "notes_id": "Perubahan yang terus bergerak ke satu arah, hampir selalu ke arah yang lebih buruk. 〜一方だ (N3) mirip, tetapi juga dapat menggambarkan tren netral atau positif."
   },
   {
     "id": "wa-mochiron-wa-motoyori",
