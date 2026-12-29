@@ -2551,19 +2551,19 @@
         "ja": "もし宝くじで一億円当たったとしたら、何に使いますか。",
         "furigana": "もし{宝|たから}くじで{一|いち}{億|おく}{円|えん}{当|あ}たったとしたら、{何|なに}に{使|つか}いますか。",
         "en": "If you won 100 million yen in the lottery, what would you spend it on?",
-        "id": "If you won 100 million yen in the lottery, what would you spend it on?"
+        "id": "Jika kamu memenangkan 100 juta yen dalam lotre, untuk apa uang itu akan kamu gunakan?"
       },
       {
         "ja": "今から出発するとすれば、向こうに着くのは夜の九時ごろになる。",
         "furigana": "{今|いま}から{出発|しゅっぱつ}するとすれば、{向|む}こうに{着|つ}くのは{夜|よる}の{九時|くじ}ごろになる。",
         "en": "If we set off now, we'll get there at around nine at night.",
-        "id": "If we set off now, we'll get there at around nine at night."
+        "id": "Jika kita berangkat sekarang, kita akan sampai sekitar pukul sembilan malam."
       },
       {
         "ja": "彼の話が本当だとしたら、大変なことになる。",
         "furigana": "{彼|かれ}の{話|はなし}が{本当|ほんとう}だとしたら、{大変|たいへん}なことになる。",
         "en": "If what he says is true, we're in serious trouble.",
-        "id": "If what he says is true, we're in serious trouble."
+        "id": "Jika yang dia katakan benar, kita berada dalam masalah besar."
       }
     ],
     "tags": [
@@ -2571,9 +2571,9 @@
       "conjecture"
     ],
     "notes": "Sets up a hypothesis and considers what follows. Often with もし or 仮に. としたら is more conversational; とすれば sounds more like logical reasoning.",
-    "meaning_id": "jika seandainya; andaikata; dengan asumsi bahwa",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + だ / Noun + だ + とすれば / としたら",
-    "notes_id": "Sets up a hypothesis and considers what follows. Often with もし or 仮に. としたら is more conversational; とすれば sounds more like logical reasoning."
+    "meaning_id": "jika; seandainya; dengan asumsi",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + だ / nomina + だ + とすれば / としたら",
+    "notes_id": "Membuat suatu hipotesis lalu mempertimbangkan akibatnya. Sering digunakan bersama もし atau 仮に. としたら lebih umum dalam percakapan, sedangkan とすれば terdengar seperti penalaran logis."
   },
   {
     "id": "to-shite-mo",
@@ -2587,19 +2587,19 @@
         "ja": "親に反対されたとしても、私は留学するつもりだ。",
         "furigana": "{親|おや}に{反対|はんたい}されたとしても、{私|わたし}は{留学|りゅうがく}するつもりだ。",
         "en": "Even if my parents are against it, I intend to study abroad.",
-        "id": "Even if my parents are against it, I intend to study abroad."
+        "id": "Sekalipun orang tua saya menentangnya, saya tetap berniat belajar di luar negeri."
       },
       {
         "ja": "今からタクシーに乗ったとしても、九時の飛行機には間に合わないだろう。",
         "furigana": "{今|いま}からタクシーに{乗|の}ったとしても、{九時|くじ}の{飛行機|ひこうき}には{間|ま}に{合|あ}わないだろう。",
         "en": "Even if we took a taxi now, we probably wouldn't make the nine o'clock flight.",
-        "id": "Even if we took a taxi now, we probably wouldn't make the nine o'clock flight."
+        "id": "Sekalipun kita naik taksi sekarang, kemungkinan besar kita tidak akan sempat mengejar penerbangan pukul sembilan."
       },
       {
         "ja": "それが本当だとしても、ほかの人に話すべきではない。",
         "furigana": "それが{本当|ほんとう}だとしても、ほかの{人|ひと}に{話|はな}すべきではない。",
         "en": "Even if that's true, you shouldn't tell anyone else.",
-        "id": "Even if that's true, you shouldn't tell anyone else."
+        "id": "Sekalipun itu benar, kamu tidak boleh memberi tahu orang lain."
       }
     ],
     "tags": [
@@ -2607,9 +2607,9 @@
       "condition"
     ],
     "notes": "Hypothetical concession: even assuming A, B still holds. More hypothetical than 〜ても; compare 〜にしても, which often accepts a fact.",
-    "meaning_id": "sekalipun; bahkan jika diasumsikan ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + だ / Noun + だ + としても",
-    "notes_id": "Hypothetical concession: even assuming A, B still holds. More hypothetical than 〜ても; compare 〜にしても, which often accepts a fact."
+    "meaning_id": "sekalipun; bahkan jika diasumsikan",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + だ / nomina + だ + としても",
+    "notes_id": "Pengandaian yang bersifat konsesif: sekalipun A diasumsikan benar, B tetap berlaku. Lebih bersifat hipotesis daripada 〜ても. Bandingkan dengan 〜にしても yang sering menerima suatu fakta."
   },
   {
     "id": "toka-hearsay",
@@ -2623,19 +2623,19 @@
         "ja": "駅前の本屋、今月で閉店するとか。寂しくなりますね。",
         "furigana": "{駅前|えきまえ}の{本屋|ほんや}、{今月|こんげつ}で{閉店|へいてん}するとか。{寂|さび}しくなりますね。",
         "en": "I hear the bookstore by the station is closing at the end of this month. It'll be sad to see it go.",
-        "id": "I hear the bookstore by the station is closing at the end of this month. It'll be sad to see it go."
+        "id": "Katanya toko buku dekat stasiun akan tutup pada akhir bulan ini. Sayang sekali jika benar-benar tutup."
       },
       {
         "ja": "今年の冬は、例年より寒くなるとかいう話だよ。",
         "furigana": "{今年|ことし}の{冬|ふゆ}は、{例年|れいねん}より{寒|さむ}くなるとかいう{話|はなし}だよ。",
         "en": "Word is that this winter is going to be colder than usual.",
-        "id": "Word is that this winter is going to be colder than usual."
+        "id": "Kabarnya musim dingin tahun ini akan lebih dingin daripada biasanya."
       },
       {
         "ja": "部長は今日、熱があるとかで休んでいます。",
         "furigana": "{部長|ぶちょう}は{今日|きょう}、{熱|ねつ}があるとかで{休|やす}んでいます。",
         "en": "The department manager is off today; something about having a fever.",
-        "id": "The department manager is off today; something about having a fever."
+        "id": "Manajer departemen hari ini tidak masuk; katanya karena demam."
       }
     ],
     "tags": [
@@ -2643,9 +2643,9 @@
       "casual"
     ],
     "notes": "Vague hearsay; softer and less certain than 〜そうだ. Often 〜とかいう話だ, 〜とか聞いた, or 〜とかで (giving a reported reason). Different from listing 〜とか〜とか.",
-    "meaning_id": "katanya; saya dengar sesuatu seperti ...",
-    "formation_id": "Sentence + とか",
-    "notes_id": "Vague hearsay; softer and less certain than 〜そうだ. Often 〜とかいう話だ, 〜とか聞いた, or 〜とかで (giving a reported reason). Different from listing 〜とか〜とか."
+    "meaning_id": "katanya; saya dengar kabarnya; konon",
+    "formation_id": "Kalimat + とか",
+    "notes_id": "Menyampaikan kabar yang tidak pasti atau samar; lebih lunak dan kurang pasti daripada 〜そうだ. Sering muncul sebagai 〜とかいう話だ, 〜とか聞いた, atau 〜とかで (menyampaikan alasan yang didengar). Berbeda dari pola daftar 〜とか〜とか."
   },
   {
     "id": "tte",
@@ -2659,19 +2659,19 @@
         "ja": "彼女、今日は来られないって。",
         "furigana": "{彼女|かのじょ}、{今日|きょう}は{来|こ}られないって。",
         "en": "She says she can't come today.",
-        "id": "She says she can't come today."
+        "id": "Dia bilang tidak bisa datang hari ini."
       },
       {
         "ja": "駅前に新しいカフェができたんだって。行ってみない？",
         "furigana": "{駅前|えきまえ}に{新|あたら}しいカフェができたんだって。{行|い}ってみない？",
         "en": "Apparently a new café opened by the station. Want to go check it out?",
-        "id": "Apparently a new café opened by the station. Want to go check it out?"
+        "id": "Katanya kafe baru dibuka dekat stasiun. Mau pergi melihatnya?"
       },
       {
         "ja": "「ふろしき」って何ですか。",
         "furigana": "「ふろしき」って{何|なん}ですか。",
         "en": "What's a furoshiki?",
-        "id": "What's a furoshiki?"
+        "id": "Apa itu furoshiki?"
       }
     ],
     "tags": [
@@ -2680,9 +2680,9 @@
       "casual"
     ],
     "notes": "Casual stand-in for と (quoting), そうだ (hearsay, often 〜んだって) and は (topic, especially 'what is X?'). Common in speech; avoided in formal writing.",
-    "meaning_id": "katanya; menurut ...; mengenai ... (kutipan atau topik kasual)",
-    "formation_id": "Sentence + って / Noun + って",
-    "notes_id": "Casual stand-in for と (quoting), そうだ (hearsay, often 〜んだって) and は (topic, especially 'what is X?'). Common in speech; avoided in formal writing."
+    "meaning_id": "katanya; saya dengar; kalau soal ...; apa itu ... (kutipan kasual)",
+    "formation_id": "Kalimat + って / nomina + って",
+    "notes_id": "Bentuk kasual pengganti と (kutipan), そうだ (kabar tidak langsung, sering 〜んだって), dan は (topik, khususnya 'apa itu X?'). Umum dalam percakapan dan dihindari dalam tulisan formal."
   },
   {
     "id": "to-iu-koto-da",
@@ -2696,19 +2696,19 @@
         "ja": "駅員さんの話では、事故のため電車は一時間ほど止まるということです。",
         "furigana": "{駅員|えきいん}さんの{話|はなし}では、{事故|じこ}のため{電車|でんしゃ}は{一|いち}{時間|じかん}ほど{止|と}まるということです。",
         "en": "According to the station attendant, trains will be stopped for about an hour because of an accident.",
-        "id": "According to the station attendant, trains will be stopped for about an hour because of an accident."
+        "id": "Menurut petugas stasiun, kereta akan berhenti beroperasi sekitar satu jam karena kecelakaan."
       },
       {
         "ja": "「申し込みは明日までです。」「じゃあ、今日中に書類を準備しなければならないということですね。」",
         "furigana": "「{申|もう}し{込|こ}みは{明日|あした}までです。」「じゃあ、{今日中|きょうじゅう}に{書類|しょるい}を{準備|じゅんび}しなければならないということですね。」",
         "en": "'Applications close tomorrow.' 'So that means I have to get my documents ready today, right?'",
-        "id": "'Applications close tomorrow.' 'So that means I have to get my documents ready today, right?'"
+        "id": "'Pendaftaran ditutup besok.' 'Jadi artinya saya harus menyiapkan dokumen hari ini, ya?'"
       },
       {
         "ja": "全員が賛成したということは、この計画で進めてもいいということだ。",
         "furigana": "{全員|ぜんいん}が{賛成|さんせい}したということは、この{計画|けいかく}で{進|すす}めてもいいということだ。",
         "en": "Everyone agreeing means we can go ahead with this plan.",
-        "id": "Everyone agreeing means we can go ahead with this plan."
+        "id": "Karena semua orang setuju, berarti kita bisa melanjutkan rencana ini."
       }
     ],
     "tags": [
@@ -2716,9 +2716,9 @@
       "result"
     ],
     "notes": "Two uses: reporting information (more formal than 〜そうだ) and drawing a conclusion ('so that means ...'). The conclusion use often ends in ということですね.",
-    "meaning_id": "katanya bahwa; artinya; dengan kata lain",
-    "formation_id": "Sentence + ということだ",
-    "notes_id": "Two uses: reporting information (more formal than 〜そうだ) and drawing a conclusion ('so that means ...'). The conclusion use often ends in ということですね."
+    "meaning_id": "saya dengar bahwa; artinya; dengan kata lain",
+    "formation_id": "Kalimat + ということだ",
+    "notes_id": "Dua penggunaan: melaporkan informasi (lebih formal daripada 〜そうだ) dan menarik kesimpulan ('jadi artinya ...'). Penggunaan untuk kesimpulan sering diakhiri dengan ということですね."
   },
   {
     "id": "to-iu-no-wa",
@@ -2732,19 +2732,19 @@
         "ja": "「割り勘」というのは、食事代などをみんなで同じ金額ずつ払うことです。",
         "furigana": "「{割|わ}り{勘|かん}」というのは、{食事|しょくじ}{代|だい}などをみんなで{同|おな}じ{金額|きんがく}ずつ{払|はら}うことです。",
         "en": "'Warikan' means everyone paying the same share of a meal or other bill.",
-        "id": "'Warikan' means everyone paying the same share of a meal or other bill."
+        "id": "'Warikan' berarti setiap orang membayar bagian yang sama untuk makanan atau tagihan lainnya."
       },
       {
         "ja": "一人で海外に住むというのは、思ったより大変なことだ。",
         "furigana": "{一人|ひとり}で{海外|かいがい}に{住|す}むというのは、{思|おも}ったより{大変|たいへん}なことだ。",
         "en": "Living abroad on your own is harder than you'd think.",
-        "id": "Living abroad on your own is harder than you'd think."
+        "id": "Hidup sendirian di luar negeri lebih sulit daripada yang dibayangkan."
       },
       {
         "ja": "来週の旅行には行けなくなった。というのは、急に出張が入ったからだ。",
         "furigana": "{来週|らいしゅう}の{旅行|りょこう}には{行|い}けなくなった。というのは、{急|きゅう}に{出張|しゅっちょう}が{入|はい}ったからだ。",
         "en": "I can't go on next week's trip after all. That's because a business trip suddenly came up.",
-        "id": "I can't go on next week's trip after all. That's because a business trip suddenly came up."
+        "id": "Ternyata saya tidak bisa ikut perjalanan minggu depan. Alasannya, tiba-tiba ada perjalanan dinas."
       }
     ],
     "tags": [
@@ -2752,9 +2752,9 @@
       "quotation"
     ],
     "notes": "Introduces a word to define or a situation to comment on. Casual: 〜って. At the start of a sentence, というのは introduces a reason ending in 〜からだ. Written: 〜とは.",
-    "meaning_id": "yang dimaksud dengan ... adalah; alasan ... adalah",
-    "formation_id": "Noun / Sentence + というのは",
-    "notes_id": "Introduces a word to define or a situation to comment on. Casual: 〜って. At the start of a sentence, というのは introduces a reason ending in 〜からだ. Written: 〜とは."
+    "meaning_id": "yang dimaksud dengan ... adalah; ... berarti; alasannya adalah",
+    "formation_id": "Nomina / kalimat + というのは",
+    "notes_id": "Memperkenalkan kata yang akan didefinisikan atau situasi yang akan dikomentari. Bentuk santai: 〜って. Di awal kalimat, というのは dapat memperkenalkan alasan yang diakhiri 〜からだ. Bentuk tulisan: 〜とは."
   },
   {
     "id": "to-iu-yori",
@@ -2768,28 +2768,28 @@
         "ja": "今日は涼しいというより、寒いくらいだ。",
         "furigana": "{今日|きょう}は{涼|すず}しいというより、{寒|さむ}いくらいだ。",
         "en": "Today it's not so much cool as almost cold.",
-        "id": "Today it's not so much cool as almost cold."
+        "id": "Hari ini bukan sekadar sejuk, melainkan hampir dingin."
       },
       {
         "ja": "彼女は友達というより、家族のような存在だ。",
         "furigana": "{彼女|かのじょ}は{友達|ともだち}というより、{家族|かぞく}のような{存在|そんざい}だ。",
         "en": "She's less a friend than something like family to me.",
-        "id": "She's less a friend than something like family to me."
+        "id": "Dia lebih seperti keluarga daripada sekadar teman bagi saya."
       },
       {
         "ja": "それは意見というより、ただの文句だよ。",
         "furigana": "それは{意見|いけん}というより、ただの{文句|もんく}だよ。",
         "en": "That's not so much an opinion as just a complaint.",
-        "id": "That's not so much an opinion as just a complaint."
+        "id": "Itu bukan pendapat, melainkan hanya keluhan."
       }
     ],
     "tags": [
       "comparison"
     ],
     "notes": "Corrects or refines a description: the second one fits better. Often followed by むしろ.",
-    "meaning_id": "lebih tepat disebut ... daripada ...; bukannya A melainkan B",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + というより",
-    "notes_id": "Corrects or refines a description: the second one fits better. Often followed by むしろ."
+    "meaning_id": "daripada; bukan begitu ... melainkan ...",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + というより",
+    "notes_id": "Mengoreksi atau memperjelas suatu deskripsi: bagian kedua dianggap lebih tepat. Sering diikuti むしろ."
   },
   {
     "id": "wari-ni-wari-ni-wa",
@@ -2803,19 +2803,19 @@
         "ja": "この店は値段のわりに、量が多くておいしい。",
         "furigana": "この{店|みせ}は{値段|ねだん}のわりに、{量|りょう}が{多|おお}くておいしい。",
         "en": "For the price, this restaurant gives you big, tasty portions.",
-        "id": "For the price, this restaurant gives you big, tasty portions."
+        "id": "Mengingat harganya, restoran ini memberikan porsi besar dan lezat."
       },
       {
         "ja": "兄はよく食べるわりには、全然太らない。",
         "furigana": "{兄|あに}はよく{食|た}べるわりには、{全然|ぜんぜん}{太|ふと}らない。",
         "en": "Considering how much he eats, my older brother never gains weight.",
-        "id": "Considering how much he eats, my older brother never gains weight."
+        "id": "Mengingat banyaknya makanan yang dia makan, kakak laki-laki saya tidak pernah bertambah berat badan."
       },
       {
         "ja": "このホテルは駅から近いわりに、静かでよく眠れた。",
         "furigana": "このホテルは{駅|えき}から{近|ちか}いわりに、{静|しず}かでよく{眠|ねむ}れた。",
         "en": "Considering how close it is to the station, the hotel was quiet and I slept well.",
-        "id": "Considering how close it is to the station, the hotel was quiet and I slept well."
+        "id": "Mengingat jaraknya sangat dekat dengan stasiun, hotel itu cukup tenang dan saya tidur nyenyak."
       }
     ],
     "tags": [
@@ -2823,9 +2823,9 @@
       "degree"
     ],
     "notes": "The result doesn't match the degree you'd expect from A (price, age, effort). Can follow adjectives, unlike 〜にしては.",
-    "meaning_id": "meskipun; untuk ukuran ...; ternyata ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + わりに",
-    "notes_id": "The result doesn't match the degree you'd expect from A (price, age, effort). Can follow adjectives, unlike 〜にしては."
+    "meaning_id": "mengingat; untuk ukuran; meskipun ... (hasil tak terduga)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + わりに",
+    "notes_id": "Hasilnya tidak sesuai dengan tingkat yang diharapkan dari A, seperti harga, usia, atau usaha. Dapat digunakan setelah kata sifat, berbeda dengan 〜にしては."
   },
   {
     "id": "kuse-ni",
@@ -2839,19 +2839,19 @@
         "ja": "自分では何もしないくせに、人の仕事には文句ばかり言う。",
         "furigana": "{自分|じぶん}では{何|なに}もしないくせに、{人|ひと}の{仕事|しごと}には{文句|もんく}ばかり{言|い}う。",
         "en": "He never does anything himself, yet he's always complaining about other people's work.",
-        "id": "He never does anything himself, yet he's always complaining about other people's work."
+        "id": "Dia tidak pernah melakukan apa pun sendiri, tetapi selalu mengeluhkan pekerjaan orang lain."
       },
       {
         "ja": "知っているくせに、どうして教えてくれなかったの？",
         "furigana": "{知|し}っているくせに、どうして{教|おし}えてくれなかったの？",
         "en": "You knew all along, so why didn't you tell me?",
-        "id": "You knew all along, so why didn't you tell me?"
+        "id": "Kamu sudah tahu sejak awal, jadi mengapa tidak memberitahuku?"
       },
       {
         "ja": "弟は体が大きいくせに、小さな虫をこわがる。",
         "furigana": "{弟|おとうと}は{体|からだ}が{大|おお}きいくせに、{小|ちい}さな{虫|むし}をこわがる。",
         "en": "My younger brother is so big, and yet he's scared of tiny bugs.",
-        "id": "My younger brother is so big, and yet he's scared of tiny bugs."
+        "id": "Adik laki-laki saya bertubuh besar, tetapi takut pada serangga kecil."
       }
     ],
     "tags": [
@@ -2859,9 +2859,9 @@
       "criticism"
     ],
     "notes": "Like 〜のに, but with contempt or reproach toward the subject. Both clauses share the same subject; rarely used about oneself. Casual.",
-    "meaning_id": "padahal; meskipun (bernuansa kritik atau teguran)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + くせに",
-    "notes_id": "Like 〜のに, but with contempt or reproach toward the subject. Both clauses share the same subject; rarely used about oneself. Casual."
+    "meaning_id": "padahal; meskipun (dengan nada mencela)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + くせに",
+    "notes_id": "Mirip dengan 〜のに, tetapi mengandung rasa meremehkan atau mencela subjek. Kedua klausa memiliki subjek yang sama. Jarang digunakan untuk diri sendiri. Bersifat kasual."
   },
   {
     "id": "kara-ni-kakete",
@@ -2875,19 +2875,19 @@
         "ja": "今夜から明日の朝にかけて、強い雨が降るでしょう。",
         "furigana": "{今夜|こんや}から{明日|あした}の{朝|あさ}にかけて、{強|つよ}い{雨|あめ}が{降|ふ}るでしょう。",
         "en": "Heavy rain is expected from tonight through tomorrow morning.",
-        "id": "Heavy rain is expected from tonight through tomorrow morning."
+        "id": "Hujan lebat diperkirakan turun mulai malam ini hingga besok pagi."
       },
       {
         "ja": "関東から東北にかけての広い地域で、強い揺れが観測された。",
         "furigana": "{関東|かんとう}から{東北|とうほく}にかけての{広|ひろ}い{地域|ちいき}で、{強|つよ}い{揺|ゆ}れが{観測|かんそく}された。",
         "en": "Strong shaking was recorded over a wide area from Kanto to Tohoku.",
-        "id": "Strong shaking was recorded over a wide area from Kanto to Tohoku."
+        "id": "Getaran kuat tercatat di wilayah yang luas, dari Kanto hingga Tohoku."
       },
       {
         "ja": "この花は、三月から四月にかけてきれいに咲く。",
         "furigana": "この{花|はな}は、{三月|さんがつ}から{四月|しがつ}にかけてきれいに{咲|さ}く。",
         "en": "This flower blooms beautifully from March through April.",
-        "id": "This flower blooms beautifully from March through April."
+        "id": "Bunga ini mekar dengan indah dari bulan Maret hingga April."
       }
     ],
     "tags": [
@@ -2895,9 +2895,9 @@
       "time"
     ],
     "notes": "A rough span of time or space whose edges aren't exact; common in weather reports. Compare 〜から〜まで, which marks clear start and end points.",
-    "meaning_id": "dari ... sampai ...; sepanjang rentang waktu atau wilayah",
-    "formation_id": "Noun + から + Noun + にかけて",
-    "notes_id": "A rough span of time or space whose edges aren't exact; common in weather reports. Compare 〜から〜まで, which marks clear start and end points."
+    "meaning_id": "dari ... hingga; selama rentang ...; di wilayah ...",
+    "formation_id": "Nomina + から + nomina + にかけて",
+    "notes_id": "Menunjukkan rentang waktu atau wilayah secara perkiraan, tanpa batas awal dan akhir yang benar-benar pasti. Umum digunakan dalam laporan cuaca. Bandingkan dengan 〜から〜まで yang menandai titik awal dan akhir secara jelas."
   },
   {
     "id": "buri",
