@@ -3289,19 +3289,19 @@
         "ja": "若さゆえの無謀な挑戦だったが、今ではいい思い出だ。",
         "furigana": "{若|わか}さゆえの{無謀|むぼう}な{挑戦|ちょうせん}だったが、{今|いま}ではいい{思|おも}い{出|で}だ。",
         "en": "It was a reckless challenge born of youth, but now it's a fond memory.",
-        "id": "It was a reckless challenge born of youth, but now it's a fond memory."
+        "id": "Itu adalah tantangan nekat yang lahir dari masa muda, tetapi sekarang menjadi kenangan indah."
       },
       {
         "ja": "彼は正直すぎるがゆえに、損をすることも多い。",
         "furigana": "{彼|かれ}は{正直|しょうじき}すぎるがゆえに、{損|そん}をすることも{多|おお}い。",
         "en": "Because he is too honest, he often ends up losing out.",
-        "id": "Because he is too honest, he often ends up losing out."
+        "id": "Karena terlalu jujur, dia sering kali justru dirugikan."
       },
       {
         "ja": "資源が乏しいがゆえに、この国は技術開発に力を注いできた。",
         "furigana": "{資源|しげん}が{乏|とぼ}しいがゆえに、この{国|くに}は{技術|ぎじゅつ}{開発|かいはつ}に{力|ちから}を{注|そそ}いできた。",
         "en": "Precisely because it lacks resources, this country has poured its energy into technological development.",
-        "id": "Precisely because it lacks resources, this country has poured its energy into technological development."
+        "id": "Justru karena kekurangan sumber daya, negara ini mencurahkan energinya pada pengembangan teknologi."
       }
     ],
     "tags": [
@@ -3310,9 +3310,9 @@
       "written"
     ],
     "notes": "Formal written 'because'; 〜がゆえに is emphatic and 〜ゆえの + Noun modifies a noun. At the start of a sentence, ゆえに means 'therefore' (logic, math).",
-    "meaning_id": "karena; disebabkan oleh; oleh sebab itu",
-    "formation_id": "Noun + (の) + ゆえ(に) / Verb-plain + (が) + ゆえ(に) / i-Adj + (が) + ゆえ(に) / na-Adj + である + がゆえに",
-    "notes_id": "Formal written 'because'; 〜がゆえに is emphatic and 〜ゆえの + Noun modifies a noun. At the start of a sentence, ゆえに means 'therefore' (logic, math)."
+    "meaning_id": "karena; disebabkan oleh; oleh karena itu",
+    "formation_id": "Nomina + (の) + ゆえ(に) / kata kerja bentuk biasa + (が) + ゆえ(に) / kata sifat-i + (が) + ゆえ(に) / kata sifat-na + である + がゆえに",
+    "notes_id": "Bentuk tulisan formal untuk menyatakan 'karena'; 〜がゆえに lebih tegas dan 〜ゆえの + nomina menerangkan nomina. Di awal kalimat, ゆえに berarti 'oleh karena itu' (logika, matematika)."
   },
   {
     "id": "o-oite",
@@ -3326,19 +3326,19 @@
         "ja": "この難しい手術を任せられるのは、彼をおいてほかにいない。",
         "furigana": "この{難|むずか}しい{手術|しゅじゅつ}を{任|まか}せられるのは、{彼|かれ}をおいてほかにいない。",
         "en": "There's no one but him we can entrust with this difficult operation.",
-        "id": "There's no one but him we can entrust with this difficult operation."
+        "id": "Tidak ada orang lain selain dia yang dapat kita percayai untuk menangani operasi sulit ini."
       },
       {
         "ja": "次の大会を開くなら、この町をおいてふさわしい場所はない。",
         "furigana": "{次|つぎ}の{大会|たいかい}を{開|ひら}くなら、この{町|まち}をおいてふさわしい{場所|ばしょ}はない。",
         "en": "If we're holding the next tournament, there's no better place for it than this town.",
-        "id": "If we're holding the next tournament, there's no better place for it than this town."
+        "id": "Jika turnamen berikutnya diadakan, tidak ada tempat yang lebih baik daripada kota ini."
       },
       {
         "ja": "今をおいて、改革を断行する機会はないだろう。",
         "furigana": "{今|いま}をおいて、{改革|かいかく}を{断行|だんこう}する{機会|きかい}はないだろう。",
         "en": "If not now, there will be no other chance to push through reform.",
-        "id": "If not now, there will be no other chance to push through reform."
+        "id": "Jika bukan sekarang, tidak akan ada kesempatan lain untuk mendorong reformasi."
       }
     ],
     "tags": [
@@ -3347,8 +3347,8 @@
     ],
     "notes": "Praises something as the only possible choice; followed by a negative (いない, ない). Unrelated to 置いて 'leave behind'.",
     "meaning_id": "selain; tidak ada yang lain selain",
-    "formation_id": "Noun + をおいて(ほかに)〜ない",
-    "notes_id": "Praises something as the only possible choice; followed by a negative (いない, ない). Unrelated to 置いて 'leave behind'."
+    "formation_id": "Nomina + をおいて(ほかに)〜ない",
+    "notes_id": "Memuji sesuatu sebagai satu-satunya pilihan yang mungkin; diikuti bentuk negatif (いない, ない). Tidak berkaitan dengan 置いて yang berarti 'meninggalkan'."
   },
   {
     "id": "o-kawakiri-ni",
@@ -3363,19 +3363,19 @@
         "ja": "バンドは来月の東京公演を皮切りに、全国二十か所を回るツアーを行う。",
         "furigana": "バンドは{来月|らいげつ}の{東京|とうきょう}{公演|こうえん}を{皮切|かわき}りに、{全国|ぜんこく}{二十|にじゅっ}か{所|しょ}を{回|まわ}るツアーを{行|おこな}う。",
         "en": "Starting with a concert in Tokyo next month, the band will tour twenty venues nationwide.",
-        "id": "Starting with a concert in Tokyo next month, the band will tour twenty venues nationwide."
+        "id": "Dimulai dengan konser di Tokyo bulan depan, grup musik itu akan mengadakan tur di dua puluh tempat di seluruh negeri."
       },
       {
         "ja": "彼女の発言を皮切りに、会議ではさまざまな不満が噴き出した。",
         "furigana": "{彼女|かのじょ}の{発言|はつげん}を{皮切|かわき}りに、{会議|かいぎ}ではさまざまな{不満|ふまん}が{噴|ふ}き{出|だ}した。",
         "en": "Starting with her remarks, all sorts of complaints erupted at the meeting.",
-        "id": "Starting with her remarks, all sorts of complaints erupted at the meeting."
+        "id": "Dimulai dari pernyataannya, berbagai keluhan bermunculan dalam rapat."
       },
       {
         "ja": "この店は、駅前への出店を皮切りに、市内で次々と支店を増やしていった。",
         "furigana": "この{店|みせ}は、{駅前|えきまえ}への{出店|しゅってん}を{皮切|かわき}りに、{市内|しない}で{次々|つぎつぎ}と{支店|してん}を{増|ふ}やしていった。",
         "en": "Beginning with an outlet in front of the station, this shop opened one branch after another across the city.",
-        "id": "Beginning with an outlet in front of the station, this shop opened one branch after another across the city."
+        "id": "Diawali dengan gerai di depan stasiun, toko ini membuka cabang demi cabang di seluruh kota."
       }
     ],
     "tags": [
@@ -3383,9 +3383,9 @@
       "sequence"
     ],
     "notes": "Marks the first of a series of similar events that expand or spread. Also 〜を皮切りとして.",
-    "meaning_id": "dimulai dari ...; sebagai awal dari rangkaian",
-    "formation_id": "Noun + を皮切りに / Verb-plain + の + を皮切りに",
-    "notes_id": "Marks the first of a series of similar events that expand or spread. Also 〜を皮切りとして."
+    "meaning_id": "dimulai dari; diawali dengan (kemudian diikuti serangkaian hal)",
+    "formation_id": "Nomina + を皮切りに / kata kerja bentuk biasa + の + を皮切りに",
+    "notes_id": "Menandai peristiwa pertama dalam serangkaian kejadian serupa yang kemudian meluas atau menyebar. Bentuk lain: 〜を皮切りとして."
   },
   {
     "id": "o-ki-ni",
@@ -3400,19 +3400,19 @@
         "ja": "還暦を機に、父は長年勤めた会社を退職した。",
         "furigana": "{還暦|かんれき}を{機|き}に、{父|ちち}は{長年|ながねん}{勤|つと}めた{会社|かいしゃ}を{退職|たいしょく}した。",
         "en": "On turning sixty, my father retired from the company he had worked at for decades.",
-        "id": "On turning sixty, my father retired from the company he had worked at for decades."
+        "id": "Saat menginjak usia enam puluh tahun, ayah saya pensiun dari perusahaan tempatnya bekerja selama puluhan tahun."
       },
       {
         "ja": "子どもが生まれたのを機に、郊外の一戸建てに引っ越した。",
         "furigana": "{子|こ}どもが{生|う}まれたのを{機|き}に、{郊外|こうがい}の{一戸建|いっこだ}てに{引|ひ}っ{越|こ}した。",
         "en": "When our child was born, we took the opportunity to move to a house in the suburbs.",
-        "id": "When our child was born, we took the opportunity to move to a house in the suburbs."
+        "id": "Ketika anak kami lahir, kami memanfaatkan kesempatan itu untuk pindah ke rumah di pinggiran kota."
       },
       {
         "ja": "今回の事故を機に、社内の安全管理体制が全面的に見直された。",
         "furigana": "{今回|こんかい}の{事故|じこ}を{機|き}に、{社内|しゃない}の{安全|あんぜん}{管理|かんり}{体制|たいせい}が{全面|ぜんめん}{的|てき}に{見直|みなお}された。",
         "en": "Prompted by this accident, the company's safety management system was completely overhauled.",
-        "id": "Prompted by this accident, the company's safety management system was completely overhauled."
+        "id": "Dipicu oleh kecelakaan ini, sistem manajemen keselamatan perusahaan dirombak sepenuhnya."
       }
     ],
     "tags": [
@@ -3421,9 +3421,9 @@
       "formal"
     ],
     "notes": "More formal than 〜をきっかけに (N2), usually for a significant turning point. Also 〜を機として.",
-    "meaning_id": "menjadikan ... sebagai kesempatan atau titik balik",
-    "formation_id": "Noun + を機に / Verb-plain + の + を機に",
-    "notes_id": "More formal than 〜をきっかけに (N2), usually for a significant turning point. Also 〜を機として."
+    "meaning_id": "dengan mengambil kesempatan; menjadikan (suatu peristiwa) sebagai titik balik",
+    "formation_id": "Nomina + を機に / kata kerja bentuk biasa + の + を機に",
+    "notes_id": "Lebih formal daripada 〜をきっかけに (N2), biasanya digunakan untuk titik balik yang signifikan. Bentuk lain: 〜を機として."
   },
   {
     "id": "o-kagiri-ni",
@@ -3438,19 +3438,19 @@
         "ja": "本日を限りに、当店は四十年の歴史に幕を下ろします。",
         "furigana": "{本日|ほんじつ}を{限|かぎ}りに、{当店|とうてん}は{四|よん}{十|じゅう}{年|ねん}の{歴史|れきし}に{幕|まく}を{下|お}ろします。",
         "en": "As of today, our shop closes its doors after forty years.",
-        "id": "As of today, our shop closes its doors after forty years."
+        "id": "Mulai hari ini, toko kami resmi tutup setelah beroperasi selama empat puluh tahun."
       },
       {
         "ja": "彼はこの試合を限りに、現役を引退すると発表した。",
         "furigana": "{彼|かれ}はこの{試合|しあい}を{限|かぎ}りに、{現役|げんえき}を{引退|いんたい}すると{発表|はっぴょう}した。",
         "en": "He announced that this game would be his last before retiring.",
-        "id": "He announced that this game would be his last before retiring."
+        "id": "Dia mengumumkan bahwa pertandingan ini akan menjadi yang terakhir sebelum pensiun."
       },
       {
         "ja": "遭難者は声を限りに助けを求めたが、誰にも届かなかった。",
         "furigana": "{遭難|そうなん}{者|しゃ}は{声|こえ}を{限|かぎ}りに{助|たす}けを{求|もと}めたが、{誰|だれ}にも{届|とど}かなかった。",
         "en": "The stranded climber cried out for help at the top of his voice, but no one heard him.",
-        "id": "The stranded climber cried out for help at the top of his voice, but no one heard him."
+        "id": "Pendaki yang terjebak berteriak meminta pertolongan sekuat tenaga, tetapi tidak ada seorang pun yang mendengarnya."
       }
     ],
     "tags": [
@@ -3458,9 +3458,9 @@
       "limitation"
     ],
     "notes": "Marks the last point before something ends (本日を限りに, 今回を限りに). 声を限りに 'as loud as one can' is a set phrase.",
-    "meaning_id": "mulai saat ...; untuk terakhir kalinya; sekeras-kerasnya",
-    "formation_id": "Noun + を限りに",
-    "notes_id": "Marks the last point before something ends (本日を限りに, 今回を限りに). 声を限りに 'as loud as one can' is a set phrase."
+    "meaning_id": "mulai sejak; terhitung mulai (dan tidak lagi); untuk terakhir kalinya; sekuat suara",
+    "formation_id": "Nomina + を限りに",
+    "notes_id": "Menandai titik terakhir sebelum sesuatu berakhir (本日を限りに, 今回を限りに). 声を限りに merupakan ungkapan tetap yang berarti 'sekuat suara'."
   },
   {
     "id": "o-motte",
@@ -3474,19 +3474,19 @@
         "ja": "以上をもちまして、本日の説明会を終了いたします。",
         "furigana": "{以上|いじょう}をもちまして、{本日|ほんじつ}の{説明|せつめい}{会|かい}を{終了|しゅうりょう}いたします。",
         "en": "With that, we conclude today's information session.",
-        "id": "With that, we conclude today's information session."
+        "id": "Dengan demikian, sesi informasi hari ini kami akhiri."
       },
       {
         "ja": "選考の結果は、後日書面をもってお知らせいたします。",
         "furigana": "{選考|せんこう}の{結果|けっか}は、{後日|ごじつ}{書面|しょめん}をもってお{知|し}らせいたします。",
         "en": "The selection results will be sent to you in writing at a later date.",
-        "id": "The selection results will be sent to you in writing at a later date."
+        "id": "Hasil seleksi akan dikirimkan kepada Anda secara tertulis pada tanggal berikutnya."
       },
       {
         "ja": "彼はその圧倒的な実力をもって、並み居る強豪を次々と打ち破った。",
         "furigana": "{彼|かれ}はその{圧倒的|あっとうてき}な{実力|じつりょく}をもって、{並|な}み{居|い}る{強豪|きょうごう}を{次々|つぎつぎ}と{打|う}ち{破|やぶ}った。",
         "en": "With his overwhelming ability, he defeated one formidable rival after another.",
-        "id": "With his overwhelming ability, he defeated one formidable rival after another."
+        "id": "Dengan kemampuannya yang luar biasa, dia mengalahkan lawan tangguh satu demi satu."
       }
     ],
     "tags": [
@@ -3495,9 +3495,9 @@
       "formal"
     ],
     "notes": "Two uses: means (書面をもって, 実力をもって) and a formal end point (本日をもって). 〜をもちまして is common in announcements; 〜をもってすれば = 'with ..., (anything is possible)'.",
-    "meaning_id": "dengan menggunakan; melalui; terhitung sejak",
-    "formation_id": "Noun + をもって",
-    "notes_id": "Two uses: means (書面をもって, 実力をもって) and a formal end point (本日をもって). 〜をもちまして is common in announcements; 〜をもってすれば = 'with ..., (anything is possible)'."
+    "meaning_id": "dengan; melalui; terhitung mulai (waktu)",
+    "formation_id": "Nomina + をもって",
+    "notes_id": "Dua penggunaan: sarana (書面をもって, 実力をもって) dan titik akhir formal (本日をもって). 〜をもちまして umum dalam pengumuman; 〜をもってすれば berarti 'dengan ..., (apa pun mungkin dilakukan)'."
   },
   {
     "id": "o-mono-tomo-sezu",
@@ -3511,19 +3511,19 @@
         "ja": "選手たちは激しい雨をものともせず、最後まで全力で戦い抜いた。",
         "furigana": "{選手|せんしゅ}たちは{激|はげ}しい{雨|あめ}をものともせず、{最後|さいご}まで{全力|ぜんりょく}で{戦|たたか}い{抜|ぬ}いた。",
         "en": "Undaunted by the heavy rain, the players fought with all their might to the end.",
-        "id": "Undaunted by the heavy rain, the players fought with all their might to the end."
+        "id": "Tanpa gentar menghadapi hujan lebat, para pemain berjuang sekuat tenaga hingga akhir."
       },
       {
         "ja": "彼女は周囲の反対をものともせず、単身で海外へ渡った。",
         "furigana": "{彼女|かのじょ}は{周囲|しゅうい}の{反対|はんたい}をものともせず、{単身|たんしん}で{海外|かいがい}へ{渡|わた}った。",
         "en": "Undeterred by the objections of those around her, she went abroad alone.",
-        "id": "Undeterred by the objections of those around her, she went abroad alone."
+        "id": "Tanpa terpengaruh oleh keberatan orang-orang di sekitarnya, dia pergi ke luar negeri sendirian."
       },
       {
         "ja": "救助隊は余震の危険をものともせずに、倒壊した建物に入っていった。",
         "furigana": "{救助|きゅうじょ}{隊|たい}は{余震|よしん}の{危険|きけん}をものともせずに、{倒壊|とうかい}した{建物|たてもの}に{入|はい}っていった。",
         "en": "Heedless of the danger of aftershocks, the rescue team went into the collapsed building.",
-        "id": "Heedless of the danger of aftershocks, the rescue team went into the collapsed building."
+        "id": "Tanpa memedulikan bahaya gempa susulan, tim penyelamat masuk ke dalam gedung yang runtuh."
       }
     ],
     "tags": [
@@ -3532,9 +3532,9 @@
       "written"
     ],
     "notes": "Admiring description of someone else overcoming a hardship; not used about oneself. Compare 〜をよそに (disregarding others' concern, often critical).",
-    "meaning_id": "tanpa gentar menghadapi; tidak memedulikan",
-    "formation_id": "Noun + をものともせず(に)",
-    "notes_id": "Admiring description of someone else overcoming a hardship; not used about oneself. Compare 〜をよそに (disregarding others' concern, often critical)."
+    "meaning_id": "tanpa gentar menghadapi; tidak terpengaruh oleh",
+    "formation_id": "Nomina + をものともせず(に)",
+    "notes_id": "Deskripsi bernada kagum terhadap orang lain yang berhasil mengatasi kesulitan; tidak digunakan untuk diri sendiri. Bandingkan dengan 〜をよそに (mengabaikan kekhawatiran orang lain, sering bernada kritis)."
   },
   {
     "id": "o-yoso-ni",
@@ -3548,19 +3548,19 @@
         "ja": "親の心配をよそに、息子は連日夜遅くまで遊び歩いている。",
         "furigana": "{親|おや}の{心配|しんぱい}をよそに、{息子|むすこ}は{連日|れんじつ}{夜|よる}{遅|おそ}くまで{遊|あそ}び{歩|ある}いている。",
         "en": "Heedless of his parents' worry, their son is out until late every night.",
-        "id": "Heedless of his parents' worry, their son is out until late every night."
+        "id": "Tanpa menghiraukan kekhawatiran orang tuanya, putra mereka pulang larut malam setiap hari."
       },
       {
         "ja": "住民の反対をよそに、高層マンションの建設が始まった。",
         "furigana": "{住民|じゅうみん}の{反対|はんたい}をよそに、{高層|こうそう}マンションの{建設|けんせつ}が{始|はじ}まった。",
         "en": "Construction of the high-rise condominium began despite residents' opposition.",
-        "id": "Construction of the high-rise condominium began despite residents' opposition."
+        "id": "Pembangunan kondominium bertingkat tinggi dimulai meskipun warga menentangnya."
       },
       {
         "ja": "世間の騒ぎをよそに、当の本人はのんびりと釣りを楽しんでいた。",
         "furigana": "{世間|せけん}の{騒|さわ}ぎをよそに、{当|とう}の{本人|ほんにん}はのんびりと{釣|つ}りを{楽|たの}しんでいた。",
         "en": "Oblivious to all the public fuss, the man at the center of it was leisurely enjoying some fishing.",
-        "id": "Oblivious to all the public fuss, the man at the center of it was leisurely enjoying some fishing."
+        "id": "Tanpa memedulikan kehebohan masyarakat, pria yang menjadi pusat perhatian itu dengan santai menikmati kegiatan memancing."
       }
     ],
     "tags": [
@@ -3568,9 +3568,9 @@
       "criticism"
     ],
     "notes": "The noun is usually others' feelings or reactions (心配, 期待, 反対, 批判) that the subject disregards; often mildly critical.",
-    "meaning_id": "tanpa menghiraukan; tidak memedulikan",
-    "formation_id": "Noun + をよそに",
-    "notes_id": "The noun is usually others' feelings or reactions (心配, 期待, 反対, 批判) that the subject disregards; often mildly critical."
+    "meaning_id": "mengabaikan; tidak menghiraukan; tidak peduli terhadap",
+    "formation_id": "Nomina + をよそに",
+    "notes_id": "Nomina biasanya berupa perasaan atau reaksi orang lain (心配, 期待, 反対, 批判) yang diabaikan oleh subjek; sering mengandung kritik ringan."
   },
   {
     "id": "n-ga-tame-ni",
@@ -3584,19 +3584,19 @@
         "ja": "彼は夢をかなえんがため、全財産をなげうって留学した。",
         "furigana": "{彼|かれ}は{夢|ゆめ}をかなえんがため、{全|ぜん}{財産|ざいさん}をなげうって{留学|りゅうがく}した。",
         "en": "To realize his dream, he gave up everything he owned to study abroad.",
-        "id": "To realize his dream, he gave up everything he owned to study abroad."
+        "id": "Demi mewujudkan impiannya, dia mengorbankan semua yang dimilikinya untuk belajar di luar negeri."
       },
       {
         "ja": "勝たんがための卑劣な手段は、スポーツマンシップに反する。",
         "furigana": "{勝|か}たんがための{卑劣|ひれつ}な{手段|しゅだん}は、スポーツマンシップに{反|はん}する。",
         "en": "Resorting to underhanded tactics just to win goes against sportsmanship.",
-        "id": "Resorting to underhanded tactics just to win goes against sportsmanship."
+        "id": "Menggunakan taktik licik hanya demi menang bertentangan dengan semangat sportivitas."
       },
       {
         "ja": "真実を明らかにせんがために、記者たちは危険を顧みず取材を続けた。",
         "furigana": "{真実|しんじつ}を{明|あき}らかにせんがために、{記者|きしゃ}たちは{危険|きけん}を{顧|かえり}みず{取材|しゅざい}を{続|つづ}けた。",
         "en": "To bring the truth to light, the reporters kept reporting regardless of the danger.",
-        "id": "To bring the truth to light, the reporters kept reporting regardless of the danger."
+        "id": "Demi mengungkap kebenaran, para reporter terus melakukan peliputan tanpa memedulikan bahaya."
       }
     ],
     "tags": [
@@ -3604,9 +3604,9 @@
       "written"
     ],
     "notes": "Archaic and emphatic, expressing strong determination; not for trivial goals. 〜んがための + Noun modifies a noun.",
-    "meaning_id": "demi; untuk kepentingan (tekad kuat)",
-    "formation_id": "Verb-nai stem + んがため(に) (する → せんがため)",
-    "notes_id": "Archaic and emphatic, expressing strong determination; not for trivial goals. 〜んがための + Noun modifies a noun."
+    "meaning_id": "demi; untuk mewujudkan (tekad yang kuat)",
+    "formation_id": "Akar kata kerja bentuk ない + んがため(に) (する → せんがため)",
+    "notes_id": "Bentuk kuno dan tegas yang menyatakan tekad kuat; tidak digunakan untuk tujuan sepele. 〜んがための + nomina menerangkan nomina."
   },
   {
     "id": "n-bakari",
@@ -3620,19 +3620,19 @@
         "ja": "優勝が決まった瞬間、スタジアムは割れんばかりの拍手に包まれた。",
         "furigana": "{優勝|ゆうしょう}が{決|き}まった{瞬間|しゅんかん}、スタジアムは{割|わ}れんばかりの{拍手|はくしゅ}に{包|つつ}まれた。",
         "en": "The moment the championship was decided, the stadium was filled with deafening applause.",
-        "id": "The moment the championship was decided, the stadium was filled with deafening applause."
+        "id": "Begitu kemenangan dipastikan, stadion dipenuhi tepuk tangan yang memekakkan telinga."
       },
       {
         "ja": "彼女は今にも泣き出さんばかりの顔で、事情を説明した。",
         "furigana": "{彼女|かのじょ}は{今|いま}にも{泣|な}き{出|だ}さんばかりの{顔|かお}で、{事情|じじょう}を{説明|せつめい}した。",
         "en": "Looking as though she might burst into tears at any moment, she explained what had happened.",
-        "id": "Looking as though she might burst into tears at any moment, she explained what had happened."
+        "id": "Dia menjelaskan apa yang terjadi dengan ekspresi seolah-olah akan menangis kapan saja."
       },
       {
         "ja": "課長は「君のせいだ」と言わんばかりに、私をにらみつけた。",
         "furigana": "{課長|かちょう}は「{君|きみ}のせいだ」と{言|い}わんばかりに、{私|わたし}をにらみつけた。",
         "en": "The section chief glared at me as if to say, 'This is your fault.'",
-        "id": "The section chief glared at me as if to say, 'This is your fault.'"
+        "id": "Kepala bagian menatap tajam ke arah saya seolah-olah berkata, 'Ini semua salahmu.'"
       }
     ],
     "tags": [
@@ -3640,9 +3640,9 @@
       "appearance"
     ],
     "notes": "A state so extreme something seems about to happen, though it doesn't. Forms: 〜んばかりに, 〜んばかりだ, 〜んばかりの + Noun. 言わんばかり overlaps with 〜とばかりに.",
-    "meaning_id": "seolah-olah hampir; sampai seperti akan ...",
-    "formation_id": "Verb-nai stem + んばかり (する → せんばかり)",
-    "notes_id": "A state so extreme something seems about to happen, though it doesn't. Forms: 〜んばかりに, 〜んばかりだ, 〜んばかりの + Noun. 言わんばかり overlaps with 〜とばかりに."
+    "meaning_id": "seolah-olah akan; hampir sampai pada (keadaan tertentu)",
+    "formation_id": "Akar kata kerja bentuk ない + んばかり (する → せんばかり)",
+    "notes_id": "Keadaan yang begitu ekstrem sehingga sesuatu tampak hampir terjadi, meskipun sebenarnya tidak terjadi. Bentuk: 〜んばかりに, 〜んばかりだ, 〜んばかりの + nomina. 言わんばかり memiliki makna yang tumpang tindih dengan 〜とばかりに."
   },
   {
     "id": "ue-wa",
