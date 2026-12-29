@@ -10,10 +10,8 @@ on:
       - 'sw.js'
       - 'n*.json'
       - 'data/**'
-      - 'scripts/**'
       - 'package.json'
       - 'capacitor.config.json'
-      - '.github/workflows/android-apk.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -32,14 +30,6 @@ jobs:
         with:
           distribution: temurin
           java-version: '17'
-      - name: Setup Python
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.x'
-      - name: Install offline translation engine
-        run: pip install argostranslate
-      - name: Translate study examples to Indonesian
-        run: python scripts/translate_indonesian.py
       - name: Prepare web assets
         run: |
           mkdir -p www
@@ -64,4 +54,4 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-# Re-run after Indonesian sentence fallback update.
+# Vocabulary/grammar translations are committed by translate-indonesian.yml before the data change triggers this build.
