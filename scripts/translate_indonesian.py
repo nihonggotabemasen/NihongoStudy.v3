@@ -248,6 +248,6 @@ report = sorted(unique.values(), key=lambda x: x["source"].lower())
 report_path.write_text(json.dumps({
     "unresolved_count": len(report),
     "items": report,
-}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print("Unresolved translations collected:", len(report), flush=True)
 print("Review report:", report_path.name, flush=True)
