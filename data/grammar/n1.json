@@ -734,19 +734,19 @@
         "ja": "財布を家に忘れてきたので、昼ご飯を買おうにも買えなかった。",
         "furigana": "{財布|さいふ}を{家|いえ}に{忘|わす}れてきたので、{昼|ひる}ご{飯|はん}を{買|か}おうにも{買|か}えなかった。",
         "en": "I'd left my wallet at home, so I couldn't buy lunch even though I wanted to.",
-        "id": "I'd left my wallet at home, so I couldn't buy lunch even though I wanted to."
+        "id": "Saya meninggalkan dompet di rumah, jadi meskipun ingin membeli makan siang, saya tidak bisa."
       },
       {
         "ja": "大雪で電車が止まってしまい、帰ろうにも帰れない。",
         "furigana": "{大雪|おおゆき}で{電車|でんしゃ}が{止|と}まってしまい、{帰|かえ}ろうにも{帰|かえ}れない。",
         "en": "The trains have stopped because of heavy snow, so I can't get home even if I want to.",
-        "id": "The trains have stopped because of heavy snow, so I can't get home even if I want to."
+        "id": "Kereta berhenti karena salju lebat, jadi meskipun ingin pulang, saya tidak bisa."
       },
       {
         "ja": "当時の記録がすべて失われており、確かめようにも確かめようがない。",
         "furigana": "{当時|とうじ}の{記録|きろく}がすべて{失|うしな}われており、{確|たし}かめようにも{確|たし}かめようがない。",
         "en": "All the records from that time have been lost, so there's no way to check even if we wanted to.",
-        "id": "All the records from that time have been lost, so there's no way to check even if we wanted to."
+        "id": "Semua catatan dari masa itu telah hilang, jadi sekalipun ingin memeriksanya, tidak ada cara untuk melakukannya."
       }
     ],
     "tags": [
@@ -754,9 +754,9 @@
       "intention"
     ],
     "notes": "Some outside circumstance blocks the intended action. The second verb is usually the negative potential of the same verb, or 〜ようがない.",
-    "meaning_id": "ingin melakukan tetapi tidak bisa; sekalipun mencoba tetap tidak mampu",
-    "formation_id": "Verb-volitional + にも + Verb-nai (potential of the same verb)",
-    "notes_id": "Some outside circumstance blocks the intended action. The second verb is usually the negative potential of the same verb, or 〜ようがない."
+    "meaning_id": "ingin melakukan ... tetapi tidak bisa; sekalipun mencoba, tetap tidak dapat",
+    "formation_id": "Kata kerja bentuk volisional + にも + kata kerja bentuk ない (bentuk potensial dari kata kerja yang sama)",
+    "notes_id": "Ada keadaan dari luar yang menghalangi tindakan yang ingin dilakukan. Kata kerja kedua biasanya bentuk potensial negatif dari kata kerja yang sama, atau 〜ようがない."
   },
   {
     "id": "kagiri-da",
@@ -770,19 +770,19 @@
         "ja": "長年の夢だった自分の店をついに開くことができ、うれしいかぎりだ。",
         "furigana": "{長年|ながねん}の{夢|ゆめ}だった{自分|じぶん}の{店|みせ}をついに{開|ひら}くことができ、うれしいかぎりだ。",
         "en": "I've finally opened my own shop, a long-held dream, and I couldn't be happier.",
-        "id": "I've finally opened my own shop, a long-held dream, and I couldn't be happier."
+        "id": "Akhirnya saya membuka toko sendiri, impian yang sudah lama saya dambakan, dan saya sangat bahagia."
       },
       {
         "ja": "頼りにしていた先輩が来月で退職されるとは、心細いかぎりです。",
         "furigana": "{頼|たよ}りにしていた{先輩|せんぱい}が{来月|らいげつ}で{退職|たいしょく}されるとは、{心細|こころぼそ}いかぎりです。",
         "en": "Hearing that the senior colleague I relied on is retiring next month leaves me feeling utterly lost.",
-        "id": "Hearing that the senior colleague I relied on is retiring next month leaves me feeling utterly lost."
+        "id": "Mendengar bahwa rekan senior yang selama ini saya andalkan akan pensiun bulan depan membuat saya merasa sangat kehilangan arah."
       },
       {
         "ja": "若いのに三か国語を自在に操るなんて、うらやましいかぎりだ。",
         "furigana": "{若|わか}いのに{三|さん}か{国|こく}{語|ご}を{自在|じざい}に{操|あやつ}るなんて、うらやましいかぎりだ。",
         "en": "So young and already fluent in three languages — I'm terribly envious.",
-        "id": "So young and already fluent in three languages — I'm terribly envious."
+        "id": "Masih sangat muda tetapi sudah fasih dalam tiga bahasa — saya benar-benar iri."
       }
     ],
     "tags": [
@@ -790,9 +790,9 @@
       "degree"
     ],
     "notes": "Expresses the speaker's own strong feeling with emotion adjectives (うれしい, 寂しい, 心細い, うらやましい, 残念な). Not used for other people's feelings.",
-    "meaning_id": "sangat ...; sungguh ... (ungkapan perasaan)",
-    "formation_id": "i-Adj / na-Adj + な + かぎりだ",
-    "notes_id": "Expresses the speaker's own strong feeling with emotion adjectives (うれしい, 寂しい, 心細い, うらやましい, 残念な). Not used for other people's feelings."
+    "meaning_id": "sangat; benar-benar terasa (emosi)",
+    "formation_id": "Kata sifat-i / kata sifat-na + な + かぎりだ",
+    "notes_id": "Menyatakan perasaan kuat dari pembicara sendiri dengan kata sifat emosi (うれしい, 寂しい, 心細い, うらやましい, 残念な). Tidak digunakan untuk perasaan orang lain."
   },
   {
     "id": "katagata",
@@ -806,19 +806,19 @@
         "ja": "先日のお礼かたがた、ご挨拶に伺いたいと存じます。",
         "furigana": "{先日|せんじつ}のお{礼|れい}かたがた、ご{挨拶|あいさつ}に{伺|うかが}いたいと{存|ぞん}じます。",
         "en": "I would like to call on you to pay my respects, and also to thank you for the other day.",
-        "id": "I would like to call on you to pay my respects, and also to thank you for the other day."
+        "id": "Saya ingin berkunjung untuk menyampaikan hormat sekaligus mengucapkan terima kasih atas bantuan Anda tempo hari."
       },
       {
         "ja": "退院のご報告かたがた、入院中のお見舞いのお礼を申し上げます。",
         "furigana": "{退院|たいいん}のご{報告|ほうこく}かたがた、{入院|にゅういん}{中|ちゅう}のお{見舞|みま}いのお{礼|れい}を{申|もう}し{上|あ}げます。",
         "en": "I'm writing to let you know I've left the hospital, and to thank you for visiting me there.",
-        "id": "I'm writing to let you know I've left the hospital, and to thank you for visiting me there."
+        "id": "Saya menulis untuk memberi tahu bahwa saya sudah keluar dari rumah sakit sekaligus berterima kasih atas kunjungan Anda."
       },
       {
         "ja": "出張かたがた、久しぶりに恩師のお宅を訪ねた。",
         "furigana": "{出張|しゅっちょう}かたがた、{久|ひさ}しぶりに{恩師|おんし}のお{宅|たく}を{訪|たず}ねた。",
         "en": "While on a business trip, I also visited my former teacher's home for the first time in years.",
-        "id": "While on a business trip, I also visited my former teacher's home for the first time in years."
+        "id": "Saat melakukan perjalanan bisnis, saya juga mengunjungi rumah mantan guru saya untuk pertama kalinya setelah bertahun-tahun."
       }
     ],
     "tags": [
@@ -826,9 +826,9 @@
       "formal"
     ],
     "notes": "Formal; typically with お礼, ご挨拶, ご報告, お見舞い plus a verb of visiting (伺う, 訪ねる). Compare casual 〜がてら and 〜かたわら (parallel long-term activities).",
-    "meaning_id": "sekaligus; sambil; dengan tujuan tambahan",
-    "formation_id": "Noun + かたがた",
-    "notes_id": "Formal; typically with お礼, ご挨拶, ご報告, お見舞い plus a verb of visiting (伺う, 訪ねる). Compare casual 〜がてら and 〜かたわら (parallel long-term activities)."
+    "meaning_id": "sekaligus; sambil juga; dengan tujuan sebagian untuk",
+    "formation_id": "Nomina + かたがた",
+    "notes_id": "Bentuk formal; biasanya digunakan bersama お礼, ご挨拶, ご報告, atau お見舞い serta kata kerja kunjungan (伺う, 訪ねる). Bandingkan dengan 〜がてら yang kasual dan 〜かたわら untuk kegiatan jangka panjang yang berjalan paralel."
   },
   {
     "id": "ka-to-omoikiya",
@@ -843,19 +843,19 @@
         "ja": "今年の冬は暖かいかと思いきや、二月に入って記録的な大雪に見舞われた。",
         "furigana": "{今年|ことし}の{冬|ふゆ}は{暖|あたた}かいかと{思|おも}いきや、{二月|にがつ}に{入|はい}って{記録|きろく}{的|てき}な{大雪|おおゆき}に{見舞|みま}われた。",
         "en": "We thought this winter would be mild, but then February brought record-breaking snow.",
-        "id": "We thought this winter would be mild, but then February brought record-breaking snow."
+        "id": "Kami mengira musim dingin tahun ini akan ringan, tetapi ternyata Februari membawa salju dengan rekor tertinggi."
       },
       {
         "ja": "予約が取れないことで有名な店なので断られるかと思いきや、あっさり席が取れた。",
         "furigana": "{予約|よやく}が{取|と}れないことで{有名|ゆうめい}な{店|みせ}なので{断|ことわ}られるかと{思|おも}いきや、あっさり{席|せき}が{取|と}れた。",
         "en": "The restaurant is famous for being hard to book, so I expected to be turned down, but I got a table easily.",
-        "id": "The restaurant is famous for being hard to book, so I expected to be turned down, but I got a table easily."
+        "id": "Restoran itu terkenal sulit dipesan, jadi saya mengira akan ditolak, tetapi ternyata saya mudah mendapatkan meja."
       },
       {
         "ja": "息子は宿題をしているのかと思いきや、机の下でゲームに夢中になっていた。",
         "furigana": "{息子|むすこ}は{宿題|しゅくだい}をしているのかと{思|おも}いきや、{机|つくえ}の{下|した}でゲームに{夢中|むちゅう}になっていた。",
         "en": "I thought my son was doing his homework, but he was actually absorbed in a game under his desk.",
-        "id": "I thought my son was doing his homework, but he was actually absorbed in a game under his desk."
+        "id": "Saya mengira anak laki-laki saya sedang mengerjakan PR, tetapi ternyata dia asyik bermain gim di bawah meja."
       }
     ],
     "tags": [
@@ -863,9 +863,9 @@
       "contrast"
     ],
     "notes": "The outcome contradicts what was expected. Also 〜と思いきや. Found in lively writing and essays more than in speech.",
-    "meaning_id": "baru saja mengira ..., ternyata ...; bertentangan dengan dugaan",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + かと思いきや",
-    "notes_id": "The outcome contradicts what was expected. Also 〜と思いきや. Found in lively writing and essays more than in speech."
+    "meaning_id": "tepat ketika mengira ...; ternyata bertentangan dengan dugaan",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + かと思いきや",
+    "notes_id": "Hasilnya bertentangan dengan apa yang diperkirakan. Bentuk lain: 〜と思いきや. Lebih sering ditemukan dalam tulisan ekspresif dan esai daripada percakapan."
   },
   {
     "id": "kirai-ga-aru",
@@ -879,19 +879,19 @@
         "ja": "彼は何事も自分一人で抱え込むきらいがある。",
         "furigana": "{彼|かれ}は{何事|なにごと}も{自分|じぶん}{一人|ひとり}で{抱|かか}え{込|こ}むきらいがある。",
         "en": "He has a tendency to shoulder everything by himself.",
-        "id": "He has a tendency to shoulder everything by himself."
+        "id": "Dia memiliki kecenderungan memikul semua beban sendirian."
       },
       {
         "ja": "最近の報道は、視聴者の不安をいたずらにあおるきらいがある。",
         "furigana": "{最近|さいきん}の{報道|ほうどう}は、{視聴|しちょう}{者|しゃ}の{不安|ふあん}をいたずらにあおるきらいがある。",
         "en": "News coverage these days tends to stir up viewers' anxiety needlessly.",
-        "id": "News coverage these days tends to stir up viewers' anxiety needlessly."
+        "id": "Pemberitaan akhir-akhir ini cenderung membangkitkan kecemasan pemirsa tanpa alasan yang perlu."
       },
       {
         "ja": "この教授の論文は、結論を急ぎすぎるきらいがある。",
         "furigana": "この{教授|きょうじゅ}の{論文|ろんぶん}は、{結論|けつろん}を{急|いそ}ぎすぎるきらいがある。",
         "en": "This professor's papers tend to rush to conclusions.",
-        "id": "This professor's papers tend to rush to conclusions."
+        "id": "Makalah profesor ini cenderung terlalu cepat menarik kesimpulan."
       }
     ],
     "tags": [
@@ -900,9 +900,9 @@
       "written"
     ],
     "notes": "Always critical; common in commentary about people's habits or institutions. Compare conversational 〜がち and neutral 〜傾向がある.",
-    "meaning_id": "memiliki kecenderungan (biasanya negatif)",
-    "formation_id": "Verb-dict / Verb-nai / Noun + の + きらいがある",
-    "notes_id": "Always critical; common in commentary about people's habits or institutions. Compare conversational 〜がち and neutral 〜傾向がある."
+    "meaning_id": "memiliki kecenderungan (buruk) untuk",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない / nomina + の + きらいがある",
+    "notes_id": "Selalu bernuansa kritis; umum dalam komentar mengenai kebiasaan orang atau lembaga. Bandingkan dengan 〜がち yang kasual dan 〜傾向がある yang netral."
   },
   {
     "id": "kiwamaru-kiwamari-nai",
@@ -917,19 +917,19 @@
         "ja": "公共の場で大声で電話をするなんて、迷惑極まりない。",
         "furigana": "{公共|こうきょう}の{場|ば}で{大声|おおごえ}で{電話|でんわ}をするなんて、{迷惑|めいわく}{極|きわ}まりない。",
         "en": "Talking loudly on the phone in a public place is extremely inconsiderate.",
-        "id": "Talking loudly on the phone in a public place is extremely inconsiderate."
+        "id": "Berbicara keras melalui telepon di tempat umum sangat tidak sopan."
       },
       {
         "ja": "雨の夜に無灯火で自転車に乗るのは、危険極まりない行為だ。",
         "furigana": "{雨|あめ}の{夜|よる}に{無灯火|むとうか}で{自転車|じてんしゃ}に{乗|の}るのは、{危険|きけん}{極|きわ}まりない{行為|こうい}だ。",
         "en": "Riding a bicycle without a light on a rainy night is extremely dangerous.",
-        "id": "Riding a bicycle without a light on a rainy night is extremely dangerous."
+        "id": "Mengendarai sepeda tanpa lampu pada malam hujan sangat berbahaya."
       },
       {
         "ja": "被害者を嘲笑するような彼の発言は、不謹慎極まる。",
         "furigana": "{被害|ひがい}{者|しゃ}を{嘲笑|ちょうしょう}するような{彼|かれ}の{発言|はつげん}は、{不謹慎|ふきんしん}{極|きわ}まる。",
         "en": "His remarks, which all but mocked the victims, were utterly inappropriate.",
-        "id": "His remarks, which all but mocked the victims, were utterly inappropriate."
+        "id": "Pernyataannya yang nyaris mengejek para korban benar-benar tidak pantas."
       }
     ],
     "tags": [
@@ -938,9 +938,9 @@
       "written"
     ],
     "notes": "Both mean the same; 極まりない is more common today. Mostly with negative na-adjectives (失礼, 危険, 不愉快, 退屈). 感極まる 'be overcome with emotion' is a set phrase.",
-    "meaning_id": "sangat; teramat; luar biasa ...",
-    "formation_id": "na-Adj + 極まる / na-Adj + 極まりない",
-    "notes_id": "Both mean the same; 極まりない is more common today. Mostly with negative na-adjectives (失礼, 危険, 不愉快, 退屈). 感極まる 'be overcome with emotion' is a set phrase."
+    "meaning_id": "sangat; luar biasa; benar-benar ekstrem",
+    "formation_id": "Kata sifat-na + 極まる / kata sifat-na + 極まりない",
+    "notes_id": "Keduanya memiliki arti yang sama; 極まりない lebih umum digunakan saat ini. Umumnya dipakai dengan kata sifat-na negatif (失礼, 危険, 不愉快, 退屈). 感極まる ('terharu hingga tak tertahankan') merupakan ungkapan tetap."
   },
   {
     "id": "no-kiwami",
@@ -955,19 +955,19 @@
         "ja": "決勝戦であのような凡ミスをしたことは、まさに痛恨の極みだ。",
         "furigana": "{決勝|けっしょう}{戦|せん}であのような{凡|ぼん}ミスをしたことは、まさに{痛恨|つうこん}の{極|きわ}みだ。",
         "en": "Making such a careless error in the final is the most bitter regret imaginable.",
-        "id": "Making such a careless error in the final is the most bitter regret imaginable."
+        "id": "Melakukan kesalahan ceroboh di babak final merupakan penyesalan paling pahit yang bisa dibayangkan."
       },
       {
         "ja": "徹夜が三日続き、チームの全員が疲労の極みに達していた。",
         "furigana": "{徹夜|てつや}が{三日|みっか}{続|つづ}き、チームの{全員|ぜんいん}が{疲労|ひろう}の{極|きわ}みに{達|たっ}していた。",
         "en": "After three all-nighters in a row, everyone on the team had reached the point of utter exhaustion.",
-        "id": "After three all-nighters in a row, everyone on the team had reached the point of utter exhaustion."
+        "id": "Setelah tiga malam berturut-turut tidak tidur, semua anggota tim mencapai tingkat kelelahan yang luar biasa."
       },
       {
         "ja": "一泊百万円のスイートとは、まさにぜいたくの極みだ。",
         "furigana": "{一泊|いっぱく}{百|ひゃく}{万|まん}{円|えん}のスイートとは、まさにぜいたくの{極|きわ}みだ。",
         "en": "A suite costing a million yen a night is truly the height of luxury.",
-        "id": "A suite costing a million yen a night is truly the height of luxury."
+        "id": "Suite seharga satu juta yen per malam benar-benar merupakan puncak kemewahan."
       }
     ],
     "tags": [
@@ -976,9 +976,9 @@
       "formal"
     ],
     "notes": "Common with 光栄, 感激, 痛恨, ぜいたく, 疲労. Compare 〜の至り, which is limited to a few set phrases about the speaker's own feelings.",
-    "meaning_id": "puncak dari; tingkat tertinggi; sangat ...",
-    "formation_id": "Noun + の極み",
-    "notes_id": "Common with 光栄, 感激, 痛恨, ぜいたく, 疲労. Compare 〜の至り, which is limited to a few set phrases about the speaker's own feelings."
+    "meaning_id": "puncak dari; tingkat tertinggi; yang paling",
+    "formation_id": "Nomina + の極み",
+    "notes_id": "Umum digunakan bersama 光栄, 感激, 痛恨, ぜいたく, dan 疲労. Bandingkan dengan 〜の至り yang terbatas pada beberapa ungkapan tetap mengenai perasaan pembicara sendiri."
   },
   {
     "id": "gotoki-gotoku",
@@ -992,19 +992,19 @@
         "ja": "彼女は何事もなかったかのごとく、静かに微笑んでいた。",
         "furigana": "{彼女|かのじょ}は{何事|なにごと}もなかったかのごとく、{静|しず}かに{微笑|ほほえ}んでいた。",
         "en": "She was smiling quietly as if nothing had happened.",
-        "id": "She was smiling quietly as if nothing had happened."
+        "id": "Dia tersenyum tenang seolah-olah tidak terjadi apa-apa."
       },
       {
         "ja": "前述のごとく、本研究の対象は二十代の社会人に限定している。",
         "furigana": "{前述|ぜんじゅつ}のごとく、{本|ほん}{研究|けんきゅう}の{対象|たいしょう}は{二|に}{十|じゅう}{代|だい}の{社会|しゃかい}{人|じん}に{限定|げんてい}している。",
         "en": "As stated above, this study is limited to working adults in their twenties.",
-        "id": "As stated above, this study is limited to working adults in their twenties."
+        "id": "Seperti yang telah disebutkan di atas, penelitian ini terbatas pada pekerja berusia dua puluhan."
       },
       {
         "ja": "私ごとき若輩者が、このような大役を務めてよいのでしょうか。",
         "furigana": "{私|わたし}ごとき{若輩|じゃくはい}{者|もの}が、このような{大役|たいやく}を{務|つと}めてよいのでしょうか。",
         "en": "Is it really all right for a novice like me to take on such an important role?",
-        "id": "Is it really all right for a novice like me to take on such an important role?"
+        "id": "Apakah benar-benar tidak masalah jika orang awam seperti saya mengambil peran sepenting ini?"
       }
     ],
     "tags": [
@@ -1012,9 +1012,9 @@
       "written"
     ],
     "notes": "Literary equivalent of 〜ように / 〜ような. ごとき directly after a person shows contempt (お前ごとき) or, for oneself, humility (私ごとき).",
-    "meaning_id": "seperti; bagaikan; orang seperti ... (dapat bernada merendahkan)",
-    "formation_id": "Noun + の + ごとく / Verb-plain + (が) + ごとく / Noun + (の) + ごとき + Noun",
-    "notes_id": "Literary equivalent of 〜ように / 〜ような. ごとき directly after a person shows contempt (お前ごとき) or, for oneself, humility (私ごとき)."
+    "meaning_id": "seperti; bagaikan; orang seperti (merendahkan)",
+    "formation_id": "Nomina + の + ごとく / kata kerja bentuk biasa + (が) + ごとく / nomina + (の) + ごとき + nomina",
+    "notes_id": "Padanan sastra dari 〜ように / 〜ような. ごとき yang langsung mengikuti orang menunjukkan penghinaan (お前ごとき) atau, jika merujuk diri sendiri, kerendahan hati (私ごとき)."
   },
   {
     "id": "koto-tote",
@@ -1028,19 +1028,19 @@
         "ja": "何分にも不慣れなこととて、至らぬ点があればご容赦ください。",
         "furigana": "{何分|なにぶん}にも{不慣|ふな}れなこととて、{至|いた}らぬ{点|てん}があればご{容赦|ようしゃ}ください。",
         "en": "As I am still new to this, please forgive any shortcomings.",
-        "id": "As I am still new to this, please forgive any shortcomings."
+        "id": "Karena saya masih baru dalam hal ini, mohon maaf atas segala kekurangan."
       },
       {
         "ja": "子どものしたこととて、今回ばかりは大目に見てやってください。",
         "furigana": "{子|こ}どものしたこととて、{今回|こんかい}ばかりは{大目|おおめ}に{見|み}てやってください。",
         "en": "It was a child who did it, so please overlook it just this once.",
-        "id": "It was a child who did it, so please overlook it just this once."
+        "id": "Karena yang melakukannya adalah anak-anak, mohon maklumi hal ini untuk kali ini saja."
       },
       {
         "ja": "急なこととて、十分なおもてなしもできず失礼いたしました。",
         "furigana": "{急|きゅう}なこととて、{十分|じゅうぶん}なおもてなしもできず{失礼|しつれい}いたしました。",
         "en": "It was all so sudden that I couldn't welcome you properly; please excuse me.",
-        "id": "It was all so sudden that I couldn't welcome you properly; please excuse me."
+        "id": "Semuanya terjadi begitu mendadak sehingga saya tidak dapat menyambut Anda dengan baik; mohon dimaafkan."
       }
     ],
     "tags": [
@@ -1049,9 +1049,9 @@
       "written"
     ],
     "notes": "Old-fashioned and formal, mainly in apologies or requests for understanding. Often with ぬ (知らぬこととて 'since I didn't know').",
-    "meaning_id": "karena; mengingat keadaan ... (alasan atau permohonan maaf)",
-    "formation_id": "Verb-plain / na-Adj + な / Noun + の + こととて",
-    "notes_id": "Old-fashioned and formal, mainly in apologies or requests for understanding. Often with ぬ (知らぬこととて 'since I didn't know')."
+    "meaning_id": "karena; mengingat (sebagai alasan atau permintaan maaf)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-na + な / nomina + の + こととて",
+    "notes_id": "Kuno dan formal, terutama digunakan dalam permintaan maaf atau permohonan pengertian. Sering digunakan bersama ぬ (知らぬこととて: karena tidak tahu)."
   },
   {
     "id": "koto-nashi-ni",
@@ -1065,19 +1065,19 @@
         "ja": "基礎を固めることなしに、応用力は身につかない。",
         "furigana": "{基礎|きそ}を{固|かた}めることなしに、{応用|おうよう}{力|りょく}は{身|み}につかない。",
         "en": "Without building a solid foundation, you will never develop the ability to apply what you know.",
-        "id": "Without building a solid foundation, you will never develop the ability to apply what you know."
+        "id": "Tanpa membangun dasar yang kuat, kamu tidak akan pernah mampu menerapkan pengetahuanmu."
       },
       {
         "ja": "彼は誰にも相談することなしに、会社を辞めてしまった。",
         "furigana": "{彼|かれ}は{誰|だれ}にも{相談|そうだん}することなしに、{会社|かいしゃ}を{辞|や}めてしまった。",
         "en": "He quit his job without consulting anyone.",
-        "id": "He quit his job without consulting anyone."
+        "id": "Dia berhenti dari pekerjaannya tanpa berkonsultasi dengan siapa pun."
       },
       {
         "ja": "痛みを伴うことなしに、この改革を成し遂げることはできない。",
         "furigana": "{痛|いた}みを{伴|ともな}うことなしに、この{改革|かいかく}を{成|な}し{遂|と}げることはできない。",
         "en": "This reform cannot be achieved without some pain.",
-        "id": "This reform cannot be achieved without some pain."
+        "id": "Reformasi ini tidak dapat diwujudkan tanpa adanya pengorbanan."
       }
     ],
     "tags": [
@@ -1086,9 +1086,9 @@
       "written"
     ],
     "notes": "Often followed by an impossibility ('without A, B cannot happen'). Close to 〜ことなく (N2), which simply means 'without doing'.",
-    "meaning_id": "tanpa melakukan; tanpa adanya ...",
-    "formation_id": "Verb-dict + ことなしに",
-    "notes_id": "Often followed by an impossibility ('without A, B cannot happen'). Close to 〜ことなく (N2), which simply means 'without doing'."
+    "meaning_id": "tanpa melakukan",
+    "formation_id": "Kata kerja bentuk kamus + ことなしに",
+    "notes_id": "Sering diikuti pernyataan tentang kemustahilan ('tanpa A, B tidak dapat terjadi'). Mirip dengan 〜ことなく (N2) yang sekadar berarti 'tanpa melakukan'."
   },
   {
     "id": "shimatsu-da",
