@@ -1467,19 +1467,19 @@
         "ja": "これだけの損害を出したのだから、経営陣は責任を問われてしかるべきだ。",
         "furigana": "これだけの{損害|そんがい}を{出|だ}したのだから、{経営|けいえい}{陣|じん}は{責任|せきにん}を{問|と}われてしかるべきだ。",
         "en": "Having caused this much damage, the management ought to be held accountable.",
-        "id": "Having caused this much damage, the management ought to be held accountable."
+        "id": "Karena telah menyebabkan kerugian sebesar ini, pihak manajemen seharusnya dimintai pertanggungjawaban."
       },
       {
         "ja": "長年会社に貢献してきた彼女は、もっと評価されてしかるべきだ。",
         "furigana": "{長年|ながねん}{会社|かいしゃ}に{貢献|こうけん}してきた{彼女|かのじょ}は、もっと{評価|ひょうか}されてしかるべきだ。",
         "en": "Having contributed to the company for so many years, she deserves more recognition.",
-        "id": "Having contributed to the company for so many years, she deserves more recognition."
+        "id": "Karena telah berkontribusi kepada perusahaan selama bertahun-tahun, dia pantas mendapatkan pengakuan yang lebih besar."
       },
       {
         "ja": "子どもの安全にかかわる問題なのだから、もっと早く対策が講じられてしかるべきだった。",
         "furigana": "{子|こ}どもの{安全|あんぜん}にかかわる{問題|もんだい}なのだから、もっと{早|はや}く{対策|たいさく}が{講|こう}じられてしかるべきだった。",
         "en": "Since it concerns children's safety, measures should have been taken much sooner.",
-        "id": "Since it concerns children's safety, measures should have been taken much sooner."
+        "id": "Karena hal ini menyangkut keselamatan anak-anak, tindakan seharusnya sudah diambil jauh lebih awal."
       }
     ],
     "tags": [
@@ -1488,9 +1488,9 @@
       "formal"
     ],
     "notes": "States what would be proper, often in the passive and often implying criticism that it hasn't happened. The adjective しかるべき also means 'appropriate'.",
-    "meaning_id": "sudah sewajarnya; memang seharusnya",
-    "formation_id": "Verb-te + しかるべきだ / i-Adj-ku + て + しかるべきだ / na-Adj + であって + しかるべきだ",
-    "notes_id": "States what would be proper, often in the passive and often implying criticism that it hasn't happened. The adjective しかるべき also means 'appropriate'."
+    "meaning_id": "seharusnya; sudah sepantasnya; sewajarnya",
+    "formation_id": "Kata kerja bentuk て + しかるべきだ / kata sifat-i bentuk く + て + しかるべきだ / kata sifat-na + であって + しかるべきだ",
+    "notes_id": "Menyatakan hal yang seharusnya dilakukan atau dianggap pantas, sering dalam bentuk pasif dan sering menyiratkan kritik karena hal tersebut belum dilakukan. Kata sifat しかるべき juga berarti 'yang sesuai/pantas'."
   },
   {
     "id": "de-wa-aru-mai-shi",
@@ -1504,19 +1504,19 @@
         "ja": "子どもではあるまいし、自分のことくらい自分で決めなさい。",
         "furigana": "{子|こ}どもではあるまいし、{自分|じぶん}のことくらい{自分|じぶん}で{決|き}めなさい。",
         "en": "You're not a child, so make your own decisions about yourself.",
-        "id": "You're not a child, so make your own decisions about yourself."
+        "id": "Kamu bukan anak kecil, jadi ambillah keputusan sendiri tentang dirimu."
       },
       {
         "ja": "一生会えなくなるわけではあるまいし、そんなに泣かないで。",
         "furigana": "{一生|いっしょう}{会|あ}えなくなるわけではあるまいし、そんなに{泣|な}かないで。",
         "en": "It's not as if we'll never see each other again, so don't cry like that.",
-        "id": "It's not as if we'll never see each other again, so don't cry like that."
+        "id": "Bukan berarti kita tidak akan pernah bertemu lagi, jadi jangan menangis seperti itu."
       },
       {
         "ja": "神様じゃあるまいし、未来のことなんか分かるわけがないよ。",
         "furigana": "{神様|かみさま}じゃあるまいし、{未来|みらい}のことなんか{分|わ}かるわけがないよ。",
         "en": "I'm not God, so there's no way I could know the future.",
-        "id": "I'm not God, so there's no way I could know the future."
+        "id": "Saya bukan Tuhan, jadi mana mungkin saya bisa mengetahui masa depan."
       }
     ],
     "tags": [
@@ -1524,9 +1524,9 @@
       "criticism"
     ],
     "notes": "Followed by a judgment, advice or command. Despite the formal まい, it's common in speech, especially as 〜じゃあるまいし.",
-    "meaning_id": "bukan berarti ...; mengingat bukan ...",
-    "formation_id": "Noun + ではあるまいし / Verb-dict + の + ではあるまいし",
-    "notes_id": "Followed by a judgment, advice or command. Despite the formal まい, it's common in speech, especially as 〜じゃあるまいし."
+    "meaning_id": "bukan berarti (seseorang) adalah; karena (seseorang) bukan",
+    "formation_id": "Nomina + ではあるまいし / kata kerja bentuk kamus + の + ではあるまいし",
+    "notes_id": "Diikuti penilaian, saran, atau perintah. Meskipun menggunakan bentuk formal まい, pola ini umum dalam percakapan, terutama sebagai 〜じゃあるまいし."
   },
   {
     "id": "temae",
@@ -1541,19 +1541,19 @@
         "ja": "部下の手前、上司の私が弱音を吐くことはできなかった。",
         "furigana": "{部下|ぶか}の{手前|てまえ}、{上司|じょうし}の{私|わたし}が{弱音|よわね}を{吐|は}くことはできなかった。",
         "en": "In front of my subordinates, I couldn't let myself complain as their boss.",
-        "id": "In front of my subordinates, I couldn't let myself complain as their boss."
+        "id": "Di depan bawahan, saya tidak bisa membiarkan diri mengeluh sebagai atasan mereka."
       },
       {
         "ja": "必ず合格すると宣言した手前、今さら受験をやめるとは言えない。",
         "furigana": "{必|かなら}ず{合格|ごうかく}すると{宣言|せんげん}した{手前|てまえ}、{今|いま}さら{受験|じゅけん}をやめるとは{言|い}えない。",
         "en": "Having declared I would definitely pass, I can hardly say now that I'm giving up the exam.",
-        "id": "Having declared I would definitely pass, I can hardly say now that I'm giving up the exam."
+        "id": "Karena sudah menyatakan pasti akan lulus, sekarang saya sulit mengatakan bahwa saya menyerah mengikuti ujian."
       },
       {
         "ja": "子どもたちに約束を守れと言っている手前、親が約束を破るわけにはいかない。",
         "furigana": "{子|こ}どもたちに{約束|やくそく}を{守|まも}れと{言|い}っている{手前|てまえ}、{親|おや}が{約束|やくそく}を{破|やぶ}るわけにはいかない。",
         "en": "Since we tell our kids to keep their promises, we parents can't break ours.",
-        "id": "Since we tell our kids to keep their promises, we parents can't break ours."
+        "id": "Karena kami menyuruh anak-anak menepati janji, kami sebagai orang tua juga tidak boleh mengingkarinya."
       }
     ],
     "tags": [
@@ -1561,9 +1561,9 @@
       "standpoint"
     ],
     "notes": "Because of what one has said or one's position in front of others, one feels bound to act a certain way. Often followed by 〜わけにはいかない or 〜しかない.",
-    "meaning_id": "mengingat pandangan orang lain; demi menjaga muka atau reputasi",
-    "formation_id": "Verb-plain / Noun + の + 手前",
-    "notes_id": "Because of what one has said or one's position in front of others, one feels bound to act a certain way. Often followed by 〜わけにはいかない or 〜しかない."
+    "meaning_id": "karena mempertimbangkan pandangan orang lain; demi menjaga harga diri",
+    "formation_id": "Kata kerja bentuk biasa / nomina + の + 手前",
+    "notes_id": "Karena perkataan yang telah diucapkan atau posisi di hadapan orang lain, seseorang merasa terikat untuk bertindak dengan cara tertentu. Sering diikuti 〜わけにはいかない atau 〜しかない."
   },
   {
     "id": "te-mo-sashitsukae-nai",
@@ -1577,19 +1577,19 @@
         "ja": "書類は鉛筆で記入してもさしつかえありません。",
         "furigana": "{書類|しょるい}は{鉛筆|えんぴつ}で{記入|きにゅう}してもさしつかえありません。",
         "en": "You may fill in the form in pencil.",
-        "id": "You may fill in the form in pencil."
+        "id": "Anda boleh mengisi formulir menggunakan pensil."
       },
       {
         "ja": "急ぎの件でなければ、お返事は来週になってもさしつかえない。",
         "furigana": "{急|いそ}ぎの{件|けん}でなければ、お{返事|へんじ}は{来週|らいしゅう}になってもさしつかえない。",
         "en": "If it isn't urgent, it's fine if the reply comes next week.",
-        "id": "If it isn't urgent, it's fine if the reply comes next week."
+        "id": "Jika tidak mendesak, tidak masalah jika jawabannya diberikan minggu depan."
       },
       {
         "ja": "応募資格は特にありませんので、未経験の方でもさしつかえありません。",
         "furigana": "{応募|おうぼ}{資格|しかく}は{特|とく}にありませんので、{未|み}{経験|けいけん}の{方|かた}でもさしつかえありません。",
         "en": "There are no particular requirements, so applicants with no experience are welcome.",
-        "id": "There are no particular requirements, so applicants with no experience are welcome."
+        "id": "Tidak ada persyaratan khusus, jadi pelamar tanpa pengalaman juga dipersilakan."
       }
     ],
     "tags": [
@@ -1597,9 +1597,9 @@
       "formal"
     ],
     "notes": "A more formal 〜てもいい / 〜ても構わない, common in business, notices and official instructions. Often written 差し支えない.",
-    "meaning_id": "tidak masalah jika; boleh saja",
-    "formation_id": "Verb-te + もさしつかえない / i-Adj-ku + て + もさしつかえない / na-Adj + でもさしつかえない / Noun + でもさしつかえない",
-    "notes_id": "A more formal 〜てもいい / 〜ても構わない, common in business, notices and official instructions. Often written 差し支えない."
+    "meaning_id": "tidak masalah jika; boleh saja untuk",
+    "formation_id": "Kata kerja bentuk て + もさしつかえない / kata sifat-i bentuk く + てもさしつかえない / kata sifat-na + でもさしつかえない / nomina + でもさしつかえない",
+    "notes_id": "Bentuk yang lebih formal dari 〜てもいい / 〜ても構わない, umum dalam bisnis, pengumuman, dan instruksi resmi. Sering ditulis 差し支えない."
   },
   {
     "id": "to-atte",
@@ -1613,19 +1613,19 @@
         "ja": "三連休の初日とあって、高速道路はどこも大渋滞だった。",
         "furigana": "{三|さん}{連休|れんきゅう}の{初日|しょにち}とあって、{高速|こうそく}{道路|どうろ}はどこも{大|だい}{渋滞|じゅうたい}だった。",
         "en": "It being the first day of a three-day weekend, the expressways were jammed everywhere.",
-        "id": "It being the first day of a three-day weekend, the expressways were jammed everywhere."
+        "id": "Karena hari itu merupakan hari pertama libur panjang tiga hari, jalan tol macet di mana-mana."
       },
       {
         "ja": "人気俳優が来店するとあって、店の前には早朝から長い行列ができた。",
         "furigana": "{人気|にんき}{俳優|はいゆう}が{来店|らいてん}するとあって、{店|みせ}の{前|まえ}には{早朝|そうちょう}から{長|なが}い{行列|ぎょうれつ}ができた。",
         "en": "With a popular actor coming to the store, a long line formed out front from early morning.",
-        "id": "With a popular actor coming to the store, a long line formed out front from early morning."
+        "id": "Karena aktor populer datang ke toko tersebut, antrean panjang terbentuk di depan toko sejak pagi."
       },
       {
         "ja": "十年ぶりの再会とあって、二人は夜遅くまで語り合った。",
         "furigana": "{十|じゅう}{年|ねん}ぶりの{再会|さいかい}とあって、{二人|ふたり}は{夜|よる}{遅|おそ}くまで{語|かた}り{合|あ}った。",
         "en": "As it was their first reunion in ten years, the two talked late into the night.",
-        "id": "As it was their first reunion in ten years, the two talked late into the night."
+        "id": "Karena itu adalah reuni pertama mereka dalam sepuluh tahun, keduanya mengobrol hingga larut malam."
       }
     ],
     "tags": [
@@ -1633,9 +1633,9 @@
       "written"
     ],
     "notes": "The cause is a special, noteworthy situation, and the main clause reports its natural, observed result. Common in news; not used for the speaker's own wishes or requests.",
-    "meaning_id": "karena situasi khusus; mengingat bahwa ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + とあって",
-    "notes_id": "The cause is a special, noteworthy situation, and the main clause reports its natural, observed result. Common in news; not used for the speaker's own wishes or requests."
+    "meaning_id": "karena (situasi khusus); mengingat bahwa",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + とあって",
+    "notes_id": "Penyebabnya adalah situasi khusus yang patut diperhatikan, dan klausa utama melaporkan hasil alami yang diamati. Umum dalam berita; tidak digunakan untuk keinginan atau permintaan pembicara sendiri."
   },
   {
     "id": "to-areba",
@@ -1649,19 +1649,19 @@
         "ja": "子どもの命を救うためとあれば、どんな犠牲も惜しまない。",
         "furigana": "{子|こ}どもの{命|いのち}を{救|すく}うためとあれば、どんな{犠牲|ぎせい}も{惜|お}しまない。",
         "en": "If it's to save my child's life, I'll spare no sacrifice.",
-        "id": "If it's to save my child's life, I'll spare no sacrifice."
+        "id": "Jika demi menyelamatkan nyawa anak saya, saya tidak akan menghindari pengorbanan apa pun."
       },
       {
         "ja": "社長直々の頼みとあれば、断るわけにはいかない。",
         "furigana": "{社長|しゃちょう}{直々|じきじき}の{頼|たの}みとあれば、{断|ことわ}るわけにはいかない。",
         "en": "If it's a request from the president himself, I can't refuse.",
-        "id": "If it's a request from the president himself, I can't refuse."
+        "id": "Jika itu permintaan langsung dari presiden, saya tidak bisa menolaknya."
       },
       {
         "ja": "好きな作家のサイン会とあれば、多少遠くても行かずにはいられない。",
         "furigana": "{好|す}きな{作家|さっか}のサイン{会|かい}とあれば、{多少|たしょう}{遠|とお}くても{行|い}かずにはいられない。",
         "en": "If it's a book signing by my favorite author, I can't not go, even if it's a bit far.",
-        "id": "If it's a book signing by my favorite author, I can't not go, even if it's a bit far."
+        "id": "Jika itu acara tanda tangan buku dari penulis favorit saya, saya harus pergi meskipun tempatnya agak jauh."
       }
     ],
     "tags": [
@@ -1669,9 +1669,9 @@
       "emphasis"
     ],
     "notes": "A special condition under which one would make an exception or do something difficult. Frequently 〜のためとあれば.",
-    "meaning_id": "jika memang ...; apabila situasinya ...",
-    "formation_id": "Verb-plain / Noun + とあれば",
-    "notes_id": "A special condition under which one would make an exception or do something difficult. Frequently 〜のためとあれば."
+    "meaning_id": "jika memang untuk; jika situasinya demikian",
+    "formation_id": "Kata kerja bentuk biasa / nomina + とあれば",
+    "notes_id": "Kondisi khusus yang membuat seseorang bersedia membuat pengecualian atau melakukan sesuatu yang sulit. Sering digunakan sebagai 〜のためとあれば."
   },
   {
     "id": "to-ii-to-ii",
@@ -1685,19 +1685,19 @@
         "ja": "この旅館は、料理といい接客といい、申し分ない。",
         "furigana": "この{旅館|りょかん}は、{料理|りょうり}といい{接客|せっきゃく}といい、{申|もう}し{分|ぶん}ない。",
         "en": "This inn is flawless, both in its food and its service.",
-        "id": "This inn is flawless, both in its food and its service."
+        "id": "Penginapan ini sempurna, baik dari segi makanan maupun pelayanannya."
       },
       {
         "ja": "色といい形といい、この器は私の好みにぴったりだ。",
         "furigana": "{色|いろ}といい{形|かたち}といい、この{器|うつわ}は{私|わたし}の{好|この}みにぴったりだ。",
         "en": "In color and shape alike, this bowl is exactly to my taste.",
-        "id": "In color and shape alike, this bowl is exactly to my taste."
+        "id": "Baik warna maupun bentuk mangkuk ini benar-benar sesuai selera saya."
       },
       {
         "ja": "兄といい弟といい、あの家の息子たちはどうしてこうも時間にルーズなのだろう。",
         "furigana": "{兄|あに}といい{弟|おとうと}といい、あの{家|いえ}の{息子|むすこ}たちはどうしてこうも{時間|じかん}にルーズなのだろう。",
         "en": "The older brother and the younger one both — why are that family's sons so careless about time?",
-        "id": "The older brother and the younger one both — why are that family's sons so careless about time?"
+        "id": "Baik kakak maupun adiknya — mengapa anak-anak keluarga itu sama-sama tidak pandai menghargai waktu?"
       }
     ],
     "tags": [
@@ -1706,8 +1706,8 @@
     ],
     "notes": "Picks out two aspects as evidence for an overall evaluation, positive or negative. Unlike plain 〜も〜も, it carries the speaker's judgment.",
     "meaning_id": "baik A maupun B; dilihat dari A dan juga B",
-    "formation_id": "Noun + といい + Noun + といい",
-    "notes_id": "Picks out two aspects as evidence for an overall evaluation, positive or negative. Unlike plain 〜も〜も, it carries the speaker's judgment."
+    "formation_id": "Nomina + といい + nomina + といい",
+    "notes_id": "Memilih dua aspek sebagai bukti untuk penilaian secara keseluruhan, baik positif maupun negatif. Berbeda dari 〜も〜も biasa, pola ini mengandung penilaian pembicara."
   },
   {
     "id": "to-itta-tokoro-da",
@@ -1721,19 +1721,19 @@
         "ja": "私の料理の腕前は、せいぜいカレーが作れるといったところだ。",
         "furigana": "{私|わたし}の{料理|りょうり}の{腕前|うでまえ}は、せいぜいカレーが{作|つく}れるといったところだ。",
         "en": "My cooking skills amount to making curry, at best.",
-        "id": "My cooking skills amount to making curry, at best."
+        "id": "Kemampuan memasak saya paling-paling hanya sebatas membuat kari."
       },
       {
         "ja": "通勤時間は、ドアからドアまで三十分といったところです。",
         "furigana": "{通勤|つうきん}{時間|じかん}は、ドアからドアまで{三十分|さんじゅっぷん}といったところです。",
         "en": "My commute is about thirty minutes door to door.",
-        "id": "My commute is about thirty minutes door to door."
+        "id": "Perjalanan saya ke kantor kira-kira memakan waktu tiga puluh menit dari pintu ke pintu."
       },
       {
         "ja": "今年の売り上げは、ほぼ昨年並みといったところだ。",
         "furigana": "{今年|ことし}の{売|う}り{上|あ}げは、ほぼ{昨年|さくねん}{並|な}みといったところだ。",
         "en": "This year's sales are more or less on par with last year's.",
-        "id": "This year's sales are more or less on par with last year's."
+        "id": "Penjualan tahun ini kurang lebih setara dengan tahun lalu."
       }
     ],
     "tags": [
@@ -1741,9 +1741,9 @@
       "quantity"
     ],
     "notes": "A rough, modest estimate: the amount or level isn't large. Often with せいぜい or まあ. Also 〜というところだ.",
-    "meaning_id": "paling banyak; kira-kira; kurang lebih sebatas ...",
-    "formation_id": "Noun / Verb-dict + といったところだ",
-    "notes_id": "A rough, modest estimate: the amount or level isn't large. Often with せいぜい or まあ. Also 〜というところだ."
+    "meaning_id": "paling-paling; kira-kira; kurang lebih",
+    "formation_id": "Nomina / kata kerja bentuk kamus + といったところだ",
+    "notes_id": "Perkiraan yang kasar dan sederhana: jumlah atau tingkatnya tidak terlalu besar. Sering digunakan bersama せいぜい atau まあ. Bentuk lain: 〜というところだ."
   },
   {
     "id": "to-iedomo",
@@ -1757,19 +1757,19 @@
         "ja": "子どもといえども、一人の人間として尊重されなければならない。",
         "furigana": "{子|こ}どもといえども、{一人|ひとり}の{人間|にんげん}として{尊重|そんちょう}されなければならない。",
         "en": "Children too must be respected as individuals.",
-        "id": "Children too must be respected as individuals."
+        "id": "Anak-anak pun harus dihormati sebagai individu."
       },
       {
         "ja": "いかなる権力者といえども、法の上に立つことは許されない。",
         "furigana": "いかなる{権力|けんりょく}{者|しゃ}といえども、{法|ほう}の{上|うえ}に{立|た}つことは{許|ゆる}されない。",
         "en": "No one, however powerful, may stand above the law.",
-        "id": "No one, however powerful, may stand above the law."
+        "id": "Tidak seorang pun, sekuat apa pun kekuasaannya, boleh berada di atas hukum."
       },
       {
         "ja": "経験豊かなベテランといえども、この天候での登山は危険だ。",
         "furigana": "{経験|けいけん}{豊|ゆた}かなベテランといえども、この{天候|てんこう}での{登山|とざん}は{危険|きけん}だ。",
         "en": "Even for an experienced veteran, climbing in this weather is dangerous.",
-        "id": "Even for an experienced veteran, climbing in this weather is dangerous."
+        "id": "Bahkan bagi pendaki berpengalaman sekalipun, mendaki dalam cuaca seperti ini berbahaya."
       }
     ],
     "tags": [
@@ -1778,9 +1778,9 @@
       "written"
     ],
     "notes": "Formal version of 〜といっても / 〜であっても: even someone with that status is not exempt. Often with いかなる or たとえ.",
-    "meaning_id": "meskipun; bahkan sekalipun",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + といえども",
-    "notes_id": "Formal version of 〜といっても / 〜であっても: even someone with that status is not exempt. Often with いかなる or たとえ."
+    "meaning_id": "meskipun; bahkan (orang seperti)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + といえども",
+    "notes_id": "Bentuk formal dari 〜といっても / 〜であっても: bahkan seseorang dengan status tersebut tidak dikecualikan. Sering digunakan bersama いかなる atau たとえ."
   },
   {
     "id": "to-ittara-nai",
@@ -1794,19 +1794,19 @@
         "ja": "決勝戦で一点差で負けたときの悔しさといったらなかった。",
         "furigana": "{決勝|けっしょう}{戦|せん}で{一点|いってん}{差|さ}で{負|ま}けたときの{悔|くや}しさといったらなかった。",
         "en": "The frustration of losing the final by a single point was beyond words.",
-        "id": "The frustration of losing the final by a single point was beyond words."
+        "id": "Rasa frustrasi karena kalah di final hanya dengan selisih satu poin benar-benar tak terlukiskan."
       },
       {
         "ja": "新しい部屋から見る夜景の美しさといったらない。",
         "furigana": "{新|あたら}しい{部屋|へや}から{見|み}る{夜景|やけい}の{美|うつく}しさといったらない。",
         "en": "The night view from my new apartment is indescribably beautiful.",
-        "id": "The night view from my new apartment is indescribably beautiful."
+        "id": "Pemandangan malam dari apartemen baru saya sangat indah hingga sulit diungkapkan dengan kata-kata."
       },
       {
         "ja": "あの人の話は同じことの繰り返しで、退屈といったらない。",
         "furigana": "あの{人|ひと}の{話|はなし}は{同|おな}じことの{繰|く}り{返|かえ}しで、{退屈|たいくつ}といったらない。",
         "en": "His talks just repeat the same thing over and over — they're unbelievably boring.",
-        "id": "His talks just repeat the same thing over and over — they're unbelievably boring."
+        "id": "Pembicaraannya hanya mengulang hal yang sama terus-menerus — membosankan sekali."
       }
     ],
     "tags": [
@@ -1815,9 +1815,9 @@
       "emphasis"
     ],
     "notes": "Works for both positive and negative feelings. Casual forms: 〜ったらない, and 〜といったらありゃしない (negative only).",
-    "meaning_id": "sangat ...; tidak terlukiskan; luar biasa",
-    "formation_id": "i-Adj / na-Adj / Noun + といったらない",
-    "notes_id": "Works for both positive and negative feelings. Casual forms: 〜ったらない, and 〜といったらありゃしない (negative only)."
+    "meaning_id": "sangat; luar biasa; tak terlukiskan",
+    "formation_id": "Kata sifat-i / kata sifat-na / nomina + といったらない",
+    "notes_id": "Dapat digunakan untuk perasaan positif maupun negatif. Bentuk santai: 〜ったらない, dan 〜といったらありゃしない (hanya negatif)."
   },
   {
     "id": "to-kitara",
