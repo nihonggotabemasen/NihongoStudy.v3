@@ -18,7 +18,7 @@ Rencana integrasi terjemahan kosakata menggunakan [Jitendex JP-ID](https://githu
 
 ## Catatan
 
-Data sumber OpenJLPT menyediakan gloss bahasa Inggris. Terjemahan Indonesia harus berasal dari sumber JP-ID yang dapat dicocokkan atau dari terjemahan yang ditinjau; aplikasi tidak boleh mengklaim semua entri sudah diterjemahkan jika belum tersedia.
+Data sumber OpenJLPT menyediakan gloss bahasa Inggris. Sebanyak 7.520 entri kosakata dicocokkan dengan kamus Jitendex JP-ID. Entri yang tidak cocok dilengkapi dengan terjemahan otomatis dari gloss bahasa Inggris OpenJLPT pada saat proses build; empat entri terakhir dilengkapi secara manual. Terjemahan otomatis perlu ditinjau kembali dan tidak boleh dianggap sebagai terjemahan profesional.
 
 ## Arti kanji bahasa Indonesia
 
