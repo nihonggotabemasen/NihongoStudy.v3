@@ -3656,19 +3656,19 @@
         "ja": "引き受けたうえは、最後まで責任を持ってやり遂げるつもりだ。",
         "furigana": "{引|ひ}き{受|う}けたうえは、{最後|さいご}まで{責任|せきにん}を{持|も}ってやり{遂|と}げるつもりだ。",
         "en": "Now that I've taken it on, I intend to see it through responsibly to the end.",
-        "id": "Now that I've taken it on, I intend to see it through responsibly to the end."
+        "id": "Karena saya sudah menerima tanggung jawab ini, saya berniat menyelesaikannya sampai akhir dengan penuh tanggung jawab."
       },
       {
         "ja": "契約を結んだうえは、条件は必ず守っていただきます。",
         "furigana": "{契約|けいやく}を{結|むす}んだうえは、{条件|じょうけん}は{必|かなら}ず{守|まも}っていただきます。",
         "en": "Now that the contract has been signed, we'll expect you to abide by its terms.",
-        "id": "Now that the contract has been signed, we'll expect you to abide by its terms."
+        "id": "Karena kontrak sudah ditandatangani, kami berharap Anda mematuhi ketentuannya."
       },
       {
         "ja": "こうなったうえは、正直にすべてを話すしかない。",
         "furigana": "こうなったうえは、{正直|しょうじき}にすべてを{話|はな}すしかない。",
         "en": "Now that it has come to this, there's nothing for it but to tell everything honestly.",
-        "id": "Now that it has come to this, there's nothing for it but to tell everything honestly."
+        "id": "Karena keadaan sudah sampai seperti ini, tidak ada pilihan lain selain menceritakan semuanya dengan jujur."
       }
     ],
     "tags": [
@@ -3677,9 +3677,9 @@
       "formal"
     ],
     "notes": "Like 〜以上(は) and 〜からには (N2) but stiffer; the second half expresses resolve, obligation or advice. Also written 上は.",
-    "meaning_id": "karena sudah ...; sekarang setelah ... maka ...",
-    "formation_id": "Verb-dict / Verb-ta + うえは",
-    "notes_id": "Like 〜以上(は) and 〜からには (N2) but stiffer; the second half expresses resolve, obligation or advice. Also written 上は."
+    "meaning_id": "karena sudah; mengingat bahwa (maka harus)",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た + うえは",
+    "notes_id": "Mirip dengan 〜以上(は) dan 〜からには (N2), tetapi lebih kaku. Bagian kedua menyatakan tekad, kewajiban, atau saran. Juga ditulis 上は."
   },
   {
     "id": "tada-nomi",
@@ -3693,19 +3693,19 @@
         "ja": "今はただ、手術の成功を祈るのみだ。",
         "furigana": "{今|いま}はただ、{手術|しゅじゅつ}の{成功|せいこう}を{祈|いの}るのみだ。",
         "en": "All we can do now is pray that the operation succeeds.",
-        "id": "All we can do now is pray that the operation succeeds."
+        "id": "Yang bisa kita lakukan sekarang hanyalah berdoa agar operasinya berhasil."
       },
       {
         "ja": "やるべきことはすべてやった。あとはただ結果を待つのみだ。",
         "furigana": "やるべきことはすべてやった。あとはただ{結果|けっか}を{待|ま}つのみだ。",
         "en": "I've done everything I should. All that's left is to wait for the results.",
-        "id": "I've done everything I should. All that's left is to wait for the results."
+        "id": "Saya sudah melakukan semua yang seharusnya. Yang tersisa hanyalah menunggu hasilnya."
       },
       {
         "ja": "この洞窟に入ることを許されたのは、ただ調査隊の隊員のみであった。",
         "furigana": "この{洞窟|どうくつ}に{入|はい}ることを{許|ゆる}されたのは、ただ{調査|ちょうさ}{隊|たい}の{隊員|たいいん}のみであった。",
         "en": "Only members of the research team were allowed to enter this cave.",
-        "id": "Only members of the research team were allowed to enter this cave."
+        "id": "Hanya anggota tim peneliti yang diizinkan memasuki gua ini."
       }
     ],
     "tags": [
@@ -3713,9 +3713,9 @@
       "written"
     ],
     "notes": "Formal version of ただ〜だけ. Often ends a sentence as 〜のみだ ('all one can do is ...'). のみ alone also means 'only' in written style.",
-    "meaning_id": "hanya; semata-mata; tidak lain daripada",
-    "formation_id": "ただ + Noun + のみ / ただ + Verb-dict + のみ",
-    "notes_id": "Formal version of ただ〜だけ. Often ends a sentence as 〜のみだ ('all one can do is ...'). のみ alone also means 'only' in written style."
+    "meaning_id": "hanya; semata-mata; tidak lain kecuali",
+    "formation_id": "ただ + nomina + のみ / ただ + kata kerja bentuk kamus + のみ",
+    "notes_id": "Bentuk formal dari ただ〜だけ. Sering mengakhiri kalimat sebagai 〜のみだ ('yang bisa dilakukan hanyalah ...'). のみ saja juga berarti 'hanya' dalam gaya tulisan."
   },
   {
     "id": "dano-dano",
@@ -3729,19 +3729,19 @@
         "ja": "息子は、野菜は苦いだの肉は硬いだのと文句ばかり言って、なかなか食べない。",
         "furigana": "{息子|むすこ}は、{野菜|やさい}は{苦|にが}いだの{肉|にく}は{硬|かた}いだのと{文句|もんく}ばかり{言|い}って、なかなか{食|た}べない。",
         "en": "My son keeps complaining that the vegetables are bitter, the meat is tough and so on, and hardly eats.",
-        "id": "My son keeps complaining that the vegetables are bitter, the meat is tough and so on, and hardly eats."
+        "id": "Anak laki-laki saya terus mengeluh sayur pahit, daging alot, dan sebagainya, sehingga hampir tidak mau makan."
       },
       {
         "ja": "部屋の中は、古い雑誌だの壊れた家電だので足の踏み場もない。",
         "furigana": "{部屋|へや}の{中|なか}は、{古|ふる}い{雑誌|ざっし}だの{壊|こわ}れた{家電|かでん}だので{足|あし}の{踏|ふ}み{場|ば}もない。",
         "en": "The room is so full of old magazines, broken appliances and whatnot that there's nowhere to step.",
-        "id": "The room is so full of old magazines, broken appliances and whatnot that there's nowhere to step."
+        "id": "Ruangan ini begitu penuh dengan majalah lama, peralatan rusak, dan barang-barang lain sampai tidak ada tempat untuk melangkah."
       },
       {
         "ja": "彼女は、疲れただの眠いだのと言って、なかなか宿題を始めない。",
         "furigana": "{彼女|かのじょ}は、{疲|つか}れただの{眠|ねむ}いだのと{言|い}って、なかなか{宿題|しゅくだい}を{始|はじ}めない。",
         "en": "Going on about being tired, being sleepy and so on, she just won't start her homework.",
-        "id": "Going on about being tired, being sleepy and so on, she just won't start her homework."
+        "id": "Dia terus mengatakan lelah, mengantuk, dan sebagainya, tetapi tidak juga mulai mengerjakan PR-nya."
       }
     ],
     "tags": [
@@ -3751,8 +3751,8 @@
     ],
     "notes": "Lists examples with annoyance or disapproval, often followed by と(言う). Compare neutral 〜やら〜やら (N2) and 〜とか〜とか.",
     "meaning_id": "hal-hal seperti A dan B (daftar keluhan)",
-    "formation_id": "Noun / Verb-plain / i-Adj / na-Adj + だの + ... + だの",
-    "notes_id": "Lists examples with annoyance or disapproval, often followed by と(言う). Compare neutral 〜やら〜やら (N2) and 〜とか〜とか."
+    "formation_id": "Nomina / kata kerja bentuk biasa / kata sifat-i / kata sifat-na + だの + ... + だの",
+    "notes_id": "Menyebutkan beberapa contoh dengan rasa kesal atau tidak setuju, sering diikuti と(言う). Bandingkan dengan 〜やら〜やら (N2) dan 〜とか〜とか yang lebih netral."
   },
   {
     "id": "te-habakaranai",
@@ -3766,19 +3766,19 @@
         "ja": "彼は自分こそが業界一の技術者だと公言してはばからない。",
         "furigana": "{彼|かれ}は{自分|じぶん}こそが{業界|ぎょうかい}{一|いち}の{技術|ぎじゅつ}{者|しゃ}だと{公言|こうげん}してはばからない。",
         "en": "He openly declares that he is the best engineer in the industry.",
-        "id": "He openly declares that he is the best engineer in the industry."
+        "id": "Dia secara terbuka menyatakan bahwa dirinya adalah insinyur terbaik di industri ini."
       },
       {
         "ja": "その評論家は、現政権の政策を失敗だと断言してはばからない。",
         "furigana": "その{評論|ひょうろん}{家|か}は、{現|げん}{政権|せいけん}の{政策|せいさく}を{失敗|しっぱい}だと{断言|だんげん}してはばからない。",
         "en": "That critic doesn't hesitate to call the current government's policies a failure.",
-        "id": "That critic doesn't hesitate to call the current government's policies a failure."
+        "id": "Kritikus itu tidak segan-segan menyebut kebijakan pemerintah saat ini sebagai kegagalan."
       },
       {
         "ja": "監督は、このチームは必ず優勝すると言ってはばからなかった。",
         "furigana": "{監督|かんとく}は、このチームは{必|かなら}ず{優勝|ゆうしょう}すると{言|い}ってはばからなかった。",
         "en": "The manager didn't hesitate to say that this team would definitely win the championship.",
-        "id": "The manager didn't hesitate to say that this team would definitely win the championship."
+        "id": "Manajer itu tidak segan-segan mengatakan bahwa tim ini pasti akan memenangkan kejuaraan."
       }
     ],
     "tags": [
@@ -3787,9 +3787,9 @@
       "criticism"
     ],
     "notes": "With verbs of speaking (言う, 公言する, 断言する); often implies the boldness is excessive. Usually about a third person.",
-    "meaning_id": "tidak ragu untuk; secara terbuka menyatakan",
-    "formation_id": "Verb-te + はばからない",
-    "notes_id": "With verbs of speaking (言う, 公言する, 断言する); often implies the boldness is excessive. Usually about a third person."
+    "meaning_id": "tidak segan-segan; secara terbuka (mengatakan atau menyatakan)",
+    "formation_id": "Kata kerja bentuk て + はばからない",
+    "notes_id": "Digunakan bersama kata kerja berbicara (言う, 公言する, 断言する); sering menyiratkan keberanian yang berlebihan. Biasanya membicarakan orang ketiga."
   },
   {
     "id": "tomo-arou",
@@ -3803,19 +3803,19 @@
         "ja": "警察官ともあろう者が、飲酒運転で捕まるとは。",
         "furigana": "{警察官|けいさつかん}ともあろう{者|もの}が、{飲酒|いんしゅ}{運転|うんてん}で{捕|つか}まるとは。",
         "en": "To think that a police officer, of all people, would be caught drunk driving!",
-        "id": "To think that a police officer, of all people, would be caught drunk driving!"
+        "id": "Sungguh tak disangka seorang polisi, dari semua orang, tertangkap mengemudi dalam keadaan mabuk!"
       },
       {
         "ja": "一流ホテルともあろうものが、こんな初歩的なミスをするなんて信じられない。",
         "furigana": "{一流|いちりゅう}ホテルともあろうものが、こんな{初歩|しょほ}{的|てき}なミスをするなんて{信|しん}じられない。",
         "en": "I can't believe a first-class hotel, of all places, would make such an elementary mistake.",
-        "id": "I can't believe a first-class hotel, of all places, would make such an elementary mistake."
+        "id": "Saya tidak percaya hotel kelas satu seperti itu melakukan kesalahan yang begitu mendasar."
       },
       {
         "ja": "大臣ともあろう人が、記者の質問から逃げるべきではない。",
         "furigana": "{大臣|だいじん}ともあろう{人|ひと}が、{記者|きしゃ}の{質問|しつもん}から{逃|に}げるべきではない。",
         "en": "Someone who is a government minister should not run away from reporters' questions.",
-        "id": "Someone who is a government minister should not run away from reporters' questions."
+        "id": "Seseorang yang menjabat sebagai menteri pemerintah tidak seharusnya menghindari pertanyaan wartawan."
       }
     ],
     "tags": [
@@ -3824,9 +3824,9 @@
       "surprise"
     ],
     "notes": "The noun is a respected role or institution; the sentence criticizes behavior unworthy of it. Usually 〜ともあろう者が / 人が.",
-    "meaning_id": "orang seperti ...; seseorang dengan kedudukan ...",
-    "formation_id": "Noun + ともあろう + Noun",
-    "notes_id": "The noun is a respected role or institution; the sentence criticizes behavior unworthy of it. Usually 〜ともあろう者が / 人が."
+    "meaning_id": "orang seperti ... (yang memiliki kedudukan tinggi); justru ...",
+    "formation_id": "Nomina + ともあろう + nomina",
+    "notes_id": "Nomina yang digunakan merupakan jabatan atau lembaga yang dihormati; kalimat mengkritik perilaku yang tidak pantas bagi kedudukan tersebut. Biasanya 〜ともあろう者が / 人が."
   },
   {
     "id": "ni-kakotsukete",
@@ -3840,19 +3840,19 @@
         "ja": "彼は出張にかこつけて、地方の温泉を巡っているらしい。",
         "furigana": "{彼|かれ}は{出張|しゅっちょう}にかこつけて、{地方|ちほう}の{温泉|おんせん}を{巡|めぐ}っているらしい。",
         "en": "Apparently he's been using business trips as an excuse to tour hot springs around the country.",
-        "id": "Apparently he's been using business trips as an excuse to tour hot springs around the country."
+        "id": "Kabarnya dia menggunakan perjalanan dinas sebagai alasan untuk mengunjungi pemandian air panas di berbagai daerah."
       },
       {
         "ja": "体調不良にかこつけて、面倒な会議を欠席した。",
         "furigana": "{体調|たいちょう}{不良|ふりょう}にかこつけて、{面倒|めんどう}な{会議|かいぎ}を{欠席|けっせき}した。",
         "en": "I used feeling unwell as an excuse to skip a tiresome meeting.",
-        "id": "I used feeling unwell as an excuse to skip a tiresome meeting."
+        "id": "Saya menggunakan alasan sedang tidak enak badan untuk menghindari rapat yang membosankan."
       },
       {
         "ja": "子どもの誕生日にかこつけて、自分が食べたかったケーキを買ってきた。",
         "furigana": "{子|こ}どもの{誕生|たんじょう}{日|び}にかこつけて、{自分|じぶん}が{食|た}べたかったケーキを{買|か}ってきた。",
         "en": "Using my child's birthday as an excuse, I bought the cake I had wanted to eat myself.",
-        "id": "Using my child's birthday as an excuse, I bought the cake I had wanted to eat myself."
+        "id": "Dengan menjadikan ulang tahun anak sebagai alasan, saya membeli kue yang sebenarnya ingin saya makan sendiri."
       }
     ],
     "tags": [
@@ -3861,8 +3861,8 @@
     ],
     "notes": "The stated reason is a pretext for what the person really wants to do. Close to 〜を口実に.",
     "meaning_id": "menjadikan ... sebagai alasan atau dalih",
-    "formation_id": "Noun + にかこつけて",
-    "notes_id": "The stated reason is a pretext for what the person really wants to do. Close to 〜を口実に."
+    "formation_id": "Nomina + にかこつけて",
+    "notes_id": "Alasan yang disebutkan hanyalah dalih untuk melakukan hal yang sebenarnya diinginkan orang tersebut. Mirip dengan 〜を口実に."
   },
   {
     "id": "ni-iwasereba",
@@ -3877,19 +3877,19 @@
         "ja": "祖母に言わせれば、最近の若者は我慢が足りないそうだ。",
         "furigana": "{祖母|そぼ}に{言|い}わせれば、{最近|さいきん}の{若者|わかもの}は{我慢|がまん}が{足|た}りないそうだ。",
         "en": "According to my grandmother, young people these days lack patience.",
-        "id": "According to my grandmother, young people these days lack patience."
+        "id": "Menurut nenek saya, anak muda zaman sekarang kurang memiliki kesabaran."
       },
       {
         "ja": "専門家に言わせれば、この程度の揺れで建物が倒れることはまずないという。",
         "furigana": "{専門|せんもん}{家|か}に{言|い}わせれば、この{程度|ていど}の{揺|ゆ}れで{建物|たてもの}が{倒|たお}れることはまずないという。",
         "en": "If you ask the experts, a building is very unlikely to collapse from shaking of this level.",
-        "id": "If you ask the experts, a building is very unlikely to collapse from shaking of this level."
+        "id": "Menurut para ahli, bangunan sangat kecil kemungkinannya runtuh akibat guncangan sebesar ini."
       },
       {
         "ja": "私に言わせれば、あの映画は評判ほど面白くない。",
         "furigana": "{私|わたし}に{言|い}わせれば、あの{映画|えいが}は{評判|ひょうばん}ほど{面白|おもしろ}くない。",
         "en": "If you ask me, that movie isn't as good as everyone says.",
-        "id": "If you ask me, that movie isn't as good as everyone says."
+        "id": "Kalau menurut saya, film itu tidak sebagus yang dikatakan semua orang."
       }
     ],
     "tags": [
@@ -3897,9 +3897,9 @@
       "quotation"
     ],
     "notes": "Introduces a personal, strongly held opinion that may differ from others'. Unlike neutral 〜によれば, it stresses the individual's view.",
-    "meaning_id": "menurut pendapat; jika ditanya kepada ...",
-    "formation_id": "Noun + に言わせれば / Noun + に言わせると",
-    "notes_id": "Introduces a personal, strongly held opinion that may differ from others'. Unlike neutral 〜によれば, it stresses the individual's view."
+    "meaning_id": "menurut (pendapat seseorang); jika ditanya kepada",
+    "formation_id": "Nomina + に言わせれば / nomina + に言わせると",
+    "notes_id": "Memperkenalkan pendapat pribadi yang diyakini kuat dan mungkin berbeda dari pendapat orang lain. Berbeda dari 〜によれば yang netral, pola ini menekankan pandangan individu."
   },
   {
     "id": "ni-kamakete",
@@ -3913,19 +3913,19 @@
         "ja": "仕事にかまけて、家族と過ごす時間をおろそかにしてしまった。",
         "furigana": "{仕事|しごと}にかまけて、{家族|かぞく}と{過|す}ごす{時間|じかん}をおろそかにしてしまった。",
         "en": "Wrapped up in work, I neglected the time I should have spent with my family.",
-        "id": "Wrapped up in work, I neglected the time I should have spent with my family."
+        "id": "Karena terlalu sibuk dengan pekerjaan, saya mengabaikan waktu yang seharusnya saya habiskan bersama keluarga."
       },
       {
         "ja": "新しいゲームにかまけて、試験勉強がまったく進んでいない。",
         "furigana": "{新|あたら}しいゲームにかまけて、{試験|しけん}{勉強|べんきょう}がまったく{進|すす}んでいない。",
         "en": "I've been so absorbed in a new game that I've made no progress studying for the exam.",
-        "id": "I've been so absorbed in a new game that I've made no progress studying for the exam."
+        "id": "Saya terlalu asyik dengan gim baru sampai tidak mengalami kemajuan dalam belajar untuk ujian."
       },
       {
         "ja": "育児にかまけて、自分の健康診断を何年も受けていなかった。",
         "furigana": "{育児|いくじ}にかまけて、{自分|じぶん}の{健康|けんこう}{診断|しんだん}を{何|なん}{年|ねん}も{受|う}けていなかった。",
         "en": "Caught up in raising my kids, I hadn't had a health checkup for years.",
-        "id": "Caught up in raising my kids, I hadn't had a health checkup for years."
+        "id": "Karena sibuk membesarkan anak-anak, saya tidak melakukan pemeriksaan kesehatan selama bertahun-tahun."
       }
     ],
     "tags": [
@@ -3933,9 +3933,9 @@
       "criticism"
     ],
     "notes": "The main clause names something neglected as a result; often self-critical or an excuse.",
-    "meaning_id": "terlalu sibuk atau larut dalam ... hingga mengabaikan hal lain",
-    "formation_id": "Noun + にかまけて",
-    "notes_id": "The main clause names something neglected as a result; often self-critical or an excuse."
+    "meaning_id": "terlalu sibuk dengan; terlalu larut dalam (hingga mengabaikan hal lain)",
+    "formation_id": "Nomina + にかまけて",
+    "notes_id": "Klausa utama menyebutkan sesuatu yang diabaikan sebagai akibatnya; sering bernuansa kritik terhadap diri sendiri atau alasan pembenaran."
   },
   {
     "id": "kai-mo-naku",
@@ -3949,19 +3949,19 @@
         "ja": "家族の懸命な看病のかいもなく、祖父は静かに息を引き取った。",
         "furigana": "{家族|かぞく}の{懸命|けんめい}な{看病|かんびょう}のかいもなく、{祖父|そふ}は{静|しず}かに{息|いき}を{引|ひ}き{取|と}った。",
         "en": "Despite the family's devoted care, my grandfather passed away peacefully.",
-        "id": "Despite the family's devoted care, my grandfather passed away peacefully."
+        "id": "Meskipun keluarga telah merawatnya dengan penuh pengabdian, kakek saya meninggal dengan tenang."
       },
       {
         "ja": "必死に練習したかいもなく、一回戦で敗退してしまった。",
         "furigana": "{必死|ひっし}に{練習|れんしゅう}したかいもなく、{一回戦|いっかいせん}で{敗退|はいたい}してしまった。",
         "en": "For all our desperate practice, we were knocked out in the first round.",
-        "id": "For all our desperate practice, we were knocked out in the first round."
+        "id": "Meskipun kami berlatih mati-matian, kami tersingkir di babak pertama."
       },
       {
         "ja": "早起きして並んだかいもなく、目当ての限定品は目の前で売り切れた。",
         "furigana": "{早起|はやお}きして{並|なら}んだかいもなく、{目当|めあ}ての{限定|げんてい}{品|ひん}は{目|め}の{前|まえ}で{売|う}り{切|き}れた。",
         "en": "Even though I got up early to line up, the limited item I wanted sold out right in front of me.",
-        "id": "Even though I got up early to line up, the limited item I wanted sold out right in front of me."
+        "id": "Meskipun saya bangun pagi untuk mengantre, barang edisi terbatas yang saya inginkan habis terjual tepat di depan mata."
       }
     ],
     "tags": [
@@ -3970,9 +3970,9 @@
       "result"
     ],
     "notes": "The effort did not pay off. The positive counterpart 〜かいがあって means 'the effort was worth it'. Also written 甲斐もなく.",
-    "meaning_id": "sia-sia; tidak membuahkan hasil meskipun sudah berusaha",
-    "formation_id": "Verb-ta + かいもなく / Noun + の + かいもなく",
-    "notes_id": "The effort did not pay off. The positive counterpart 〜かいがあって means 'the effort was worth it'. Also written 甲斐もなく."
+    "meaning_id": "meskipun sudah berusaha; sia-sia; tidak membuahkan hasil",
+    "formation_id": "Kata kerja bentuk た + かいもなく / nomina + の + かいもなく",
+    "notes_id": "Usaha yang dilakukan tidak membuahkan hasil. Bentuk positif 〜かいがあって berarti 'usahanya tidak sia-sia'. Juga ditulis 甲斐もなく."
   },
   {
     "id": "kitte-no",
@@ -3986,19 +3986,19 @@
         "ja": "彼女は社内きっての切れ者として知られている。",
         "furigana": "{彼女|かのじょ}は{社内|しゃない}きっての{切|き}れ{者|もの}として{知|し}られている。",
         "en": "She is known as the sharpest mind in the company.",
-        "id": "She is known as the sharpest mind in the company."
+        "id": "Dia dikenal sebagai orang paling cerdas di perusahaan."
       },
       {
         "ja": "この旅館は、温泉街きっての老舗だ。",
         "furigana": "この{旅館|りょかん}は、{温泉|おんせん}{街|がい}きっての{老舗|しにせ}だ。",
         "en": "This inn is the most venerable establishment in the hot spring town.",
-        "id": "This inn is the most venerable establishment in the hot spring town."
+        "id": "Penginapan ini merupakan tempat paling bersejarah di kota pemandian air panas tersebut."
       },
       {
         "ja": "学年きっての秀才と言われた兄も、社会に出てからは苦労している。",
         "furigana": "{学年|がくねん}きっての{秀才|しゅうさい}と{言|い}われた{兄|あに}も、{社会|しゃかい}に{出|で}てからは{苦労|くろう}している。",
         "en": "My brother, once called the brightest student in his year, has struggled since starting work.",
-        "id": "My brother, once called the brightest student in his year, has struggled since starting work."
+        "id": "Kakak laki-laki saya, yang dahulu disebut siswa paling cerdas di angkatannya, mengalami kesulitan sejak mulai bekerja."
       }
     ],
     "tags": [
@@ -4006,9 +4006,9 @@
       "degree"
     ],
     "notes": "The noun is a group or place (社内, 町内, 学校, 業界, 国内). Used for praise, usually of a person or an establishment.",
-    "meaning_id": "yang paling ...; terbaik di antara",
-    "formation_id": "Noun + きっての + Noun",
-    "notes_id": "The noun is a group or place (社内, 町内, 学校, 業界, 国内). Used for praise, usually of a person or an establishment."
+    "meaning_id": "yang paling ... di; terbaik di antara",
+    "formation_id": "Nomina + きっての + nomina",
+    "notes_id": "Nomina yang digunakan merupakan kelompok atau tempat (社内, 町内, 学校, 業界, 国内). Digunakan untuk memuji, biasanya seseorang atau suatu tempat usaha."
   },
   {
     "id": "zu-tomo",
@@ -4022,19 +4022,19 @@
         "ja": "わざわざ言わずとも、彼なら状況を察してくれるだろう。",
         "furigana": "わざわざ{言|い}わずとも、{彼|かれ}なら{状況|じょうきょう}を{察|さっ}してくれるだろう。",
         "en": "Even without my spelling it out, he'll probably grasp the situation.",
-        "id": "Even without my spelling it out, he'll probably grasp the situation."
+        "id": "Bahkan tanpa saya menjelaskannya secara terperinci, dia mungkin akan memahami situasinya."
       },
       {
         "ja": "これくらいの距離なら、車を使わずとも歩いて行ける。",
         "furigana": "これくらいの{距離|きょり}なら、{車|くるま}を{使|つか}わずとも{歩|ある}いて{行|い}ける。",
         "en": "At this distance, you can walk there without taking the car.",
-        "id": "At this distance, you can walk there without taking the car."
+        "id": "Dengan jarak sedekat ini, kamu bisa berjalan kaki ke sana tanpa menggunakan mobil."
       },
       {
         "ja": "急がずとも、会議にはまだ十分間に合いますよ。",
         "furigana": "{急|いそ}がずとも、{会議|かいぎ}にはまだ{十分|じゅうぶん}{間|ま}に{合|あ}いますよ。",
         "en": "Even if we don't hurry, we'll still be in plenty of time for the meeting.",
-        "id": "Even if we don't hurry, we'll still be in plenty of time for the meeting."
+        "id": "Sekalipun kita tidak terburu-buru, kita masih punya banyak waktu sebelum rapat."
       }
     ],
     "tags": [
@@ -4043,9 +4043,9 @@
       "written"
     ],
     "notes": "Literary version of 〜なくても. 〜ずともよい means 'need not'.",
-    "meaning_id": "bahkan tanpa; tanpa harus melakukan",
-    "formation_id": "Verb-nai stem + ずとも (する → せずとも)",
-    "notes_id": "Literary version of 〜なくても. 〜ずともよい means 'need not'."
+    "meaning_id": "bahkan tanpa; tanpa harus",
+    "formation_id": "Akar kata kerja bentuk ない + ずとも (する → せずとも)",
+    "notes_id": "Bentuk sastra dari 〜なくても. 〜ずともよい berarti 'tidak perlu'."
   },
   {
     "id": "to-wa-ie",
@@ -4059,19 +4059,19 @@
         "ja": "春とはいえ、朝晩はまだ冷え込む。",
         "furigana": "{春|はる}とはいえ、{朝晩|あさばん}はまだ{冷|ひ}え{込|こ}む。",
         "en": "Although it's spring, mornings and evenings are still cold.",
-        "id": "Although it's spring, mornings and evenings are still cold."
+        "id": "Meskipun sudah musim semi, pagi dan malam hari masih dingin."
       },
       {
         "ja": "締め切りまで一か月あるとはいえ、そろそろ準備を始めたほうがいい。",
         "furigana": "{締|し}め{切|き}りまで{一|いっ}か{月|げつ}あるとはいえ、そろそろ{準備|じゅんび}を{始|はじ}めたほうがいい。",
         "en": "Even though there's a month until the deadline, you'd better start preparing soon.",
-        "id": "Even though there's a month until the deadline, you'd better start preparing soon."
+        "id": "Meskipun tenggat waktunya masih sebulan lagi, sebaiknya kamu segera mulai mempersiapkan diri."
       },
       {
         "ja": "景気は回復傾向にある。とはいえ、中小企業の経営は依然として厳しい。",
         "furigana": "{景気|けいき}は{回復|かいふく}{傾向|けいこう}にある。とはいえ、{中小|ちゅうしょう}{企業|きぎょう}の{経営|けいえい}は{依然|いぜん}として{厳|きび}しい。",
         "en": "The economy is on a recovery trend. That said, small and medium-sized businesses are still struggling.",
-        "id": "The economy is on a recovery trend. That said, small and medium-sized businesses are still struggling."
+        "id": "Perekonomian sedang menunjukkan tren pemulihan. Meski demikian, usaha kecil dan menengah masih mengalami kesulitan."
       }
     ],
     "tags": [
@@ -4080,9 +4080,9 @@
       "written"
     ],
     "notes": "Admits a fact, then says the expected result doesn't fully follow. Can open a sentence ('that said'). More formal than 〜といっても.",
-    "meaning_id": "meskipun demikian; walaupun begitu",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + とはいえ",
-    "notes_id": "Admits a fact, then says the expected result doesn't fully follow. Can open a sentence ('that said'). More formal than 〜といっても."
+    "meaning_id": "meskipun; walaupun; meski demikian",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + とはいえ",
+    "notes_id": "Mengakui suatu fakta, kemudian menyatakan bahwa hasil yang diharapkan tidak sepenuhnya berlaku. Dapat mengawali kalimat ('meski demikian'). Lebih formal daripada 〜といっても."
   },
   {
     "id": "beku-shite",
