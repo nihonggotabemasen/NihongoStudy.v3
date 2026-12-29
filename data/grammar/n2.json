@@ -1059,19 +1059,19 @@
         "ja": "さんざん迷ったあげく、結局どちらも買わなかった。",
         "furigana": "さんざん{迷|まよ}ったあげく、{結局|けっきょく}どちらも{買|か}わなかった。",
         "en": "After agonizing over it for ages, in the end I didn't buy either.",
-        "id": "After agonizing over it for ages, in the end I didn't buy either."
+        "id": "Setelah lama bimbang, pada akhirnya saya tidak membeli keduanya."
       },
       {
         "ja": "長時間の話し合いのあげく、計画は白紙に戻された。",
         "furigana": "{長時間|ちょうじかん}の{話|はな}し{合|あ}いのあげく、{計画|けいかく}は{白紙|はくし}に{戻|もど}された。",
         "en": "After hours of discussion, the plan was scrapped altogether.",
-        "id": "After hours of discussion, the plan was scrapped altogether."
+        "id": "Setelah berdiskusi selama berjam-jam, rencana itu akhirnya dibatalkan sepenuhnya."
       },
       {
         "ja": "彼は無理を重ねたあげく、体を壊して入院してしまった。",
         "furigana": "{彼|かれ}は{無理|むり}を{重|かさ}ねたあげく、{体|からだ}を{壊|こわ}して{入院|にゅういん}してしまった。",
         "en": "After pushing himself too hard for too long, he ruined his health and ended up in the hospital.",
-        "id": "After pushing himself too hard for too long, he ruined his health and ended up in the hospital."
+        "id": "Setelah terlalu lama memaksakan diri, kesehatannya rusak dan akhirnya dia dirawat di rumah sakit."
       }
     ],
     "tags": [
@@ -1079,9 +1079,9 @@
       "sequence"
     ],
     "notes": "The result is usually negative or disappointing. 〜末(に) is neutral and can end well; あげく stresses frustration. あげくの果てに is an intensified form.",
-    "meaning_id": "setelah melalui proses panjang/rumit, akhirnya ...",
-    "formation_id": "Verb-ta + あげく / Noun + の + あげく",
-    "notes_id": "The result is usually negative or disappointing. 〜末(に) is neutral and can end well; あげく stresses frustration. あげくの果てに is an intensified form."
+    "meaning_id": "setelah melalui (proses panjang dan merepotkan); akhirnya",
+    "formation_id": "Kata kerja bentuk た + あげく / nomina + の + あげく",
+    "notes_id": "Hasil akhirnya biasanya negatif atau mengecewakan. 〜末(に) bersifat netral dan hasilnya bisa baik; あげく menekankan rasa frustrasi. あげくの果てに merupakan bentuk yang lebih kuat."
   },
   {
     "id": "amari-ni",
@@ -1095,19 +1095,19 @@
         "ja": "彼女は緊張のあまり、スピーチの内容を忘れてしまった。",
         "furigana": "{彼女|かのじょ}は{緊張|きんちょう}のあまり、スピーチの{内容|ないよう}を{忘|わす}れてしまった。",
         "en": "She was so nervous that she forgot what she was going to say in her speech.",
-        "id": "She was so nervous that she forgot what she was going to say in her speech."
+        "id": "Dia sangat gugup sampai lupa apa yang hendak dikatakan dalam pidatonya."
       },
       {
         "ja": "子どもの将来を心配するあまり、親が口を出しすぎることがある。",
         "furigana": "{子|こ}どもの{将来|しょうらい}を{心配|しんぱい}するあまり、{親|おや}が{口|くち}を{出|だ}しすぎることがある。",
         "en": "Out of excessive worry for their children's future, parents sometimes interfere too much.",
-        "id": "Out of excessive worry for their children's future, parents sometimes interfere too much."
+        "id": "Karena terlalu mengkhawatirkan masa depan anak-anak, orang tua terkadang terlalu ikut campur."
       },
       {
         "ja": "うれしさのあまり、思わず涙が出た。",
         "furigana": "うれしさのあまり、{思|おも}わず{涙|なみだ}が{出|で}た。",
         "en": "I was so happy that tears came to my eyes.",
-        "id": "I was so happy that tears came to my eyes."
+        "id": "Saya sangat bahagia sampai air mata mengalir."
       }
     ],
     "tags": [
@@ -1116,9 +1116,9 @@
       "emotion"
     ],
     "notes": "An extreme degree of a feeling or state leads to an unusual, often unwanted result. Mostly with emotion nouns (緊張, 心配, 驚き, 悲しみ).",
-    "meaning_id": "karena terlalu ...; begitu ... sehingga ...",
-    "formation_id": "Verb-dict / Verb-ta / na-Adj + な / Noun + の + あまり（に）",
-    "notes_id": "An extreme degree of a feeling or state leads to an unusual, often unwanted result. Mostly with emotion nouns (緊張, 心配, 驚き, 悲しみ)."
+    "meaning_id": "sampai begitu ...; karena terlalu ...; akibat berlebihan",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た / kata sifat-na + な / nomina + の + あまり（に）",
+    "notes_id": "Tingkat perasaan atau keadaan yang sangat ekstrem menyebabkan hasil yang tidak biasa dan sering kali tidak diinginkan. Umumnya digunakan bersama nomina emosi seperti 緊張, 心配, 驚き, dan 悲しみ."
   },
   {
     "id": "ue-ni",
@@ -1133,28 +1133,28 @@
         "ja": "あのレストランは料理がおいしい上に、値段も手頃だ。",
         "furigana": "あのレストランは{料理|りょうり}がおいしい{上|うえ}に、{値段|ねだん}も{手頃|てごろ}だ。",
         "en": "That restaurant has delicious food, and on top of that, the prices are reasonable.",
-        "id": "That restaurant has delicious food, and on top of that, the prices are reasonable."
+        "id": "Restoran itu memiliki makanan yang lezat, ditambah lagi harganya terjangkau."
       },
       {
         "ja": "道に迷った上に、雨まで降ってきた。",
         "furigana": "{道|みち}に{迷|まよ}った{上|うえ}に、{雨|あめ}まで{降|ふ}ってきた。",
         "en": "Not only did we get lost, it started raining too.",
-        "id": "Not only did we get lost, it started raining too."
+        "id": "Kami tidak hanya tersesat, tetapi hujan juga mulai turun."
       },
       {
         "ja": "彼女は仕事が速い上、ミスもほとんどない。",
         "furigana": "{彼女|かのじょ}は{仕事|しごと}が{速|はや}い{上|うえ}、ミスもほとんどない。",
         "en": "She works fast, and she hardly makes any mistakes either.",
-        "id": "She works fast, and she hardly makes any mistakes either."
+        "id": "Dia bekerja dengan cepat dan hampir tidak pernah melakukan kesalahan."
       }
     ],
     "tags": [
       "addition"
     ],
     "notes": "Adds a second point of the same kind (good + good, bad + bad). に may be dropped in writing. It isn't normally followed by a command or request.",
-    "meaning_id": "selain itu; terlebih lagi",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + である + 上（に）",
-    "notes_id": "Adds a second point of the same kind (good + good, bad + bad). に may be dropped in writing. It isn't normally followed by a command or request."
+    "meaning_id": "selain itu; ditambah lagi; di samping",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + である + 上（に）",
+    "notes_id": "Menambahkan poin kedua yang sejenis (baik + baik, buruk + buruk). に dapat dihilangkan dalam tulisan. Biasanya tidak diikuti perintah atau permintaan."
   },
   {
     "id": "ue-de",
@@ -1169,19 +1169,19 @@
         "ja": "家族とよく相談した上で、お返事いたします。",
         "furigana": "{家族|かぞく}とよく{相談|そうだん}した{上|うえ}で、お{返事|へんじ}いたします。",
         "en": "I'll give you my answer after discussing it carefully with my family.",
-        "id": "I'll give you my answer after discussing it carefully with my family."
+        "id": "Saya akan memberikan jawaban setelah membicarakannya dengan keluarga secara saksama."
       },
       {
         "ja": "内容を確認した上で、契約書に署名してください。",
         "furigana": "{内容|ないよう}を{確認|かくにん}した{上|うえ}で、{契約|けいやく}{書|しょ}に{署名|しょめい}してください。",
         "en": "Please sign the contract after checking its contents.",
-        "id": "Please sign the contract after checking its contents."
+        "id": "Silakan tanda tangani kontrak setelah memeriksa isinya."
       },
       {
         "ja": "外国語を学ぶ上で大切なのは、間違いを恐れないことだ。",
         "furigana": "{外国|がいこく}{語|ご}を{学|まな}ぶ{上|うえ}で{大切|たいせつ}なのは、{間違|まちが}いを{恐|おそ}れないことだ。",
         "en": "What's important in learning a foreign language is not being afraid of mistakes.",
-        "id": "What's important in learning a foreign language is not being afraid of mistakes."
+        "id": "Hal yang penting dalam mempelajari bahasa asing adalah tidak takut melakukan kesalahan."
       }
     ],
     "tags": [
@@ -1189,9 +1189,9 @@
       "standpoint"
     ],
     "notes": "Verb-ta + 上で: do A first, then B on that basis. Verb-dict + 上で: 'in the process of / for the purpose of A'. Business writing often shortens it to ご確認の上.",
-    "meaning_id": "setelah melakukan; dalam hal; ketika melakukan",
-    "formation_id": "Verb-ta + 上で / Noun + の + 上で / Verb-dict + 上で",
-    "notes_id": "Verb-ta + 上で: do A first, then B on that basis. Verb-dict + 上で: 'in the process of / for the purpose of A'. Business writing often shortens it to ご確認の上."
+    "meaning_id": "setelah; sesudah; dalam proses; ketika melakukan",
+    "formation_id": "Kata kerja bentuk た + 上で / nomina + の + 上で / kata kerja bentuk kamus + 上で",
+    "notes_id": "Kata kerja bentuk た + 上で: lakukan A terlebih dahulu, lalu lakukan B berdasarkan hasilnya. Kata kerja bentuk kamus + 上で: 'dalam proses/untuk tujuan melakukan A'. Dalam tulisan bisnis sering disingkat menjadi ご確認の上."
   },
   {
     "id": "ijou-wa",
@@ -1206,19 +1206,19 @@
         "ja": "引き受けた以上は、最後まで責任を持ってやり遂げるつもりだ。",
         "furigana": "{引|ひ}き{受|う}けた{以上|いじょう}は、{最後|さいご}まで{責任|せきにん}を{持|も}ってやり{遂|と}げるつもりだ。",
         "en": "Now that I've taken it on, I intend to see it through responsibly to the end.",
-        "id": "Now that I've taken it on, I intend to see it through responsibly to the end."
+        "id": "Karena saya sudah menerima tanggung jawab ini, saya berniat menyelesaikannya sampai akhir dengan penuh tanggung jawab."
       },
       {
         "ja": "プロである以上、言い訳は許されない。",
         "furigana": "プロである{以上|いじょう}、{言|い}い{訳|わけ}は{許|ゆる}されない。",
         "en": "As long as you're a professional, excuses aren't acceptable.",
-        "id": "As long as you're a professional, excuses aren't acceptable."
+        "id": "Selama kamu seorang profesional, alasan tidak dapat diterima."
       },
       {
         "ja": "証拠がない以上、彼を犯人と決めつけることはできない。",
         "furigana": "{証拠|しょうこ}がない{以上|いじょう}、{彼|かれ}を{犯人|はんにん}と{決|き}めつけることはできない。",
         "en": "Since there's no evidence, we can't conclude that he's the culprit.",
-        "id": "Since there's no evidence, we can't conclude that he's the culprit."
+        "id": "Karena tidak ada bukti, kita tidak dapat menyimpulkan bahwa dia pelakunya."
       }
     ],
     "tags": [
@@ -1226,9 +1226,9 @@
       "obligation"
     ],
     "notes": "From a given situation, draws an obligation, resolve or firm judgment. Near-synonym of 〜からには; 以上は sounds more formal and logical, からには more like personal resolve.",
-    "meaning_id": "karena sudah ...; sekarang setelah ...; selama ...",
-    "formation_id": "Verb-plain / na-Adj + である / Noun + である + 以上（は）",
-    "notes_id": "From a given situation, draws an obligation, resolve or firm judgment. Near-synonym of 〜からには; 以上は sounds more formal and logical, からには more like personal resolve."
+    "meaning_id": "karena; mengingat bahwa; setelah ... maka",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-na + である / nomina + である + 以上（は）",
+    "notes_id": "Dari situasi yang diberikan, pola ini menarik kewajiban, tekad, atau penilaian yang tegas. Mirip dengan 〜からには; 以上は terdengar lebih formal dan logis, sedangkan からには lebih menunjukkan tekad pribadi."
   },
   {
     "id": "kara-ni-wa",
@@ -1242,13 +1242,13 @@
         "ja": "オリンピックに出るからには、メダルを狙いたい。",
         "furigana": "オリンピックに{出|で}るからには、メダルを{狙|ねら}いたい。",
         "en": "Since I'm competing in the Olympics, I want to go for a medal.",
-        "id": "Since I'm competing in the Olympics, I want to go for a medal."
+        "id": "Karena saya bertanding di Olimpiade, saya ingin berjuang meraih medali."
       },
       {
         "ja": "自分で決めたからには、途中で投げ出すわけにはいかない。",
         "furigana": "{自分|じぶん}で{決|き}めたからには、{途中|とちゅう}で{投|な}げ{出|だ}すわけにはいかない。",
         "en": "Since I decided on this myself, I can't just give up halfway.",
-        "id": "Since I decided on this myself, I can't just give up halfway."
+        "id": "Karena saya sendiri yang memutuskan hal ini, saya tidak bisa begitu saja menyerah di tengah jalan."
       }
     ],
     "tags": [
@@ -1256,9 +1256,9 @@
       "intention"
     ],
     "notes": "Expresses resolve: having reached this situation, one should see it through. Often ends with 〜たい, 〜つもりだ, 〜なければならない. Compare 〜以上(は), which is more formal and neutral.",
-    "meaning_id": "karena sudah ...; mengingat ..., maka harus ...",
-    "formation_id": "Verb-plain / Noun + である + からには",
-    "notes_id": "Expresses resolve: having reached this situation, one should see it through. Often ends with 〜たい, 〜つもりだ, 〜なければならない. Compare 〜以上(は), which is more formal and neutral."
+    "meaning_id": "karena sudah; mengingat bahwa (setelah melakukan/menjadi ... maka harus)",
+    "formation_id": "Kata kerja bentuk biasa / nomina + である + からには",
+    "notes_id": "Menyatakan tekad: setelah berada dalam situasi ini, seseorang harus menuntaskannya. Sering diakhiri 〜たい, 〜つもりだ, atau 〜なければならない. Bandingkan dengan 〜以上(は) yang lebih formal dan netral."
   },
   {
     "id": "kara-koso",
@@ -1272,19 +1272,19 @@
         "ja": "君のことを思っているからこそ、厳しいことを言うんだ。",
         "furigana": "{君|きみ}のことを{思|おも}っているからこそ、{厳|きび}しいことを{言|い}うんだ。",
         "en": "It's precisely because I care about you that I'm being hard on you.",
-        "id": "It's precisely because I care about you that I'm being hard on you."
+        "id": "Justru karena saya peduli kepadamu, saya bersikap tegas kepadamu."
       },
       {
         "ja": "苦しい時期があったからこそ、今の成功があるのだと思う。",
         "furigana": "{苦|くる}しい{時期|じき}があったからこそ、{今|いま}の{成功|せいこう}があるのだと{思|おも}う。",
         "en": "I think it's precisely because we went through hard times that we're successful now.",
-        "id": "I think it's precisely because we went through hard times that we're successful now."
+        "id": "Saya pikir justru karena kami pernah melewati masa-masa sulit, sekarang kami bisa sukses."
       },
       {
         "ja": "小さな会社だからこそできるサービスもある。",
         "furigana": "{小|ちい}さな{会社|かいしゃ}だからこそできるサービスもある。",
         "en": "There are some services we can offer precisely because we're a small company.",
-        "id": "There are some services we can offer precisely because we're a small company."
+        "id": "Ada beberapa layanan yang justru bisa kami tawarkan karena kami adalah perusahaan kecil."
       }
     ],
     "tags": [
@@ -1292,9 +1292,9 @@
       "emphasis"
     ],
     "notes": "Stresses that this reason, and no other, is the real one, often a reason the listener wouldn't expect. Frequently ends with 〜のだ.",
-    "meaning_id": "justru karena; tepat karena",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + だ / Noun + だ + からこそ",
-    "notes_id": "Stresses that this reason, and no other, is the real one, often a reason the listener wouldn't expect. Frequently ends with 〜のだ."
+    "meaning_id": "justru karena; karena alasan itulah",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + だ / nomina + だ + からこそ",
+    "notes_id": "Menekankan bahwa alasan inilah, dan bukan alasan lainnya, yang benar-benar menjadi penyebab. Sering kali alasan tersebut tidak diduga oleh lawan bicara. Kalimat sering diakhiri dengan 〜のだ."
   },
   {
     "id": "kara-shite",
@@ -1308,19 +1308,19 @@
         "ja": "空の様子からして、午後は雨になりそうだ。",
         "furigana": "{空|そら}の{様子|ようす}からして、{午後|ごご}は{雨|あめ}になりそうだ。",
         "en": "Judging from the look of the sky, it's likely to rain in the afternoon.",
-        "id": "Judging from the look of the sky, it's likely to rain in the afternoon."
+        "id": "Dilihat dari kondisi langit, kemungkinan sore nanti akan turun hujan."
       },
       {
         "ja": "あの店は、店員の態度からして感じが悪い。",
         "furigana": "あの{店|みせ}は、{店員|てんいん}の{態度|たいど}からして{感|かん}じが{悪|わる}い。",
         "en": "That shop is unpleasant, starting with the staff's attitude.",
-        "id": "That shop is unpleasant, starting with the staff's attitude."
+        "id": "Toko itu tidak menyenangkan, bahkan dari sikap stafnya saja sudah terlihat."
       },
       {
         "ja": "彼の話は、最初の前提からして間違っている。",
         "furigana": "{彼|かれ}の{話|はなし}は、{最初|さいしょ}の{前提|ぜんてい}からして{間違|まちが}っている。",
         "en": "His argument is wrong right from its first premise.",
-        "id": "His argument is wrong right from its first premise."
+        "id": "Argumennya sudah salah sejak premis pertamanya."
       }
     ],
     "tags": [
@@ -1328,9 +1328,9 @@
       "emphasis"
     ],
     "notes": "Two uses: 'judging from X' (basis for a guess), and 'even X, let alone the rest', where one example stands for the whole, often critically.",
-    "meaning_id": "bahkan dari; dilihat dari; mulai dari",
-    "formation_id": "Noun + からして",
-    "notes_id": "Two uses: 'judging from X' (basis for a guess), and 'even X, let alone the rest', where one example stands for the whole, often critically."
+    "meaning_id": "dilihat dari; bahkan dari; mulai dari",
+    "formation_id": "Nomina + からして",
+    "notes_id": "Dua penggunaan: 'dilihat dari X' (dasar untuk membuat dugaan), dan 'bahkan X, apalagi yang lain', ketika satu contoh mewakili keseluruhan, sering dengan nada kritis."
   },
   {
     "id": "kara-suru-to-kara-sureba",
@@ -1344,13 +1344,13 @@
         "ja": "あの話し方からすると、彼は関西の出身だろう。",
         "furigana": "あの{話|はな}し{方|かた}からすると、{彼|かれ}は{関西|かんさい}の{出身|しゅっしん}だろう。",
         "en": "Judging from the way he talks, he's probably from the Kansai area.",
-        "id": "Judging from the way he talks, he's probably from the Kansai area."
+        "id": "Dilihat dari cara dia berbicara, kemungkinan besar dia berasal dari daerah Kansai."
       },
       {
         "ja": "親からすれば、子どもはいくつになっても子どもだ。",
         "furigana": "{親|おや}からすれば、{子|こ}どもはいくつになっても{子|こ}どもだ。",
         "en": "From a parent's point of view, children are children no matter how old they get.",
-        "id": "From a parent's point of view, children are children no matter how old they get."
+        "id": "Dari sudut pandang orang tua, anak tetaplah anak berapa pun usianya."
       }
     ],
     "tags": [
@@ -1358,9 +1358,9 @@
       "conjecture"
     ],
     "notes": "Gives either the evidence for a judgment or the viewpoint of a person. Close to 〜から見ると; unlike 〜からいうと, it can take a person.",
-    "meaning_id": "dilihat dari; menurut sudut pandang",
-    "formation_id": "Noun + からすると / Noun + からすれば",
-    "notes_id": "Gives either the evidence for a judgment or the viewpoint of a person. Close to 〜から見ると; unlike 〜からいうと, it can take a person."
+    "meaning_id": "dilihat dari; dari sudut pandang",
+    "formation_id": "Nomina + からすると / nomina + からすれば",
+    "notes_id": "Memberikan dasar untuk suatu penilaian atau sudut pandang seseorang. Mirip dengan 〜から見ると; berbeda dari 〜からいうと, pola ini dapat menggunakan orang sebagai acuannya."
   },
   {
     "id": "kara-miru-to-kara-mireba",
@@ -1375,22 +1375,22 @@
         "ja": "外国人から見ると、日本の習慣には不思議なものが多いらしい。",
         "furigana": "{外国|がいこく}{人|じん}から{見|み}ると、{日本|にほん}の{習慣|しゅうかん}には{不思議|ふしぎ}なものが{多|おお}いらしい。",
         "en": "Apparently, from a foreigner's point of view, many Japanese customs seem strange.",
-        "id": "Apparently, from a foreigner's point of view, many Japanese customs seem strange."
+        "id": "Kabarnya, dari sudut pandang orang asing, banyak kebiasaan Jepang terlihat aneh."
       },
       {
         "ja": "今の成績から見れば、第一志望の合格は十分可能だ。",
         "furigana": "{今|いま}の{成績|せいせき}から{見|み}れば、{第|だい}{一|いち}{志望|しぼう}の{合格|ごうかく}は{十分|じゅうぶん}{可能|かのう}だ。",
         "en": "Judging from your current grades, getting into your first-choice school is quite possible.",
-        "id": "Judging from your current grades, getting into your first-choice school is quite possible."
+        "id": "Dilihat dari nilai kamu saat ini, peluang masuk ke sekolah pilihan pertama cukup besar."
       }
     ],
     "tags": [
       "standpoint"
     ],
     "notes": "Looks at something from a person's position or from given evidence. 〜から見て and 〜から見ても are also common.",
-    "meaning_id": "jika dilihat dari; dari sudut pandang",
-    "formation_id": "Noun + から見ると / Noun + から見れば",
-    "notes_id": "Looks at something from a person's position or from given evidence. 〜から見て and 〜から見ても are also common."
+    "meaning_id": "dari sudut pandang; dilihat dari; jika dilihat",
+    "formation_id": "Nomina + から見ると / nomina + から見れば",
+    "notes_id": "Melihat sesuatu dari posisi seseorang atau berdasarkan bukti tertentu. Bentuk 〜から見て dan 〜から見ても juga umum digunakan."
   },
   {
     "id": "kara-iu-to-kara-itte",
