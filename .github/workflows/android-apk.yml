@@ -1,4 +1,4 @@
-name: Build Nihongo Study Android APK # Indonesian vocabulary fallback refresh
+name: Build Nihongo Study Android APK # Premium multi-page UI refresh
 on:
   push:
     branches: [upgrade-indonesia-kanji-grammar]
