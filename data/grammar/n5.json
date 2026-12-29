@@ -2570,28 +2570,28 @@
         "ja": "けさは何も食べませんでした。",
         "furigana": "けさは{何|なに}も{食|た}べませんでした。",
         "en": "I didn't eat anything this morning.",
-        "id": "I didn't eat anything this morning."
+        "id": "Tadi pagi saya tidak makan apa pun."
       },
       {
         "ja": "教室にはだれもいません。",
         "furigana": "{教室|きょうしつ}にはだれもいません。",
         "en": "There's nobody in the classroom.",
-        "id": "There's nobody in the classroom."
+        "id": "Tidak ada seorang pun di ruang kelas."
       },
       {
         "ja": "冷蔵庫の中には何もありません。",
         "furigana": "{冷蔵庫|れいぞうこ}の{中|なか}には{何|なに}もありません。",
         "en": "There's nothing in the fridge.",
-        "id": "There's nothing in the fridge."
+        "id": "Tidak ada apa pun di dalam kulkas."
       }
     ],
     "tags": [
       "negation"
     ],
     "notes": "With places, a particle comes before も: どこにも / どこへも行きません (go nowhere). 誰 is often written in hiragana: だれ.",
-    "meaning_id": "tidak ada apa-apa; tidak seorang pun",
-    "formation_id": "何も + Verb-nai / 誰も + Verb-nai",
-    "notes_id": "With places, a particle comes before も: どこにも / どこへも行きません (go nowhere). 誰 is often written in hiragana: だれ."
+    "meaning_id": "tidak ada apa pun; tidak seorang pun; bukan apa-apa; bukan siapa-siapa",
+    "formation_id": "何も + kata kerja bentuk ない / 誰も + kata kerja bentuk ない",
+    "notes_id": "Jika digunakan bersama keterangan tempat, partikel diletakkan sebelum も, misalnya どこにも atau どこへも行きません (tidak pergi ke mana pun). Kata 誰 sering ditulis menggunakan hiragana: だれ."
   },
   {
     "id": "nani-ka-dare-ka-doko-ka",
@@ -2606,19 +2606,19 @@
         "ja": "何か飲みますか。",
         "furigana": "{何|なに}か{飲|の}みますか。",
         "en": "Would you like something to drink?",
-        "id": "Would you like something to drink?"
+        "id": "Apakah kamu ingin minum sesuatu?"
       },
       {
         "ja": "だれか来ましたよ。",
         "furigana": "だれか{来|き}ましたよ。",
         "en": "Someone's here.",
-        "id": "Someone's here."
+        "id": "Ada seseorang yang datang, lho."
       },
       {
         "ja": "夏休みにどこかへ行きましたか。",
         "furigana": "{夏休|なつやす}みにどこかへ{行|い}きましたか。",
         "en": "Did you go anywhere during summer vacation?",
-        "id": "Did you go anywhere during summer vacation?"
+        "id": "Apakah kamu pergi ke suatu tempat saat liburan musim panas?"
       }
     ],
     "tags": [
@@ -2626,8 +2626,8 @@
     ],
     "notes": "Question word + か gives 'some-' words; question word + も + negative gives 'no-' words. が and を after 何か / だれか are often dropped.",
     "meaning_id": "sesuatu; seseorang; suatu tempat",
-    "formation_id": "Question word + か",
-    "notes_id": "Question word + か gives 'some-' words; question word + も + negative gives 'no-' words. が and を after 何か / だれか are often dropped."
+    "formation_id": "Kata tanya + か",
+    "notes_id": "Kata tanya yang diikuti か membentuk arti 'suatu/beberapa ...'. Sementara itu, kata tanya yang diikuti も dan bentuk negatif membentuk arti 'tidak ... satu pun'. Partikel が dan を setelah 何か atau だれか sering dihilangkan."
   },
   {
     "id": "kore-sore-are-dore",
@@ -2641,27 +2641,27 @@
         "ja": "これは私の辞書です。",
         "furigana": "これは{私|わたし}の{辞書|じしょ}です。",
         "en": "This is my dictionary.",
-        "id": "This is my dictionary."
+        "id": "Ini kamus milik saya."
       },
       {
         "ja": "それは何ですか。",
         "furigana": "それは{何|なに}ですか。",
         "en": "What is that?",
-        "id": "What is that?"
+        "id": "Apa itu?"
       },
       {
         "ja": "「あなたのかさはどれですか。」「あれです。」",
         "en": "\"Which one is your umbrella?\" \"That one over there.\"",
-        "id": "\"Which one is your umbrella?\" \"That one over there.\""
+        "id": "“Yang mana payung milikmu?” “Yang di sana itu.”"
       }
     ],
     "tags": [
       "demonstrative"
     ],
     "notes": "こ = near the speaker, そ = near the listener, あ = away from both, ど = question. They stand alone; as a subject どれ takes が, not は.",
-    "meaning_id": "ini; itu (dekat lawan bicara); itu (jauh); yang mana",
+    "meaning_id": "ini; itu (dekat lawan bicara); itu (jauh dari keduanya); yang mana",
     "formation_id": "これ / それ / あれ / どれ",
-    "notes_id": "こ = near the speaker, そ = near the listener, あ = away from both, ど = question. They stand alone; as a subject どれ takes が, not は."
+    "notes_id": "こ menunjukkan benda dekat pembicara, そ dekat lawan bicara, あ jauh dari keduanya, dan ど digunakan untuk pertanyaan. Kata-kata ini dapat berdiri sendiri tanpa kata benda. Sebagai subjek, どれ menggunakan が, bukan は."
   },
   {
     "id": "kono-sono-ano-dono",
@@ -2674,28 +2674,28 @@
       {
         "ja": "このケーキはおいしいです。",
         "en": "This cake is delicious.",
-        "id": "This cake is delicious."
+        "id": "Kue ini enak."
       },
       {
         "ja": "その本はだれのですか。",
         "furigana": "その{本|ほん}はだれのですか。",
         "en": "Whose book is that?",
-        "id": "Whose book is that?"
+        "id": "Buku itu milik siapa?"
       },
       {
         "ja": "「どの人が先生ですか。」「あの人です。」",
         "furigana": "「どの{人|ひと}が{先生|せんせい}ですか。」「あの{人|ひと}です。」",
         "en": "\"Which person is the teacher?\" \"That person over there.\"",
-        "id": "\"Which person is the teacher?\" \"That person over there.\""
+        "id": "“Orang yang mana adalah guru?” “Orang yang di sana itu.”"
       }
     ],
     "tags": [
       "demonstrative"
     ],
     "notes": "Always followed by a noun: この本, never この alone. これ / それ / あれ / どれ are used when there is no noun.",
-    "meaning_id": "ini; itu (dekat lawan bicara); itu (jauh); yang mana (di depan kata benda)",
-    "formation_id": "この / その / あの / どの + Noun",
-    "notes_id": "Always followed by a noun: この本, never この alone. これ / それ / あれ / どれ are used when there is no noun."
+    "meaning_id": "ini; itu (dekat lawan bicara); itu di sana; yang mana (diikuti kata benda)",
+    "formation_id": "この / その / あの / どの + kata benda",
+    "notes_id": "Selalu diikuti kata benda, misalnya この本 (buku ini); tidak digunakan sendirian. Jika tidak diikuti kata benda, gunakan これ / それ / あれ / どれ."
   },
   {
     "id": "koko-soko-asoko-doko",
@@ -2709,27 +2709,27 @@
         "ja": "ここは私の学校です。",
         "furigana": "ここは{私|わたし}の{学校|がっこう}です。",
         "en": "This is my school.",
-        "id": "This is my school."
+        "id": "Di sini adalah sekolah saya."
       },
       {
         "ja": "トイレはあそこです。",
         "en": "The restroom is over there.",
-        "id": "The restroom is over there."
+        "id": "Toiletnya ada di sana."
       },
       {
         "ja": "すみません、駅はどこですか。",
         "furigana": "すみません、{駅|えき}はどこですか。",
         "en": "Excuse me, where is the station?",
-        "id": "Excuse me, where is the station?"
+        "id": "Permisi, stasiun ada di mana?"
       }
     ],
     "tags": [
       "demonstrative"
     ],
     "notes": "こちら / そちら / あちら / どちら are politer versions: お国はどちらですか (Where are you from?).",
-    "meaning_id": "di sini; di situ; di sana; di mana",
+    "meaning_id": "di sini; di situ (dekat lawan bicara); di sana; di mana",
     "formation_id": "ここ / そこ / あそこ / どこ",
-    "notes_id": "こちら / そちら / あちら / どちら are politer versions: お国はどちらですか (Where are you from?)."
+    "notes_id": "こちら / そちら / あちら / どちら merupakan bentuk yang lebih sopan. Contoh: お国はどちらですか (Anda berasal dari negara mana?)."
   },
   {
     "id": "ku-nai-katta-ku-nakatta",
@@ -2743,19 +2743,19 @@
         "ja": "この部屋はあまり広くないです。",
         "furigana": "この{部屋|へや}はあまり{広|ひろ}くないです。",
         "en": "This room isn't very big.",
-        "id": "This room isn't very big."
+        "id": "Kamar ini tidak terlalu luas."
       },
       {
         "ja": "きのうのテストは難しかったです。",
         "furigana": "きのうのテストは{難|むずか}しかったです。",
         "en": "Yesterday's test was difficult.",
-        "id": "Yesterday's test was difficult."
+        "id": "Ujian kemarin sulit."
       },
       {
         "ja": "先週見た映画はおもしろくなかったです。",
         "furigana": "{先週|せんしゅう}{見|み}た{映画|えいが}はおもしろくなかったです。",
         "en": "The movie I saw last week wasn't interesting.",
-        "id": "The movie I saw last week wasn't interesting."
+        "id": "Film yang saya tonton minggu lalu tidak menarik."
       }
     ],
     "tags": [
@@ -2764,9 +2764,9 @@
       "tense"
     ],
     "notes": "高い→高くない, 高かった, 高くなかった. Add です to be polite. いい is irregular: よくない, よかった, よくなかった.",
-    "meaning_id": "bentuk negatif dan lampau kata sifat-i",
-    "formation_id": "i-Adj stem + くない / i-Adj stem + かった / i-Adj stem + くなかった",
-    "notes_id": "高い→高くない, 高かった, 高くなかった. Add です to be polite. いい is irregular: よくない, よかった, よくなかった."
+    "meaning_id": "bentuk negatif dan lampau dari kata sifat-i (tidak; dahulu; dahulu tidak)",
+    "formation_id": "Batang kata sifat-i + くない / かった / くなかった",
+    "notes_id": "Contoh perubahan: 高い menjadi 高くない (tidak tinggi/mahal), 高かった (dahulu tinggi/mahal), dan 高くなかった (dahulu tidak tinggi/mahal). Tambahkan です untuk bentuk sopan. いい memiliki perubahan khusus: よくない, よかった, dan よくなかった."
   },
   {
     "id": "na-na-adjective",
@@ -2780,28 +2780,28 @@
         "ja": "京都は有名な町です。",
         "furigana": "{京都|きょうと}は{有名|ゆうめい}な{町|まち}です。",
         "en": "Kyoto is a famous city.",
-        "id": "Kyoto is a famous city."
+        "id": "Kyoto adalah kota yang terkenal."
       },
       {
         "ja": "きのうは暇でした。",
         "furigana": "きのうは{暇|ひま}でした。",
         "en": "I was free yesterday.",
-        "id": "I was free yesterday."
+        "id": "Kemarin saya sedang senggang."
       },
       {
         "ja": "この部屋はあまり静かではありません。",
         "furigana": "この{部屋|へや}はあまり{静|しず}かではありません。",
         "en": "This room isn't very quiet.",
-        "id": "This room isn't very quiet."
+        "id": "Kamar ini tidak terlalu tenang."
       }
     ],
     "tags": [
       "conjugation"
     ],
     "notes": "Before a noun, add な: 静かな部屋. At the end of a sentence they change like nouns. きれい and きらい end in い but are な-adjectives.",
-    "meaning_id": "kata sifat-na: menggunakan な sebelum kata benda dan です/だ di akhir kalimat",
-    "formation_id": "na-Adj + な + Noun / na-Adj + です / na-Adj + ではありません / na-Adj + でした",
-    "notes_id": "Before a noun, add な: 静かな部屋. At the end of a sentence they change like nouns. きれい and きらい end in い but are な-adjectives."
+    "meaning_id": "kata sifat-na: menggunakan な sebelum kata benda dan です atau だ di akhir kalimat",
+    "formation_id": "Kata sifat-na + な + kata benda / kata sifat-na + です / ではありません / でした",
+    "notes_id": "Sebelum kata benda, tambahkan な, misalnya 静かな部屋 (kamar yang tenang). Di akhir kalimat, perubahannya mengikuti pola kata benda. きれい dan きらい berakhiran い, tetapi termasuk kata sifat-na."
   },
   {
     "id": "kute-de",
@@ -2815,19 +2815,19 @@
         "ja": "この店は安くておいしいです。",
         "furigana": "この{店|みせ}は{安|やす}くておいしいです。",
         "en": "This restaurant is cheap and good.",
-        "id": "This restaurant is cheap and good."
+        "id": "Restoran ini murah dan enak."
       },
       {
         "ja": "私の町は静かできれいです。",
         "furigana": "{私|わたし}の{町|まち}は{静|しず}かできれいです。",
         "en": "My town is quiet and clean.",
-        "id": "My town is quiet and clean."
+        "id": "Kota saya tenang dan bersih."
       },
       {
         "ja": "兄は大学生で、妹は高校生です。",
         "furigana": "{兄|あに}は{大学生|だいがくせい}で、{妹|いもうと}は{高校生|こうこうせい}です。",
         "en": "My older brother is a university student, and my younger sister is a high school student.",
-        "id": "My older brother is a university student, and my younger sister is a high school student."
+        "id": "Kakak laki-laki saya mahasiswa, sedangkan adik perempuan saya siswa SMA."
       }
     ],
     "tags": [
@@ -2836,8 +2836,8 @@
     ],
     "notes": "いい becomes よくて. Join qualities that point the same way (both good or both bad); for a contrast, use が instead.",
     "meaning_id": "dan (menghubungkan kata sifat atau kata benda)",
-    "formation_id": "i-Adj-ku + て / na-Adj + で / Noun + で",
-    "notes_id": "いい becomes よくて. Join qualities that point the same way (both good or both bad); for a contrast, use が instead."
+    "formation_id": "Kata sifat-i: batang + くて / kata sifat-na + で / kata benda + で",
+    "notes_id": "いい berubah menjadi よくて. Gunakan pola ini untuk menghubungkan sifat-sifat yang searah, misalnya sama-sama positif atau sama-sama negatif. Untuk menyatakan pertentangan, gunakan が."
   },
   {
     "id": "to-iu-named",
@@ -2851,27 +2851,27 @@
         "ja": "これは「すきやき」という料理です。",
         "furigana": "これは「すきやき」という{料理|りょうり}です。",
         "en": "This is a dish called sukiyaki.",
-        "id": "This is a dish called sukiyaki."
+        "id": "Ini adalah masakan yang disebut sukiyaki."
       },
       {
         "ja": "「さくら」という店でアルバイトをしています。",
         "furigana": "「さくら」という{店|みせ}でアルバイトをしています。",
         "en": "I work part-time at a shop called Sakura.",
-        "id": "I work part-time at a shop called Sakura."
+        "id": "Saya bekerja paruh waktu di toko bernama Sakura."
       },
       {
         "ja": "山田さんという人から電話がありました。",
         "furigana": "{山田|やまだ}さんという{人|ひと}から{電話|でんわ}がありました。",
         "en": "There was a call from someone named Yamada.",
-        "id": "There was a call from someone named Yamada."
+        "id": "Ada telepon dari seseorang bernama Yamada."
       }
     ],
     "tags": [
       "quotation"
     ],
     "notes": "Introduces a name the listener may not know.",
-    "meaning_id": "bernama; yang disebut",
-    "formation_id": "Noun + という + Noun",
-    "notes_id": "Introduces a name the listener may not know."
+    "meaning_id": "yang bernama; disebut",
+    "formation_id": "Kata benda + という + kata benda",
+    "notes_id": "Digunakan untuk memperkenalkan nama yang mungkin belum diketahui oleh lawan bicara."
   }
 ]
