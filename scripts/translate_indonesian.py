@@ -2,33 +2,44 @@
 """Generate Indonesian fallbacks for unmatched vocabulary and enrich JLPT grammar data.
 Translations are machine-generated; review before treating as authoritative.
 """
-import json, pathlib, time, urllib.parse, urllib.request, re, sys
+import json, pathlib, time, re, sys
+import argostranslate.package
+import argostranslate.translate
+
 ROOT=pathlib.Path(__file__).resolve().parents[1]
-SEP="ZXQITEMSEPZXQ"
-TRANSLATION_DISABLED=False
+
+def setup_translation():
+    """Install the open-source English-to-Indonesian model once per CI run."""
+    installed = argostranslate.translate.get_installed_languages()
+    en = next((x for x in installed if x.code == "en"), None)
+    idn = next((x for x in installed if x.code == "id"), None)
+    if en and idn and en.get_translation(idn):
+        return en.get_translation(idn)
+    argostranslate.package.update_package_index()
+    packages = argostranslate.package.get_available_packages()
+    package = next((p for p in packages if p.from_code == "en" and p.to_code == "id"), None)
+    if package is None:
+        raise RuntimeError("Open-source English-to-Indonesian model is unavailable")
+    model_path = package.download()
+    argostranslate.package.install_from_path(model_path)
+    installed = argostranslate.translate.get_installed_languages()
+    en = next(x for x in installed if x.code == "en")
+    idn = next(x for x in installed if x.code == "id")
+    return en.get_translation(idn)
+
+TRANSLATOR = setup_translation()
 
 def translate_batch(items):
-    """Translate in small batches with retries; never silently label English as Indonesian."""
-    if not items: return []
-    payload=(" "+SEP+" ").join(str(x).replace(SEP," ") for x in items)
-    url="https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=id&dt=t&q="+urllib.parse.quote(payload)
-    last_error=None
-    for attempt in range(5):
-        try:
-            req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
-            data=json.loads(urllib.request.urlopen(req,timeout=30).read().decode("utf-8"))
-            out="".join(part[0] for part in data[0] if part and part[0])
-            pieces=[x.strip(" \\n") for x in out.split(SEP)]
-            if len(pieces)==len(items):
-                time.sleep(0.35)
-                return pieces
-            raise ValueError("translation response did not preserve item boundaries")
-        except Exception as e:
-            last_error=e
-            wait=min(2**attempt*2,30)
-            print("Translation retry",attempt+1,"in",wait,"seconds:",str(e),flush=True)
-            time.sleep(wait)
-    raise RuntimeError("Indonesian translation failed after retries: "+str(last_error))
+    """Translate locally with Argos; no rate-limited public translation API."""
+    if not items:
+        return []
+    results = []
+    for item in items:
+        value = TRANSLATOR.translate(str(item))
+        if not value or value.strip().lower() == str(item).strip().lower():
+            raise RuntimeError("Translation returned empty or unchanged English text: " + str(item)[:100])
+        results.append(value)
+    return results
 
 # Vocabulary: only fill the entries that have no JP-ID dictionary match.
 gloss=json.loads((ROOT/"data/id-glosses.json").read_text(encoding="utf-8"))
