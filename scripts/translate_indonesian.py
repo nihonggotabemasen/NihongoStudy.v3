@@ -38,6 +38,24 @@ for level in ["n1","n2","n3","n4","n5"]:
         path.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(level, "fallbacks:",len(missing),flush=True)
 
+# Vocabulary: translate every available example sentence for offline Indonesian study.
+for level in ["n1", "n2", "n3", "n4", "n5"]:
+    path = ROOT / (level + ".json")
+    rows = json.loads(path.read_text(encoding="utf-8"))
+    tasks = []
+    for item in rows:
+        for i, example in enumerate(item.get("examples", [])):
+            if example.get("en") and not example.get("id"):
+                tasks.append((item, i, example["en"]))
+    for start in range(0, len(tasks), 35):
+        batch = tasks[start:start+35]
+        translated = translate_batch([x[2] for x in batch])
+        for (item, index, _), value in zip(batch, translated):
+            item["examples"][index]["id"] = value
+    if tasks:
+        path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(level, "vocabulary example sentences translated:", len(tasks), flush=True)
+
 # Grammar: translate the formation, explanatory notes and all example sentences.
 for level in ["n5","n4","n3","n2","n1"]:
     path=ROOT/"data"/"grammar"/(level+".json")
