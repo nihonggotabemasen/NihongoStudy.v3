@@ -1,0 +1,6 @@
+{
+  "appId": "com.nihonggotabemasen.study",
+  "appName": "Nihongo Study",
+  "webDir": "www",
+  "bundledWebRuntime": false
+}
