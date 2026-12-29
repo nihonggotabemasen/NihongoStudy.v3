@@ -45,6 +45,16 @@ INDONESIAN_SENTENCE_FALLBACKS = {
     "spiders spin webs.": "Laba-laba membuat jaring.",
     "stick it out.": "Bertahanlah sampai akhir.",
     "post no bills.": "Dilarang menempelkan pengumuman.",
+    "all's fish that comes to the net.": "Apa pun yang berhasil didapat, itulah rezeki.",
+    "all is fair in love and war.": "Dalam cinta dan perang, segala cara diperbolehkan.",
+    "all's fair in love and war.": "Dalam cinta dan perang, segala cara diperbolehkan.",
+    "nothing ventured, nothing gained.": "Tak ada hasil tanpa keberanian mengambil risiko.",
+    "out of sight, out of mind.": "Jauh di mata, jauh di pikiran.",
+    "when in rome, do as the romans do.": "Di mana bumi dipijak, di situ langit dijunjung.",
+    "no road is long with good company.": "Perjalanan sejauh apa pun terasa singkat jika ditemani orang yang menyenangkan.",
+    "old habits die hard.": "Kebiasaan lama sulit dihilangkan.",
+    "birth is much, breeding is more.": "Kelahiran penting, tetapi didikan lebih penting.",
+    "man is the hunter, woman is his game.": "Laki-laki adalah pemburu, perempuan adalah buruannya.",
 }
 # Fallback terverifikasi untuk token tunggal yang tidak dikenali model Argos.
 INDONESIAN_WORD_FALLBACKS = {
