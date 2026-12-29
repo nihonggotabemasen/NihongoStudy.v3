@@ -40,6 +40,10 @@ TRANSLATOR = setup_translation()
 # Kata serapan yang memang lazim dan sah digunakan dalam bahasa Indonesia.
 # Argos kadang mengembalikannya tanpa perubahan; itu bukan kegagalan terjemahan.
 INDONESIAN_UNCHANGED_TERMS = {"absurd"}
+# Kalimat sumber yang gagal diproses model diterjemahkan secara manual.
+INDONESIAN_SENTENCE_FALLBACKS = {
+    "spiders spin webs.": "Laba-laba membuat jaring.",
+}
 # Fallback terverifikasi untuk token tunggal yang tidak dikenali model Argos.
 INDONESIAN_WORD_FALLBACKS = {
     "extent": "cakupan", "scope": "cakupan", "range": "rentang",
@@ -124,7 +128,9 @@ def translate_batch(items):
         if value.strip().lower() == str(item).strip().lower():
             source = str(item).strip()
             key = source.lower()
-            if key in INDONESIAN_WORD_FALLBACKS:
+            if key in INDONESIAN_SENTENCE_FALLBACKS:
+                value = INDONESIAN_SENTENCE_FALLBACKS[key]
+            elif key in INDONESIAN_WORD_FALLBACKS:
                 value = INDONESIAN_WORD_FALLBACKS[key]
             elif key in INDONESIAN_UNCHANGED_TERMS:
                 value = source
