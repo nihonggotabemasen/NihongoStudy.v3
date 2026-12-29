@@ -2186,19 +2186,19 @@
         "ja": "立ち上がったとたんに、めまいがした。",
         "furigana": "{立|た}ち{上|あ}がったとたんに、めまいがした。",
         "en": "The moment I stood up, I felt dizzy.",
-        "id": "The moment I stood up, I felt dizzy."
+        "id": "Begitu saya berdiri, kepala saya terasa pusing."
       },
       {
         "ja": "家を出たとたん、雨が降り出した。",
         "furigana": "{家|いえ}を{出|で}たとたん、{雨|あめ}が{降|ふ}り{出|だ}した。",
         "en": "Just as I stepped out of the house, it started to rain.",
-        "id": "Just as I stepped out of the house, it started to rain."
+        "id": "Tepat ketika saya keluar rumah, hujan mulai turun."
       },
       {
         "ja": "その歌手がステージに現れたとたん、会場から大きな拍手が起こった。",
         "furigana": "その{歌手|かしゅ}がステージに{現|あらわ}れたとたん、{会場|かいじょう}から{大|おお}きな{拍手|はくしゅ}が{起|お}こった。",
         "en": "The moment the singer appeared on stage, the audience burst into applause.",
-        "id": "The moment the singer appeared on stage, the audience burst into applause."
+        "id": "Begitu penyanyi muncul di panggung, penonton langsung bertepuk tangan."
       }
     ],
     "tags": [
@@ -2207,9 +2207,9 @@
       "surprise"
     ],
     "notes": "The second event is sudden and outside the speaker's control. Not used for the speaker's own planned actions, requests or intentions.",
-    "meaning_id": "begitu ... langsung; tepat setelah ...",
-    "formation_id": "Verb-ta + とたん / とたんに",
-    "notes_id": "The second event is sudden and outside the speaker's control. Not used for the speaker's own planned actions, requests or intentions."
+    "meaning_id": "tepat ketika; begitu ... terjadi (peristiwa tak terduga)",
+    "formation_id": "Kata kerja bentuk た + とたん / とたんに",
+    "notes_id": "Peristiwa kedua terjadi secara tiba-tiba dan berada di luar kendali pembicara. Tidak digunakan untuk tindakan yang direncanakan sendiri, permintaan, atau niat pembicara."
   },
   {
     "id": "tara-ta",
@@ -2223,19 +2223,19 @@
         "ja": "窓を開けたら、外は一面の雪だった。",
         "furigana": "{窓|まど}を{開|あ}けたら、{外|そと}は{一|いち}{面|めん}の{雪|ゆき}だった。",
         "en": "When I opened the window, everything outside was covered in snow.",
-        "id": "When I opened the window, everything outside was covered in snow."
+        "id": "Ketika saya membuka jendela, semua yang ada di luar tertutup salju."
       },
       {
         "ja": "久しぶりに実家に帰ったら、近所に大きなマンションが建っていた。",
         "furigana": "{久|ひさ}しぶりに{実家|じっか}に{帰|かえ}ったら、{近所|きんじょ}に{大|おお}きなマンションが{建|た}っていた。",
         "en": "When I went back to my parents' place for the first time in ages, I found a big apartment building had gone up nearby.",
-        "id": "When I went back to my parents' place for the first time in ages, I found a big apartment building had gone up nearby."
+        "id": "Ketika saya pulang ke rumah orang tua untuk pertama kalinya setelah sekian lama, ternyata sebuah gedung apartemen besar telah dibangun di dekat sana."
       },
       {
         "ja": "かばんの中を探してみたら、なくしたと思っていた鍵が出てきた。",
         "furigana": "かばんの{中|なか}を{探|さが}してみたら、なくしたと{思|おも}っていた{鍵|かぎ}が{出|で}てきた。",
         "en": "When I searched my bag, the key I thought I'd lost turned up.",
-        "id": "When I searched my bag, the key I thought I'd lost turned up."
+        "id": "Ketika saya mencari di dalam tas, kunci yang saya kira hilang ternyata ditemukan."
       }
     ],
     "tags": [
@@ -2244,9 +2244,9 @@
       "sequence"
     ],
     "notes": "After an action, the speaker notices or discovers something. The second clause is past and outside the speaker's control. 〜と〜た is a more written equivalent.",
-    "meaning_id": "ketika melakukan A, ternyata B; setelah A dilakukan, baru diketahui B",
-    "formation_id": "Verb-ta + ら ... Verb-ta",
-    "notes_id": "After an action, the speaker notices or discovers something. The second clause is past and outside the speaker's control. 〜と〜た is a more written equivalent."
+    "meaning_id": "ketika saya melakukan A, ternyata B; setelah melakukan, baru diketahui",
+    "formation_id": "Kata kerja bentuk た + ら ... kata kerja bentuk た",
+    "notes_id": "Setelah melakukan suatu tindakan, pembicara menyadari atau menemukan sesuatu. Klausa kedua berbentuk lampau dan berada di luar kendali pembicara. 〜と〜た merupakan bentuk yang lebih umum dalam tulisan."
   },
   {
     "id": "tatte-datte",
@@ -2260,19 +2260,19 @@
         "ja": "今から急いだって、もう間に合わないよ。",
         "furigana": "{今|いま}から{急|いそ}いだって、もう{間|ま}に{合|あ}わないよ。",
         "en": "Even if you hurry now, you won't make it.",
-        "id": "Even if you hurry now, you won't make it."
+        "id": "Meskipun sekarang kamu terburu-buru, kamu tetap tidak akan sempat."
       },
       {
         "ja": "高くたって、欲しいものは欲しい。",
         "furigana": "{高|たか}くたって、{欲|ほ}しいものは{欲|ほ}しい。",
         "en": "Even if it's expensive, I want what I want.",
-        "id": "Even if it's expensive, I want what I want."
+        "id": "Meskipun mahal, saya tetap menginginkan apa yang saya inginkan."
       },
       {
         "ja": "いくら便利だって、使い方が分からなければ意味がない。",
         "furigana": "いくら{便利|べんり}だって、{使|つか}い{方|かた}が{分|わ}からなければ{意味|いみ}がない。",
         "en": "No matter how convenient it is, it's pointless if you don't know how to use it.",
-        "id": "No matter how convenient it is, it's pointless if you don't know how to use it."
+        "id": "Tidak peduli sepraktis apa pun, semuanya percuma jika kamu tidak tahu cara menggunakannya."
       }
     ],
     "tags": [
@@ -2280,9 +2280,9 @@
       "casual"
     ],
     "notes": "Colloquial form of 〜ても / 〜でも, often with いくら or question words. だって also means 'because' at the start of a sentence, and 'even' after nouns.",
-    "meaning_id": "meskipun; sekalipun (bentuk kasual)",
-    "formation_id": "Verb-ta + って / i-Adj-ku + たって / na-Adj / Noun + だって",
-    "notes_id": "Colloquial form of 〜ても / 〜でも, often with いくら or question words. だって also means 'because' at the start of a sentence, and 'even' after nouns."
+    "meaning_id": "meskipun; sekalipun; tidak peduli (bentuk santai)",
+    "formation_id": "Kata kerja bentuk た + って / kata sifat-i bentuk く + たって / kata sifat-na / nomina + だって",
+    "notes_id": "Bentuk percakapan dari 〜ても / 〜でも, sering digunakan bersama いくら atau kata tanya. だって juga berarti 'karena' di awal kalimat dan 'bahkan' setelah nomina."
   },
   {
     "id": "nai-koto-wa-nai",
@@ -2296,19 +2296,19 @@
         "ja": "辛い料理は食べられないことはないけど、あまり好きじゃない。",
         "furigana": "{辛|から}い{料理|りょうり}は{食|た}べられないことはないけど、あまり{好|す}きじゃない。",
         "en": "It's not that I can't eat spicy food, but I don't really like it.",
-        "id": "It's not that I can't eat spicy food, but I don't really like it."
+        "id": "Bukan berarti saya tidak bisa makan makanan pedas, tetapi saya memang kurang menyukainya."
       },
       {
         "ja": "今から急げば、間に合わないことはないと思う。",
         "furigana": "{今|いま}から{急|いそ}げば、{間|ま}に{合|あ}わないことはないと{思|おも}う。",
         "en": "If we hurry now, I think we can just about make it.",
-        "id": "If we hurry now, I think we can just about make it."
+        "id": "Jika kita bergegas sekarang, sepertinya kita masih bisa sampai tepat waktu."
       },
       {
         "ja": "この服、少し派手だけど、似合わないことはないよ。",
         "furigana": "この{服|ふく}、{少|すこ}し{派手|はで}だけど、{似合|にあ}わないことはないよ。",
         "en": "This outfit is a bit flashy, but it's not as if it doesn't suit you.",
-        "id": "This outfit is a bit flashy, but it's not as if it doesn't suit you."
+        "id": "Pakaian ini agak mencolok, tetapi bukan berarti tidak cocok untukmu."
       }
     ],
     "tags": [
@@ -2316,9 +2316,9 @@
       "possibility"
     ],
     "notes": "A double negative giving a hesitant 'yes'. Also 〜ないこともない. Don't confuse with Verb-dict + ことはない ('there's no need to').",
-    "meaning_id": "bukan berarti tidak ...; bukannya tidak mungkin; masih bisa",
-    "formation_id": "Verb-nai / i-Adj-ku + ない / na-Adj + でない + ことはない",
-    "notes_id": "A double negative giving a hesitant 'yes'. Also 〜ないこともない. Don't confuse with Verb-dict + ことはない ('there's no need to')."
+    "meaning_id": "bukan berarti tidak ...; bisa jika diperlukan; bukan hal yang mustahil",
+    "formation_id": "Kata kerja bentuk ない / kata sifat-i bentuk く + ない / kata sifat-na + でない + ことはない",
+    "notes_id": "Bentuk negatif ganda yang memberikan jawaban 'ya' dengan ragu-ragu. Bentuk lain: 〜ないこともない. Jangan tertukar dengan kata kerja bentuk kamus + ことはない ('tidak perlu')."
   },
   {
     "id": "te-shou-ga-nai-te-shikata-ga-nai",
@@ -2332,19 +2332,19 @@
         "ja": "昨日あまり寝ていないので、眠くてしょうがない。",
         "furigana": "{昨日|きのう}あまり{寝|ね}ていないので、{眠|ねむ}くてしょうがない。",
         "en": "I barely slept last night, so I'm terribly sleepy.",
-        "id": "I barely slept last night, so I'm terribly sleepy."
+        "id": "Tadi malam saya hampir tidak tidur, jadi sekarang saya sangat mengantuk."
       },
       {
         "ja": "来週の旅行が楽しみでしかたがない。",
         "furigana": "{来週|らいしゅう}の{旅行|りょこう}が{楽|たの}しみでしかたがない。",
         "en": "I'm so excited about next week's trip I can hardly wait.",
-        "id": "I'm so excited about next week's trip I can hardly wait."
+        "id": "Saya sangat bersemangat menantikan perjalanan minggu depan sampai tidak sabar."
       },
       {
         "ja": "一人暮らしを始めたばかりのころは、家族のことが気になってしかたがなかった。",
         "furigana": "{一人暮|ひとりぐ}らしを{始|はじ}めたばかりのころは、{家族|かぞく}のことが{気|き}になってしかたがなかった。",
         "en": "When I'd just started living alone, I couldn't stop worrying about my family.",
-        "id": "When I'd just started living alone, I couldn't stop worrying about my family."
+        "id": "Ketika baru mulai tinggal sendiri, saya terus-menerus mengkhawatirkan keluarga."
       }
     ],
     "tags": [
@@ -2352,9 +2352,9 @@
       "degree"
     ],
     "notes": "For feelings and sensations the speaker can't control. しょうがない is more casual. Unlike 〜てたまらない, it also works with spontaneous verbs like 気になる or 涙が出る.",
-    "meaning_id": "sangat ...; tidak tertahankan; tidak bisa menahan perasaan",
-    "formation_id": "Verb-te / i-Adj-ku + て / na-Adj + で + しょうがない / しかたがない",
-    "notes_id": "For feelings and sensations the speaker can't control. しょうがない is more casual. Unlike 〜てたまらない, it also works with spontaneous verbs like 気になる or 涙が出る."
+    "meaning_id": "sangat; tidak tertahankan (perasaan atau sensasi)",
+    "formation_id": "Kata kerja bentuk て / kata sifat-i bentuk く + て / kata sifat-na + で + しょうがない / しかたがない",
+    "notes_id": "Digunakan untuk perasaan dan sensasi yang tidak dapat dikendalikan pembicara. しょうがない lebih kasual. Berbeda dari 〜てたまらない, pola ini juga dapat digunakan dengan kata kerja spontan seperti 気になる atau 涙が出る."
   },
   {
     "id": "te-tamaranai",
@@ -2368,19 +2368,19 @@
         "ja": "この部屋はエアコンがなくて、暑くてたまらない。",
         "furigana": "この{部屋|へや}はエアコンがなくて、{暑|あつ}くてたまらない。",
         "en": "This room has no air conditioning; it's unbearably hot.",
-        "id": "This room has no air conditioning; it's unbearably hot."
+        "id": "Ruangan ini tidak memiliki AC; panasnya benar-benar tidak tertahankan."
       },
       {
         "ja": "三年ぶりに国の家族に会えるので、うれしくてたまらない。",
         "furigana": "{三|さん}{年|ねん}ぶりに{国|くに}の{家族|かぞく}に{会|あ}えるので、うれしくてたまらない。",
         "en": "I'm going to see my family back home for the first time in three years, and I'm overjoyed.",
-        "id": "I'm going to see my family back home for the first time in three years, and I'm overjoyed."
+        "id": "Saya akan bertemu keluarga di kampung halaman untuk pertama kalinya dalam tiga tahun, dan saya sangat bahagia."
       },
       {
         "ja": "試合に負けたのが悔しくてたまらなかった。",
         "furigana": "{試合|しあい}に{負|ま}けたのが{悔|くや}しくてたまらなかった。",
         "en": "I was terribly frustrated that we lost the match.",
-        "id": "I was terribly frustrated that we lost the match."
+        "id": "Saya sangat frustrasi karena kami kalah dalam pertandingan."
       }
     ],
     "tags": [
@@ -2388,9 +2388,9 @@
       "degree"
     ],
     "notes": "Strong, direct feelings or bodily sensations; very common with desire (〜たくてたまらない). Not used for objective facts. Compare 〜てしかたがない.",
-    "meaning_id": "sangat ... sampai tidak tertahankan; ingin sekali",
-    "formation_id": "Verb-te / i-Adj-ku + て / na-Adj + で + たまらない",
-    "notes_id": "Strong, direct feelings or bodily sensations; very common with desire (〜たくてたまらない). Not used for objective facts. Compare 〜てしかたがない."
+    "meaning_id": "sangat; tidak tertahankan; sangat ingin (perasaan kuat)",
+    "formation_id": "Kata kerja bentuk て / kata sifat-i bentuk く + て / kata sifat-na + で + たまらない",
+    "notes_id": "Menyatakan perasaan atau sensasi fisik yang kuat dan langsung; sangat umum digunakan bersama keinginan (〜たくてたまらない). Tidak digunakan untuk fakta objektif. Bandingkan dengan 〜てしかたがない."
   },
   {
     "id": "te-hajimete",
@@ -2404,19 +2404,19 @@
         "ja": "病気になってはじめて、健康のありがたさが分かった。",
         "furigana": "{病気|びょうき}になってはじめて、{健康|けんこう}のありがたさが{分|わ}かった。",
         "en": "It was only after I got sick that I appreciated how precious good health is.",
-        "id": "It was only after I got sick that I appreciated how precious good health is."
+        "id": "Baru setelah jatuh sakit saya menyadari betapa berharganya kesehatan."
       },
       {
         "ja": "一人で暮らしてはじめて、親の苦労が分かった。",
         "furigana": "{一人|ひとり}で{暮|く}らしてはじめて、{親|おや}の{苦労|くろう}が{分|わ}かった。",
         "en": "Only after living alone did I understand how hard my parents had worked.",
-        "id": "Only after living alone did I understand how hard my parents had worked."
+        "id": "Baru setelah tinggal sendiri saya memahami betapa keras orang tua saya bekerja."
       },
       {
         "ja": "実際に使ってみてはじめて、この機械の便利さに気づいた。",
         "furigana": "{実際|じっさい}に{使|つか}ってみてはじめて、この{機械|きかい}の{便利|べんり}さに{気|き}づいた。",
         "en": "It wasn't until I actually tried it that I realized how handy this machine is.",
-        "id": "It wasn't until I actually tried it that I realized how handy this machine is."
+        "id": "Baru setelah benar-benar mencobanya saya menyadari betapa praktisnya mesin ini."
       }
     ],
     "tags": [
@@ -2424,9 +2424,9 @@
       "sequence"
     ],
     "notes": "Something is realized or becomes possible only after an experience; often followed by 分かる, 気づく or 知る. Also written 〜て初めて.",
-    "meaning_id": "baru setelah ...; tidak sampai ... maka ...",
-    "formation_id": "Verb-te + はじめて",
-    "notes_id": "Something is realized or becomes possible only after an experience; often followed by 分かる, 気づく or 知る. Also written 〜て初めて."
+    "meaning_id": "baru setelah; hanya setelah",
+    "formation_id": "Kata kerja bentuk て + はじめて",
+    "notes_id": "Sesuatu baru disadari atau menjadi mungkin setelah suatu pengalaman. Sering diikuti 分かる, 気づく, atau 知る. Juga ditulis 〜て初めて."
   },
   {
     "id": "te-bakari-iru",
@@ -2440,19 +2440,19 @@
         "ja": "弟は休みの日、ゲームをしてばかりいる。",
         "furigana": "{弟|おとうと}は{休|やす}みの{日|ひ}、ゲームをしてばかりいる。",
         "en": "On his days off, my younger brother does nothing but play games.",
-        "id": "On his days off, my younger brother does nothing but play games."
+        "id": "Saat libur, adik laki-laki saya hanya bermain gim."
       },
       {
         "ja": "泣いてばかりいないで、どうしたのか話してごらん。",
         "furigana": "{泣|な}いてばかりいないで、どうしたのか{話|はな}してごらん。",
         "en": "Stop crying and tell me what happened.",
-        "id": "Stop crying and tell me what happened."
+        "id": "Berhentilah menangis dan beri tahu saya apa yang terjadi."
       },
       {
         "ja": "休みの間、寝てばかりいたら、かえって疲れてしまった。",
         "furigana": "{休|やす}みの{間|あいだ}、{寝|ね}てばかりいたら、かえって{疲|つか}れてしまった。",
         "en": "I did nothing but sleep during the break, and it actually made me more tired.",
-        "id": "I did nothing but sleep during the break, and it actually made me more tired."
+        "id": "Selama liburan saya hanya tidur, tetapi justru menjadi semakin lelah."
       }
     ],
     "tags": [
@@ -2461,9 +2461,9 @@
       "limitation"
     ],
     "notes": "A repeated or constant action, usually with criticism or dissatisfaction. Compare N4 Noun + ばかり (甘い物ばかり食べる).",
-    "meaning_id": "terus-menerus hanya melakukan ...; tidak melakukan hal lain",
-    "formation_id": "Verb-te + ばかりいる",
-    "notes_id": "A repeated or constant action, usually with criticism or dissatisfaction. Compare N4 Noun + ばかり (甘い物ばかり食べる)."
+    "meaning_id": "terus-menerus melakukan; hanya melakukan itu saja (kritik)",
+    "formation_id": "Kata kerja bentuk て + ばかりいる",
+    "notes_id": "Menunjukkan tindakan yang berulang atau terus-menerus, biasanya dengan nuansa kritik atau ketidakpuasan. Bandingkan dengan nomina + ばかり N4 (甘い物ばかり食べる)."
   },
   {
     "id": "ba-ii",
@@ -2477,19 +2477,19 @@
         "ja": "「この書類、どこに出せばいいですか。」「二階の受付に出してください。」",
         "furigana": "「この{書類|しょるい}、どこに{出|だ}せばいいですか。」「{二|に}{階|かい}の{受付|うけつけ}に{出|だ}してください。」",
         "en": "'Where should I hand in this form?' 'Please take it to the reception desk on the second floor.'",
-        "id": "'Where should I hand in this form?' 'Please take it to the reception desk on the second floor.'"
+        "id": "'Di mana saya harus menyerahkan formulir ini?' 'Silakan serahkan ke meja resepsionis di lantai dua.'"
       },
       {
         "ja": "分からないことがあったら、遠慮しないで私に聞けばいいよ。",
         "furigana": "{分|わ}からないことがあったら、{遠慮|えんりょ}しないで{私|わたし}に{聞|き}けばいいよ。",
         "en": "If there's anything you don't understand, just ask me. Don't be shy.",
-        "id": "If there's anything you don't understand, just ask me. Don't be shy."
+        "id": "Jika ada sesuatu yang tidak kamu pahami, tanyakan saja kepada saya. Jangan sungkan."
       },
       {
         "ja": "明日、雨が降らなければいいんだけど。",
         "furigana": "{明日|あした}、{雨|あめ}が{降|ふ}らなければいいんだけど。",
         "en": "I hope it doesn't rain tomorrow.",
-        "id": "I hope it doesn't rain tomorrow."
+        "id": "Semoga besok tidak hujan."
       }
     ],
     "tags": [
@@ -2498,9 +2498,9 @@
       "wish"
     ],
     "notes": "Asks for or gives advice (〜ばいいですか = 'what should I do?'). 〜ばいいのに = 'I wish'. 〜たらいい is a near-synonym; 〜ほうがいい sounds more insistent.",
-    "meaning_id": "sebaiknya; cukup lakukan ...; semoga ... (dengan のに/けど: andai saja)",
-    "formation_id": "Verb-ba + いい / i-Adj stem + ければ + いい",
-    "notes_id": "Asks for or gives advice (〜ばいいですか = 'what should I do?'). 〜ばいいのに = 'I wish'. 〜たらいい is a near-synonym; 〜ほうがいい sounds more insistent."
+    "meaning_id": "sebaiknya; cukup lakukan; semoga (dengan のに/けど: seandainya)",
+    "formation_id": "Kata kerja bentuk ば + いい / akar kata sifat-i + ければ + いい",
+    "notes_id": "Digunakan untuk meminta atau memberi saran (〜ばいいですか = 'apa yang sebaiknya saya lakukan?'). 〜ばいいのに berarti 'seandainya ...'. 〜たらいい hampir sama maknanya, sedangkan 〜ほうがいい terdengar lebih tegas."
   },
   {
     "id": "baai-wa",
@@ -2515,19 +2515,19 @@
         "ja": "雨の場合は、試合は中止になります。",
         "furigana": "{雨|あめ}の{場合|ばあい}は、{試合|しあい}は{中止|ちゅうし}になります。",
         "en": "In case of rain, the game will be canceled.",
-        "id": "In case of rain, the game will be canceled."
+        "id": "Jika hujan, pertandingan akan dibatalkan."
       },
       {
         "ja": "カードをなくした場合は、すぐに銀行に連絡してください。",
         "furigana": "カードをなくした{場合|ばあい}は、すぐに{銀行|ぎんこう}に{連絡|れんらく}してください。",
         "en": "If you lose your card, contact the bank immediately.",
-        "id": "If you lose your card, contact the bank immediately."
+        "id": "Jika kartu Anda hilang, segera hubungi bank."
       },
       {
         "ja": "予約の時間に遅れる場合は、お電話でお知らせください。",
         "furigana": "{予約|よやく}の{時間|じかん}に{遅|おく}れる{場合|ばあい}は、お{電話|でんわ}でお{知|し}らせください。",
         "en": "If you are going to be late for your appointment, please let us know by phone.",
-        "id": "If you are going to be late for your appointment, please let us know by phone."
+        "id": "Jika Anda akan terlambat untuk janji temu, harap beri tahu kami melalui telepon."
       }
     ],
     "tags": [
@@ -2535,9 +2535,9 @@
       "formal"
     ],
     "notes": "Typical of instructions, rules and announcements about possible situations. Unlike 〜たら, it is not used to narrate a one-off past event.",
-    "meaning_id": "dalam hal; jika terjadi; apabila",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + 場合（は）",
-    "notes_id": "Typical of instructions, rules and announcements about possible situations. Unlike 〜たら, it is not used to narrate a one-off past event."
+    "meaning_id": "dalam hal; jika; apabila terjadi",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + 場合（は）",
+    "notes_id": "Umum digunakan dalam instruksi, peraturan, dan pengumuman mengenai kemungkinan situasi. Berbeda dengan 〜たら, pola ini tidak digunakan untuk menceritakan satu kejadian di masa lalu."
   },
   {
     "id": "to-sureba-to-shitara",
