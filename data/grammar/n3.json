@@ -739,19 +739,19 @@
         "ja": "この橋は、有名な建築家によって設計された。",
         "furigana": "この{橋|はし}は、{有名|ゆうめい}な{建築|けんちく}{家|か}によって{設計|せっけい}された。",
         "en": "This bridge was designed by a famous architect.",
-        "id": "This bridge was designed by a famous architect."
+        "id": "Jembatan ini dirancang oleh seorang arsitek terkenal."
       },
       {
         "ja": "台風による被害は、まだ正確には分かっていない。",
         "furigana": "{台風|たいふう}による{被害|ひがい}は、まだ{正確|せいかく}には{分|わ}かっていない。",
         "en": "The full extent of the damage caused by the typhoon is still unknown.",
-        "id": "The full extent of the damage caused by the typhoon is still unknown."
+        "id": "Skala penuh kerusakan yang disebabkan oleh topan itu masih belum diketahui."
       },
       {
         "ja": "国によって、食事のマナーはずいぶん違う。",
         "furigana": "{国|くに}によって、{食事|しょくじ}のマナーはずいぶん{違|ちが}う。",
         "en": "Table manners differ quite a lot from country to country.",
-        "id": "Table manners differ quite a lot from country to country."
+        "id": "Tata krama makan sangat berbeda dari satu negara ke negara lain."
       }
     ],
     "tags": [
@@ -760,9 +760,9 @@
       "voice"
     ],
     "notes": "Uses: agent of a passive (formal, for creating or discovering), cause, means, and 'varies by'. 〜によっては = 'in some cases, depending on'.",
-    "meaning_id": "oleh; melalui; disebabkan oleh; bergantung pada",
-    "formation_id": "Noun + によって / Noun + による + Noun",
-    "notes_id": "Uses: agent of a passive (formal, for creating or discovering), cause, means, and 'varies by'. 〜によっては = 'in some cases, depending on'."
+    "meaning_id": "oleh; dengan menggunakan; disebabkan oleh; bergantung pada",
+    "formation_id": "Nomina + によって / nomina + による + nomina",
+    "notes_id": "Penggunaan: pelaku dalam kalimat pasif (formal, untuk penciptaan atau penemuan), penyebab, sarana, dan makna 'berbeda-beda tergantung'. 〜によっては berarti 'dalam beberapa kasus, bergantung pada ...'."
   },
   {
     "id": "ni-yoru-to-ni-yoreba",
@@ -776,19 +776,19 @@
         "ja": "天気予報によると、週末は大雪になるそうだ。",
         "furigana": "{天気|てんき}{予報|よほう}によると、{週末|しゅうまつ}は{大雪|おおゆき}になるそうだ。",
         "en": "According to the weather forecast, there's going to be heavy snow this weekend.",
-        "id": "According to the weather forecast, there's going to be heavy snow this weekend."
+        "id": "Menurut ramalan cuaca, akhir pekan ini akan turun salju lebat."
       },
       {
         "ja": "ニュースによれば、事故の原因はまだ分かっていないらしい。",
         "furigana": "ニュースによれば、{事故|じこ}の{原因|げんいん}はまだ{分|わ}かっていないらしい。",
         "en": "According to the news, the cause of the accident still isn't known.",
-        "id": "According to the news, the cause of the accident still isn't known."
+        "id": "Menurut berita, penyebab kecelakaan itu masih belum diketahui."
       },
       {
         "ja": "姉の話によると、あのレストランは予約がないと入れないということだ。",
         "furigana": "{姉|あね}の{話|はなし}によると、あのレストランは{予約|よやく}がないと{入|はい}れないということだ。",
         "en": "According to my sister, you can't get into that restaurant without a reservation.",
-        "id": "According to my sister, you can't get into that restaurant without a reservation."
+        "id": "Menurut kakak perempuan saya, kita tidak bisa masuk ke restoran itu tanpa reservasi."
       }
     ],
     "tags": [
@@ -796,8 +796,8 @@
     ],
     "notes": "Names the source of information. The sentence usually ends in a hearsay expression such as 〜そうだ, 〜らしい or 〜ということだ.",
     "meaning_id": "menurut; berdasarkan informasi dari",
-    "formation_id": "Noun + によると / Noun + によれば",
-    "notes_id": "Names the source of information. The sentence usually ends in a hearsay expression such as 〜そうだ, 〜らしい or 〜ということだ."
+    "formation_id": "Nomina + によると / nomina + によれば",
+    "notes_id": "Menyebutkan sumber informasi. Kalimat biasanya diakhiri ungkapan informasi tidak langsung seperti 〜そうだ, 〜らしい, atau 〜ということだ."
   },
   {
     "id": "bakari-de-naku",
@@ -811,28 +811,28 @@
         "ja": "この映画は子どもばかりでなく、大人も楽しめる。",
         "furigana": "この{映画|えいが}は{子|こ}どもばかりでなく、{大人|おとな}も{楽|たの}しめる。",
         "en": "Not only children but adults too can enjoy this film.",
-        "id": "Not only children but adults too can enjoy this film."
+        "id": "Film ini dapat dinikmati bukan hanya oleh anak-anak, tetapi juga oleh orang dewasa."
       },
       {
         "ja": "新しいスマホは画面が大きいばかりでなく、電池も長持ちする。",
         "furigana": "{新|あたら}しいスマホは{画面|がめん}が{大|おお}きいばかりでなく、{電池|でんち}も{長持|ながも}ちする。",
         "en": "The new smartphone not only has a big screen, its battery lasts a long time too.",
-        "id": "The new smartphone not only has a big screen, its battery lasts a long time too."
+        "id": "Ponsel pintar baru ini tidak hanya memiliki layar besar, tetapi baterainya juga tahan lama."
       },
       {
         "ja": "運動は体にいいばかりでなく、ストレスを減らす効果もある。",
         "furigana": "{運動|うんどう}は{体|からだ}にいいばかりでなく、ストレスを{減|へ}らす{効果|こうか}もある。",
         "en": "Exercise is not only good for your body, it also helps reduce stress.",
-        "id": "Exercise is not only good for your body, it also helps reduce stress."
+        "id": "Olahraga tidak hanya baik untuk tubuh, tetapi juga membantu mengurangi stres."
       }
     ],
     "tags": [
       "addition"
     ],
     "notes": "Same meaning as 〜だけでなく but a little more formal. The second part usually contains も or まで.",
-    "meaning_id": "bukan hanya ... tetapi juga ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + ばかりでなく",
-    "notes_id": "Same meaning as 〜だけでなく but a little more formal. The second part usually contains も or まで."
+    "meaning_id": "tidak hanya ... tetapi juga",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + ばかりでなく",
+    "notes_id": "Artinya sama dengan 〜だけでなく, tetapi sedikit lebih formal. Bagian kedua biasanya mengandung も atau まで."
   },
   {
     "id": "dake-de-naku",
@@ -846,28 +846,28 @@
         "ja": "この店は料理がおいしいだけでなく、値段も安い。",
         "furigana": "この{店|みせ}は{料理|りょうり}がおいしいだけでなく、{値段|ねだん}も{安|やす}い。",
         "en": "This restaurant not only has delicious food, it's cheap too.",
-        "id": "This restaurant not only has delicious food, it's cheap too."
+        "id": "Restoran ini tidak hanya memiliki makanan yang lezat, tetapi harganya juga murah."
       },
       {
         "ja": "地震の後、水だけでなく電気も止まってしまった。",
         "furigana": "{地震|じしん}の{後|あと}、{水|みず}だけでなく{電気|でんき}も{止|と}まってしまった。",
         "en": "After the earthquake, not only the water but also the electricity was cut off.",
-        "id": "After the earthquake, not only the water but also the electricity was cut off."
+        "id": "Setelah gempa bumi, bukan hanya air tetapi listrik juga terputus."
       },
       {
         "ja": "彼女は歌が上手なだけでなく、自分で曲も作っている。",
         "furigana": "{彼女|かのじょ}は{歌|うた}が{上手|じょうず}なだけでなく、{自分|じぶん}で{曲|きょく}も{作|つく}っている。",
         "en": "She not only sings well but also writes her own songs.",
-        "id": "She not only sings well but also writes her own songs."
+        "id": "Dia tidak hanya bernyanyi dengan baik, tetapi juga menulis lagunya sendiri."
       }
     ],
     "tags": [
       "addition"
     ],
     "notes": "Common in both speech and writing. Casual: 〜だけじゃなくて. Slightly less formal than 〜ばかりでなく.",
-    "meaning_id": "tidak hanya ... tetapi juga ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + だけでなく",
-    "notes_id": "Common in both speech and writing. Casual: 〜だけじゃなくて. Slightly less formal than 〜ばかりでなく."
+    "meaning_id": "tidak hanya ... tetapi juga",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + だけでなく",
+    "notes_id": "Umum digunakan dalam percakapan maupun tulisan. Bentuk santai: 〜だけじゃなくて. Sedikit kurang formal dibandingkan 〜ばかりでなく."
   },
   {
     "id": "mo-ba-mo",
@@ -881,28 +881,28 @@
         "ja": "彼女は歌も歌えば、ピアノも弾く。",
         "furigana": "{彼女|かのじょ}は{歌|うた}も{歌|うた}えば、ピアノも{弾|ひ}く。",
         "en": "She both sings and plays the piano.",
-        "id": "She both sings and plays the piano."
+        "id": "Dia bernyanyi sekaligus bermain piano."
       },
       {
         "ja": "この町には、海もあれば山もある。",
         "furigana": "この{町|まち}には、{海|うみ}もあれば{山|やま}もある。",
         "en": "This town has both the sea and the mountains.",
-        "id": "This town has both the sea and the mountains."
+        "id": "Kota ini memiliki laut dan juga pegunungan."
       },
       {
         "ja": "人生には、いいときもあれば悪いときもある。",
         "furigana": "{人生|じんせい}には、いいときもあれば{悪|わる}いときもある。",
         "en": "In life there are good times and there are bad times.",
-        "id": "In life there are good times and there are bad times."
+        "id": "Dalam hidup ada masa-masa baik dan ada masa-masa buruk."
       }
     ],
     "tags": [
       "addition"
     ],
     "notes": "Lists two facts of the same kind for emphasis; contrasting pairs (いいときも悪いときも) are very common. Compare 〜し, which lists reasons.",
-    "meaning_id": "baik ... maupun ...; tidak hanya ... tetapi juga ...",
-    "formation_id": "Noun + も + Verb-ba + Noun + も / Noun + も + i-Adj stem + ければ + Noun + も",
-    "notes_id": "Lists two facts of the same kind for emphasis; contrasting pairs (いいときも悪いときも) are very common. Compare 〜し, which lists reasons."
+    "meaning_id": "baik ... maupun ...; tidak hanya ... tetapi juga",
+    "formation_id": "Nomina + も + kata kerja bentuk ば + nomina + も / nomina + も + akar kata sifat-i + ければ + nomina + も",
+    "notes_id": "Menyebutkan dua fakta sejenis untuk penekanan. Pasangan yang berlawanan (いいときも悪いときも, baik saat senang maupun susah) sangat umum. Bandingkan dengan 〜し yang digunakan untuk menyebutkan alasan."
   },
   {
     "id": "rashii-typical-of",
@@ -916,19 +916,19 @@
         "ja": "今日は春らしい暖かい一日だった。",
         "furigana": "{今日|きょう}は{春|はる}らしい{暖|あたた}かい{一|いち}{日|にち}だった。",
         "en": "Today was a warm, truly spring-like day.",
-        "id": "Today was a warm, truly spring-like day."
+        "id": "Hari ini adalah hari yang hangat dan benar-benar terasa seperti musim semi."
       },
       {
         "ja": "文句ばかり言うなんて、君らしくないね。",
         "furigana": "{文句|もんく}ばかり{言|い}うなんて、{君|きみ}らしくないね。",
         "en": "Complaining all the time isn't like you.",
-        "id": "Complaining all the time isn't like you."
+        "id": "Terus-menerus mengeluh bukanlah sifatmu."
       },
       {
         "ja": "もっと学生らしい服装で来てください。",
         "furigana": "もっと{学生|がくせい}らしい{服装|ふくそう}で{来|き}てください。",
         "en": "Please come dressed in a way more appropriate for a student.",
-        "id": "Please come dressed in a way more appropriate for a student."
+        "id": "Tolong datang dengan pakaian yang lebih pantas untuk seorang pelajar."
       }
     ],
     "tags": [
@@ -936,9 +936,9 @@
       "manner"
     ],
     "notes": "Having the qualities you expect of the noun. Negative: 〜らしくない ('not like'). Differs from the hearsay 〜らしい (N4) and from 〜っぽい (looks like X but isn't).",
-    "meaning_id": "khas; sesuai dengan sifat ...; benar-benar seperti ...",
-    "formation_id": "Noun + らしい",
-    "notes_id": "Having the qualities you expect of the noun. Negative: 〜らしくない ('not like'). Differs from the hearsay 〜らしい (N4) and from 〜っぽい (looks like X but isn't)."
+    "meaning_id": "khas; pantas; benar-benar mencerminkan sifat",
+    "formation_id": "Nomina + らしい",
+    "notes_id": "Menunjukkan bahwa sesuatu memiliki sifat yang diharapkan dari nomina tersebut. Bentuk negatif: 〜らしくない ('tidak seperti ...'). Berbeda dari 〜らしい yang menyatakan kabar (N4) dan 〜っぽい ('terlihat seperti X, tetapi sebenarnya bukan')."
   },
   {
     "id": "ppoi",
@@ -952,19 +952,19 @@
         "ja": "この服はちょっと子どもっぽいから、別のにしよう。",
         "furigana": "この{服|ふく}はちょっと{子|こ}どもっぽいから、{別|べつ}のにしよう。",
         "en": "This outfit is a bit childish, so let's go with a different one.",
-        "id": "This outfit is a bit childish, so let's go with a different one."
+        "id": "Pakaian ini agak kekanak-kanakan, jadi mari pilih yang lain."
       },
       {
         "ja": "最近忘れっぽくなって、困っている。",
         "furigana": "{最近|さいきん}{忘|わす}れっぽくなって、{困|こま}っている。",
         "en": "I've become forgetful lately, and it's a problem.",
-        "id": "I've become forgetful lately, and it's a problem."
+        "id": "Akhir-akhir ini saya menjadi pelupa, dan itu cukup merepotkan."
       },
       {
         "ja": "あの白っぽいビルが、新しい市役所です。",
         "furigana": "あの{白|しろ}っぽいビルが、{新|あたら}しい{市役所|しやくしょ}です。",
         "en": "That whitish building is the new city hall.",
-        "id": "That whitish building is the new city hall."
+        "id": "Gedung yang agak keputihan itu adalah balai kota yang baru."
       }
     ],
     "tags": [
@@ -973,9 +973,9 @@
       "casual"
     ],
     "notes": "Noun + っぽい: seems like X though it isn't (大人っぽい). Verb-stem + っぽい: tends to (怒りっぽい). Compare 〜らしい, which means truly typical of X.",
-    "meaning_id": "-ish; mirip ...; cenderung ... (kasual)",
-    "formation_id": "Noun / Verb-stem / i-Adj stem + っぽい",
-    "notes_id": "Noun + っぽい: seems like X though it isn't (大人っぽい). Verb-stem + っぽい: tends to (怒りっぽい). Compare 〜らしい, which means truly typical of X."
+    "meaning_id": "-ish; seperti; cenderung (bentuk kasual)",
+    "formation_id": "Nomina / akar kata kerja / akar kata sifat-i + っぽい",
+    "notes_id": "Nomina + っぽい: terlihat seperti X meskipun sebenarnya bukan (大人っぽい). Akar kata kerja + っぽい: cenderung melakukan sesuatu (怒りっぽい, mudah marah). Bandingkan dengan 〜らしい yang berarti benar-benar khas X."
   },
   {
     "id": "teki",
@@ -990,19 +990,19 @@
         "ja": "日本の伝統的な料理を食べてみたい。",
         "furigana": "{日本|にほん}の{伝統|でんとう}{的|てき}な{料理|りょうり}を{食|た}べてみたい。",
         "en": "I'd like to try traditional Japanese food.",
-        "id": "I'd like to try traditional Japanese food."
+        "id": "Saya ingin mencoba makanan tradisional Jepang."
       },
       {
         "ja": "この問題は、経済的な理由で解決が難しい。",
         "furigana": "この{問題|もんだい}は、{経済|けいざい}{的|てき}な{理由|りゆう}で{解決|かいけつ}が{難|むずか}しい。",
         "en": "This problem is hard to solve for economic reasons.",
-        "id": "This problem is hard to solve for economic reasons."
+        "id": "Masalah ini sulit diselesaikan karena alasan ekonomi."
       },
       {
         "ja": "個人的には、この案に賛成です。",
         "furigana": "{個人|こじん}{的|てき}には、この{案|あん}に{賛成|さんせい}です。",
         "en": "Personally, I'm in favor of this plan.",
-        "id": "Personally, I'm in favor of this plan."
+        "id": "Secara pribadi, saya mendukung rencana ini."
       }
     ],
     "tags": [
@@ -1010,9 +1010,9 @@
       "standpoint"
     ],
     "notes": "Turns a (usually kanji) noun into a na-adjective: 的な before nouns, 的に before verbs and adjectives. Many are best learned as words: 具体的, 基本的, 積極的.",
-    "meaning_id": "bersifat ...; secara ...; akhiran pembentuk kata sifat",
-    "formation_id": "Noun + 的な + Noun / Noun + 的に",
-    "notes_id": "Turns a (usually kanji) noun into a na-adjective: 的な before nouns, 的に before verbs and adjectives. Many are best learned as words: 具体的, 基本的, 積極的."
+    "meaning_id": "-is; -al; secara ...; dari segi ...",
+    "formation_id": "Nomina + 的な + nomina / nomina + 的に",
+    "notes_id": "Mengubah nomina (biasanya yang ditulis dengan kanji) menjadi kata sifat-na: gunakan 的な sebelum nomina dan 的に sebelum kata kerja atau kata sifat. Banyak bentuk lebih mudah dipelajari sebagai kosakata, seperti 具体的, 基本的, dan 積極的."
   },
   {
     "id": "you-na-you-ni-like",
@@ -1026,19 +1026,19 @@
         "ja": "私も、あなたのような優しい看護師になりたいです。",
         "furigana": "{私|わたし}も、あなたのような{優|やさ}しい{看護|かんご}{師|し}になりたいです。",
         "en": "I want to become a kind nurse like you, too.",
-        "id": "I want to become a kind nurse like you, too."
+        "id": "Saya juga ingin menjadi perawat yang baik seperti kamu."
       },
       {
         "ja": "先生が言ったように、この文法はテストによく出る。",
         "furigana": "{先生|せんせい}が{言|い}ったように、この{文法|ぶんぽう}はテストによく{出|で}る。",
         "en": "As the teacher said, this grammar point often comes up on tests.",
-        "id": "As the teacher said, this grammar point often comes up on tests."
+        "id": "Seperti yang dikatakan guru, pola tata bahasa ini sering muncul dalam ujian."
       },
       {
         "ja": "東京のような大きな都市では、家賃がとても高い。",
         "furigana": "{東京|とうきょう}のような{大|おお}きな{都市|とし}では、{家賃|やちん}がとても{高|たか}い。",
         "en": "In big cities such as Tokyo, rent is very high.",
-        "id": "In big cities such as Tokyo, rent is very high."
+        "id": "Di kota besar seperti Tokyo, biaya sewa sangat tinggi."
       }
     ],
     "tags": [
@@ -1047,9 +1047,9 @@
       "manner"
     ],
     "notes": "ような comes before nouns, ように before verbs and adjectives. AのようなB can also mean 'B such as A'. Casual: 〜みたいな / 〜みたいに.",
-    "meaning_id": "seperti; bagaikan; sebagaimana",
-    "formation_id": "Verb-plain / Noun + の + ような / ように",
-    "notes_id": "ような comes before nouns, ように before verbs and adjectives. AのようなB can also mean 'B such as A'. Casual: 〜みたいな / 〜みたいに."
+    "meaning_id": "seperti; sebagaimana; misalnya",
+    "formation_id": "Kata kerja bentuk biasa / nomina + の + ような / ように",
+    "notes_id": "ような digunakan sebelum nomina, sedangkan ように digunakan sebelum kata kerja dan kata sifat. AのようなB juga dapat berarti 'B seperti A'. Bentuk santai: 〜みたいな / 〜みたいに."
   },
   {
     "id": "marude-you-da",
@@ -1063,19 +1063,19 @@
         "ja": "この部屋は広くて明るくて、まるでホテルのようだ。",
         "furigana": "この{部屋|へや}は{広|ひろ}くて{明|あか}るくて、まるでホテルのようだ。",
         "en": "This room is so big and bright, it's just like a hotel.",
-        "id": "This room is so big and bright, it's just like a hotel."
+        "id": "Kamar ini sangat luas dan terang, persis seperti hotel."
       },
       {
         "ja": "久しぶりに会った友達は、まるで別人のように変わっていた。",
         "furigana": "{久|ひさ}しぶりに{会|あ}った{友達|ともだち}は、まるで{別人|べつじん}のように{変|か}わっていた。",
         "en": "My friend, whom I hadn't seen in ages, had changed so much she seemed like a different person.",
-        "id": "My friend, whom I hadn't seen in ages, had changed so much she seemed like a different person."
+        "id": "Teman yang sudah lama tidak saya temui berubah begitu banyak hingga terlihat seperti orang yang berbeda."
       },
       {
         "ja": "三月なのに、今日はまるで真夏のように暑い。",
         "furigana": "{三月|さんがつ}なのに、{今日|きょう}はまるで{真夏|まなつ}のように{暑|あつ}い。",
         "en": "It's only March, but today it's as hot as midsummer.",
-        "id": "It's only March, but today it's as hot as midsummer."
+        "id": "Sekarang baru bulan Maret, tetapi hari ini panasnya seperti pertengahan musim panas."
       }
     ],
     "tags": [
@@ -1083,9 +1083,9 @@
       "appearance"
     ],
     "notes": "まるで signals a figurative comparison: it only seems so. Casual: まるで〜みたいだ. Compare N2 〜かのようだ.",
-    "meaning_id": "seolah-olah; benar-benar seperti ...",
-    "formation_id": "まるで + Verb-plain / Noun + の + ようだ",
-    "notes_id": "まるで signals a figurative comparison: it only seems so. Casual: まるで〜みたいだ. Compare N2 〜かのようだ."
+    "meaning_id": "persis seperti; seolah-olah",
+    "formation_id": "まるで + kata kerja bentuk biasa / nomina + の + ようだ",
+    "notes_id": "まるで menandai perbandingan kiasan: sesuatu hanya tampak seperti itu. Bentuk santai: まるで〜みたいだ. Bandingkan dengan pola N2 〜かのようだ."
   },
   {
     "id": "ni-chigai-nai",
