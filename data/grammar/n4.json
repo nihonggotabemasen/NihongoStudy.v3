@@ -1087,19 +1087,19 @@
         "ja": "疲れたね。少し休もう。",
         "furigana": "{疲|つか}れたね。{少|すこ}し{休|やす}もう。",
         "en": "That was tiring, huh? Let's take a short break.",
-        "id": "That was tiring, huh? Let's take a short break."
+        "id": "Capek juga, ya? Mari istirahat sebentar."
       },
       {
         "ja": "週末、一緒に映画を見ようよ。",
         "furigana": "{週末|しゅうまつ}、{一緒|いっしょ}に{映画|えいが}を{見|み}ようよ。",
         "en": "Let's watch a movie together this weekend.",
-        "id": "Let's watch a movie together this weekend."
+        "id": "Akhir pekan ini, ayo menonton film bersama."
       },
       {
         "ja": "よし、今日から毎日日記を書こう。",
         "furigana": "よし、{今日|きょう}から{毎日|まいにち}{日記|にっき}を{書|か}こう。",
         "en": "Right, starting today I'll write in my diary every day.",
-        "id": "Right, starting today I'll write in my diary every day."
+        "id": "Baiklah, mulai hari ini saya akan menulis buku harian setiap hari."
       }
     ],
     "tags": [
@@ -1109,8 +1109,8 @@
     ],
     "notes": "Irregular: する → しよう, 来る → 来よう. The plain equivalent of 〜ましょう.",
     "meaning_id": "mari ...; akan ... (bentuk ajakan/kehendak kasual)",
-    "formation_id": "Verb-dict (Group 1: final u → o) + う / Verb-stem + よう (Group 2)",
-    "notes_id": "Irregular: する → しよう, 来る → 来よう. The plain equivalent of 〜ましょう."
+    "formation_id": "Kata kerja bentuk kamus (kelompok 1: akhiran u berubah menjadi o) + う / akar kata kerja + よう (kelompok 2)",
+    "notes_id": "Bentuk tidak beraturan: する → しよう, 来る → 来よう. Ini merupakan bentuk biasa dari 〜ましょう."
   },
   {
     "id": "you-to-omou",
@@ -1125,19 +1125,19 @@
         "ja": "今年の夏は海に行こうと思っています。",
         "furigana": "{今年|ことし}の{夏|なつ}は{海|うみ}に{行|い}こうと{思|おも}っています。",
         "en": "I'm thinking of going to the beach this summer.",
-        "id": "I'm thinking of going to the beach this summer."
+        "id": "Saya sedang berpikir untuk pergi ke pantai musim panas ini."
       },
       {
         "ja": "明日は早く起きて、公園を走ろうと思う。",
         "furigana": "{明日|あした}は{早|はや}く{起|お}きて、{公園|こうえん}を{走|はし}ろうと{思|おも}う。",
         "en": "I think I'll get up early tomorrow and go for a run in the park.",
-        "id": "I think I'll get up early tomorrow and go for a run in the park."
+        "id": "Sepertinya besok saya akan bangun pagi dan berlari di taman."
       },
       {
         "ja": "新しいパソコンを買おうと思ったけど、やめました。",
         "furigana": "{新|あたら}しいパソコンを{買|か}おうと{思|おも}ったけど、やめました。",
         "en": "I was going to buy a new computer, but I decided against it.",
-        "id": "I was going to buy a new computer, but I decided against it."
+        "id": "Awalnya saya berencana membeli komputer baru, tetapi akhirnya mengurungkan niat."
       }
     ],
     "tags": [
@@ -1145,8 +1145,8 @@
     ],
     "notes": "〜と思う often reports a decision made just now; 〜と思っている shows a plan held for some time. Softer than つもり.",
     "meaning_id": "berpikir untuk melakukan; berniat melakukan",
-    "formation_id": "Verb-volitional + と思う",
-    "notes_id": "〜と思う often reports a decision made just now; 〜と思っている shows a plan held for some time. Softer than つもり."
+    "formation_id": "Kata kerja bentuk volisional + と思う",
+    "notes_id": "〜と思う sering digunakan untuk menyampaikan keputusan yang baru saja dibuat. 〜と思っている menunjukkan rencana yang sudah dipikirkan sejak beberapa waktu. Nuansanya lebih lunak daripada つもり."
   },
   {
     "id": "e-ro",
@@ -1160,19 +1160,19 @@
         "ja": "早く起きろ！遅刻するぞ。",
         "furigana": "{早|はや}く{起|お}きろ！{遅刻|ちこく}するぞ。",
         "en": "Get up already! You'll be late.",
-        "id": "Get up already! You'll be late."
+        "id": "Cepat bangun! Nanti kamu terlambat."
       },
       {
         "ja": "危ない！止まれ！",
         "furigana": "{危|あぶ}ない！{止|と}まれ！",
         "en": "Look out! Stop!",
-        "id": "Look out! Stop!"
+        "id": "Awas! Berhenti!"
       },
       {
         "ja": "がんばれ！あと少しだ！",
         "furigana": "がんばれ！あと{少|すこ}しだ！",
         "en": "Go for it! Just a little more!",
-        "id": "Go for it! Just a little more!"
+        "id": "Ayo, semangat! Sedikit lagi!"
       }
     ],
     "tags": [
@@ -1181,8 +1181,8 @@
     ],
     "notes": "Irregular: する → しろ, 来る → 来い, くれる → くれ. Very blunt; heard mainly from men, on signs, in emergencies and in cheering (がんばれ).",
     "meaning_id": "lakukan! (bentuk perintah langsung)",
-    "formation_id": "Verb-dict (Group 1: final u → e) / Verb-stem + ろ (Group 2)",
-    "notes_id": "Irregular: する → しろ, 来る → 来い, くれる → くれ. Very blunt; heard mainly from men, on signs, in emergencies and in cheering (がんばれ)."
+    "formation_id": "Kata kerja bentuk kamus (kelompok 1: akhiran u berubah menjadi e) / akar kata kerja + ろ (kelompok 2)",
+    "notes_id": "Bentuk tidak beraturan: する → しろ, 来る → 来い, くれる → くれ. Bentuk ini sangat kasar dan tegas; sering terdengar dari laki-laki, pada papan petunjuk, keadaan darurat, atau saat memberi semangat (がんばれ)."
   },
   {
     "id": "na-prohibition",
@@ -1196,19 +1196,19 @@
         "ja": "危ないから、この川では泳ぐな。",
         "furigana": "{危|あぶ}ないから、この{川|かわ}では{泳|およ}ぐな。",
         "en": "It's dangerous, so don't swim in this river.",
-        "id": "It's dangerous, so don't swim in this river."
+        "id": "Berbahaya, jadi jangan berenang di sungai ini."
       },
       {
         "ja": "もう泣くな。大丈夫だよ。",
         "furigana": "もう{泣|な}くな。{大丈夫|だいじょうぶ}だよ。",
         "en": "Don't cry anymore. It's all right.",
-        "id": "Don't cry anymore. It's all right."
+        "id": "Jangan menangis lagi. Tidak apa-apa."
       },
       {
         "ja": "壁に「ここにごみを捨てるな」と書いてある。",
         "furigana": "{壁|かべ}に「ここにごみを{捨|す}てるな」と{書|か}いてある。",
         "en": "It says \"Don't dump garbage here\" on the wall.",
-        "id": "It says \"Don't dump garbage here\" on the wall."
+        "id": "Di dinding tertulis, 'Dilarang membuang sampah di sini'."
       }
     ],
     "tags": [
@@ -1217,8 +1217,8 @@
     ],
     "notes": "Very strong and blunt. Do not confuse it with the sentence-ending な that expresses feeling (いいな).",
     "meaning_id": "jangan! (larangan tegas)",
-    "formation_id": "Verb-dict + な",
-    "notes_id": "Very strong and blunt. Do not confuse it with the sentence-ending な that expresses feeling (いいな)."
+    "formation_id": "Kata kerja bentuk kamus + な",
+    "notes_id": "Larangan yang sangat kuat dan kasar. Jangan tertukar dengan な di akhir kalimat yang menyatakan perasaan, misalnya いいな."
   },
   {
     "id": "nasai",
@@ -1232,19 +1232,19 @@
         "ja": "もう九時よ。早く寝なさい。",
         "furigana": "もう{九|く}{時|じ}よ。{早|はや}く{寝|ね}なさい。",
         "en": "It's already nine. Go to bed now.",
-        "id": "It's already nine. Go to bed now."
+        "id": "Sekarang sudah pukul sembilan. Cepat tidur."
       },
       {
         "ja": "次の文を読んで、質問に答えなさい。",
         "furigana": "{次|つぎ}の{文|ぶん}を{読|よ}んで、{質問|しつもん}に{答|こた}えなさい。",
         "en": "Read the following passage and answer the questions.",
-        "id": "Read the following passage and answer the questions."
+        "id": "Bacalah teks berikut, lalu jawablah pertanyaannya."
       },
       {
         "ja": "ご飯の前に手を洗いなさい。",
         "furigana": "ご{飯|はん}の{前|まえ}に{手|て}を{洗|あら}いなさい。",
         "en": "Wash your hands before eating.",
-        "id": "Wash your hands before eating."
+        "id": "Cucilah tangan sebelum makan."
       }
     ],
     "tags": [
@@ -1252,8 +1252,8 @@
     ],
     "notes": "Softer than the imperative form but still a firm instruction; used by parents, teachers and in exam directions, never toward superiors.",
     "meaning_id": "lakukan ... (perintah atau instruksi dari orang tua/guru)",
-    "formation_id": "Verb-stem + なさい",
-    "notes_id": "Softer than the imperative form but still a firm instruction; used by parents, teachers and in exam directions, never toward superiors."
+    "formation_id": "Akar kata kerja + なさい",
+    "notes_id": "Lebih lunak daripada bentuk perintah langsung, tetapi tetap merupakan instruksi tegas. Digunakan oleh orang tua, guru, dan dalam petunjuk ujian; tidak digunakan kepada atasan."
   },
   {
     "id": "ba",
@@ -1267,19 +1267,19 @@
         "ja": "この道をまっすぐ行けば、駅に着きます。",
         "furigana": "この{道|みち}をまっすぐ{行|い}けば、{駅|えき}に{着|つ}きます。",
         "en": "If you go straight along this road, you'll reach the station.",
-        "id": "If you go straight along this road, you'll reach the station."
+        "id": "Jika berjalan lurus mengikuti jalan ini, kamu akan sampai di stasiun."
       },
       {
         "ja": "安ければ、買いたいです。",
         "furigana": "{安|やす}ければ、{買|か}いたいです。",
         "en": "If it's cheap, I'd like to buy it.",
-        "id": "If it's cheap, I'd like to buy it."
+        "id": "Jika harganya murah, saya ingin membelinya."
       },
       {
         "ja": "分からないことがあれば、いつでも聞いてください。",
         "furigana": "{分|わ}からないことがあれば、いつでも{聞|き}いてください。",
         "en": "If there's anything you don't understand, feel free to ask anytime.",
-        "id": "If there's anything you don't understand, feel free to ask anytime."
+        "id": "Jika ada sesuatu yang tidak kamu pahami, jangan ragu untuk bertanya kapan saja."
       }
     ],
     "tags": [
@@ -1287,8 +1287,8 @@
     ],
     "notes": "Focuses on the condition needed for a result. When the main clause is a request or invitation, たら is usually more natural unless the ば-clause is a state (ある, いる, adjectives).",
     "meaning_id": "jika; apabila",
-    "formation_id": "Verb-ba / i-Adj stem + ければ / na-Adj + なら / Noun + なら",
-    "notes_id": "Focuses on the condition needed for a result. When the main clause is a request or invitation, たら is usually more natural unless the ば-clause is a state (ある, いる, adjectives)."
+    "formation_id": "Kata kerja bentuk ば / akar kata sifat-i + ければ / kata sifat-na + なら / nomina + なら",
+    "notes_id": "Menekankan syarat yang diperlukan agar suatu hasil terjadi. Jika klausa utama berupa permintaan atau ajakan, たら biasanya lebih alami, kecuali klausa ば menyatakan keadaan seperti ある, いる, atau kata sifat."
   },
   {
     "id": "tara",
@@ -1302,19 +1302,19 @@
         "ja": "駅に着いたら、電話してください。",
         "furigana": "{駅|えき}に{着|つ}いたら、{電話|でんわ}してください。",
         "en": "Please call me when you get to the station.",
-        "id": "Please call me when you get to the station."
+        "id": "Tolong telepon saya ketika sudah sampai di stasiun."
       },
       {
         "ja": "もし明日雨だったら、家で映画を見よう。",
         "furigana": "もし{明日|あした}{雨|あめ}だったら、{家|いえ}で{映画|えいが}を{見|み}よう。",
         "en": "If it rains tomorrow, let's watch a movie at home.",
-        "id": "If it rains tomorrow, let's watch a movie at home."
+        "id": "Jika besok hujan, mari menonton film di rumah."
       },
       {
         "ja": "暑かったら、窓を開けてもいいですよ。",
         "furigana": "{暑|あつ}かったら、{窓|まど}を{開|あ}けてもいいですよ。",
         "en": "If you're hot, feel free to open the window.",
-        "id": "If you're hot, feel free to open the window."
+        "id": "Jika kamu kepanasan, silakan buka jendela."
       }
     ],
     "tags": [
@@ -1323,8 +1323,8 @@
     ],
     "notes": "The most versatile conditional and very common in speech. With events certain to happen it means 'when/after'.",
     "meaning_id": "jika; ketika; setelah",
-    "formation_id": "Verb-ta + ら / i-Adj stem + かったら / na-Adj + だったら / Noun + だったら",
-    "notes_id": "The most versatile conditional and very common in speech. With events certain to happen it means 'when/after'."
+    "formation_id": "Kata kerja bentuk た + ら / akar kata sifat-i + かったら / kata sifat-na + だったら / nomina + だったら",
+    "notes_id": "Bentuk pengandaian yang paling serbaguna dan sangat umum dalam percakapan. Untuk peristiwa yang pasti terjadi, artinya menjadi 'ketika/setelah'."
   },
   {
     "id": "nara",
@@ -1338,19 +1338,19 @@
         "ja": "京都へ行くなら、秋がいいですよ。",
         "furigana": "{京都|きょうと}へ{行|い}くなら、{秋|あき}がいいですよ。",
         "en": "If you're going to Kyoto, autumn is a good time.",
-        "id": "If you're going to Kyoto, autumn is a good time."
+        "id": "Jika kamu akan pergi ke Kyoto, musim gugur adalah waktu yang tepat."
       },
       {
         "ja": "パソコンのことなら、兄に聞くといいよ。",
         "furigana": "パソコンのことなら、{兄|あに}に{聞|き}くといいよ。",
         "en": "If it's about computers, you should ask my older brother.",
-        "id": "If it's about computers, you should ask my older brother."
+        "id": "Kalau soal komputer, sebaiknya kamu bertanya kepada kakak laki-laki saya."
       },
       {
         "ja": "そんなに眠いなら、今日は早く寝たら？",
         "furigana": "そんなに{眠|ねむ}いなら、{今日|きょう}は{早|はや}く{寝|ね}たら？",
         "en": "If you're that sleepy, why not go to bed early today?",
-        "id": "If you're that sleepy, why not go to bed early today?"
+        "id": "Kalau kamu mengantuk sekali, bagaimana kalau tidur lebih awal hari ini?"
       }
     ],
     "tags": [
@@ -1359,8 +1359,8 @@
     ],
     "notes": "Takes up what the listener said or a situation assumed to be true, then gives advice or an opinion. Unlike たら, the main action can come before the なら-clause.",
     "meaning_id": "jika memang; kalau berbicara tentang ...",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + なら",
-    "notes_id": "Takes up what the listener said or a situation assumed to be true, then gives advice or an opinion. Unlike たら, the main action can come before the なら-clause."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + なら",
+    "notes_id": "Mengangkat hal yang dikatakan lawan bicara atau situasi yang dianggap benar, lalu memberikan saran atau pendapat. Berbeda dengan たら, tindakan utama dapat terjadi sebelum klausa なら."
   },
   {
     "id": "to",
@@ -1374,19 +1374,19 @@
         "ja": "このボタンを押すと、お茶が出ます。",
         "furigana": "このボタンを{押|お}すと、お{茶|ちゃ}が{出|で}ます。",
         "en": "When you press this button, tea comes out.",
-        "id": "When you press this button, tea comes out."
+        "id": "Jika tombol ini ditekan, teh akan keluar."
       },
       {
         "ja": "春になると、桜が咲きます。",
         "furigana": "{春|はる}になると、{桜|さくら}が{咲|さ}きます。",
         "en": "When spring comes, the cherry blossoms bloom.",
-        "id": "When spring comes, the cherry blossoms bloom."
+        "id": "Ketika musim semi tiba, bunga sakura bermekaran."
       },
       {
         "ja": "この道を右に曲がると、左に郵便局があります。",
         "furigana": "この{道|みち}を{右|みぎ}に{曲|ま}がると、{左|ひだり}に{郵便|ゆうびん}{局|きょく}があります。",
         "en": "If you turn right on this road, there's a post office on the left.",
-        "id": "If you turn right on this road, there's a post office on the left."
+        "id": "Jika belok kanan di jalan ini, ada kantor pos di sebelah kiri."
       }
     ],
     "tags": [
@@ -1394,8 +1394,8 @@
     ],
     "notes": "For natural results, how machines work, directions and habits. The main clause cannot be a request, wish or invitation.",
     "meaning_id": "ketika; jika; setiap kali (hasil yang alami atau otomatis)",
-    "formation_id": "Verb-dict / Verb-nai / i-Adj + と / na-Adj + だ + と / Noun + だ + と",
-    "notes_id": "For natural results, how machines work, directions and habits. The main clause cannot be a request, wish or invitation."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない / kata sifat-i + と / kata sifat-na + だ + と / nomina + だ + と",
+    "notes_id": "Digunakan untuk hasil yang terjadi secara alami, cara kerja mesin, petunjuk arah, dan kebiasaan. Klausa utama tidak dapat berupa permintaan, keinginan, atau ajakan."
   },
   {
     "id": "te-mo-de-mo",
@@ -1409,19 +1409,19 @@
         "ja": "雨が降っても、試合はあります。",
         "furigana": "{雨|あめ}が{降|ふ}っても、{試合|しあい}はあります。",
         "en": "Even if it rains, the game will go ahead.",
-        "id": "Even if it rains, the game will go ahead."
+        "id": "Meskipun hujan, pertandingan akan tetap berlangsung."
       },
       {
         "ja": "いくら練習しても、なかなか上手になりません。",
         "furigana": "いくら{練習|れんしゅう}しても、なかなか{上手|じょうず}になりません。",
         "en": "No matter how much I practice, I just don't get any better.",
-        "id": "No matter how much I practice, I just don't get any better."
+        "id": "Seberapa banyak pun saya berlatih, kemampuan saya tetap tidak meningkat."
       },
       {
         "ja": "日曜日でも、この店は開いています。",
         "furigana": "{日曜日|にちようび}でも、この{店|みせ}は{開|あ}いています。",
         "en": "This shop is open even on Sundays.",
-        "id": "This shop is open even on Sundays."
+        "id": "Toko ini tetap buka bahkan pada hari Minggu."
       }
     ],
     "tags": [
@@ -1430,8 +1430,8 @@
     ],
     "notes": "With question words or いくら it means 'no matter ...' (何を食べても, いくら待っても).",
     "meaning_id": "meskipun; sekalipun",
-    "formation_id": "Verb-te + も / i-Adj-ku + ても / na-Adj + でも / Noun + でも",
-    "notes_id": "With question words or いくら it means 'no matter ...' (何を食べても, いくら待っても)."
+    "formation_id": "Kata kerja bentuk て + も / kata sifat-i bentuk く + ても / kata sifat-na + でも / nomina + でも",
+    "notes_id": "Jika digunakan bersama kata tanya atau いくら, artinya menjadi 'tidak peduli ...', misalnya 何を食べても (apa pun yang dimakan) dan いくら待っても (seberapa lama pun menunggu)."
   },
   {
     "id": "noni-although",
