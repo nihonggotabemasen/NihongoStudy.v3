@@ -2157,19 +2157,19 @@
         "ja": "この映画はきっと人気が出ると思う。",
         "furigana": "この{映画|えいが}はきっと{人気|にんき}が{出|で}ると{思|おも}う。",
         "en": "I'm sure this movie will become popular.",
-        "id": "I'm sure this movie will become popular."
+        "id": "Saya yakin film ini akan menjadi populer."
       },
       {
         "ja": "彼女は今日は来ないと思います。",
         "furigana": "{彼女|かのじょ}は{今日|きょう}は{来|こ}ないと{思|おも}います。",
         "en": "I don't think she's coming today.",
-        "id": "I don't think she's coming today."
+        "id": "Saya rasa dia tidak akan datang hari ini."
       },
       {
         "ja": "日本の電車はとても便利だと思います。",
         "furigana": "{日本|にほん}の{電車|でんしゃ}はとても{便利|べんり}だと{思|おも}います。",
         "en": "I think trains in Japan are very convenient.",
-        "id": "I think trains in Japan are very convenient."
+        "id": "Menurut saya, kereta di Jepang sangat praktis."
       }
     ],
     "tags": [
@@ -2178,8 +2178,8 @@
     ],
     "notes": "Japanese usually negates the quoted clause (来ないと思う) rather than 思う. For another person's opinion, use 〜と思っている.",
     "meaning_id": "berpikir bahwa; menurut saya",
-    "formation_id": "Verb-plain / i-Adj + と思う / na-Adj + だ + と思う / Noun + だ + と思う",
-    "notes_id": "Japanese usually negates the quoted clause (来ないと思う) rather than 思う. For another person's opinion, use 〜と思っている."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + と思う / kata sifat-na + だ + と思う / nomina + だ + と思う",
+    "notes_id": "Dalam bahasa Jepang, bentuk negatif biasanya diterapkan pada klausa yang dikutip (来ないと思う), bukan pada 思う. Untuk menyampaikan pendapat orang lain, gunakan 〜と思っている."
   },
   {
     "id": "to-iu-say",
@@ -2194,19 +2194,19 @@
         "ja": "先生は「明日はテストがあります」と言いました。",
         "furigana": "{先生|せんせい}は「{明日|あした}はテストがあります」と{言|い}いました。",
         "en": "The teacher said, \"There's a test tomorrow.\"",
-        "id": "The teacher said, \"There's a test tomorrow.\""
+        "id": "Guru berkata, 'Besok ada ujian.'"
       },
       {
         "ja": "兄は今晩、帰りが遅くなると言っていた。",
         "furigana": "{兄|あに}は{今晩|こんばん}、{帰|かえ}りが{遅|おそ}くなると{言|い}っていた。",
         "en": "My older brother said he'd be home late tonight.",
-        "id": "My older brother said he'd be home late tonight."
+        "id": "Kakak laki-laki saya berkata bahwa malam ini dia akan pulang terlambat."
       },
       {
         "ja": "日本では食べる前に「いただきます」と言います。",
         "furigana": "{日本|にほん}では{食|た}べる{前|まえ}に「いただきます」と{言|い}います。",
         "en": "In Japan, people say \"itadakimasu\" before eating.",
-        "id": "In Japan, people say \"itadakimasu\" before eating."
+        "id": "Di Jepang, orang mengatakan 'itadakimasu' sebelum makan."
       }
     ],
     "tags": [
@@ -2214,8 +2214,8 @@
     ],
     "notes": "Direct quotes go inside 「」; indirect quotes use plain forms. 〜と言っていた is common when passing on what someone said.",
     "meaning_id": "mengatakan bahwa; berkata",
-    "formation_id": "「Sentence」 + と言う / Sentence (plain) + と言う",
-    "notes_id": "Direct quotes go inside 「」; indirect quotes use plain forms. 〜と言っていた is common when passing on what someone said."
+    "formation_id": "「Kalimat」 + と言う / kalimat bentuk biasa + と言う",
+    "notes_id": "Kutipan langsung ditulis di dalam tanda 「」, sedangkan kutipan tidak langsung menggunakan bentuk biasa. 〜と言っていた umum digunakan untuk menyampaikan kembali perkataan seseorang."
   },
   {
     "id": "shika-nai",
@@ -2229,19 +2229,19 @@
         "ja": "財布に五百円しかない。",
         "furigana": "{財布|さいふ}に{五|ご}{百|ひゃく}{円|えん}しかない。",
         "en": "I only have 500 yen in my wallet.",
-        "id": "I only have 500 yen in my wallet."
+        "id": "Di dompet saya hanya ada 500 yen."
       },
       {
         "ja": "このことは、あなたにしか話していません。",
         "furigana": "このことは、あなたにしか{話|はな}していません。",
         "en": "I haven't told anyone but you about this.",
-        "id": "I haven't told anyone but you about this."
+        "id": "Saya belum menceritakan hal ini kepada siapa pun selain kamu."
       },
       {
         "ja": "朝はコーヒーしか飲みません。",
         "furigana": "{朝|あさ}はコーヒーしか{飲|の}みません。",
         "en": "I only drink coffee in the morning.",
-        "id": "I only drink coffee in the morning."
+        "id": "Saya hanya minum kopi pada pagi hari."
       }
     ],
     "tags": [
@@ -2250,8 +2250,8 @@
     ],
     "notes": "Always paired with a negative verb. Compared with だけ, it stresses that the amount is small or not enough.",
     "meaning_id": "hanya; tidak ada selain (selalu bersama bentuk negatif)",
-    "formation_id": "Noun + しか + Verb-nai",
-    "notes_id": "Always paired with a negative verb. Compared with だけ, it stresses that the amount is small or not enough."
+    "formation_id": "Nomina + しか + kata kerja bentuk ない",
+    "notes_id": "Selalu dipasangkan dengan kata kerja bentuk negatif. Dibandingkan だけ, pola ini lebih menekankan bahwa jumlahnya sedikit atau tidak mencukupi."
   },
   {
     "id": "bakari",
@@ -2265,19 +2265,19 @@
         "ja": "弟は肉ばかり食べて、野菜を食べない。",
         "furigana": "{弟|おとうと}は{肉|にく}ばかり{食|た}べて、{野菜|やさい}を{食|た}べない。",
         "en": "My little brother eats nothing but meat and won't touch vegetables.",
-        "id": "My little brother eats nothing but meat and won't touch vegetables."
+        "id": "Adik laki-laki saya hanya makan daging dan tidak mau menyentuh sayuran."
       },
       {
         "ja": "このクラスは女の子ばかりだ。",
         "furigana": "このクラスは{女|おんな}の{子|こ}ばかりだ。",
         "en": "This class is all girls.",
-        "id": "This class is all girls."
+        "id": "Kelas ini semuanya perempuan."
       },
       {
         "ja": "最近は雨の日ばかりで、洗濯ができない。",
         "furigana": "{最近|さいきん}は{雨|あめ}の{日|ひ}ばかりで、{洗濯|せんたく}ができない。",
         "en": "It's been nothing but rainy days lately, so I can't do the laundry.",
-        "id": "It's been nothing but rainy days lately, so I can't do the laundry."
+        "id": "Akhir-akhir ini hujan terus, jadi saya tidak bisa mencuci pakaian."
       }
     ],
     "tags": [
@@ -2286,8 +2286,8 @@
     ],
     "notes": "Often implies there is too much of one thing. 〜てばかりいる (N3) and 〜たばかり ('just did') are separate points.",
     "meaning_id": "hanya; melulu; tidak melakukan hal lain selain ...",
-    "formation_id": "Noun + ばかり",
-    "notes_id": "Often implies there is too much of one thing. 〜てばかりいる (N3) and 〜たばかり ('just did') are separate points."
+    "formation_id": "Nomina + ばかり",
+    "notes_id": "Sering menyiratkan bahwa sesuatu dilakukan atau terdapat dalam jumlah berlebihan. 〜てばかりいる (materi N3) dan 〜たばかり ('baru saja melakukan') merupakan materi yang berbeda."
   },
   {
     "id": "ta-bakari",
@@ -2301,19 +2301,19 @@
         "ja": "日本に来たばかりなので、まだ日本語がよく分かりません。",
         "furigana": "{日本|にほん}に{来|き}たばかりなので、まだ{日本語|にほんご}がよく{分|わ}かりません。",
         "en": "I've only just come to Japan, so I don't understand Japanese well yet.",
-        "id": "I've only just come to Japan, so I don't understand Japanese well yet."
+        "id": "Saya baru saja datang ke Jepang, jadi belum terlalu memahami bahasa Jepang."
       },
       {
         "ja": "さっき昼ご飯を食べたばかりだから、おなかがいっぱいだ。",
         "furigana": "さっき{昼|ひる}ご{飯|はん}を{食|た}べたばかりだから、おなかがいっぱいだ。",
         "en": "I just had lunch, so I'm full.",
-        "id": "I just had lunch, so I'm full."
+        "id": "Saya baru saja makan siang, jadi sudah kenyang."
       },
       {
         "ja": "買ったばかりの傘をなくしてしまった。",
         "furigana": "{買|か}ったばかりの{傘|かさ}をなくしてしまった。",
         "en": "I lost the umbrella I had just bought.",
-        "id": "I lost the umbrella I had just bought."
+        "id": "Saya kehilangan payung yang baru saja saya beli."
       }
     ],
     "tags": [
@@ -2322,8 +2322,8 @@
     ],
     "notes": "Shows the speaker feels little time has passed, even if it was weeks ago. 〜たところ refers to only moments ago.",
     "meaning_id": "baru saja selesai melakukan",
-    "formation_id": "Verb-ta + ばかり",
-    "notes_id": "Shows the speaker feels little time has passed, even if it was weeks ago. 〜たところ refers to only moments ago."
+    "formation_id": "Kata kerja bentuk た + ばかり",
+    "notes_id": "Menunjukkan bahwa menurut perasaan pembicara, belum banyak waktu berlalu sejak tindakan dilakukan, meskipun sebenarnya mungkin sudah beberapa minggu. 〜たところ merujuk pada sesuatu yang baru saja terjadi beberapa saat lalu."
   },
   {
     "id": "tokoro-da",
@@ -2337,19 +2337,19 @@
         "ja": "今から出かけるところです。",
         "furigana": "{今|いま}から{出|で}かけるところです。",
         "en": "I'm just about to go out.",
-        "id": "I'm just about to go out."
+        "id": "Saya baru akan pergi keluar."
       },
       {
         "ja": "今、晩ご飯を作っているところだから、後で電話するね。",
         "furigana": "{今|いま}、{晩|ばん}ご{飯|はん}を{作|つく}っているところだから、{後|あと}で{電話|でんわ}するね。",
         "en": "I'm in the middle of making dinner, so I'll call you later.",
-        "id": "I'm in the middle of making dinner, so I'll call you later."
+        "id": "Saya sedang memasak makan malam, jadi nanti saya telepon."
       },
       {
         "ja": "ちょうど今、駅に着いたところです。",
         "furigana": "ちょうど{今|いま}、{駅|えき}に{着|つ}いたところです。",
         "en": "I've just this moment arrived at the station.",
-        "id": "I've just this moment arrived at the station."
+        "id": "Saya baru saja tiba di stasiun."
       }
     ],
     "tags": [
@@ -2358,8 +2358,8 @@
     ],
     "notes": "Dictionary form: about to. 〜ているところ: in the middle of. 〜たところ: just finished. It pinpoints the stage of an action.",
     "meaning_id": "baru akan; sedang; baru saja melakukan",
-    "formation_id": "Verb-dict / Verb-te + いる / Verb-ta + ところだ",
-    "notes_id": "Dictionary form: about to. 〜ているところ: in the middle of. 〜たところ: just finished. It pinpoints the stage of an action."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk て + いる / kata kerja bentuk た + ところだ",
+    "notes_id": "Bentuk kamus: akan segera melakukan. 〜ているところ: sedang melakukan. 〜たところ: baru saja selesai melakukan. Pola ini menunjukkan tahap suatu tindakan secara spesifik."
   },
   {
     "id": "yasui-nikui",
@@ -2373,19 +2373,19 @@
         "ja": "このペンは書きやすいです。",
         "furigana": "このペンは{書|か}きやすいです。",
         "en": "This pen is easy to write with.",
-        "id": "This pen is easy to write with."
+        "id": "Pulpen ini mudah digunakan untuk menulis."
       },
       {
         "ja": "先生の説明は分かりやすい。",
         "furigana": "{先生|せんせい}の{説明|せつめい}は{分|わ}かりやすい。",
         "en": "The teacher's explanations are easy to understand.",
-        "id": "The teacher's explanations are easy to understand."
+        "id": "Penjelasan guru mudah dipahami."
       },
       {
         "ja": "この魚は骨が多くて食べにくい。",
         "furigana": "この{魚|さかな}は{骨|ほね}が{多|おお}くて{食|た}べにくい。",
         "en": "This fish has a lot of bones, so it's hard to eat.",
-        "id": "This fish has a lot of bones, so it's hard to eat."
+        "id": "Ikan ini memiliki banyak duri, jadi sulit dimakan."
       }
     ],
     "tags": [
@@ -2394,8 +2394,8 @@
     ],
     "notes": "Both conjugate like i-adjectives. やすい can also mean 'tends to' (この服は汚れやすい).",
     "meaning_id": "mudah dilakukan; sulit dilakukan",
-    "formation_id": "Verb-stem + やすい / Verb-stem + にくい",
-    "notes_id": "Both conjugate like i-adjectives. やすい can also mean 'tends to' (この服は汚れやすい)."
+    "formation_id": "Akar kata kerja + やすい / akar kata kerja + にくい",
+    "notes_id": "Keduanya berubah bentuk seperti kata sifat-i. やすい juga dapat berarti 'cenderung mudah mengalami sesuatu', misalnya この服は汚れやすい (pakaian ini mudah kotor)."
   },
   {
     "id": "hajimeru-owaru-tsuzukeru",
@@ -2410,19 +2410,19 @@
         "ja": "去年からギターを習い始めました。",
         "furigana": "{去年|きょねん}からギターを{習|なら}い{始|はじ}めました。",
         "en": "I started learning guitar last year.",
-        "id": "I started learning guitar last year."
+        "id": "Saya mulai belajar gitar tahun lalu."
       },
       {
         "ja": "その本、読み終わったら貸してくれない？",
         "furigana": "その{本|ほん}、{読|よ}み{終|お}わったら{貸|か}してくれない？",
         "en": "When you finish reading that book, could you lend it to me?",
-        "id": "When you finish reading that book, could you lend it to me?"
+        "id": "Setelah selesai membaca buku itu, bisakah kamu meminjamkannya kepada saya?"
       },
       {
         "ja": "三時間も歩き続けて、足が痛くなった。",
         "furigana": "{三|さん}{時間|じかん}も{歩|ある}き{続|つづ}けて、{足|あし}が{痛|いた}くなった。",
         "en": "My feet started to hurt after walking for three hours straight.",
-        "id": "My feet started to hurt after walking for three hours straight."
+        "id": "Kaki saya mulai terasa sakit setelah berjalan selama tiga jam tanpa henti."
       }
     ],
     "tags": [
@@ -2431,8 +2431,8 @@
     ],
     "notes": "〜終わる is used with actions that have a clear end (読む, 食べる, 書く). 〜終える is a more formal alternative.",
     "meaning_id": "mulai melakukan; selesai melakukan; terus melakukan",
-    "formation_id": "Verb-stem + 始める / Verb-stem + 終わる / Verb-stem + 続ける",
-    "notes_id": "〜終わる is used with actions that have a clear end (読む, 食べる, 書く). 〜終える is a more formal alternative."
+    "formation_id": "Akar kata kerja + 始める / akar kata kerja + 終わる / akar kata kerja + 続ける",
+    "notes_id": "〜終わる digunakan bersama tindakan yang memiliki akhir yang jelas, seperti 読む (membaca), 食べる (makan), dan 書く (menulis). 〜終える merupakan alternatif yang lebih formal."
   },
   {
     "id": "dasu",
@@ -2447,13 +2447,13 @@
         "ja": "赤ちゃんが急に泣き出した。",
         "furigana": "{赤|あか}ちゃんが{急|きゅう}に{泣|な}き{出|だ}した。",
         "en": "The baby suddenly burst out crying.",
-        "id": "The baby suddenly burst out crying."
+        "id": "Bayi itu tiba-tiba mulai menangis keras."
       },
       {
         "ja": "さっきまで晴れていたのに、急に雨が降り出した。",
         "furigana": "さっきまで{晴|は}れていたのに、{急|きゅう}に{雨|あめ}が{降|ふ}り{出|だ}した。",
         "en": "It was sunny until a moment ago, but suddenly it started to rain.",
-        "id": "It was sunny until a moment ago, but suddenly it started to rain."
+        "id": "Tadi cuacanya cerah, tetapi tiba-tiba mulai turun hujan."
       }
     ],
     "tags": [
@@ -2462,8 +2462,8 @@
     ],
     "notes": "Implies a sudden, often uncontrolled start. Unlike 〜始める, it is not used for planned actions or in requests.",
     "meaning_id": "tiba-tiba mulai; mendadak melakukan",
-    "formation_id": "Verb-stem + 出す",
-    "notes_id": "Implies a sudden, often uncontrolled start. Unlike 〜始める, it is not used for planned actions or in requests."
+    "formation_id": "Akar kata kerja + 出す",
+    "notes_id": "Menyiratkan bahwa suatu tindakan dimulai secara tiba-tiba dan sering kali tidak terkendali. Berbeda dengan 〜始める, pola ini tidak digunakan untuk tindakan yang direncanakan atau dalam permintaan."
   },
   {
     "id": "hodo-nai",
@@ -2477,19 +2477,19 @@
         "ja": "今年の夏は去年ほど暑くない。",
         "furigana": "{今年|ことし}の{夏|なつ}は{去年|きょねん}ほど{暑|あつ}くない。",
         "en": "This summer isn't as hot as last year.",
-        "id": "This summer isn't as hot as last year."
+        "id": "Musim panas tahun ini tidak sepanas tahun lalu."
       },
       {
         "ja": "私の町は東京ほどにぎやかではありません。",
         "furigana": "{私|わたし}の{町|まち}は{東京|とうきょう}ほどにぎやかではありません。",
         "en": "My town isn't as lively as Tokyo.",
-        "id": "My town isn't as lively as Tokyo."
+        "id": "Kota saya tidak seramai Tokyo."
       },
       {
         "ja": "テストは思ったほど難しくなかった。",
         "furigana": "テストは{思|おも}ったほど{難|むずか}しくなかった。",
         "en": "The test wasn't as hard as I'd expected.",
-        "id": "The test wasn't as hard as I'd expected."
+        "id": "Ujian itu tidak sesulit yang saya bayangkan."
       }
     ],
     "tags": [
@@ -2498,8 +2498,8 @@
     ],
     "notes": "The item before ほど is the standard of comparison. Always followed by a negative.",
     "meaning_id": "tidak se ...; tidak sampai tingkat ...",
-    "formation_id": "Noun / Verb-plain + ほど + i-Adj-ku + ない / na-Adj + ではない",
-    "notes_id": "The item before ほど is the standard of comparison. Always followed by a negative."
+    "formation_id": "Nomina / kata kerja bentuk biasa + ほど + kata sifat-i bentuk く + ない / kata sifat-na + ではない",
+    "notes_id": "Hal yang muncul sebelum ほど menjadi standar perbandingan. Klausa ini selalu diikuti bentuk negatif."
   },
   {
     "id": "nakanaka-nai",
