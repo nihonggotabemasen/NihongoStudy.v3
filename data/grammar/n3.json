@@ -11,19 +11,19 @@
         "ja": "三年も中国に住んでいたんですか。だから中国語が上手なわけですね。",
         "furigana": "{三|さん}{年|ねん}も{中国|ちゅうごく}に{住|す}んでいたんですか。だから{中国|ちゅうごく}{語|ご}が{上手|じょうず}なわけですね。",
         "en": "You lived in China for three years? That's why your Chinese is so good.",
-        "id": "You lived in China for three years? That's why your Chinese is so good."
+        "id": "Kamu tinggal di Tiongkok selama tiga tahun? Pantas saja bahasa Mandarinmu sangat bagus."
       },
       {
         "ja": "窓が全部開いている。どうりで寒いわけだ。",
         "furigana": "{窓|まど}が{全部|ぜんぶ}{開|あ}いている。どうりで{寒|さむ}いわけだ。",
         "en": "All the windows are open. No wonder it's cold.",
-        "id": "All the windows are open. No wonder it's cold."
+        "id": "Semua jendela terbuka. Tidak heran udara terasa dingin."
       },
       {
         "ja": "この本は三百ページだから、一日に二十ページ読めば、十五日で読み終わるわけだ。",
         "furigana": "この{本|ほん}は{三百|さんびゃく}ページだから、{一|いち}{日|にち}に{二|に}{十|じゅう}ページ{読|よ}めば、{十|じゅう}{五|ご}{日|にち}で{読|よ}み{終|お}わるわけだ。",
         "en": "This book has 300 pages, so if I read twenty pages a day, that means I'll finish it in fifteen days.",
-        "id": "This book has 300 pages, so if I read twenty pages a day, that means I'll finish it in fifteen days."
+        "id": "Buku ini memiliki 300 halaman. Jika saya membaca 20 halaman sehari, berarti saya akan menyelesaikannya dalam 15 hari."
       }
     ],
     "tags": [
@@ -31,9 +31,9 @@
       "result"
     ],
     "notes": "States a conclusion that follows naturally from known facts, often with a feeling of 'now I understand'. Often preceded by だから, それで or どうりで.",
-    "meaning_id": "pantas saja; tidak heran; berarti bahwa",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + という + わけだ",
-    "notes_id": "States a conclusion that follows naturally from known facts, often with a feeling of 'now I understand'. Often preceded by だから, それで or どうりで."
+    "meaning_id": "pantas saja; tidak heran; jadi itulah sebabnya",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + という + わけだ",
+    "notes_id": "Menyatakan kesimpulan yang secara wajar diperoleh dari fakta yang diketahui, sering disertai perasaan 'sekarang saya mengerti'. Sering didahului だから, それで, atau どうりで."
   },
   {
     "id": "wake-de-wa-nai",
@@ -47,19 +47,19 @@
         "ja": "料理が嫌いなわけではないが、毎日作る時間がない。",
         "furigana": "{料理|りょうり}が{嫌|きら}いなわけではないが、{毎日|まいにち}{作|つく}る{時間|じかん}がない。",
         "en": "It's not that I dislike cooking, but I don't have time to cook every day.",
-        "id": "It's not that I dislike cooking, but I don't have time to cook every day."
+        "id": "Bukan berarti saya tidak suka memasak, tetapi saya tidak punya waktu untuk memasak setiap hari."
       },
       {
         "ja": "値段が高ければおいしいというわけではない。",
         "furigana": "{値段|ねだん}が{高|たか}ければおいしいというわけではない。",
         "en": "Just because something is expensive doesn't mean it tastes good.",
-        "id": "Just because something is expensive doesn't mean it tastes good."
+        "id": "Sesuatu yang mahal bukan berarti rasanya enak."
       },
       {
         "ja": "全然分からないわけではありませんが、もう少しゆっくり話していただけますか。",
         "furigana": "{全然|ぜんぜん}{分|わ}からないわけではありませんが、もう{少|すこ}しゆっくり{話|はな}していただけますか。",
         "en": "It's not that I don't understand at all, but could you speak a little more slowly?",
-        "id": "It's not that I don't understand at all, but could you speak a little more slowly?"
+        "id": "Bukan berarti saya sama sekali tidak mengerti, tetapi bisakah Anda berbicara sedikit lebih pelan?"
       }
     ],
     "tags": [
@@ -67,9 +67,9 @@
       "concession"
     ],
     "notes": "A partial or soft denial of what the listener might assume. Often with いつも, 全部 or 必ずしも. Not the same as 〜わけがない, which flatly rules something out.",
-    "meaning_id": "bukan berarti bahwa; tidak selalu",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + という + わけではない",
-    "notes_id": "A partial or soft denial of what the listener might assume. Often with いつも, 全部 or 必ずしも. Not the same as 〜わけがない, which flatly rules something out."
+    "meaning_id": "bukan berarti; tidak selalu; bukan berarti bahwa",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + という + わけではない",
+    "notes_id": "Penyangkalan sebagian atau secara halus terhadap kesimpulan yang mungkin dibuat lawan bicara. Sering digunakan bersama いつも, 全部, atau 必ずしも. Berbeda dari 〜わけがない yang menyangkal sesuatu secara tegas."
   },
   {
     "id": "wake-ga-nai",
@@ -83,19 +83,19 @@
         "ja": "こんなに練習したんだから、負けるわけがない。",
         "furigana": "こんなに{練習|れんしゅう}したんだから、{負|ま}けるわけがない。",
         "en": "We've practiced this hard, so there's no way we'll lose.",
-        "id": "We've practiced this hard, so there's no way we'll lose."
+        "id": "Kita sudah berlatih sekeras ini, jadi tidak mungkin kita kalah."
       },
       {
         "ja": "あんなにまじめな人が、約束を忘れるわけがありません。",
         "furigana": "あんなにまじめな{人|ひと}が、{約束|やくそく}を{忘|わす}れるわけがありません。",
         "en": "There's no way someone that conscientious would forget a promise.",
-        "id": "There's no way someone that conscientious would forget a promise."
+        "id": "Tidak mungkin orang yang begitu teliti melupakan janji."
       },
       {
         "ja": "一日で漢字を百個覚えるなんて、できるわけがないよ。",
         "furigana": "{一|いち}{日|にち}で{漢字|かんじ}を{百|ひゃく}{個|こ}{覚|おぼ}えるなんて、できるわけがないよ。",
         "en": "Learn a hundred kanji in one day? There's no way you can do that.",
-        "id": "Learn a hundred kanji in one day? There's no way you can do that."
+        "id": "Menghafal seratus kanji dalam sehari? Tidak mungkin kamu bisa melakukannya."
       }
     ],
     "tags": [
@@ -104,9 +104,9 @@
       "emphasis"
     ],
     "notes": "The speaker's strong conviction that something is impossible. Casual: 〜わけない. Close to 〜はずがない, but sounds more emotional and less based on reasoning.",
-    "meaning_id": "tidak mungkin; mustahil",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + わけがない",
-    "notes_id": "The speaker's strong conviction that something is impossible. Casual: 〜わけない. Close to 〜はずがない, but sounds more emotional and less based on reasoning."
+    "meaning_id": "tidak mungkin; mustahil; tidak mungkin bahwa",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + わけがない",
+    "notes_id": "Menyatakan keyakinan kuat pembicara bahwa sesuatu mustahil terjadi. Bentuk santai: 〜わけない. Mirip dengan 〜はずがない, tetapi terdengar lebih emosional dan tidak terlalu didasarkan pada penalaran."
   },
   {
     "id": "wake-ni-wa-ikanai",
@@ -120,19 +120,19 @@
         "ja": "明日は大事な会議があるから、休むわけにはいかない。",
         "furigana": "{明日|あした}は{大事|だいじ}な{会議|かいぎ}があるから、{休|やす}むわけにはいかない。",
         "en": "There's an important meeting tomorrow, so I can't afford to take the day off.",
-        "id": "There's an important meeting tomorrow, so I can't afford to take the day off."
+        "id": "Besok ada rapat penting, jadi saya tidak mungkin mengambil cuti."
       },
       {
         "ja": "友達に頼まれたことだから、断るわけにはいかなかった。",
         "furigana": "{友達|ともだち}に{頼|たの}まれたことだから、{断|ことわ}るわけにはいかなかった。",
         "en": "It was a favor my friend had asked, so I couldn't very well say no.",
-        "id": "It was a favor my friend had asked, so I couldn't very well say no."
+        "id": "Itu adalah permintaan bantuan dari teman saya, jadi saya tidak bisa begitu saja menolaknya."
       },
       {
         "ja": "招待されたのだから、パーティーに行かないわけにはいかない。",
         "furigana": "{招待|しょうたい}されたのだから、パーティーに{行|い}かないわけにはいかない。",
         "en": "I was invited, so I can't not go to the party.",
-        "id": "I was invited, so I can't not go to the party."
+        "id": "Saya sudah diundang, jadi saya tidak mungkin tidak datang ke pesta itu."
       }
     ],
     "tags": [
@@ -140,9 +140,9 @@
       "obligation"
     ],
     "notes": "The action is physically possible but ruled out by duty, circumstances or common sense. 〜ないわけにはいかない means 'have to; can't avoid doing'.",
-    "meaning_id": "tidak bisa begitu saja karena alasan sosial atau tanggung jawab; tidak boleh",
-    "formation_id": "Verb-dict / Verb-nai + わけにはいかない",
-    "notes_id": "The action is physically possible but ruled out by duty, circumstances or common sense. 〜ないわけにはいかない means 'have to; can't avoid doing'."
+    "meaning_id": "tidak bisa begitu saja; tidak mungkin (karena tanggung jawab atau alasan sosial)",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + わけにはいかない",
+    "notes_id": "Tindakan tersebut sebenarnya mungkin dilakukan secara fisik, tetapi tidak dapat dilakukan karena kewajiban, keadaan, atau norma umum. 〜ないわけにはいかない berarti 'mau tidak mau harus dilakukan'."
   },
   {
     "id": "mono-da",
@@ -156,19 +156,19 @@
         "ja": "子どものころは、この川でよく泳いだものだ。",
         "furigana": "{子|こ}どものころは、この{川|かわ}でよく{泳|およ}いだものだ。",
         "en": "When I was a child, I used to swim in this river a lot.",
-        "id": "When I was a child, I used to swim in this river a lot."
+        "id": "Ketika masih kecil, saya dulu sering berenang di sungai ini."
       },
       {
         "ja": "新しい環境に慣れるには、時間がかかるものだ。",
         "furigana": "{新|あたら}しい{環境|かんきょう}に{慣|な}れるには、{時間|じかん}がかかるものだ。",
         "en": "It naturally takes time to get used to a new environment.",
-        "id": "It naturally takes time to get used to a new environment."
+        "id": "Memang membutuhkan waktu untuk terbiasa dengan lingkungan baru."
       },
       {
         "ja": "目上の人には敬語を使うものだ。",
         "furigana": "{目上|めうえ}の{人|ひと}には{敬語|けいご}を{使|つか}うものだ。",
         "en": "You're supposed to use honorific language with your superiors.",
-        "id": "You're supposed to use honorific language with your superiors."
+        "id": "Kita seharusnya menggunakan bahasa hormat kepada atasan."
       }
     ],
     "tags": [
@@ -177,9 +177,9 @@
       "tendency"
     ],
     "notes": "Main uses: general truth or natural tendency, a social norm (should), a nostalgic past habit with 〜たものだ, and deep feeling (時間がたつのは早いものだ). Casual: 〜もんだ.",
-    "meaning_id": "memang sudah sewajarnya; seharusnya; dahulu sering (kenangan); betapa ... (ungkapan perasaan)",
-    "formation_id": "Verb-dict / Verb-ta / i-Adj / na-Adj + な + ものだ",
-    "notes_id": "Main uses: general truth or natural tendency, a social norm (should), a nostalgic past habit with 〜たものだ, and deep feeling (時間がたつのは早いものだ). Casual: 〜もんだ."
+    "meaning_id": "memang sudah sewajarnya; seharusnya; dulu sering (nostalgia); betapa ... (perasaan mendalam)",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た / kata sifat-i / kata sifat-na + な + ものだ",
+    "notes_id": "Penggunaan utama: kebenaran umum atau kecenderungan alami, norma sosial (seharusnya), kebiasaan masa lalu yang dikenang dengan 〜たものだ, dan perasaan mendalam (時間がたつのは早いものだ). Bentuk santai: 〜もんだ."
   },
   {
     "id": "mono-de-wa-nai",
@@ -193,19 +193,19 @@
         "ja": "人の失敗を笑うものではない。",
         "furigana": "{人|ひと}の{失敗|しっぱい}を{笑|わら}うものではない。",
         "en": "You shouldn't laugh at other people's mistakes.",
-        "id": "You shouldn't laugh at other people's mistakes."
+        "id": "Kita tidak seharusnya menertawakan kesalahan orang lain."
       },
       {
         "ja": "出された食べ物を残すものじゃないよ。",
         "furigana": "{出|だ}された{食|た}べ{物|もの}を{残|のこ}すものじゃないよ。",
         "en": "You shouldn't leave food that's been served to you.",
-        "id": "You shouldn't leave food that's been served to you."
+        "id": "Kita tidak seharusnya menyisakan makanan yang sudah disajikan kepada kita."
       },
       {
         "ja": "夜遅くに人の家に電話をかけるものではありません。",
         "furigana": "{夜|よる}{遅|おそ}くに{人|ひと}の{家|いえ}に{電話|でんわ}をかけるものではありません。",
         "en": "One shouldn't phone someone's home late at night.",
-        "id": "One shouldn't phone someone's home late at night."
+        "id": "Seseorang sebaiknya tidak menelepon rumah orang lain larut malam."
       }
     ],
     "tags": [
@@ -213,9 +213,9 @@
       "prohibition"
     ],
     "notes": "Advice based on common sense or social norms, often from an older person. Casual: 〜もんじゃない. Sounds more like general wisdom than 〜べきではない.",
-    "meaning_id": "tidak seharusnya; tidak pantas untuk ...",
-    "formation_id": "Verb-dict + ものではない",
-    "notes_id": "Advice based on common sense or social norms, often from an older person. Casual: 〜もんじゃない. Sounds more like general wisdom than 〜べきではない."
+    "meaning_id": "sebaiknya tidak; tidak pantas untuk",
+    "formation_id": "Kata kerja bentuk kamus + ものではない",
+    "notes_id": "Nasihat berdasarkan akal sehat atau norma sosial, sering disampaikan oleh orang yang lebih tua. Bentuk santai: 〜もんじゃない. Terdengar seperti kebijaksanaan umum dan berbeda dari 〜べきではない."
   },
   {
     "id": "mono-mon",
@@ -229,19 +229,19 @@
         "ja": "「どうして食べないの？」「だって、ピーマン嫌いなんだもん。」",
         "furigana": "「どうして{食|た}べないの？」「だって、ピーマン{嫌|きら}いなんだもん。」",
         "en": "'Why aren't you eating?' 'Because I hate green peppers!'",
-        "id": "'Why aren't you eating?' 'Because I hate green peppers!'"
+        "id": "'Kenapa kamu tidak makan?' 'Soalnya aku benci paprika hijau!'"
       },
       {
         "ja": "一人で行けるよ。もう子どもじゃないもん。",
         "furigana": "{一人|ひとり}で{行|い}けるよ。もう{子|こ}どもじゃないもん。",
         "en": "I can go by myself. I'm not a kid anymore!",
-        "id": "I can go by myself. I'm not a kid anymore!"
+        "id": "Aku bisa pergi sendiri. Aku bukan anak kecil lagi!"
       },
       {
         "ja": "ケーキ、全部食べちゃった。だって、すごくおいしかったんだもん。",
         "furigana": "ケーキ、{全部|ぜんぶ}{食|た}べちゃった。だって、すごくおいしかったんだもん。",
         "en": "I ate the whole cake. Well, it was just so good!",
-        "id": "I ate the whole cake. Well, it was just so good!"
+        "id": "Aku menghabiskan seluruh kuenya. Soalnya enak sekali!"
       }
     ],
     "tags": [
@@ -249,9 +249,9 @@
       "casual"
     ],
     "notes": "Sounds pouty or self-justifying; often begins with だって. もん is more colloquial. Used by children and among close friends; avoid at work.",
-    "meaning_id": "karena; soalnya (alasan atau pembelaan kasual)",
-    "formation_id": "Sentence + もの / もん",
-    "notes_id": "Sounds pouty or self-justifying; often begins with だって. もん is more colloquial. Used by children and among close friends; avoid at work."
+    "meaning_id": "soalnya; karena (alasan atau pembelaan santai)",
+    "formation_id": "Kalimat + もの / もん",
+    "notes_id": "Terdengar seperti merajuk atau membenarkan diri sendiri; sering diawali だって. もん lebih kasual. Digunakan oleh anak-anak dan teman dekat; hindari dalam lingkungan kerja."
   },
   {
     "id": "mono-dakara-mono-de",
@@ -265,28 +265,28 @@
         "ja": "道がすごく混んでいたものだから、約束の時間に間に合わなかった。",
         "furigana": "{道|みち}がすごく{混|こ}んでいたものだから、{約束|やくそく}の{時間|じかん}に{間|ま}に{合|あ}わなかった。",
         "en": "The roads were really crowded, so I couldn't make it on time.",
-        "id": "The roads were really crowded, so I couldn't make it on time."
+        "id": "Jalanan sangat macet, jadi saya tidak bisa tiba tepat waktu."
       },
       {
         "ja": "すみません、急いでいたもので、書類を持ってくるのを忘れてしまいました。",
         "furigana": "すみません、{急|いそ}いでいたもので、{書類|しょるい}を{持|も}ってくるのを{忘|わす}れてしまいました。",
         "en": "I'm sorry, I was in such a hurry that I forgot to bring the documents.",
-        "id": "I'm sorry, I was in such a hurry that I forgot to bring the documents."
+        "id": "Maaf, saya tadi sangat terburu-buru sehingga lupa membawa dokumen."
       },
       {
         "ja": "初めての海外旅行だったものだから、見るものすべてが珍しかった。",
         "furigana": "{初|はじ}めての{海外|かいがい}{旅行|りょこう}だったものだから、{見|み}るものすべてが{珍|めずら}しかった。",
         "en": "It was my first trip abroad, so everything I saw seemed new.",
-        "id": "It was my first trip abroad, so everything I saw seemed new."
+        "id": "Karena ini perjalanan pertama saya ke luar negeri, semua yang saya lihat terasa baru."
       }
     ],
     "tags": [
       "reason"
     ],
     "notes": "Explains or excuses something that wasn't fully under the speaker's control. The main clause can't be a command or request. もので is common in polite apologies.",
-    "meaning_id": "karena; sebab (menjelaskan atau membenarkan keadaan)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + な + ものだから / もので",
-    "notes_id": "Explains or excuses something that wasn't fully under the speaker's control. The main clause can't be a command or request. もので is common in polite apologies."
+    "meaning_id": "karena; sebab (menjelaskan atau memberi alasan atas keadaan)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + な + ものだから / もので",
+    "notes_id": "Menjelaskan atau memberi alasan atas sesuatu yang tidak sepenuhnya berada dalam kendali pembicara. Klausa utama tidak dapat berupa perintah atau permintaan. もので umum digunakan dalam permintaan maaf yang sopan."
   },
   {
     "id": "koto-da",
@@ -300,28 +300,28 @@
         "ja": "日本語が上手になりたいなら、毎日少しずつでも話すことだ。",
         "furigana": "{日本語|にほんご}が{上手|じょうず}になりたいなら、{毎日|まいにち}{少|すこ}しずつでも{話|はな}すことだ。",
         "en": "If you want to get good at Japanese, you should speak it every day, even just a little.",
-        "id": "If you want to get good at Japanese, you should speak it every day, even just a little."
+        "id": "Jika ingin mahir berbahasa Jepang, sebaiknya berbicara dalam bahasa Jepang setiap hari, meskipun hanya sedikit."
       },
       {
         "ja": "風邪を早く治したければ、無理をしないでゆっくり休むことです。",
         "furigana": "{風邪|かぜ}を{早|はや}く{治|なお}したければ、{無理|むり}をしないでゆっくり{休|やす}むことです。",
         "en": "If you want to get over your cold quickly, the best thing is not to push yourself and to rest well.",
-        "id": "If you want to get over your cold quickly, the best thing is not to push yourself and to rest well."
+        "id": "Jika ingin cepat sembuh dari flu, sebaiknya jangan memaksakan diri dan beristirahat dengan baik."
       },
       {
         "ja": "人の話は最後までよく聞くことだ。",
         "furigana": "{人|ひと}の{話|はなし}は{最後|さいご}までよく{聞|き}くことだ。",
         "en": "You should always listen carefully to what people say, right to the end.",
-        "id": "You should always listen carefully to what people say, right to the end."
+        "id": "Kamu sebaiknya selalu mendengarkan perkataan orang lain dengan saksama sampai selesai."
       }
     ],
     "tags": [
       "advice"
     ],
     "notes": "Personal advice from someone in a position to give it (teacher, parent, senior). Not used toward superiors. Compare 〜ものだ, which appeals to general norms.",
-    "meaning_id": "sebaiknya; hal terbaik yang perlu dilakukan adalah ...",
-    "formation_id": "Verb-dict / Verb-nai + ことだ",
-    "notes_id": "Personal advice from someone in a position to give it (teacher, parent, senior). Not used toward superiors. Compare 〜ものだ, which appeals to general norms."
+    "meaning_id": "sebaiknya; hal terbaik yang perlu dilakukan (nasihat)",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + ことだ",
+    "notes_id": "Nasihat pribadi dari seseorang yang memiliki posisi untuk memberikannya, seperti guru, orang tua, atau senior. Tidak digunakan kepada atasan. Bandingkan dengan 〜ものだ yang mengacu pada norma umum."
   },
   {
     "id": "koto-wa-nai",
@@ -335,19 +335,19 @@
         "ja": "簡単な手術ですから、そんなに心配することはありませんよ。",
         "furigana": "{簡単|かんたん}な{手術|しゅじゅつ}ですから、そんなに{心配|しんぱい}することはありませんよ。",
         "en": "It's a simple operation, so there's no need to worry so much.",
-        "id": "It's a simple operation, so there's no need to worry so much."
+        "id": "Ini operasi yang sederhana, jadi tidak perlu terlalu khawatir."
       },
       {
         "ja": "駅までは歩いて五分だから、タクシーを使うことはない。",
         "furigana": "{駅|えき}までは{歩|ある}いて{五|ご}{分|ふん}だから、タクシーを{使|つか}うことはない。",
         "en": "The station is a five-minute walk, so there's no need to take a taxi.",
-        "id": "The station is a five-minute walk, so there's no need to take a taxi."
+        "id": "Stasiun hanya berjarak lima menit berjalan kaki, jadi tidak perlu naik taksi."
       },
       {
         "ja": "一回失敗したくらいで、あきらめることはないよ。",
         "furigana": "{一回|いっかい}{失敗|しっぱい}したくらいで、あきらめることはないよ。",
         "en": "There's no need to give up just because you failed once.",
-        "id": "There's no need to give up just because you failed once."
+        "id": "Tidak perlu menyerah hanya karena pernah gagal sekali."
       }
     ],
     "tags": [
@@ -356,9 +356,9 @@
       "advice"
     ],
     "notes": "Reassures or advises that something is unnecessary. Don't confuse with 〜たことはない ('have never done').",
-    "meaning_id": "tidak perlu; tidak ada alasan untuk ...",
-    "formation_id": "Verb-dict + ことはない",
-    "notes_id": "Reassures or advises that something is unnecessary. Don't confuse with 〜たことはない ('have never done')."
+    "meaning_id": "tidak perlu; tidak harus",
+    "formation_id": "Kata kerja bentuk kamus + ことはない",
+    "notes_id": "Meyakinkan atau menyarankan bahwa sesuatu tidak perlu dilakukan. Jangan tertukar dengan 〜たことはない ('belum pernah melakukan')."
   },
   {
     "id": "koto-ni-shite-iru",
