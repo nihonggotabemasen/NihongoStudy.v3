@@ -31,4 +31,12 @@ $("kanjiList").onclick=e=>{const b=e.target.closest("[data-kanji]");if(b)renderK
 $("vocabMore").onclick=()=>{vPage+=60;renderVocab()};$("kanjiMore").onclick=()=>{kPage+=100;renderKanji()};$("grammarMore").onclick=()=>{gPage+=40;renderGrammar()};
 $("vocabQuiz").onclick=()=>quiz("vocab");$("kanjiQuiz").onclick=()=>quiz("kanji");$("kanjiFlashcards").onclick=startFlashcards;$("grammarQuiz").onclick=()=>quiz("grammar");$("closeQuiz").onclick=backToList;document.querySelectorAll("[data-practice]").forEach(b=>b.onclick=()=>quiz(b.dataset.practice));
 document.addEventListener("click",e=>{const b=e.target.closest("[data-master]");if(!b)return;e.preventDefault();e.stopImmediatePropagation();const kind=b.dataset.master,id=b.dataset.id;setMastery(kind,id);if(kind==="vocab")renderVocab();if(kind==="kanji"){renderKanji();const k=kanji.find(x=>x.character===id);if(k)renderKanjiDetail(k)}if(kind==="grammar"){renderGrammar();const g=grammar.find(x=>x.id===id);if(g)renderGrammarDetail(g)}updateProgress()},true);
+
+const _renderVocabDetail=renderVocabDetail;
+const _renderKanjiDetail=renderKanjiDetail;
+const _renderGrammarDetail=renderGrammarDetail;
+renderVocabDetail=function(item){_renderVocabDetail(item);openPage("Detail Kosakata",$("vocabDetail").innerHTML)};
+renderKanjiDetail=function(item){_renderKanjiDetail(item);openPage("Detail Kanji",$("kanjiDetail").innerHTML)};
+renderGrammarDetail=function(item){_renderGrammarDetail(item);openPage("Detail Pola Kalimat",$("grammarDetail").innerHTML)};
+
 load();
