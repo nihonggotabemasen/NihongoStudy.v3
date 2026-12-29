@@ -366,19 +366,19 @@
         "ja": "入り口に地図がはってあります。",
         "furigana": "{入|い}り{口|ぐち}に{地図|ちず}がはってあります。",
         "en": "There's a map put up at the entrance.",
-        "id": "There's a map put up at the entrance."
+        "id": "Ada peta yang dipasang di pintu masuk."
       },
       {
         "ja": "テーブルの上にお皿が並べてあった。",
         "furigana": "テーブルの{上|うえ}にお{皿|さら}が{並|なら}べてあった。",
         "en": "Plates had been set out on the table.",
-        "id": "Plates had been set out on the table."
+        "id": "Piring-piring sudah disiapkan di atas meja."
       },
       {
         "ja": "ビールなら冷蔵庫に入れてあるよ。",
         "furigana": "ビールなら{冷蔵庫|れいぞうこ}に{入|い}れてあるよ。",
         "en": "If you want beer, I've put some in the fridge.",
-        "id": "If you want beer, I've put some in the fridge."
+        "id": "Kalau ingin bir, saya sudah menaruhnya di dalam kulkas."
       }
     ],
     "tags": [
@@ -387,8 +387,8 @@
     ],
     "notes": "Used with transitive verbs, and the object usually takes が. It implies someone did it on purpose, unlike 〜ている with intransitive verbs (窓が開いている).",
     "meaning_id": "sudah dilakukan dan hasilnya masih tetap; keadaan akibat tindakan yang disengaja",
-    "formation_id": "Verb-te + ある",
-    "notes_id": "Used with transitive verbs, and the object usually takes が. It implies someone did it on purpose, unlike 〜ている with intransitive verbs (窓が開いている)."
+    "formation_id": "Kata kerja bentuk て + ある",
+    "notes_id": "Digunakan dengan kata kerja transitif, dan objek biasanya memakai partikel が. Pola ini menyiratkan bahwa seseorang sengaja melakukan tindakan tersebut. Berbeda dengan 〜ている yang dapat digunakan bersama kata kerja intransitif, misalnya 窓が開いている (jendela terbuka)."
   },
   {
     "id": "toki",
@@ -402,19 +402,19 @@
         "ja": "子どものとき、よく川で泳ぎました。",
         "furigana": "{子|こ}どものとき、よく{川|かわ}で{泳|およ}ぎました。",
         "en": "When I was a child, I often swam in the river.",
-        "id": "When I was a child, I often swam in the river."
+        "id": "Ketika masih kecil, saya sering berenang di sungai."
       },
       {
         "ja": "日本へ行くとき、新しいかばんを買いました。",
         "furigana": "{日本|にほん}へ{行|い}くとき、{新|あたら}しいかばんを{買|か}いました。",
         "en": "I bought a new bag before my trip to Japan.",
-        "id": "I bought a new bag before my trip to Japan."
+        "id": "Saya membeli tas baru sebelum perjalanan ke Jepang."
       },
       {
         "ja": "日本へ行ったとき、友達にお土産を買いました。",
         "furigana": "{日本|にほん}へ{行|い}ったとき、{友達|ともだち}にお{土産|みやげ}を{買|か}いました。",
         "en": "When I went to Japan, I bought souvenirs for my friends there.",
-        "id": "When I went to Japan, I bought souvenirs for my friends there."
+        "id": "Ketika pergi ke Jepang, saya membeli oleh-oleh untuk teman-teman di sana."
       }
     ],
     "tags": [
@@ -423,8 +423,8 @@
     ],
     "notes": "The verb's tense shows the order: 行くとき means before or on the way (the going isn't finished yet); 行ったとき means after arriving. Often written 時 in kanji.",
     "meaning_id": "ketika; pada saat",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + とき",
-    "notes_id": "The verb's tense shows the order: 行くとき means before or on the way (the going isn't finished yet); 行ったとき means after arriving. Often written 時 in kanji."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + とき",
+    "notes_id": "Kala kata kerja menunjukkan urutan waktu. 行くとき berarti sebelum atau dalam perjalanan (kegiatan pergi belum selesai), sedangkan 行ったとき berarti setelah tiba. Sering juga ditulis 時 menggunakan kanji."
   },
   {
     "id": "aida-aida-ni",
@@ -439,19 +439,19 @@
         "ja": "夏休みの間、祖父の家にいました。",
         "furigana": "{夏休|なつやす}みの{間|あいだ}、{祖父|そふ}の{家|いえ}にいました。",
         "en": "I stayed at my grandfather's house during the summer vacation.",
-        "id": "I stayed at my grandfather's house during the summer vacation."
+        "id": "Saya menginap di rumah kakek selama liburan musim panas."
       },
       {
         "ja": "母が寝ている間に、部屋を掃除した。",
         "furigana": "{母|はは}が{寝|ね}ている{間|あいだ}に、{部屋|へや}を{掃除|そうじ}した。",
         "en": "I cleaned my room while my mother was asleep.",
-        "id": "I cleaned my room while my mother was asleep."
+        "id": "Saya membersihkan kamar ketika ibu sedang tidur."
       },
       {
         "ja": "電車を待っている間、ずっと本を読んでいた。",
         "furigana": "{電車|でんしゃ}を{待|ま}っている{間|あいだ}、ずっと{本|ほん}を{読|よ}んでいた。",
         "en": "I read a book the whole time I was waiting for the train.",
-        "id": "I read a book the whole time I was waiting for the train."
+        "id": "Saya membaca buku sepanjang waktu menunggu kereta."
       }
     ],
     "tags": [
@@ -460,8 +460,8 @@
     ],
     "notes": "間 means the action continues through the whole period; 間に means it happens at some point within the period.",
     "meaning_id": "selama; sepanjang; pada suatu waktu di tengah periode",
-    "formation_id": "Verb-te + いる / Verb-dict / Noun + の + 間（に）",
-    "notes_id": "間 means the action continues through the whole period; 間に means it happens at some point within the period."
+    "formation_id": "Kata kerja bentuk て + いる / kata kerja bentuk kamus / nomina + の + 間（に）",
+    "notes_id": "間 menunjukkan kegiatan berlangsung sepanjang seluruh periode waktu, sedangkan 間に menunjukkan kegiatan terjadi pada suatu waktu di dalam periode tersebut."
   },
   {
     "id": "sou-da-appearance",
@@ -475,19 +475,19 @@
         "ja": "そのカレー、辛そうだね。",
         "furigana": "そのカレー、{辛|から}そうだね。",
         "en": "That curry looks spicy.",
-        "id": "That curry looks spicy."
+        "id": "Kari itu kelihatannya pedas."
       },
       {
         "ja": "空が暗いですね。雨が降りそうです。",
         "furigana": "{空|そら}が{暗|くら}いですね。{雨|あめ}が{降|ふ}りそうです。",
         "en": "The sky is dark. It looks like it's going to rain.",
-        "id": "The sky is dark. It looks like it's going to rain."
+        "id": "Langitnya gelap. Sepertinya akan hujan."
       },
       {
         "ja": "久しぶりに会った祖父は元気そうだった。",
         "furigana": "{久|ひさ}しぶりに{会|あ}った{祖父|そふ}は{元気|げんき}そうだった。",
         "en": "My grandfather, whom I hadn't seen in a while, looked well.",
-        "id": "My grandfather, whom I hadn't seen in a while, looked well."
+        "id": "Kakek yang sudah lama tidak saya temui terlihat sehat."
       }
     ],
     "tags": [
@@ -496,8 +496,8 @@
     ],
     "notes": "A judgment from what you see. いい → よさそう, ない → なさそう. Not used with adjectives for plainly visible traits (赤い, かわいい); かわいそう means 'pitiful'.",
     "meaning_id": "tampaknya; kelihatannya; sepertinya akan ...",
-    "formation_id": "Verb-stem / i-Adj stem / na-Adj + そうだ",
-    "notes_id": "A judgment from what you see. いい → よさそう, ない → なさそう. Not used with adjectives for plainly visible traits (赤い, かわいい); かわいそう means 'pitiful'."
+    "formation_id": "Kata kerja bentuk akar / kata sifat-i bentuk akar / kata sifat-na + そうだ",
+    "notes_id": "Digunakan untuk menyampaikan penilaian berdasarkan apa yang terlihat. いい berubah menjadi よさそう, sedangkan ない menjadi なさそう. Tidak digunakan untuk sifat yang terlihat secara langsung, seperti 赤い dan かわいい. かわいそう berarti 'kasihan'."
   },
   {
     "id": "sou-da-hearsay",
@@ -511,19 +511,19 @@
         "ja": "天気予報では、明日は雪が降るそうです。",
         "furigana": "{天気|てんき}{予報|よほう}では、{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
         "en": "The weather forecast says it will snow tomorrow.",
-        "id": "The weather forecast says it will snow tomorrow."
+        "id": "Menurut ramalan cuaca, besok akan turun salju."
       },
       {
         "ja": "駅前の本屋は来月なくなるそうだ。",
         "furigana": "{駅前|えきまえ}の{本屋|ほんや}は{来月|らいげつ}なくなるそうだ。",
         "en": "I heard the bookstore in front of the station is closing down next month.",
-        "id": "I heard the bookstore in front of the station is closing down next month."
+        "id": "Saya dengar toko buku di depan stasiun akan tutup bulan depan."
       },
       {
         "ja": "リンさんのお兄さんは医者だそうです。",
         "furigana": "リンさんのお{兄|にい}さんは{医者|いしゃ}だそうです。",
         "en": "I hear Lin's older brother is a doctor.",
-        "id": "I hear Lin's older brother is a doctor."
+        "id": "Katanya kakak laki-laki Lin adalah seorang dokter."
       }
     ],
     "tags": [
@@ -531,8 +531,8 @@
     ],
     "notes": "Attaches to full plain forms, unlike the 'looks like' そうだ, which attaches to stems. It has no past or negative form.",
     "meaning_id": "katanya; saya dengar bahwa ...",
-    "formation_id": "Verb-plain / i-Adj + そうだ / na-Adj + だ + そうだ / Noun + だ + そうだ",
-    "notes_id": "Attaches to full plain forms, unlike the 'looks like' そうだ, which attaches to stems. It has no past or negative form."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + そうだ / kata sifat-na + だ + そうだ / nomina + だ + そうだ",
+    "notes_id": "Pola ini melekat pada bentuk biasa secara utuh, berbeda dengan そうだ yang berarti 'kelihatannya' dan melekat pada bentuk akar. Pola ini tidak memiliki bentuk lampau atau negatif."
   },
   {
     "id": "rashii",
@@ -546,19 +546,19 @@
         "ja": "駅の近くに新しいカフェができたらしい。",
         "furigana": "{駅|えき}の{近|ちか}くに{新|あたら}しいカフェができたらしい。",
         "en": "Apparently a new café has opened near the station.",
-        "id": "Apparently a new café has opened near the station."
+        "id": "Sepertinya sebuah kafe baru telah dibuka dekat stasiun."
       },
       {
         "ja": "部屋の電気が消えている。もう寝たらしい。",
         "furigana": "{部屋|へや}の{電気|でんき}が{消|き}えている。もう{寝|ね}たらしい。",
         "en": "The light in the room is off. Looks like they've already gone to bed.",
-        "id": "The light in the room is off. Looks like they've already gone to bed."
+        "id": "Lampu kamar mati. Sepertinya mereka sudah tidur."
       },
       {
         "ja": "あの店のラーメンはとても有名らしいです。",
         "furigana": "あの{店|みせ}のラーメンはとても{有名|ゆうめい}らしいです。",
         "en": "Apparently that shop's ramen is really famous.",
-        "id": "Apparently that shop's ramen is really famous."
+        "id": "Katanya ramen di toko itu sangat terkenal."
       }
     ],
     "tags": [
@@ -567,8 +567,8 @@
     ],
     "notes": "Based on something heard or read, so the speaker sounds a little detached. The 'typical of' らしい (男らしい) is a separate N3 point.",
     "meaning_id": "katanya; tampaknya; kemungkinan besar",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + らしい",
-    "notes_id": "Based on something heard or read, so the speaker sounds a little detached. The 'typical of' らしい (男らしい) is a separate N3 point."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + らしい",
+    "notes_id": "Digunakan berdasarkan informasi yang didengar atau dibaca, sehingga pembicara terdengar sedikit menjaga jarak dari informasi tersebut. Penggunaan らしい yang berarti 'khas seperti ...' (男らしい) merupakan materi N3 yang berbeda."
   },
   {
     "id": "you-da",
@@ -582,19 +582,19 @@
         "ja": "誰もいないようですね。",
         "furigana": "{誰|だれ}もいないようですね。",
         "en": "It seems nobody's here.",
-        "id": "It seems nobody's here."
+        "id": "Sepertinya tidak ada siapa pun di sini."
       },
       {
         "ja": "かぜをひいたようで、朝からのどが痛い。",
         "furigana": "かぜをひいたようで、{朝|あさ}からのどが{痛|いた}い。",
         "en": "I seem to have caught a cold; my throat has hurt since this morning.",
-        "id": "I seem to have caught a cold; my throat has hurt since this morning."
+        "id": "Sepertinya saya masuk angin; tenggorokan saya sakit sejak pagi."
       },
       {
         "ja": "外は寒いようだ。みんなコートを着ている。",
         "furigana": "{外|そと}は{寒|さむ}いようだ。みんなコートを{着|き}ている。",
         "en": "It seems cold outside. Everyone is wearing a coat.",
-        "id": "It seems cold outside. Everyone is wearing a coat."
+        "id": "Sepertinya di luar dingin. Semua orang memakai mantel."
       }
     ],
     "tags": [
@@ -603,8 +603,8 @@
     ],
     "notes": "A somewhat formal way to state a judgment from what you observe or feel; みたいだ is the casual equivalent. The 'like, as if' use is covered at N3.",
     "meaning_id": "sepertinya; tampaknya (berdasarkan bukti atau pengamatan)",
-    "formation_id": "Verb-plain / i-Adj + ようだ / na-Adj + な + ようだ / Noun + の + ようだ",
-    "notes_id": "A somewhat formal way to state a judgment from what you observe or feel; みたいだ is the casual equivalent. The 'like, as if' use is covered at N3."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + ようだ / kata sifat-na + な + ようだ / nomina + の + ようだ",
+    "notes_id": "Cara yang agak formal untuk menyampaikan kesimpulan berdasarkan hal yang diamati atau dirasakan. Bentuk kasualnya adalah みたいだ. Penggunaan yang berarti 'seperti/seolah-olah' dipelajari pada tingkat N3."
   },
   {
     "id": "mitai",
@@ -618,19 +618,19 @@
         "ja": "隣の部屋に誰か来たみたい。",
         "furigana": "{隣|となり}の{部屋|へや}に{誰|だれ}か{来|き}たみたい。",
         "en": "Sounds like someone has come to the room next door.",
-        "id": "Sounds like someone has come to the room next door."
+        "id": "Sepertinya ada seseorang yang datang ke kamar sebelah."
       },
       {
         "ja": "今日の彼女は元気がないみたいだね。",
         "furigana": "{今日|きょう}の{彼女|かのじょ}は{元気|げんき}がないみたいだね。",
         "en": "She doesn't seem very cheerful today, does she?",
-        "id": "She doesn't seem very cheerful today, does she?"
+        "id": "Hari ini dia kelihatannya tidak terlalu ceria, ya?"
       },
       {
         "ja": "このケーキ、お店のケーキみたい！",
         "furigana": "このケーキ、お{店|みせ}のケーキみたい！",
         "en": "This cake is just like a store-bought one!",
-        "id": "This cake is just like a store-bought one!"
+        "id": "Kue ini benar-benar mirip kue yang dijual di toko!"
       }
     ],
     "tags": [
@@ -640,8 +640,8 @@
     ],
     "notes": "Casual equivalent of ようだ. It attaches directly to nouns and na-adjectives (静かみたい) without な or の. Before a noun it becomes みたいな.",
     "meaning_id": "sepertinya; mirip; seperti (bentuk kasual)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + みたい",
-    "notes_id": "Casual equivalent of ようだ. It attaches directly to nouns and na-adjectives (静かみたい) without な or の. Before a noun it becomes みたいな."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + みたい",
+    "notes_id": "Bentuk kasual dari ようだ. Pola ini langsung melekat pada nomina dan kata sifat-na (静かみたい), tanpa な atau の. Jika diikuti nomina, bentuknya menjadi みたいな."
   },
   {
     "id": "sugiru",
@@ -655,19 +655,19 @@
         "ja": "ゆうべ飲みすぎて、頭が痛い。",
         "furigana": "ゆうべ{飲|の}みすぎて、{頭|あたま}が{痛|いた}い。",
         "en": "I drank too much last night, and now I have a headache.",
-        "id": "I drank too much last night, and now I have a headache."
+        "id": "Tadi malam saya minum terlalu banyak, sekarang kepala saya sakit."
       },
       {
         "ja": "この靴は私には大きすぎます。",
         "furigana": "この{靴|くつ}は{私|わたし}には{大|おお}きすぎます。",
         "en": "These shoes are too big for me.",
-        "id": "These shoes are too big for me."
+        "id": "Sepatu ini terlalu besar untuk saya."
       },
       {
         "ja": "この問題は簡単すぎて、つまらない。",
         "furigana": "この{問題|もんだい}は{簡単|かんたん}すぎて、つまらない。",
         "en": "This question is too easy, so it's boring.",
-        "id": "This question is too easy, so it's boring."
+        "id": "Soal ini terlalu mudah sehingga membosankan."
       }
     ],
     "tags": [
@@ -675,8 +675,8 @@
     ],
     "notes": "Conjugates like a Group 2 verb (すぎた, すぎて). いい → よすぎる, and the adjective ない → なさすぎる.",
     "meaning_id": "terlalu; berlebihan",
-    "formation_id": "Verb-stem / i-Adj stem / na-Adj + すぎる",
-    "notes_id": "Conjugates like a Group 2 verb (すぎた, すぎて). いい → よすぎる, and the adjective ない → なさすぎる."
+    "formation_id": "Kata kerja bentuk akar / kata sifat-i bentuk akar / kata sifat-na + すぎる",
+    "notes_id": "Berubah bentuk seperti kata kerja kelompok 2, misalnya すぎた dan すぎて. いい berubah menjadi よすぎる, sedangkan kata sifat ない menjadi なさすぎる."
   },
   {
     "id": "kata",
@@ -691,19 +691,19 @@
         "ja": "この機械の使い方を教えてください。",
         "furigana": "この{機械|きかい}の{使|つか}い{方|かた}を{教|おし}えてください。",
         "en": "Please show me how to use this machine.",
-        "id": "Please show me how to use this machine."
+        "id": "Tolong tunjukkan cara menggunakan mesin ini."
       },
       {
         "ja": "この漢字の読み方が分かりません。",
         "furigana": "この{漢字|かんじ}の{読|よ}み{方|かた}が{分|わ}かりません。",
         "en": "I don't know how to read this kanji.",
-        "id": "I don't know how to read this kanji."
+        "id": "Saya tidak tahu cara membaca kanji ini."
       },
       {
         "ja": "祖母においしいみそ汁の作り方を習った。",
         "furigana": "{祖母|そぼ}においしいみそ{汁|しる}の{作|つく}り{方|かた}を{習|なら}った。",
         "en": "I learned how to make tasty miso soup from my grandmother.",
-        "id": "I learned how to make tasty miso soup from my grandmother."
+        "id": "Saya belajar cara membuat sup miso yang enak dari nenek."
       }
     ],
     "tags": [
@@ -712,8 +712,8 @@
     ],
     "notes": "The result is a noun, so the object takes の instead of を (日本語の話し方). With する-verbs: 勉強のしかた.",
     "meaning_id": "cara; metode melakukan sesuatu",
-    "formation_id": "Verb-stem + 方",
-    "notes_id": "The result is a noun, so the object takes の instead of を (日本語の話し方). With する-verbs: 勉強のしかた."
+    "formation_id": "Kata kerja bentuk akar + 方",
+    "notes_id": "Hasil gabungan pola ini adalah nomina, sehingga objek menggunakan partikel の, bukan を, misalnya 日本語の話し方 (cara berbicara bahasa Jepang). Untuk kata kerja する, bentuknya menjadi 勉強のしかた."
   },
   {
     "id": "chuu-juu",
