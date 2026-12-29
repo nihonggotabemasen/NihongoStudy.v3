@@ -366,19 +366,19 @@
         "ja": "港町ならではの新鮮な魚介料理を、心ゆくまで味わった。",
         "furigana": "{港町|みなとまち}ならではの{新鮮|しんせん}な{魚介|ぎょかい}{料理|りょうり}を、{心|こころ}ゆくまで{味|あじ}わった。",
         "en": "We savored to our hearts' content the fresh seafood you can only get in a port town.",
-        "id": "We savored to our hearts' content the fresh seafood you can only get in a port town."
+        "id": "Kami menikmati sepuasnya hidangan laut segar yang hanya bisa didapatkan di kota pelabuhan."
       },
       {
         "ja": "細部まで行き届いたこの仕上がりは、熟練の職人ならではだ。",
         "furigana": "{細部|さいぶ}まで{行|い}き{届|とど}いたこの{仕上|しあ}がりは、{熟練|じゅくれん}の{職人|しょくにん}ならではだ。",
         "en": "This finish, perfect down to the smallest detail, is something only a seasoned craftsman could achieve.",
-        "id": "This finish, perfect down to the smallest detail, is something only a seasoned craftsman could achieve."
+        "id": "Hasil akhir yang sempurna hingga detail terkecil ini hanya dapat dicapai oleh pengrajin berpengalaman."
       },
       {
         "ja": "子どもならではの自由な発想に、大人たちは驚かされた。",
         "furigana": "{子|こ}どもならではの{自由|じゆう}な{発想|はっそう}に、{大人|おとな}たちは{驚|おどろ}かされた。",
         "en": "The adults were amazed by the free-spirited ideas that only a child could come up with.",
-        "id": "The adults were amazed by the free-spirited ideas that only a child could come up with."
+        "id": "Orang dewasa kagum pada ide-ide bebas yang hanya bisa terpikirkan oleh seorang anak."
       }
     ],
     "tags": [
@@ -386,9 +386,9 @@
       "emphasis"
     ],
     "notes": "Almost always praise. The literary AならではBない means 'only A can B'.",
-    "meaning_id": "khas ...; hanya ... yang dapat menawarkan",
-    "formation_id": "Noun + ならではの + Noun / Noun + ならではだ",
-    "notes_id": "Almost always praise. The literary AならではBない means 'only A can B'."
+    "meaning_id": "khas; unik untuk; hanya ... yang dapat menawarkan",
+    "formation_id": "Nomina + ならではの + nomina / nomina + ならではだ",
+    "notes_id": "Hampir selalu digunakan sebagai pujian. Bentuk sastra AならではBない berarti 'hanya A yang dapat melakukan B'."
   },
   {
     "id": "beku",
@@ -402,19 +402,19 @@
         "ja": "同社は海外市場に進出すべく、現地に新たな拠点を設けた。",
         "furigana": "{同社|どうしゃ}は{海外|かいがい}{市場|しじょう}に{進出|しんしゅつ}すべく、{現地|げんち}に{新|あら}たな{拠点|きょてん}を{設|もう}けた。",
         "en": "The company set up a new local base in order to expand into overseas markets.",
-        "id": "The company set up a new local base in order to expand into overseas markets."
+        "id": "Perusahaan mendirikan basis lokal baru demi memperluas pasar ke luar negeri."
       },
       {
         "ja": "彼は医師になるべく、働きながら夜間の予備校に通っている。",
         "furigana": "{彼|かれ}は{医師|いし}になるべく、{働|はたら}きながら{夜間|やかん}の{予備校|よびこう}に{通|かよ}っている。",
         "en": "In order to become a doctor, he attends an evening prep school while working.",
-        "id": "In order to become a doctor, he attends an evening prep school while working."
+        "id": "Demi menjadi dokter, dia mengikuti bimbingan belajar malam sambil bekerja."
       },
       {
         "ja": "被災地の復興を支援すべく、全国から多くのボランティアが集まった。",
         "furigana": "{被災|ひさい}{地|ち}の{復興|ふっこう}を{支援|しえん}すべく、{全国|ぜんこく}から{多|おお}くのボランティアが{集|あつ}まった。",
         "en": "Many volunteers gathered from all over the country to support the recovery of the disaster area.",
-        "id": "Many volunteers gathered from all over the country to support the recovery of the disaster area."
+        "id": "Banyak relawan berkumpul dari seluruh negeri untuk mendukung pemulihan daerah bencana."
       }
     ],
     "tags": [
@@ -423,9 +423,9 @@
       "written"
     ],
     "notes": "Formal written style; する usually becomes すべく. The main clause cannot be a request or command.",
-    "meaning_id": "demi; dengan tujuan untuk",
-    "formation_id": "Verb-dict + べく (する → すべく)",
-    "notes_id": "Formal written style; する usually becomes すべく. The main clause cannot be a request or command."
+    "meaning_id": "demi; dengan tujuan untuk; agar dapat",
+    "formation_id": "Kata kerja bentuk kamus + べく (する → すべく)",
+    "notes_id": "Gaya tulisan formal; する biasanya berubah menjadi すべく. Klausa utama tidak dapat berupa permintaan atau perintah."
   },
   {
     "id": "you-mono-nara",
@@ -439,19 +439,19 @@
         "ja": "父の前で母の料理に文句でも言おうものなら、大変なことになる。",
         "furigana": "{父|ちち}の{前|まえ}で{母|はは}の{料理|りょうり}に{文句|もんく}でも{言|い}おうものなら、{大変|たいへん}なことになる。",
         "en": "If I were to complain about Mom's cooking in front of Dad, there'd be hell to pay.",
-        "id": "If I were to complain about Mom's cooking in front of Dad, there'd be hell to pay."
+        "id": "Jika saya sampai mengeluhkan masakan ibu di depan ayah, saya pasti akan mendapat masalah besar."
       },
       {
         "ja": "この辺りは、少しでも雨が降ろうものなら、すぐに道路が冠水してしまう。",
         "furigana": "この{辺|あた}りは、{少|すこ}しでも{雨|あめ}が{降|ふ}ろうものなら、すぐに{道路|どうろ}が{冠水|かんすい}してしまう。",
         "en": "Around here, if it rains even a little, the roads flood right away.",
-        "id": "Around here, if it rains even a little, the roads flood right away."
+        "id": "Di sekitar sini, jika hujan turun sedikit saja, jalan langsung kebanjiran."
       },
       {
         "ja": "締め切りに一日でも遅れようものなら、二度と仕事をもらえなくなるだろう。",
         "furigana": "{締|し}め{切|き}りに{一|いち}{日|にち}でも{遅|おく}れようものなら、{二度|にど}と{仕事|しごと}をもらえなくなるだろう。",
         "en": "If you were even one day late for the deadline, you'd never get work from them again.",
-        "id": "If you were even one day late for the deadline, you'd never get work from them again."
+        "id": "Jika kamu terlambat bahkan hanya satu hari dari tenggat, mereka tidak akan pernah memberimu pekerjaan lagi."
       }
     ],
     "tags": [
@@ -459,9 +459,9 @@
       "result"
     ],
     "notes": "Exaggerates the danger of an action. Not to be confused with 〜ものなら (N2), which takes the potential form for an unlikely wish: 行けるものなら行きたい.",
-    "meaning_id": "jika sampai ...; seandainya melakukan ... (akan berakibat buruk)",
-    "formation_id": "Verb-volitional + ものなら",
-    "notes_id": "Exaggerates the danger of an action. Not to be confused with 〜ものなら (N2), which takes the potential form for an unlikely wish: 行けるものなら行きたい."
+    "meaning_id": "jika sampai melakukan ... (sesuatu yang buruk akan terjadi)",
+    "formation_id": "Kata kerja bentuk volisional + ものなら",
+    "notes_id": "Melebih-lebihkan bahaya suatu tindakan. Jangan tertukar dengan 〜ものなら (N2) yang menggunakan bentuk potensial untuk menyatakan harapan yang sulit terwujud: 行けるものなら行きたい."
   },
   {
     "id": "ni-itaru-ni-itatte-ni-itatte-wa",
@@ -476,19 +476,19 @@
         "ja": "小さな行き違いが、ついには両社の提携解消にまで至った。",
         "furigana": "{小|ちい}さな{行|い}き{違|ちが}いが、ついには{両社|りょうしゃ}の{提携|ていけい}{解消|かいしょう}にまで{至|いた}った。",
         "en": "A small misunderstanding eventually led all the way to the two companies dissolving their partnership.",
-        "id": "A small misunderstanding eventually led all the way to the two companies dissolving their partnership."
+        "id": "Kesalahpahaman kecil akhirnya berujung pada pembubaran kerja sama kedua perusahaan."
       },
       {
         "ja": "死者が出るに至って、市はようやく危険な交差点の改良に乗り出した。",
         "furigana": "{死者|ししゃ}が{出|で}るに{至|いた}って、{市|し}はようやく{危険|きけん}な{交差点|こうさてん}の{改良|かいりょう}に{乗|の}り{出|だ}した。",
         "en": "Only after someone died did the city finally set about improving the dangerous intersection.",
-        "id": "Only after someone died did the city finally set about improving the dangerous intersection."
+        "id": "Baru setelah seseorang meninggal, pemerintah kota akhirnya mulai memperbaiki persimpangan yang berbahaya itu."
       },
       {
         "ja": "最近の若者は新聞を読まないと言われるが、弟に至ってはテレビのニュースさえ見ない。",
         "furigana": "{最近|さいきん}の{若者|わかもの}は{新聞|しんぶん}を{読|よ}まないと{言|い}われるが、{弟|おとうと}に{至|いた}ってはテレビのニュースさえ{見|み}ない。",
         "en": "Young people today are said not to read newspapers, and as for my younger brother, he doesn't even watch the TV news.",
-        "id": "Young people today are said not to read newspapers, and as for my younger brother, he doesn't even watch the TV news."
+        "id": "Anak muda zaman sekarang dikatakan tidak membaca koran, dan khusus adik laki-laki saya, berita televisi pun tidak dia tonton."
       }
     ],
     "tags": [
@@ -497,9 +497,9 @@
       "emphasis"
     ],
     "notes": "に至る: reach a (serious) point. に至って: only once things came to that. に至っては: introduces the most extreme example, usually negative. Related: 〜に至るまで 'down to, even'.",
-    "meaning_id": "mencapai; berujung pada; ketika sampai pada; khususnya mengenai",
-    "formation_id": "Noun / Verb-dict + に至る / Noun / Verb-dict + に至って / Noun + に至っては",
-    "notes_id": "に至る: reach a (serious) point. に至って: only once things came to that. に至っては: introduces the most extreme example, usually negative. Related: 〜に至るまで 'down to, even'."
+    "meaning_id": "mencapai; berujung pada; baru ketika sampai pada; khususnya mengenai",
+    "formation_id": "Nomina / kata kerja bentuk kamus + に至る / nomina / kata kerja bentuk kamus + に至って / nomina + に至っては",
+    "notes_id": "に至る: mencapai titik (serius). に至って: baru setelah keadaan sampai pada titik tersebut. に至っては: memperkenalkan contoh paling ekstrem, biasanya negatif. Terkait: 〜に至るまで ('hingga, bahkan sampai')."
   },
   {
     "id": "o-kinjienai",
@@ -514,19 +514,19 @@
         "ja": "罪のない子どもたちが犠牲になったことに、深い憤りを禁じ得ない。",
         "furigana": "{罪|つみ}のない{子|こ}どもたちが{犠牲|ぎせい}になったことに、{深|ふか}い{憤|いきどお}りを{禁|きん}じ{得|え}ない。",
         "en": "I cannot help feeling deep outrage that innocent children have become victims.",
-        "id": "I cannot help feeling deep outrage that innocent children have become victims."
+        "id": "Saya tidak dapat menahan kemarahan mendalam karena anak-anak yang tidak bersalah menjadi korban."
       },
       {
         "ja": "長年の苦労の末に夢をかなえた彼の姿に、涙を禁じ得なかった。",
         "furigana": "{長年|ながねん}の{苦労|くろう}の{末|すえ}に{夢|ゆめ}をかなえた{彼|かれ}の{姿|すがた}に、{涙|なみだ}を{禁|きん}じ{得|え}なかった。",
         "en": "Seeing him realize his dream after years of hardship, I could not hold back my tears.",
-        "id": "Seeing him realize his dream after years of hardship, I could not hold back my tears."
+        "id": "Melihat dia mewujudkan impiannya setelah bertahun-tahun mengalami kesulitan, saya tidak dapat menahan air mata."
       },
       {
         "ja": "当局の対応の遅さには、疑問を禁じ得ない。",
         "furigana": "{当局|とうきょく}の{対応|たいおう}の{遅|おそ}さには、{疑問|ぎもん}を{禁|きん}じ{得|え}ない。",
         "en": "I cannot help having doubts about how slowly the authorities responded.",
-        "id": "I cannot help having doubts about how slowly the authorities responded."
+        "id": "Saya tidak dapat menahan keraguan terhadap lambatnya respons pihak berwenang."
       }
     ],
     "tags": [
@@ -536,8 +536,8 @@
     ],
     "notes": "Used with emotion nouns such as 怒り, 憤り, 同情, 驚き, 涙, 疑問. Formal; odd for trivial everyday feelings.",
     "meaning_id": "tidak dapat menahan; tidak bisa menyembunyikan (perasaan)",
-    "formation_id": "Noun + を禁じ得ない",
-    "notes_id": "Used with emotion nouns such as 怒り, 憤り, 同情, 驚き, 涙, 疑問. Formal; odd for trivial everyday feelings."
+    "formation_id": "Nomina + を禁じ得ない",
+    "notes_id": "Digunakan bersama nomina emosi seperti 怒り, 憤り, 同情, 驚き, 涙, dan 疑問. Bersifat formal; terasa janggal untuk perasaan sehari-hari yang sepele."
   },
   {
     "id": "o-yogi-naku-sareru",
@@ -552,19 +552,19 @@
         "ja": "大型台風の接近により、多くの便が欠航を余儀なくされた。",
         "furigana": "{大型|おおがた}{台風|たいふう}の{接近|せっきん}により、{多|おお}くの{便|びん}が{欠航|けっこう}を{余儀|よぎ}なくされた。",
         "en": "With a major typhoon approaching, many flights had to be canceled.",
-        "id": "With a major typhoon approaching, many flights had to be canceled."
+        "id": "Karena topan besar sedang mendekat, banyak penerbangan terpaksa dibatalkan."
       },
       {
         "ja": "主力選手の相次ぐ負傷で、チームは戦術の大幅な変更を余儀なくされた。",
         "furigana": "{主力|しゅりょく}{選手|せんしゅ}の{相次|あいつ}ぐ{負傷|ふしょう}で、チームは{戦術|せんじゅつ}の{大幅|おおはば}な{変更|へんこう}を{余儀|よぎ}なくされた。",
         "en": "With key players injured one after another, the team was forced to change its tactics drastically.",
-        "id": "With key players injured one after another, the team was forced to change its tactics drastically."
+        "id": "Karena pemain-pemain kunci mengalami cedera satu demi satu, tim terpaksa mengubah taktiknya secara drastis."
       },
       {
         "ja": "住民たちは避難生活を余儀なくされ、今も仮設住宅で暮らしている。",
         "furigana": "{住民|じゅうみん}たちは{避難|ひなん}{生活|せいかつ}を{余儀|よぎ}なくされ、{今|いま}も{仮設|かせつ}{住宅|じゅうたく}で{暮|く}らしている。",
         "en": "The residents were forced to evacuate and still live in temporary housing.",
-        "id": "The residents were forced to evacuate and still live in temporary housing."
+        "id": "Para penduduk terpaksa mengungsi dan hingga kini masih tinggal di hunian sementara."
       }
     ],
     "tags": [
@@ -574,8 +574,8 @@
     ],
     "notes": "The noun is usually a suru-noun for an unwanted action (中止, 撤退, 変更, 入院). The active 〜を余儀なくさせる means 'force (someone) to'.",
     "meaning_id": "terpaksa; dipaksa untuk; tidak punya pilihan selain",
-    "formation_id": "Noun + を余儀なくされる",
-    "notes_id": "The noun is usually a suru-noun for an unwanted action (中止, 撤退, 変更, 入院). The active 〜を余儀なくさせる means 'force (someone) to'."
+    "formation_id": "Nomina + を余儀なくされる",
+    "notes_id": "Nomina biasanya berupa nomina suru untuk tindakan yang tidak diinginkan (中止, 撤退, 変更, 入院). Bentuk aktif 〜を余儀なくさせる berarti 'memaksa seseorang untuk'."
   },
   {
     "id": "atte-no",
@@ -589,19 +589,19 @@
         "ja": "お客様あっての商売ですから、どんな小さな声にも耳を傾けなければならない。",
         "furigana": "お{客様|きゃくさま}あっての{商売|しょうばい}ですから、どんな{小|ちい}さな{声|こえ}にも{耳|みみ}を{傾|かたむ}けなければならない。",
         "en": "Our business exists only because of our customers, so we must listen to even the smallest voice.",
-        "id": "Our business exists only because of our customers, so we must listen to even the smallest voice."
+        "id": "Bisnis kami hanya ada berkat pelanggan, jadi kami harus mendengarkan bahkan masukan yang paling kecil sekalipun."
       },
       {
         "ja": "今日の私があるのも、支えてくれた家族あってのことだ。",
         "furigana": "{今日|こんにち}の{私|わたし}があるのも、{支|ささ}えてくれた{家族|かぞく}あってのことだ。",
         "en": "I owe who I am today to my family who supported me.",
-        "id": "I owe who I am today to my family who supported me."
+        "id": "Saya menjadi diri saya yang sekarang berkat keluarga yang selalu mendukung saya."
       },
       {
         "ja": "健康あっての人生だ。体を壊すまで働いてはいけない。",
         "furigana": "{健康|けんこう}あっての{人生|じんせい}だ。{体|からだ}を{壊|こわ}すまで{働|はたら}いてはいけない。",
         "en": "Life is nothing without health. You mustn't work until you ruin your body.",
-        "id": "Life is nothing without health. You mustn't work until you ruin your body."
+        "id": "Hidup tidak berarti tanpa kesehatan. Jangan bekerja sampai merusak tubuh sendiri."
       }
     ],
     "tags": [
@@ -609,9 +609,9 @@
       "condition"
     ],
     "notes": "AあってのB: B exists only thanks to A, so A is indispensable. Often expresses gratitude.",
-    "meaning_id": "hanya mungkin karena; berkat adanya",
-    "formation_id": "Noun + あっての + Noun / Noun + あってのことだ",
-    "notes_id": "AあってのB: B exists only thanks to A, so A is indispensable. Often expresses gratitude."
+    "meaning_id": "hanya mungkin berkat; sepenuhnya berutang kepada",
+    "formation_id": "Nomina + あっての + nomina / nomina + あってのことだ",
+    "notes_id": "AあってのB: B hanya ada berkat A, sehingga A merupakan hal yang tidak tergantikan. Sering digunakan untuk mengungkapkan rasa terima kasih."
   },
   {
     "id": "ikan-de-ikan-ni-yorazu",
@@ -625,19 +625,19 @@
         "ja": "来季の契約は、今シーズンの成績いかんで決まる。",
         "furigana": "{来季|らいき}の{契約|けいやく}は、{今|こん}シーズンの{成績|せいせき}いかんで{決|き}まる。",
         "en": "Next season's contract will depend on this season's performance.",
-        "id": "Next season's contract will depend on this season's performance."
+        "id": "Kontrak musim depan akan bergantung pada kinerja musim ini."
       },
       {
         "ja": "試験の結果いかんでは、留年もあり得る。",
         "furigana": "{試験|しけん}の{結果|けっか}いかんでは、{留年|りゅうねん}もあり{得|え}る。",
         "en": "Depending on the exam results, you might even have to repeat the year.",
-        "id": "Depending on the exam results, you might even have to repeat the year."
+        "id": "Bergantung pada hasil ujian, kamu bahkan mungkin harus mengulang tahun ajaran."
       },
       {
         "ja": "理由のいかんによらず、無断欠勤は認められない。",
         "furigana": "{理由|りゆう}のいかんによらず、{無断|むだん}{欠勤|けっきん}は{認|みと}められない。",
         "en": "Regardless of the reason, absence without notice will not be tolerated.",
-        "id": "Regardless of the reason, absence without notice will not be tolerated."
+        "id": "Apa pun alasannya, ketidakhadiran tanpa pemberitahuan tidak akan ditoleransi."
       }
     ],
     "tags": [
@@ -647,8 +647,8 @@
     ],
     "notes": "Very formal (いかん = 'how, what'). Variants: 〜いかんによって / いかんでは (depending on); 〜いかんにかかわらず / いかんを問わず (regardless of).",
     "meaning_id": "bergantung pada; tanpa memandang; terlepas dari",
-    "formation_id": "Noun (+ の) + いかんで / Noun (+ の) + いかんによらず",
-    "notes_id": "Very formal (いかん = 'how, what'). Variants: 〜いかんによって / いかんでは (depending on); 〜いかんにかかわらず / いかんを問わず (regardless of)."
+    "formation_id": "Nomina (+ の) + いかんで / nomina (+ の) + いかんによらず",
+    "notes_id": "Sangat formal (いかん berarti 'bagaimana, apa'). Variasi: 〜いかんによって / いかんでは (bergantung pada); 〜いかんにかかわらず / いかんを問わず (tanpa memandang)."
   },
   {
     "id": "you-ga-you-to",
@@ -662,19 +662,19 @@
         "ja": "周りに何と言われようが、自分で決めた道を進むつもりだ。",
         "furigana": "{周|まわ}りに{何|なん}と{言|い}われようが、{自分|じぶん}で{決|き}めた{道|みち}を{進|すす}むつもりだ。",
         "en": "No matter what people around me say, I intend to follow the path I chose.",
-        "id": "No matter what people around me say, I intend to follow the path I chose."
+        "id": "Apa pun yang dikatakan orang-orang di sekitar saya, saya berniat mengikuti jalan yang telah saya pilih."
       },
       {
         "ja": "どんなに忙しかろうと、彼は毎晩必ず子どもに絵本を読んでやる。",
         "furigana": "どんなに{忙|いそが}しかろうと、{彼|かれ}は{毎晩|まいばん}{必|かなら}ず{子|こ}どもに{絵本|えほん}を{読|よ}んでやる。",
         "en": "No matter how busy he is, he never fails to read his child a picture book every night.",
-        "id": "No matter how busy he is, he never fails to read his child a picture book every night."
+        "id": "Sesibuk apa pun dia, dia tidak pernah lupa membacakan buku bergambar untuk anaknya setiap malam."
       },
       {
         "ja": "相手が上司だろうが、間違っていることははっきり指摘すべきだ。",
         "furigana": "{相手|あいて}が{上司|じょうし}だろうが、{間違|まちが}っていることははっきり{指摘|してき}すべきだ。",
         "en": "Even if it's your boss, you should clearly point out what's wrong.",
-        "id": "Even if it's your boss, you should clearly point out what's wrong."
+        "id": "Sekalipun dia atasanmu, kamu harus menunjukkan dengan jelas apa yang salah."
       }
     ],
     "tags": [
@@ -682,9 +682,9 @@
       "emphasis"
     ],
     "notes": "More emphatic than 〜ても; often with question words (何を, どこへ, いくら) or どんなに. The main clause shows the result is unaffected.",
-    "meaning_id": "bagaimanapun; tidak peduli apa/bagaimana; sekalipun",
-    "formation_id": "Verb-volitional + が / Verb-volitional + と / i-Adj stem + かろうが / na-Adj + だろうが / Noun + だろうが",
-    "notes_id": "More emphatic than 〜ても; often with question words (何を, どこへ, いくら) or どんなに. The main clause shows the result is unaffected."
+    "meaning_id": "tidak peduli apa/bagaimana; sekalipun",
+    "formation_id": "Kata kerja bentuk volisional + が / kata kerja bentuk volisional + と / akar kata sifat-i + かろうが / kata sifat-na + だろうが / nomina + だろうが",
+    "notes_id": "Lebih tegas daripada 〜ても; sering digunakan bersama kata tanya (何を, どこへ, いくら) atau どんなに. Klausa utama menunjukkan bahwa hasilnya tidak terpengaruh."
   },
   {
     "id": "you-ga-mai-ga-you-to-mai-to",
@@ -698,19 +698,19 @@
         "ja": "君が賛成しようがしまいが、この計画はもう動き出している。",
         "furigana": "{君|きみ}が{賛成|さんせい}しようがしまいが、この{計画|けいかく}はもう{動|うご}き{出|だ}している。",
         "en": "Whether you agree or not, this plan is already in motion.",
-        "id": "Whether you agree or not, this plan is already in motion."
+        "id": "Entah kamu setuju atau tidak, rencana ini sudah mulai dijalankan."
       },
       {
         "ja": "雨が降ろうと降るまいと、試合は予定どおり行われる。",
         "furigana": "{雨|あめ}が{降|ふ}ろうと{降|ふ}るまいと、{試合|しあい}は{予定|よてい}どおり{行|おこな}われる。",
         "en": "Rain or no rain, the match will be held as scheduled.",
-        "id": "Rain or no rain, the match will be held as scheduled."
+        "id": "Hujan ataupun tidak, pertandingan akan tetap dilaksanakan sesuai jadwal."
       },
       {
         "ja": "本人が認めようが認めまいが、証拠は明らかだ。",
         "furigana": "{本人|ほんにん}が{認|みと}めようが{認|みと}めまいが、{証拠|しょうこ}は{明|あき}らかだ。",
         "en": "Whether he admits it or not, the evidence is clear.",
-        "id": "Whether he admits it or not, the evidence is clear."
+        "id": "Entah dia mengaku atau tidak, buktinya sudah jelas."
       }
     ],
     "tags": [
@@ -718,9 +718,9 @@
       "condition"
     ],
     "notes": "The same verb is repeated. For ichidan verbs and する/来る, まい may attach to the nai-stem: 認めまい, しまい (or すまい), こまい.",
-    "meaning_id": "terlepas dari apakah ... atau tidak; baik ... maupun tidak",
-    "formation_id": "Verb-volitional + が + Verb-dict + まいが / Verb-volitional + と + Verb-dict + まいと",
-    "notes_id": "The same verb is repeated. For ichidan verbs and する/来る, まい may attach to the nai-stem: 認めまい, しまい (or すまい), こまい."
+    "meaning_id": "baik ... maupun tidak; entah ... atau tidak; terlepas dari apakah",
+    "formation_id": "Kata kerja bentuk volisional + が + kata kerja bentuk kamus + まいが / kata kerja bentuk volisional + と + kata kerja bentuk kamus + まいと",
+    "notes_id": "Kata kerja yang sama diulang. Untuk kata kerja kelompok 2 serta する/来る, まい dapat melekat pada akar bentuk ない: 認めまい, しまい (atau すまい), こまい."
   },
   {
     "id": "you-ni-mo-nai",
