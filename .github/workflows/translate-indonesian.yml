@@ -25,7 +25,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add n1.json n2.json n3.json n4.json n5.json data/grammar
+          git add n1.json n2.json n3.json n4.json n5.json data/grammar translation-review.json
           if git diff --cached --quiet; then
             echo "No translation changes"
           else
@@ -33,5 +33,16 @@ jobs:
             git pull --rebase origin upgrade-indonesia-kanji-grammar
             git push
           fi
+      - name: Validate translation completeness
+        run: |
+          python - <<'PY'
+          import json, pathlib, sys
+          report = json.loads(pathlib.Path("translation-review.json").read_text(encoding="utf-8"))
+          count = report.get("unresolved_count", 0)
+          print(f"Unresolved Indonesian translations: {count}")
+          if count:
+              print("See translation-review.json for the complete consolidated list.")
+              sys.exit(1)
+          PY
 
-# Translation is intentionally strict: unchanged English requires a reviewed Indonesian fallback.
+# Translation runs to completion and records every unresolved phrase before validation.
