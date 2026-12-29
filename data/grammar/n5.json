@@ -1257,19 +1257,19 @@
         "ja": "週末は家で映画を見た。",
         "furigana": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
         "en": "I watched a movie at home over the weekend.",
-        "id": "I watched a movie at home over the weekend."
+        "id": "Akhir pekan lalu saya menonton film di rumah."
       },
       {
         "ja": "駅で先生に会った。",
         "furigana": "{駅|えき}で{先生|せんせい}に{会|あ}った。",
         "en": "I ran into my teacher at the station.",
-        "id": "I ran into my teacher at the station."
+        "id": "Saya bertemu guru saya secara tidak sengaja di stasiun."
       },
       {
         "ja": "「昼ご飯、食べた？」「うん、もう食べた。」",
         "furigana": "「{昼|ひる}ご{飯|はん}、{食|た}べた？」「うん、もう{食|た}べた。」",
         "en": "\"Did you eat lunch?\" \"Yeah, I already ate.\"",
-        "id": "\"Did you eat lunch?\" \"Yeah, I already ate.\""
+        "id": "“Kamu sudah makan siang?” “Ya, sudah.”"
       }
     ],
     "tags": [
@@ -1278,9 +1278,9 @@
       "casual"
     ],
     "notes": "Made exactly like the て-form, with て→た and で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Polite equivalent: 〜ました.",
-    "meaning_id": "telah; sudah melakukan (bentuk lampau biasa)",
-    "formation_id": "Verb-ta",
-    "notes_id": "Made exactly like the て-form, with て→た and で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Polite equivalent: 〜ました."
+    "meaning_id": "telah; sudah melakukan (bentuk lampau biasa dari kata kerja)",
+    "formation_id": "Kata kerja bentuk た",
+    "notes_id": "Dibentuk dengan cara yang sama seperti bentuk て, tetapi て diubah menjadi た dan で menjadi だ. Contoh: 書いて menjadi 書いた, 飲んで menjadi 飲んだ, dan 行って menjadi 行った. Bentuk sopannya adalah 〜ました."
   },
   {
     "id": "mashou",
@@ -1294,19 +1294,19 @@
         "ja": "いっしょに行きましょう。",
         "furigana": "いっしょに{行|い}きましょう。",
         "en": "Let's go together.",
-        "id": "Let's go together."
+        "id": "Mari kita pergi bersama."
       },
       {
         "ja": "少し休みましょう。",
         "furigana": "{少|すこ}し{休|やす}みましょう。",
         "en": "Let's take a short break.",
-        "id": "Let's take a short break."
+        "id": "Mari kita beristirahat sebentar."
       },
       {
         "ja": "駅の前で会いましょう。",
         "furigana": "{駅|えき}の{前|まえ}で{会|あ}いましょう。",
         "en": "Let's meet in front of the station.",
-        "id": "Let's meet in front of the station."
+        "id": "Mari kita bertemu di depan stasiun."
       }
     ],
     "tags": [
@@ -1314,9 +1314,9 @@
       "suggestion"
     ],
     "notes": "Used when the speaker expects the listener to agree. To invite more gently, use 〜ませんか.",
-    "meaning_id": "mari; ayo (melakukan sesuatu)",
-    "formation_id": "Verb-stem + ましょう",
-    "notes_id": "Used when the speaker expects the listener to agree. To invite more gently, use 〜ませんか."
+    "meaning_id": "mari (mengajak melakukan sesuatu bersama)",
+    "formation_id": "Batang kata kerja + ましょう",
+    "notes_id": "Digunakan untuk mengajak lawan bicara melakukan sesuatu bersama, dengan harapan ajakan tersebut disetujui. Untuk mengajak dengan lebih halus dan memberi kesempatan lawan bicara menolak, gunakan 〜ませんか."
   },
   {
     "id": "mashou-ka",
@@ -1330,19 +1330,19 @@
         "ja": "窓を開けましょうか。",
         "furigana": "{窓|まど}を{開|あ}けましょうか。",
         "en": "Shall I open the window?",
-        "id": "Shall I open the window?"
+        "id": "Bagaimana kalau saya membuka jendela?"
       },
       {
         "ja": "荷物を持ちましょうか。",
         "furigana": "{荷物|にもつ}を{持|も}ちましょうか。",
         "en": "Shall I carry your bags?",
-        "id": "Shall I carry your bags?"
+        "id": "Bagaimana kalau saya membawakan barang-barangmu?"
       },
       {
         "ja": "何時に会いましょうか。",
         "furigana": "{何|なん}{時|じ}に{会|あ}いましょうか。",
         "en": "What time shall we meet?",
-        "id": "What time shall we meet?"
+        "id": "Kita bertemu pukul berapa?"
       }
     ],
     "tags": [
@@ -1350,9 +1350,9 @@
       "invitation"
     ],
     "notes": "Offers to do something for the listener (shall I?) or asks them to decide something together (shall we?).",
-    "meaning_id": "bagaimana kalau saya/kita ...?; boleh saya ...?",
-    "formation_id": "Verb-stem + ましょうか",
-    "notes_id": "Offers to do something for the listener (shall I?) or asks them to decide something together (shall we?)."
+    "meaning_id": "bagaimana kalau saya ...?; mari kita ...?",
+    "formation_id": "Batang kata kerja + ましょうか",
+    "notes_id": "Digunakan untuk menawarkan bantuan atau melakukan sesuatu bagi lawan bicara (bagaimana kalau saya ...?), atau mengajak menentukan sesuatu bersama (bagaimana kalau kita ...?)."
   },
   {
     "id": "masen-ka",
@@ -1366,28 +1366,28 @@
         "ja": "いっしょに昼ご飯を食べませんか。",
         "furigana": "いっしょに{昼|ひる}ご{飯|はん}を{食|た}べませんか。",
         "en": "Would you like to have lunch together?",
-        "id": "Would you like to have lunch together?"
+        "id": "Maukah kamu makan siang bersama saya?"
       },
       {
         "ja": "日曜日にテニスをしませんか。",
         "furigana": "{日曜日|にちようび}にテニスをしませんか。",
         "en": "Would you like to play tennis on Sunday?",
-        "id": "Would you like to play tennis on Sunday?"
+        "id": "Maukah kamu bermain tenis pada hari Minggu?"
       },
       {
         "ja": "明日、公園を散歩しませんか。",
         "furigana": "{明日|あした}、{公園|こうえん}を{散歩|さんぽ}しませんか。",
         "en": "How about a walk in the park tomorrow?",
-        "id": "How about a walk in the park tomorrow?"
+        "id": "Bagaimana kalau besok kita berjalan-jalan di taman?"
       }
     ],
     "tags": [
       "invitation"
     ],
     "notes": "Gentler than 〜ましょう because it leaves the listener room to decline. Accept with ええ、〜ましょう.",
-    "meaning_id": "maukah ...?; bagaimana kalau ...? (ajakan sopan)",
-    "formation_id": "Verb-stem + ませんか",
-    "notes_id": "Gentler than 〜ましょう because it leaves the listener room to decline. Accept with ええ、〜ましょう."
+    "meaning_id": "maukah kamu ...?; bagaimana kalau ...? (ajakan sopan)",
+    "formation_id": "Batang kata kerja + ませんか",
+    "notes_id": "Lebih halus daripada 〜ましょう karena memberi kesempatan kepada lawan bicara untuk menolak. Untuk menerima ajakan, dapat menjawab ええ、〜ましょう (Ya, mari kita ...)."
   },
   {
     "id": "tai",
@@ -1401,19 +1401,19 @@
         "ja": "夏休みに沖縄へ行きたいです。",
         "furigana": "{夏休|なつやす}みに{沖縄|おきなわ}へ{行|い}きたいです。",
         "en": "I want to go to Okinawa during summer vacation.",
-        "id": "I want to go to Okinawa during summer vacation."
+        "id": "Saya ingin pergi ke Okinawa saat liburan musim panas."
       },
       {
         "ja": "冷たい水が飲みたいです。",
         "furigana": "{冷|つめ}たい{水|みず}が{飲|の}みたいです。",
         "en": "I want to drink some cold water.",
-        "id": "I want to drink some cold water."
+        "id": "Saya ingin minum air dingin."
       },
       {
         "ja": "何が食べたいですか。",
         "furigana": "{何|なに}が{食|た}べたいですか。",
         "en": "What do you want to eat?",
-        "id": "What do you want to eat?"
+        "id": "Kamu ingin makan apa?"
       }
     ],
     "tags": [
@@ -1421,8 +1421,8 @@
     ],
     "notes": "Conjugates like an い-adjective: 〜たくない, 〜たかった. The object can take が or を. Not used to state another person's wishes directly.",
     "meaning_id": "ingin (melakukan sesuatu)",
-    "formation_id": "Verb-stem + たい",
-    "notes_id": "Conjugates like an い-adjective: 〜たくない, 〜たかった. The object can take が or を. Not used to state another person's wishes directly."
+    "formation_id": "Batang kata kerja + たい",
+    "notes_id": "Berubah bentuk seperti kata sifat-i, misalnya 〜たくない (tidak ingin) dan 〜たかった (ingin pada masa lampau). Objek dapat ditandai dengan が atau を. Bentuk ini tidak digunakan untuk menyatakan keinginan orang lain secara langsung."
   },
   {
     "id": "ga-hoshii",
@@ -1436,19 +1436,19 @@
         "ja": "新しいパソコンがほしいです。",
         "furigana": "{新|あたら}しいパソコンがほしいです。",
         "en": "I want a new computer.",
-        "id": "I want a new computer."
+        "id": "Saya ingin komputer baru."
       },
       {
         "ja": "誕生日に何がほしいですか。",
         "furigana": "{誕生|たんじょう}{日|び}に{何|なに}がほしいですか。",
         "en": "What do you want for your birthday?",
-        "id": "What do you want for your birthday?"
+        "id": "Apa yang kamu inginkan untuk ulang tahunmu?"
       },
       {
         "ja": "今は何もほしくないです。",
         "furigana": "{今|いま}は{何|なに}もほしくないです。",
         "en": "I don't want anything right now.",
-        "id": "I don't want anything right now."
+        "id": "Sekarang saya tidak menginginkan apa pun."
       }
     ],
     "tags": [
@@ -1456,8 +1456,8 @@
     ],
     "notes": "For things, not actions (actions use 〜たい). Conjugates like an い-adjective: ほしくない, ほしかった.",
     "meaning_id": "menginginkan (suatu benda)",
-    "formation_id": "Noun + がほしい",
-    "notes_id": "For things, not actions (actions use 〜たい). Conjugates like an い-adjective: ほしくない, ほしかった."
+    "formation_id": "Kata benda + がほしい",
+    "notes_id": "Digunakan untuk menyatakan keinginan memiliki benda, bukan untuk menyatakan keinginan melakukan tindakan. Untuk tindakan, gunakan 〜たい. Berubah seperti kata sifat-i, misalnya ほしくない (tidak menginginkan) dan ほしかった (pernah menginginkan)."
   },
   {
     "id": "o-kudasai",
@@ -1471,27 +1471,27 @@
         "ja": "すみません、水をください。",
         "furigana": "すみません、{水|みず}をください。",
         "en": "Excuse me, could I have some water?",
-        "id": "Excuse me, could I have some water?"
+        "id": "Permisi, tolong beri saya air."
       },
       {
         "ja": "このりんごを三つください。",
         "furigana": "このりんごを{三|みっ}つください。",
         "en": "I'll take three of these apples, please.",
-        "id": "I'll take three of these apples, please."
+        "id": "Saya pesan tiga buah apel ini."
       },
       {
         "ja": "メニューをください。",
         "en": "Could I have the menu, please?",
-        "id": "Could I have the menu, please?"
+        "id": "Tolong berikan menunya."
       }
     ],
     "tags": [
       "request"
     ],
     "notes": "Used when shopping or ordering. A quantity goes after を with no particle: 切手を二枚ください.",
-    "meaning_id": "tolong beri saya ...; saya pesan ...",
-    "formation_id": "Noun + をください",
-    "notes_id": "Used when shopping or ordering. A quantity goes after を with no particle: 切手を二枚ください."
+    "meaning_id": "tolong berikan ... kepada saya; saya mau pesan ...",
+    "formation_id": "Kata benda + をください",
+    "notes_id": "Digunakan saat berbelanja atau memesan sesuatu. Jumlah benda diletakkan setelah を tanpa partikel tambahan, misalnya 切手を二枚ください (Tolong beri saya dua lembar perangko)."
   },
   {
     "id": "te-kudasai",
@@ -1505,18 +1505,18 @@
         "ja": "もう少しゆっくり話してください。",
         "furigana": "もう{少|すこ}しゆっくり{話|はな}してください。",
         "en": "Please speak a little more slowly.",
-        "id": "Please speak a little more slowly."
+        "id": "Tolong berbicaralah sedikit lebih pelan."
       },
       {
         "ja": "ここでくつをぬいでください。",
         "en": "Please take off your shoes here.",
-        "id": "Please take off your shoes here."
+        "id": "Tolong lepaskan sepatu di sini."
       },
       {
         "ja": "すみません、駅までの道を教えてください。",
         "furigana": "すみません、{駅|えき}までの{道|みち}を{教|おし}えてください。",
         "en": "Excuse me, could you tell me the way to the station?",
-        "id": "Excuse me, could you tell me the way to the station?"
+        "id": "Permisi, tolong tunjukkan jalan menuju stasiun."
       }
     ],
     "tags": [
@@ -1524,9 +1524,9 @@
       "politeness"
     ],
     "notes": "Polite, but still an instruction the speaker expects to be followed. Softer requests use 〜てくれませんか (N4).",
-    "meaning_id": "silakan; tolong lakukan ...",
-    "formation_id": "Verb-te + ください",
-    "notes_id": "Polite, but still an instruction the speaker expects to be followed. Softer requests use 〜てくれませんか (N4)."
+    "meaning_id": "tolong lakukan ...",
+    "formation_id": "Kata kerja bentuk て + ください",
+    "notes_id": "Merupakan permintaan sopan, tetapi tetap berupa instruksi yang diharapkan untuk dilakukan. Permintaan yang lebih halus dapat menggunakan 〜てくれませんか (materi JLPT N4)."
   },
   {
     "id": "naide-kudasai",
@@ -1540,19 +1540,19 @@
         "ja": "教室で食べないでください。",
         "furigana": "{教室|きょうしつ}で{食|た}べないでください。",
         "en": "Please don't eat in the classroom.",
-        "id": "Please don't eat in the classroom."
+        "id": "Tolong jangan makan di ruang kelas."
       },
       {
         "ja": "この部屋に入らないでください。",
         "furigana": "この{部屋|へや}に{入|はい}らないでください。",
         "en": "Please don't go into this room.",
-        "id": "Please don't go into this room."
+        "id": "Tolong jangan masuk ke ruangan ini."
       },
       {
         "ja": "心配しないでください。",
         "furigana": "{心配|しんぱい}しないでください。",
         "en": "Please don't worry.",
-        "id": "Please don't worry."
+        "id": "Tolong jangan khawatir."
       }
     ],
     "tags": [
@@ -1560,9 +1560,9 @@
       "prohibition"
     ],
     "notes": "Softer than 〜てはいけません. In casual speech ください is dropped: 見ないで.",
-    "meaning_id": "tolong jangan ...",
-    "formation_id": "Verb-nai + でください",
-    "notes_id": "Softer than 〜てはいけません. In casual speech ください is dropped: 見ないで."
+    "meaning_id": "tolong jangan lakukan ...",
+    "formation_id": "Kata kerja bentuk ない + でください",
+    "notes_id": "Larangan atau permintaan negatif yang lebih halus daripada 〜てはいけません. Dalam percakapan santai, ください dapat dihilangkan, misalnya 見ないで (jangan lihat)."
   },
   {
     "id": "te-mo-ii",
@@ -1576,18 +1576,18 @@
         "ja": "この辞書を使ってもいいですか。",
         "furigana": "この{辞書|じしょ}を{使|つか}ってもいいですか。",
         "en": "May I use this dictionary?",
-        "id": "May I use this dictionary?"
+        "id": "Apakah saya boleh menggunakan kamus ini?"
       },
       {
         "ja": "今日は早く帰ってもいいです。",
         "furigana": "{今日|きょう}は{早|はや}く{帰|かえ}ってもいいです。",
         "en": "You may go home early today.",
-        "id": "You may go home early today."
+        "id": "Hari ini kamu boleh pulang lebih awal."
       },
       {
         "ja": "ここにすわってもいいですか。",
         "en": "Is it all right if I sit here?",
-        "id": "Is it all right if I sit here?"
+        "id": "Apakah tidak apa-apa jika saya duduk di sini?"
       }
     ],
     "tags": [
@@ -1595,8 +1595,8 @@
     ],
     "notes": "Add ですか to ask for permission. A polite refusal is often just すみません、ちょっと….",
     "meaning_id": "boleh; tidak apa-apa jika ...",
-    "formation_id": "Verb-te + もいい",
-    "notes_id": "Add ですか to ask for permission. A polite refusal is often just すみません、ちょっと…."
+    "formation_id": "Kata kerja bentuk て + もいい",
+    "notes_id": "Tambahkan ですか untuk meminta izin. Penolakan yang sopan sering disampaikan dengan ungkapan すみません、ちょっと… (Maaf, sepertinya agak sulit...)."
   },
   {
     "id": "te-wa-ikenai",
@@ -1610,28 +1610,28 @@
         "ja": "図書館で大きい声で話してはいけません。",
         "furigana": "{図書館|としょかん}で{大|おお}きい{声|こえ}で{話|はな}してはいけません。",
         "en": "You must not talk loudly in the library.",
-        "id": "You must not talk loudly in the library."
+        "id": "Tidak boleh berbicara dengan suara keras di perpustakaan."
       },
       {
         "ja": "子どもはこの川で泳いではいけません。",
         "furigana": "{子|こ}どもはこの{川|かわ}で{泳|およ}いではいけません。",
         "en": "Children must not swim in this river.",
-        "id": "Children must not swim in this river."
+        "id": "Anak-anak tidak boleh berenang di sungai ini."
       },
       {
         "ja": "ここでたばこを吸ってはいけません。",
         "furigana": "ここでたばこを{吸|す}ってはいけません。",
         "en": "You must not smoke here.",
-        "id": "You must not smoke here."
+        "id": "Tidak boleh merokok di sini."
       }
     ],
     "tags": [
       "prohibition"
     ],
     "notes": "A strong prohibition, often for rules. Polite form: 〜てはいけません. Casual contraction: 〜ちゃいけない / 〜じゃいけない.",
-    "meaning_id": "tidak boleh; dilarang ...",
-    "formation_id": "Verb-te + はいけない",
-    "notes_id": "A strong prohibition, often for rules. Polite form: 〜てはいけません. Casual contraction: 〜ちゃいけない / 〜じゃいけない."
+    "meaning_id": "tidak boleh; dilarang (melakukan sesuatu)",
+    "formation_id": "Kata kerja bentuk て + はいけない",
+    "notes_id": "Menunjukkan larangan tegas dan sering digunakan untuk menyampaikan peraturan. Bentuk sopannya adalah 〜てはいけません. Bentuk singkat dalam percakapan santai adalah 〜ちゃいけない atau 〜じゃいけない."
   },
   {
     "id": "nakereba-naranai-nakute-wa-ikenai",
@@ -1645,28 +1645,28 @@
         "ja": "明日は6時に起きなければなりません。",
         "furigana": "{明日|あした}は6{時|じ}に{起|お}きなければなりません。",
         "en": "I have to get up at six tomorrow.",
-        "id": "I have to get up at six tomorrow."
+        "id": "Besok saya harus bangun pukul enam."
       },
       {
         "ja": "今日は早く家に帰らなくてはいけません。",
         "furigana": "{今日|きょう}は{早|はや}く{家|いえ}に{帰|かえ}らなくてはいけません。",
         "en": "I have to go home early today.",
-        "id": "I have to go home early today."
+        "id": "Hari ini saya harus pulang lebih awal."
       },
       {
         "ja": "日本では、家に入る前にくつをぬがなければなりません。",
         "furigana": "{日本|にほん}では、{家|いえ}に{入|はい}る{前|まえ}にくつをぬがなければなりません。",
         "en": "In Japan, you have to take off your shoes before going into a house.",
-        "id": "In Japan, you have to take off your shoes before going into a house."
+        "id": "Di Jepang, kita harus melepas sepatu sebelum masuk ke dalam rumah."
       }
     ],
     "tags": [
       "obligation"
     ],
     "notes": "Polite forms end in なりません / いけません. The two mean the same; なければならない sounds slightly more formal.",
-    "meaning_id": "harus; wajib ...",
-    "formation_id": "Verb-nai stem + なければならない / Verb-nai stem + なくてはいけない",
-    "notes_id": "Polite forms end in なりません / いけません. The two mean the same; なければならない sounds slightly more formal."
+    "meaning_id": "harus; wajib melakukan sesuatu",
+    "formation_id": "Batang kata kerja bentuk ない + なければならない / なくてはいけない",
+    "notes_id": "Bentuk sopannya diakhiri dengan なりません atau いけません. Kedua pola memiliki arti yang sama, tetapi なければならない terdengar sedikit lebih formal."
   },
   {
     "id": "nakute-mo-ii",
@@ -1680,19 +1680,19 @@
         "ja": "明日は学校へ来なくてもいいです。",
         "furigana": "{明日|あした}は{学校|がっこう}へ{来|こ}なくてもいいです。",
         "en": "You don't have to come to school tomorrow.",
-        "id": "You don't have to come to school tomorrow."
+        "id": "Besok kamu tidak perlu datang ke sekolah."
       },
       {
         "ja": "名前は書かなくてもいいです。",
         "furigana": "{名前|なまえ}は{書|か}かなくてもいいです。",
         "en": "You don't need to write your name.",
-        "id": "You don't need to write your name."
+        "id": "Kamu tidak perlu menulis nama."
       },
       {
         "ja": "今日は料理をしなくてもいいですよ。",
         "furigana": "{今日|きょう}は{料理|りょうり}をしなくてもいいですよ。",
         "en": "You don't have to cook today.",
-        "id": "You don't have to cook today."
+        "id": "Hari ini kamu tidak perlu memasak, lho."
       }
     ],
     "tags": [
@@ -1700,9 +1700,9 @@
       "permission"
     ],
     "notes": "The opposite of 〜なければならない. Ask with 〜なくてもいいですか (Is it all right if I don't ...?).",
-    "meaning_id": "tidak perlu; tidak harus ...",
-    "formation_id": "Verb-nai stem + なくてもいい",
-    "notes_id": "The opposite of 〜なければならない. Ask with 〜なくてもいいですか (Is it all right if I don't ...?)."
+    "meaning_id": "tidak perlu; tidak harus melakukan sesuatu",
+    "formation_id": "Batang kata kerja bentuk ない + なくてもいい",
+    "notes_id": "Merupakan kebalikan dari 〜なければならない (harus). Untuk bertanya apakah suatu tindakan boleh tidak dilakukan, gunakan 〜なくてもいいですか (Apakah tidak apa-apa jika saya tidak ...?)."
   },
   {
     "id": "te-iru",
@@ -1716,28 +1716,28 @@
         "ja": "弟は今、部屋でゲームをしています。",
         "furigana": "{弟|おとうと}は{今|いま}、{部屋|へや}でゲームをしています。",
         "en": "My younger brother is playing a game in his room now.",
-        "id": "My younger brother is playing a game in his room now."
+        "id": "Adik laki-laki saya sedang bermain gim di kamar sekarang."
       },
       {
         "ja": "姉は結婚しています。",
         "furigana": "{姉|あね}は{結婚|けっこん}しています。",
         "en": "My older sister is married.",
-        "id": "My older sister is married."
+        "id": "Kakak perempuan saya sudah menikah."
       },
       {
         "ja": "窓が開いています。",
         "furigana": "{窓|まど}が{開|あ}いています。",
         "en": "The window is open.",
-        "id": "The window is open."
+        "id": "Jendelanya sedang terbuka."
       }
     ],
     "tags": [
       "state"
     ],
     "notes": "With action verbs (食べる, 読む) it shows an action in progress; with change verbs (結婚する, 開く, 知る) it shows the resulting state. Polite: 〜ています.",
-    "meaning_id": "sedang melakukan; berada dalam keadaan hasil perubahan; melakukan secara rutin",
-    "formation_id": "Verb-te + いる",
-    "notes_id": "With action verbs (食べる, 読む) it shows an action in progress; with change verbs (結婚する, 開く, 知る) it shows the resulting state. Polite: 〜ています."
+    "meaning_id": "sedang melakukan; berada dalam keadaan hasil suatu perubahan; melakukan secara rutin",
+    "formation_id": "Kata kerja bentuk て + いる",
+    "notes_id": "Dengan kata kerja aktivitas seperti 食べる (makan) dan 読む (membaca), pola ini menunjukkan kegiatan yang sedang berlangsung. Dengan kata kerja perubahan seperti 結婚する (menikah), 開く (terbuka), dan 知る (mengetahui), pola ini menunjukkan keadaan sebagai hasil perubahan. Bentuk sopannya adalah 〜ています."
   },
   {
     "id": "te",
