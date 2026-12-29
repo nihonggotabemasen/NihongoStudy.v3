@@ -8,28 +8,27 @@ SEP="ZXQITEMSEPZXQ"
 TRANSLATION_DISABLED=False
 
 def translate_batch(items):
-    """Translate when the public endpoint permits it; never block APK generation.
-    If rate-limited or unavailable, retain the source English as a visible fallback.
-    """
-    global TRANSLATION_DISABLED
+    """Translate in small batches with retries; never silently label English as Indonesian."""
     if not items: return []
-    if TRANSLATION_DISABLED:
-        return [str(x) for x in items]
     payload=(" "+SEP+" ").join(str(x).replace(SEP," ") for x in items)
     url="https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=id&dt=t&q="+urllib.parse.quote(payload)
-    try:
-        req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
-        data=json.loads(urllib.request.urlopen(req,timeout=20).read().decode("utf-8"))
-        out="".join(part[0] for part in data[0] if part and part[0])
-        pieces=[x.strip(" \n") for x in out.split(SEP)]
-        if len(pieces)==len(items):
-            return pieces
-        raise ValueError("translation response did not preserve item boundaries")
-    except Exception as e:
-        TRANSLATION_DISABLED=True
-        print("WARNING: Indonesian auto-translation unavailable ("+str(e)+"). "
-              "Continuing APK build with original English text as fallback.",flush=True)
-        return [str(x) for x in items]
+    last_error=None
+    for attempt in range(5):
+        try:
+            req=urllib.request.Request(url,headers={"User-Agent":"Mozilla/5.0"})
+            data=json.loads(urllib.request.urlopen(req,timeout=30).read().decode("utf-8"))
+            out="".join(part[0] for part in data[0] if part and part[0])
+            pieces=[x.strip(" \\n") for x in out.split(SEP)]
+            if len(pieces)==len(items):
+                time.sleep(0.35)
+                return pieces
+            raise ValueError("translation response did not preserve item boundaries")
+        except Exception as e:
+            last_error=e
+            wait=min(2**attempt*2,30)
+            print("Translation retry",attempt+1,"in",wait,"seconds:",str(e),flush=True)
+            time.sleep(wait)
+    raise RuntimeError("Indonesian translation failed after retries: "+str(last_error))
 
 # Vocabulary: only fill the entries that have no JP-ID dictionary match.
 gloss=json.loads((ROOT/"data/id-glosses.json").read_text(encoding="utf-8"))
@@ -54,7 +53,7 @@ for level in ["n1", "n2", "n3", "n4", "n5"]:
     tasks = []
     for item in rows:
         for i, example in enumerate(item.get("examples", [])):
-            if example.get("en") and not example.get("id"):
+            if example.get("en") and (not example.get("id") or example.get("id","").strip().lower()==example.get("en","").strip().lower()):
                 tasks.append((item, i, example["en"]))
     for start in range(0, len(tasks), 35):
         batch = tasks[start:start+35]
@@ -71,12 +70,12 @@ for level in ["n5","n4","n3","n2","n1"]:
     rows=json.loads(path.read_text(encoding="utf-8"))
     tasks=[]
     for g in rows:
-        g.setdefault("meaning_id",g.get("meaning",""))
+        if g.get("meaning") and (not g.get("meaning_id") or g.get("meaning_id","").strip().lower()==g.get("meaning","").strip().lower()): g["_translation_tasks"].append(("meaning_id",g["meaning"]))
         g["_translation_tasks"]=[]
-        if g.get("formation"): g["_translation_tasks"].append(("formation_id",g["formation"]))
-        if g.get("notes"): g["_translation_tasks"].append(("notes_id",g["notes"]))
+        if g.get("formation") and (not g.get("formation_id") or g.get("formation_id","").strip().lower()==g.get("formation","").strip().lower()): g["_translation_tasks"].append(("formation_id",g["formation"]))
+        if g.get("notes") and (not g.get("notes_id") or g.get("notes_id","").strip().lower()==g.get("notes","").strip().lower()): g["_translation_tasks"].append(("notes_id",g["notes"]))
         for i,e in enumerate(g.get("examples",[])):
-            if e.get("en"): g["_translation_tasks"].append((f"example_{i}",e["en"]))
+            if e.get("en") and (not e.get("id") or e.get("id","").strip().lower()==e.get("en","").strip().lower()): g["_translation_tasks"].append((f"example_{i}",e["en"]))
         tasks.extend((g,key,value) for key,value in g["_translation_tasks"])
     for start in range(0,len(tasks),20):
         batch=tasks[start:start+20]
