@@ -364,19 +364,19 @@
         "ja": "毎日電車で会社へ行きます。",
         "furigana": "{毎日|まいにち}{電車|でんしゃ}で{会社|かいしゃ}へ{行|い}きます。",
         "en": "I go to work by train every day.",
-        "id": "I go to work by train every day."
+        "id": "Saya pergi ke kantor naik kereta setiap hari."
       },
       {
         "ja": "はしでご飯を食べます。",
         "furigana": "はしでご{飯|はん}を{食|た}べます。",
         "en": "I eat my meals with chopsticks.",
-        "id": "I eat my meals with chopsticks."
+        "id": "Saya makan menggunakan sumpit."
       },
       {
         "ja": "日本語で手紙を書きました。",
         "furigana": "{日本語|にほんご}で{手紙|てがみ}を{書|か}きました。",
         "en": "I wrote a letter in Japanese.",
-        "id": "I wrote a letter in Japanese."
+        "id": "Saya menulis surat dalam bahasa Jepang."
       }
     ],
     "tags": [
@@ -384,9 +384,9 @@
       "means"
     ],
     "notes": "To say 'on foot', use 歩いて行きます rather than で.",
-    "meaning_id": "dengan; menggunakan; melalui (alat, cara, atau bahasa)",
-    "formation_id": "Noun + で",
-    "notes_id": "To say 'on foot', use 歩いて行きます rather than で."
+    "meaning_id": "menunjukkan alat, sarana, metode, atau bahasa yang digunakan",
+    "formation_id": "Kata benda + で",
+    "notes_id": "Untuk mengatakan 'berjalan kaki', gunakan 歩いて行きます, bukan partikel で."
   },
   {
     "id": "to-and",
@@ -400,19 +400,19 @@
         "ja": "かばんの中にペンとノートがあります。",
         "furigana": "かばんの{中|なか}にペンとノートがあります。",
         "en": "There is a pen and a notebook in my bag.",
-        "id": "There is a pen and a notebook in my bag."
+        "id": "Di dalam tas saya ada pulpen dan buku catatan."
       },
       {
         "ja": "朝ご飯にパンとたまごを食べました。",
         "furigana": "{朝|あさ}ご{飯|はん}にパンとたまごを{食|た}べました。",
         "en": "I had bread and eggs for breakfast.",
-        "id": "I had bread and eggs for breakfast."
+        "id": "Saya makan roti dan telur untuk sarapan."
       },
       {
         "ja": "父と母は銀行で働いています。",
         "furigana": "{父|ちち}と{母|はは}は{銀行|ぎんこう}で{働|はたら}いています。",
         "en": "My father and mother work at a bank.",
-        "id": "My father and mother work at a bank."
+        "id": "Ayah dan ibu saya bekerja di bank."
       }
     ],
     "tags": [
@@ -420,9 +420,9 @@
       "addition"
     ],
     "notes": "と lists every item; to give just some examples, use や. It joins nouns only, not verbs or adjectives.",
-    "meaning_id": "dan (menggabungkan daftar kata benda)",
-    "formation_id": "Noun + と + Noun",
-    "notes_id": "と lists every item; to give just some examples, use や. It joins nouns only, not verbs or adjectives."
+    "meaning_id": "dan (menghubungkan kata benda dalam daftar yang lengkap)",
+    "formation_id": "Kata benda + と + kata benda",
+    "notes_id": "Partikel と digunakan untuk menyebutkan semua benda dalam suatu daftar. Jika hanya memberikan beberapa contoh dan daftarnya belum lengkap, gunakan や. Partikel ini menghubungkan kata benda, bukan kata kerja atau kata sifat."
   },
   {
     "id": "to-with",
@@ -436,28 +436,28 @@
         "ja": "週末、友達と映画を見ました。",
         "furigana": "{週末|しゅうまつ}、{友達|ともだち}と{映画|えいが}を{見|み}ました。",
         "en": "I saw a movie with a friend on the weekend.",
-        "id": "I saw a movie with a friend on the weekend."
+        "id": "Akhir pekan lalu, saya menonton film bersama teman."
       },
       {
         "ja": "妹といっしょに買い物に行きます。",
         "furigana": "{妹|いもうと}といっしょに{買|か}い{物|もの}に{行|い}きます。",
         "en": "I'm going shopping with my younger sister.",
-        "id": "I'm going shopping with my younger sister."
+        "id": "Saya pergi berbelanja bersama adik perempuan saya."
       },
       {
         "ja": "だれと昼ご飯を食べましたか。",
         "furigana": "だれと{昼|ひる}ご{飯|はん}を{食|た}べましたか。",
         "en": "Who did you have lunch with?",
-        "id": "Who did you have lunch with?"
+        "id": "Dengan siapa kamu makan siang?"
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Often followed by いっしょに. With verbs like 話す, 会う and 結婚する, と marks the other person.",
-    "meaning_id": "dengan; bersama (orang yang melakukan kegiatan)",
-    "formation_id": "Noun + と",
-    "notes_id": "Often followed by いっしょに. With verbs like 話す, 会う and 結婚する, と marks the other person."
+    "meaning_id": "dengan; bersama (menunjukkan orang yang melakukan kegiatan bersama)",
+    "formation_id": "Kata benda + と",
+    "notes_id": "Sering diikuti oleh いっしょに (bersama-sama). Bersama kata kerja seperti 話す (berbicara), 会う (bertemu), dan 結婚する (menikah), partikel と menandai orang yang menjadi lawan bicara, teman bertemu, atau pasangan."
   },
   {
     "id": "ya",
@@ -471,13 +471,13 @@
         "ja": "机の上に本や雑誌があります。",
         "furigana": "{机|つくえ}の{上|うえ}に{本|ほん}や{雑誌|ざっし}があります。",
         "en": "On the desk there are books, magazines and so on.",
-        "id": "On the desk there are books, magazines and so on."
+        "id": "Di atas meja ada buku, majalah, dan sebagainya."
       },
       {
         "ja": "スーパーで肉や野菜を買いました。",
         "furigana": "スーパーで{肉|にく}や{野菜|やさい}を{買|か}いました。",
         "en": "I bought meat, vegetables and other things at the supermarket.",
-        "id": "I bought meat, vegetables and other things at the supermarket."
+        "id": "Saya membeli daging, sayuran, dan barang lainnya di supermarket."
       }
     ],
     "tags": [
@@ -485,9 +485,9 @@
       "example"
     ],
     "notes": "Suggests the list is not complete. Often ends with など: 本や雑誌など.",
-    "meaning_id": "dan; dan sebagainya (menyebutkan beberapa contoh)",
-    "formation_id": "Noun + や + Noun",
-    "notes_id": "Suggests the list is not complete. Often ends with など: 本や雑誌など."
+    "meaning_id": "dan; seperti ... dan ... (menyebutkan beberapa contoh, bukan daftar lengkap)",
+    "formation_id": "Kata benda + や + kata benda",
+    "notes_id": "Partikel や menunjukkan bahwa daftar yang disebutkan belum lengkap. Biasanya diakhiri dengan など (dan lain-lain), misalnya 本や雑誌など (buku, majalah, dan lain-lain)."
   },
   {
     "id": "ka-or",
@@ -501,28 +501,28 @@
         "ja": "飲み物はコーヒーか紅茶がいいです。",
         "furigana": "{飲|の}み{物|もの}はコーヒーか{紅茶|こうちゃ}がいいです。",
         "en": "For a drink, coffee or tea would be good.",
-        "id": "For a drink, coffee or tea would be good."
+        "id": "Untuk minuman, kopi atau teh boleh juga."
       },
       {
         "ja": "土曜日か日曜日に買い物に行きます。",
         "furigana": "{土曜日|どようび}か{日曜日|にちようび}に{買|か}い{物|もの}に{行|い}きます。",
         "en": "I'll go shopping on Saturday or Sunday.",
-        "id": "I'll go shopping on Saturday or Sunday."
+        "id": "Saya akan pergi berbelanja pada hari Sabtu atau Minggu."
       },
       {
         "ja": "駅までバスかタクシーで行きます。",
         "furigana": "{駅|えき}までバスかタクシーで{行|い}きます。",
         "en": "I'll go to the station by bus or taxi.",
-        "id": "I'll go to the station by bus or taxi."
+        "id": "Saya pergi ke stasiun naik bus atau taksi."
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Means one of the items is chosen. To list items together, use と or や.",
-    "meaning_id": "atau (pilihan di antara kata benda)",
-    "formation_id": "Noun + か + Noun",
-    "notes_id": "Means one of the items is chosen. To list items together, use と or や."
+    "meaning_id": "atau (menunjukkan pilihan di antara kata benda)",
+    "formation_id": "Kata benda + か + kata benda",
+    "notes_id": "Menunjukkan bahwa salah satu pilihan akan dipilih. Untuk menyebutkan beberapa benda sebagai satu daftar, gunakan と atau や."
   },
   {
     "id": "mo",
@@ -536,19 +536,19 @@
         "ja": "私も学生です。",
         "furigana": "{私|わたし}も{学生|がくせい}です。",
         "en": "I'm a student too.",
-        "id": "I'm a student too."
+        "id": "Saya juga seorang pelajar."
       },
       {
         "ja": "兄はサッカーも好きです。",
         "furigana": "{兄|あに}はサッカーも{好|す}きです。",
         "en": "My older brother likes soccer too.",
-        "id": "My older brother likes soccer too."
+        "id": "Kakak laki-laki saya juga suka sepak bola."
       },
       {
         "ja": "肉も魚も食べません。",
         "furigana": "{肉|にく}も{魚|さかな}も{食|た}べません。",
         "en": "I eat neither meat nor fish.",
-        "id": "I eat neither meat nor fish."
+        "id": "Saya tidak makan daging maupun ikan."
       }
     ],
     "tags": [
@@ -556,9 +556,9 @@
       "addition"
     ],
     "notes": "も replaces は, が and を, but comes after other particles: 京都にも行きました.",
-    "meaning_id": "juga; pun; tidak ... juga dalam kalimat negatif",
-    "formation_id": "Noun + も",
-    "notes_id": "も replaces は, が and を, but comes after other particles: 京都にも行きました."
+    "meaning_id": "juga; pun; (dalam kalimat negatif) juga tidak; baik ... maupun ... tidak",
+    "formation_id": "Kata benda + も",
+    "notes_id": "Partikel も dapat menggantikan は, が, dan を. Namun, jika digunakan setelah partikel lain, も diletakkan sesudahnya, misalnya 京都にも行きました (saya juga pergi ke Kyoto)."
   },
   {
     "id": "no",
@@ -572,28 +572,28 @@
         "ja": "これは私のかさです。",
         "furigana": "これは{私|わたし}のかさです。",
         "en": "This is my umbrella.",
-        "id": "This is my umbrella."
+        "id": "Ini payung saya."
       },
       {
         "ja": "日本語の先生はとてもやさしいです。",
         "furigana": "{日本語|にほんご}の{先生|せんせい}はとてもやさしいです。",
         "en": "The Japanese teacher is very kind.",
-        "id": "The Japanese teacher is very kind."
+        "id": "Guru bahasa Jepang itu sangat baik."
       },
       {
         "ja": "駅の近くに新しい店があります。",
         "furigana": "{駅|えき}の{近|ちか}くに{新|あたら}しい{店|みせ}があります。",
         "en": "There is a new shop near the station.",
-        "id": "There is a new shop near the station."
+        "id": "Ada toko baru di dekat stasiun."
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "The first noun describes the second: 日本の車 (a Japanese car). The second noun can be dropped when clear: それは私のです.",
-    "meaning_id": "milik; dari (menyatakan kepemilikan atau hubungan)",
-    "formation_id": "Noun + の + Noun",
-    "notes_id": "The first noun describes the second: 日本の車 (a Japanese car). The second noun can be dropped when clear: それは私のです."
+    "meaning_id": "milik; dari (menunjukkan kepemilikan, hubungan, atau keterangan)",
+    "formation_id": "Kata benda + の + kata benda",
+    "notes_id": "Kata benda pertama menerangkan kata benda kedua, misalnya 日本の車 (mobil Jepang). Kata benda kedua dapat dihilangkan jika maksudnya sudah jelas, seperti それは私のです (itu milik saya)."
   },
   {
     "id": "kara-from",
@@ -607,19 +607,19 @@
         "ja": "授業は9時からです。",
         "furigana": "{授業|じゅぎょう}は9{時|じ}からです。",
         "en": "Class starts at nine.",
-        "id": "Class starts at nine."
+        "id": "Pelajaran dimulai pukul sembilan."
       },
       {
         "ja": "学校から駅まで歩きます。",
         "furigana": "{学校|がっこう}から{駅|えき}まで{歩|ある}きます。",
         "en": "I walk from school to the station.",
-        "id": "I walk from school to the station."
+        "id": "Saya berjalan kaki dari sekolah sampai stasiun."
       },
       {
         "ja": "私はブラジルから来ました。",
         "furigana": "{私|わたし}はブラジルから{来|き}ました。",
         "en": "I'm from Brazil.",
-        "id": "I'm from Brazil."
+        "id": "Saya berasal dari Brasil."
       }
     ],
     "tags": [
@@ -628,9 +628,9 @@
       "range"
     ],
     "notes": "Often paired with まで: 月曜日から金曜日まで (from Monday to Friday).",
-    "meaning_id": "dari (titik awal tempat atau waktu)",
-    "formation_id": "Noun + から",
-    "notes_id": "Often paired with まで: 月曜日から金曜日まで (from Monday to Friday)."
+    "meaning_id": "dari (menunjukkan titik awal waktu atau tempat)",
+    "formation_id": "Kata benda + から",
+    "notes_id": "Sering dipasangkan dengan まで untuk menyatakan rentang dari awal hingga akhir. Contoh: 月曜日から金曜日まで berarti dari hari Senin sampai hari Jumat."
   },
   {
     "id": "made",
@@ -644,19 +644,19 @@
         "ja": "昼休みは1時までです。",
         "furigana": "{昼休|ひるやす}みは1{時|じ}までです。",
         "en": "Lunch break is until one o'clock.",
-        "id": "Lunch break is until one o'clock."
+        "id": "Waktu istirahat siang sampai pukul satu."
       },
       {
         "ja": "駅までいっしょに行きましょう。",
         "furigana": "{駅|えき}までいっしょに{行|い}きましょう。",
         "en": "Let's go together as far as the station.",
-        "id": "Let's go together as far as the station."
+        "id": "Ayo pergi bersama sampai stasiun."
       },
       {
         "ja": "きのうは夜11時まで勉強しました。",
         "furigana": "きのうは{夜|よる}11{時|じ}まで{勉強|べんきょう}しました。",
         "en": "Yesterday I studied until 11 p.m.",
-        "id": "Yesterday I studied until 11 p.m."
+        "id": "Kemarin saya belajar sampai pukul sebelas malam."
       }
     ],
     "tags": [
@@ -665,9 +665,9 @@
       "range"
     ],
     "notes": "Marks the end point of something that continues. For a deadline ('by'), use までに (N4).",
-    "meaning_id": "sampai; hingga; sejauh",
-    "formation_id": "Noun + まで",
-    "notes_id": "Marks the end point of something that continues. For a deadline ('by'), use までに (N4)."
+    "meaning_id": "sampai; hingga (menunjukkan batas akhir waktu atau tempat)",
+    "formation_id": "Kata benda + まで",
+    "notes_id": "Menandai titik akhir dari sesuatu yang berlangsung. Untuk menyatakan batas waktu tenggat dengan arti 'paling lambat', gunakan までに (materi JLPT N4)."
   },
   {
     "id": "ka-question",
@@ -680,18 +680,18 @@
       {
         "ja": "これはあなたのかばんですか。",
         "en": "Is this your bag?",
-        "id": "Is this your bag?"
+        "id": "Apakah ini tas milikmu?"
       },
       {
         "ja": "朝ご飯を食べましたか。",
         "furigana": "{朝|あさ}ご{飯|はん}を{食|た}べましたか。",
         "en": "Did you eat breakfast?",
-        "id": "Did you eat breakfast?"
+        "id": "Apakah kamu sudah sarapan?"
       },
       {
         "ja": "トイレはどこですか。",
         "en": "Where is the restroom?",
-        "id": "Where is the restroom?"
+        "id": "Di mana toilet?"
       }
     ],
     "tags": [
@@ -699,9 +699,9 @@
       "question"
     ],
     "notes": "Polite questions end in か and are usually written with 。. In casual speech か is normally dropped and rising intonation is used instead.",
-    "meaning_id": "partikel penanda pertanyaan",
-    "formation_id": "Sentence + か",
-    "notes_id": "Polite questions end in か and are usually written with 。. In casual speech か is normally dropped and rising intonation is used instead."
+    "meaning_id": "partikel tanya yang mengubah kalimat menjadi pertanyaan",
+    "formation_id": "Kalimat + か",
+    "notes_id": "Dalam bentuk sopan, pertanyaan diakhiri dengan か dan biasanya tetap ditulis menggunakan tanda titik Jepang (。). Dalam percakapan santai, か biasanya dihilangkan dan pertanyaan ditandai dengan intonasi yang naik."
   },
   {
     "id": "ne",
@@ -715,27 +715,27 @@
         "ja": "今日は暑いですね。",
         "furigana": "{今日|きょう}は{暑|あつ}いですね。",
         "en": "It's hot today, isn't it?",
-        "id": "It's hot today, isn't it?"
+        "id": "Hari ini panas, ya."
       },
       {
         "ja": "このケーキ、おいしいですね。",
         "en": "This cake is delicious, isn't it?",
-        "id": "This cake is delicious, isn't it?"
+        "id": "Kue ini enak, ya."
       },
       {
         "ja": "明日のテストは10時からですね。",
         "furigana": "{明日|あした}のテストは10{時|じ}からですね。",
         "en": "Tomorrow's test starts at ten, right?",
-        "id": "Tomorrow's test starts at ten, right?"
+        "id": "Ujian besok dimulai pukul sepuluh, kan?"
       }
     ],
     "tags": [
       "particle"
     ],
     "notes": "Used when the speaker expects the listener to share the same view or knowledge. Compare よ, which tells the listener something new.",
-    "meaning_id": "ya kan?; bukan? (meminta persetujuan atau berbagi perasaan)",
-    "formation_id": "Sentence + ね",
-    "notes_id": "Used when the speaker expects the listener to share the same view or knowledge. Compare よ, which tells the listener something new."
+    "meaning_id": "ya?; bukan? (meminta persetujuan atau menunjukkan perasaan yang sama)",
+    "formation_id": "Kalimat + ね",
+    "notes_id": "Digunakan ketika pembicara memperkirakan lawan bicara memiliki pandangan atau pengetahuan yang sama. Bandingkan dengan よ, yang digunakan untuk menyampaikan informasi baru kepada lawan bicara."
   },
   {
     "id": "yo",
@@ -748,19 +748,19 @@
       {
         "ja": "このラーメンはとてもおいしいですよ。",
         "en": "This ramen is really good, you know.",
-        "id": "This ramen is really good, you know."
+        "id": "Ramen ini sangat enak, lho."
       },
       {
         "ja": "かさを忘れていますよ。",
         "furigana": "かさを{忘|わす}れていますよ。",
         "en": "You're forgetting your umbrella.",
-        "id": "You're forgetting your umbrella."
+        "id": "Kamu lupa membawa payung, lho."
       },
       {
         "ja": "明日はテストがありますよ。",
         "furigana": "{明日|あした}はテストがありますよ。",
         "en": "There's a test tomorrow, you know.",
-        "id": "There's a test tomorrow, you know."
+        "id": "Besok ada ujian, ya."
       }
     ],
     "tags": [
@@ -768,9 +768,9 @@
       "emphasis"
     ],
     "notes": "Tells the listener something they may not know. Overusing it with superiors can sound pushy.",
-    "meaning_id": "lho; memberi informasi baru atau penekanan",
-    "formation_id": "Sentence + よ",
-    "notes_id": "Tells the listener something they may not know. Overusing it with superiors can sound pushy."
+    "meaning_id": "lho; ya (menyampaikan informasi baru atau memberi penekanan)",
+    "formation_id": "Kalimat + よ",
+    "notes_id": "Digunakan untuk memberi tahu lawan bicara tentang sesuatu yang mungkin belum diketahuinya. Jika terlalu sering digunakan kepada orang yang lebih dihormati atau atasan, kalimat dapat terdengar memaksa."
   },
   {
     "id": "yori",
