@@ -66,7 +66,7 @@
     ],
     "notes": "Said directly to a superior it can sound condescending; use the humble お〜しましょうか (お持ちしましょうか) instead.",
     "meaning_id": "melakukan sesuatu untuk orang lain sebagai bantuan",
-    "formation_id": "Verb-te + あげる",
+    "formation_id": "Verb- te + IVER",
     "notes_id": "Jika diucapkan langsung kepada atasan, pola ini dapat terdengar merendahkan atau seolah-olah merasa berjasa. Gunakan bentuk rendah hati お〜しましょうか, misalnya お持ちしましょうか (Bolehkah saya membawakannya?)."
   },
   {
@@ -101,7 +101,7 @@
     ],
     "notes": "The subject is the person doing the favor; the one who benefits is the speaker or someone close to them.",
     "meaning_id": "seseorang melakukan sesuatu untuk saya atau kelompok saya",
-    "formation_id": "Verb-te + くれる",
+    "formation_id": "Verb- te + voucher",
     "notes_id": "Subjek kalimat adalah orang yang melakukan bantuan. Pihak yang menerima manfaat adalah pembicara atau orang yang dekat dengannya."
   },
   {
@@ -136,7 +136,7 @@
     ],
     "notes": "The receiver of the favor is the subject, and the person who does the action is marked with に.",
     "meaning_id": "meminta atau menerima bantuan seseorang untuk melakukan sesuatu",
-    "formation_id": "Verb-te + もらう",
+    "formation_id": "Verb- te + Gibbon",
     "notes_id": "Penerima bantuan menjadi subjek kalimat, sedangkan orang yang melakukan tindakan ditandai dengan partikel に."
   },
   {
@@ -173,7 +173,7 @@
     ],
     "notes": "くださる is the honorific version of くれる (ます-form: くださいます); いただく is the humble version of もらう.",
     "meaning_id": "bentuk hormat: seseorang berkenan melakukan sesuatu untuk saya; bentuk rendah hati: menerima bantuan seseorang",
-    "formation_id": "Verb-te + くださる / Verb-te + いただく",
+    "formation_id": "Verb- te + Aby / Verb- te + 1f",
     "notes_id": "くださる adalah bentuk hormat dari くれる (bentuk ます: くださいます), sedangkan いただく adalah bentuk rendah hati dari もらう."
   },
   {
@@ -209,7 +209,7 @@
     ],
     "notes": "Movement or change away from the speaker, or from now toward the future. Compare 〜てくる.",
     "meaning_id": "melakukan sesuatu lalu pergi; terus berlangsung dari sekarang ke masa depan",
-    "formation_id": "Verb-te + いく",
+    "formation_id": "Verb- te + IVER",
     "notes_id": "Menunjukkan gerakan atau perubahan menjauh dari pembicara, atau perkembangan dari sekarang menuju masa depan. Bandingkan dengan pola 〜てくる."
   },
   {
@@ -244,7 +244,7 @@
     ],
     "notes": "Movement or change toward the speaker, or from the past up to now. 行ってきます literally means 'I'll go and come back.'",
     "meaning_id": "melakukan sesuatu lalu kembali; perubahan yang berlangsung hingga sekarang; mulai ...",
-    "formation_id": "Verb-te + くる",
+    "formation_id": "Verb- te + IVER",
     "notes_id": "Menunjukkan gerakan atau perubahan menuju pembicara, atau perkembangan dari masa lalu hingga saat ini. 行ってきます secara harfiah berarti 'saya pergi lalu kembali'."
   },
   {
@@ -281,7 +281,7 @@
     ],
     "notes": "In speech 〜てしまう contracts to 〜ちゃう, and 〜でしまう to 〜じゃう (飲んじゃう).",
     "meaning_id": "menyelesaikan sepenuhnya; tidak sengaja melakukan; terlanjur melakukan (sering disertai penyesalan)",
-    "formation_id": "Verb-te + しまう",
+    "formation_id": "Verb- te + Abode",
     "notes_id": "Dalam percakapan, 〜てしまう sering disingkat menjadi 〜ちゃう, sedangkan 〜でしまう menjadi 〜じゃう, misalnya 飲んじゃう."
   },
   {
@@ -316,7 +316,7 @@
     ],
     "notes": "In casual speech 〜ておく often becomes 〜とく (買っとく), and 〜でおく becomes 〜どく (読んどく).",
     "meaning_id": "melakukan sesuatu terlebih dahulu sebagai persiapan; membiarkannya dalam keadaan tertentu",
-    "formation_id": "Verb-te + おく",
+    "formation_id": "Verb- te + IVER",
     "notes_id": "Dalam percakapan santai, 〜ておく sering disingkat menjadi 〜とく (買っとく), sedangkan 〜でおく menjadi 〜どく (読んどく)."
   },
   {
@@ -351,7 +351,7 @@
     ],
     "notes": "Means trying something out to see the result, not making an effort to do something difficult.",
     "meaning_id": "mencoba melakukan sesuatu untuk melihat hasilnya",
-    "formation_id": "Verb-te + みる",
+    "formation_id": "Verb- te + IVER",
     "notes_id": "Pola ini berarti mencoba melakukan sesuatu untuk mengetahui bagaimana hasil atau rasanya, bukan berusaha keras melakukan sesuatu yang sulit."
   },
   {
