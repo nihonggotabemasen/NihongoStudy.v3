@@ -43,6 +43,7 @@ INDONESIAN_UNCHANGED_TERMS = {"absurd"}
 # Kalimat sumber yang gagal diproses model diterjemahkan secara manual.
 INDONESIAN_SENTENCE_FALLBACKS = {
     "spiders spin webs.": "Laba-laba membuat jaring.",
+    "go for it!": "Ayo, lakukan!",
     "stick it out.": "Bertahanlah sampai akhir.",
     "post no bills.": "Dilarang menempelkan pengumuman.",
     "all's fish that comes to the net.": "Apa pun yang berhasil didapat, itulah rezeki.",
