@@ -8,6 +8,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+concurrency:
+  group: indonesian-translation-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   translate:
     runs-on: ubuntu-latest
