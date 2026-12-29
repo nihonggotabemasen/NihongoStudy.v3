@@ -1445,19 +1445,19 @@
         "ja": "一生懸命勉強したのに、試験に落ちてしまった。",
         "furigana": "{一生懸命|いっしょうけんめい}{勉強|べんきょう}したのに、{試験|しけん}に{落|お}ちてしまった。",
         "en": "Even though I studied really hard, I failed the exam.",
-        "id": "Even though I studied really hard, I failed the exam."
+        "id": "Meskipun sudah belajar dengan sangat giat, saya gagal dalam ujian."
       },
       {
         "ja": "日曜日なのに、会社に行かなければならない。",
         "furigana": "{日曜日|にちようび}なのに、{会社|かいしゃ}に{行|い}かなければならない。",
         "en": "Even though it's Sunday, I have to go to work.",
-        "id": "Even though it's Sunday, I have to go to work."
+        "id": "Meskipun hari Minggu, saya harus pergi bekerja."
       },
       {
         "ja": "約束したのに、彼は来なかった。",
         "furigana": "{約束|やくそく}したのに、{彼|かれ}は{来|こ}なかった。",
         "en": "He didn't come, even though he promised.",
-        "id": "He didn't come, even though he promised."
+        "id": "Dia tidak datang meskipun sudah berjanji."
       }
     ],
     "tags": [
@@ -1466,8 +1466,8 @@
     ],
     "notes": "Carries surprise, disappointment or complaint. The main clause cannot be a request or intention; use けど or ても there.",
     "meaning_id": "meskipun; padahal (sering menunjukkan rasa heran atau kecewa)",
-    "formation_id": "Verb-plain / i-Adj + のに / na-Adj + な + のに / Noun + な + のに",
-    "notes_id": "Carries surprise, disappointment or complaint. The main clause cannot be a request or intention; use けど or ても there."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + のに / kata sifat-na + な + のに / nomina + な + のに",
+    "notes_id": "Mengandung nuansa terkejut, kecewa, atau mengeluh. Klausa utama tidak dapat berupa permintaan atau niat; gunakan けど atau ても untuk maksud tersebut."
   },
   {
     "id": "noni-purpose",
@@ -1481,19 +1481,19 @@
         "ja": "このかばんは旅行に行くのに便利です。",
         "furigana": "このかばんは{旅行|りょこう}に{行|い}くのに{便利|べんり}です。",
         "en": "This bag is handy for traveling.",
-        "id": "This bag is handy for traveling."
+        "id": "Tas ini praktis untuk bepergian."
       },
       {
         "ja": "家から駅まで歩くのに二十分かかります。",
         "furigana": "{家|いえ}から{駅|えき}まで{歩|ある}くのに{二十分|にじゅっぷん}かかります。",
         "en": "It takes twenty minutes to walk from my house to the station.",
-        "id": "It takes twenty minutes to walk from my house to the station."
+        "id": "Berjalan kaki dari rumah saya ke stasiun membutuhkan waktu dua puluh menit."
       },
       {
         "ja": "引っ越しするのに十万円ぐらいかかった。",
         "furigana": "{引|ひ}っ{越|こ}しするのに{十|じゅう}{万|まん}{円|えん}ぐらいかかった。",
         "en": "It cost about 100,000 yen to move.",
-        "id": "It cost about 100,000 yen to move."
+        "id": "Biaya pindahan sekitar 100.000 yen."
       }
     ],
     "tags": [
@@ -1501,8 +1501,8 @@
     ],
     "notes": "Usually followed by words like 使う, いい, 便利, 必要 or かかる. With a noun, just に is used (旅行に便利).",
     "meaning_id": "untuk; guna (menyatakan kegunaan, waktu, atau biaya)",
-    "formation_id": "Verb-dict + のに / Noun + に",
-    "notes_id": "Usually followed by words like 使う, いい, 便利, 必要 or かかる. With a noun, just に is used (旅行に便利)."
+    "formation_id": "Kata kerja bentuk kamus + のに / nomina + に",
+    "notes_id": "Biasanya diikuti kata seperti 使う (menggunakan), いい (baik), 便利 (praktis), 必要 (perlu), atau かかる (memerlukan waktu/biaya). Jika menggunakan nomina, cukup gunakan に, misalnya 旅行に便利 (praktis untuk bepergian)."
   },
   {
     "id": "node",
@@ -1516,19 +1516,19 @@
         "ja": "頭が痛いので、今日は早く帰ります。",
         "furigana": "{頭|あたま}が{痛|いた}いので、{今日|きょう}は{早|はや}く{帰|かえ}ります。",
         "en": "I have a headache, so I'm going home early today.",
-        "id": "I have a headache, so I'm going home early today."
+        "id": "Karena kepala saya sakit, hari ini saya pulang lebih awal."
       },
       {
         "ja": "明日はテストなので、今夜は勉強します。",
         "furigana": "{明日|あした}はテストなので、{今夜|こんや}は{勉強|べんきょう}します。",
         "en": "I have a test tomorrow, so I'm studying tonight.",
-        "id": "I have a test tomorrow, so I'm studying tonight."
+        "id": "Karena besok ada ujian, malam ini saya belajar."
       },
       {
         "ja": "道がこんでいたので、少し遅れました。",
         "furigana": "{道|みち}がこんでいたので、{少|すこ}し{遅|おく}れました。",
         "en": "The roads were crowded, so I was a little late.",
-        "id": "The roads were crowded, so I was a little late."
+        "id": "Karena jalanan macet, saya sedikit terlambat."
       }
     ],
     "tags": [
@@ -1536,8 +1536,8 @@
     ],
     "notes": "Sounds softer and more objective than から, so it is preferred when giving reasons politely or apologizing.",
     "meaning_id": "karena; sebab",
-    "formation_id": "Verb-plain / i-Adj + ので / na-Adj + な + ので / Noun + な + ので",
-    "notes_id": "Sounds softer and more objective than から, so it is preferred when giving reasons politely or apologizing."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + ので / kata sifat-na + な + ので / nomina + な + ので",
+    "notes_id": "Terdengar lebih halus dan objektif dibandingkan から, sehingga lebih disukai ketika menyampaikan alasan secara sopan atau meminta maaf."
   },
   {
     "id": "te-reason",
@@ -1551,19 +1551,19 @@
         "ja": "ニュースを聞いて、びっくりしました。",
         "furigana": "ニュースを{聞|き}いて、びっくりしました。",
         "en": "I was surprised to hear the news.",
-        "id": "I was surprised to hear the news."
+        "id": "Saya terkejut mendengar berita itu."
       },
       {
         "ja": "このスープは熱くて、飲めません。",
         "furigana": "このスープは{熱|あつ}くて、{飲|の}めません。",
         "en": "This soup is too hot to drink.",
-        "id": "This soup is too hot to drink."
+        "id": "Sup ini terlalu panas untuk diminum."
       },
       {
         "ja": "かぜで学校を休みました。",
         "furigana": "かぜで{学校|がっこう}を{休|やす}みました。",
         "en": "I stayed home from school with a cold.",
-        "id": "I stayed home from school with a cold."
+        "id": "Saya tidak masuk sekolah karena sedang flu."
       }
     ],
     "tags": [
@@ -1571,8 +1571,8 @@
     ],
     "notes": "The second part is usually a feeling, a potential form or a result, not a request or intention (use から or ので for those). Negative: 〜なくて (会えなくて寂しい).",
     "meaning_id": "karena; sehingga (penyebab perasaan atau keadaan)",
-    "formation_id": "Verb-te / i-Adj stem + くて / na-Adj + で / Noun + で",
-    "notes_id": "The second part is usually a feeling, a potential form or a result, not a request or intention (use から or ので for those). Negative: 〜なくて (会えなくて寂しい)."
+    "formation_id": "Kata kerja bentuk て / akar kata sifat-i + くて / kata sifat-na + で / nomina + で",
+    "notes_id": "Bagian kedua biasanya berupa perasaan, bentuk potensial, atau hasil, bukan permintaan maupun niat. Untuk permintaan atau niat, gunakan から atau ので. Bentuk negatifnya 〜なくて, misalnya 会えなくて寂しい (sedih karena tidak bisa bertemu)."
   },
   {
     "id": "shi",
@@ -1586,19 +1586,19 @@
         "ja": "この部屋は広いし、駅から近いし、とても気に入っています。",
         "furigana": "この{部屋|へや}は{広|ひろ}いし、{駅|えき}から{近|ちか}いし、とても{気|き}に{入|い}っています。",
         "en": "This apartment is spacious and close to the station, so I really like it.",
-        "id": "This apartment is spacious and close to the station, so I really like it."
+        "id": "Apartemen ini luas dan dekat stasiun, jadi saya sangat menyukainya."
       },
       {
         "ja": "今日は雨だし、疲れているし、どこにも行きたくない。",
         "furigana": "{今日|きょう}は{雨|あめ}だし、{疲|つか}れているし、どこにも{行|い}きたくない。",
         "en": "It's raining and I'm tired, so I don't want to go anywhere today.",
-        "id": "It's raining and I'm tired, so I don't want to go anywhere today."
+        "id": "Hujan turun dan saya lelah, jadi hari ini saya tidak ingin pergi ke mana-mana."
       },
       {
         "ja": "もう遅いし、そろそろ帰ろうか。",
         "furigana": "もう{遅|おそ}いし、そろそろ{帰|かえ}ろうか。",
         "en": "It's getting late, so shall we head home?",
-        "id": "It's getting late, so shall we head home?"
+        "id": "Hari sudah semakin larut, bagaimana kalau kita pulang?"
       }
     ],
     "tags": [
@@ -1607,8 +1607,8 @@
     ],
     "notes": "Lists several reasons or points. A single し hints that there are other reasons too.",
     "meaning_id": "dan juga; selain itu (menyebutkan beberapa alasan)",
-    "formation_id": "Verb-plain / i-Adj + し / na-Adj + だ + し / Noun + だ + し",
-    "notes_id": "Lists several reasons or points. A single し hints that there are other reasons too."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i + し / kata sifat-na + だ + し / nomina + だ + し",
+    "notes_id": "Digunakan untuk menyebutkan beberapa alasan atau poin. Jika hanya satu し yang disebutkan, biasanya tersirat bahwa masih ada alasan lainnya."
   },
   {
     "id": "kedo-keredomo",
@@ -1622,19 +1622,19 @@
         "ja": "この店は高いけど、おいしい。",
         "furigana": "この{店|みせ}は{高|たか}いけど、おいしい。",
         "en": "This place is expensive, but the food is good.",
-        "id": "This place is expensive, but the food is good."
+        "id": "Tempat ini mahal, tetapi makanannya enak."
       },
       {
         "ja": "すみません、駅に行きたいんですけど、どう行けばいいですか。",
         "furigana": "すみません、{駅|えき}に{行|い}きたいんですけど、どう{行|い}けばいいですか。",
         "en": "Excuse me, I'd like to get to the station. How do I get there?",
-        "id": "Excuse me, I'd like to get to the station. How do I get there?"
+        "id": "Permisi, saya ingin pergi ke stasiun. Bagaimana caranya ke sana?"
       },
       {
         "ja": "何度も電話したけれども、誰も出なかった。",
         "furigana": "{何|なん}{度|ど}も{電話|でんわ}したけれども、{誰|だれ}も{出|で}なかった。",
         "en": "I called several times, but nobody answered.",
-        "id": "I called several times, but nobody answered."
+        "id": "Saya sudah menelepon beberapa kali, tetapi tidak ada yang menjawab."
       }
     ],
     "tags": [
@@ -1643,8 +1643,8 @@
     ],
     "notes": "More conversational than が; けれども is a little more formal than けど. Often used as a soft lead-in before a question or request.",
     "meaning_id": "tetapi; meskipun; pengantar kalimat yang lebih halus",
-    "formation_id": "Sentence + けど / けれども",
-    "notes_id": "More conversational than が; けれども is a little more formal than けど. Often used as a soft lead-in before a question or request."
+    "formation_id": "Kalimat + けど / けれども",
+    "notes_id": "Lebih umum dalam percakapan daripada が. けれども sedikit lebih formal daripada けど. Sering digunakan sebagai pengantar yang halus sebelum mengajukan pertanyaan atau permintaan."
   },
   {
     "id": "tame-ni",
@@ -1658,19 +1658,19 @@
         "ja": "日本の大学に入るために、毎日勉強しています。",
         "furigana": "{日本|にほん}の{大学|だいがく}に{入|はい}るために、{毎日|まいにち}{勉強|べんきょう}しています。",
         "en": "I study every day in order to get into a Japanese university.",
-        "id": "I study every day in order to get into a Japanese university."
+        "id": "Saya belajar setiap hari agar bisa masuk universitas di Jepang."
       },
       {
         "ja": "家族のために、一生懸命働いている。",
         "furigana": "{家族|かぞく}のために、{一生懸命|いっしょうけんめい}{働|はたら}いている。",
         "en": "I work hard for my family.",
-        "id": "I work hard for my family."
+        "id": "Saya bekerja keras demi keluarga saya."
       },
       {
         "ja": "大雪のために、電車が止まりました。",
         "furigana": "{大雪|おおゆき}のために、{電車|でんしゃ}が{止|と}まりました。",
         "en": "The trains stopped because of the heavy snow.",
-        "id": "The trains stopped because of the heavy snow."
+        "id": "Kereta berhenti karena salju yang lebat."
       }
     ],
     "tags": [
@@ -1679,8 +1679,8 @@
     ],
     "notes": "For purpose, the verb must be something the subject can control (compare 〜ように). The 'because of' use sounds fairly formal.",
     "meaning_id": "demi; untuk; karena",
-    "formation_id": "Verb-dict / Verb-ta / Noun + の + ために",
-    "notes_id": "For purpose, the verb must be something the subject can control (compare 〜ように). The 'because of' use sounds fairly formal."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た / nomina + の + ために",
+    "notes_id": "Untuk menyatakan tujuan, kata kerja harus berupa tindakan yang dapat dikendalikan oleh subjek (bandingkan dengan 〜ように). Penggunaan yang berarti 'karena' terdengar cukup formal."
   },
   {
     "id": "you-ni",
@@ -1694,19 +1694,19 @@
         "ja": "後ろの人にも聞こえるように、大きな声で話してください。",
         "furigana": "{後|うし}ろの{人|ひと}にも{聞|き}こえるように、{大|おお}きな{声|こえ}で{話|はな}してください。",
         "en": "Please speak loudly so that the people in the back can hear too.",
-        "id": "Please speak loudly so that the people in the back can hear too."
+        "id": "Tolong berbicaralah dengan suara keras agar orang-orang di belakang juga bisa mendengar."
       },
       {
         "ja": "忘れないように、手にメモを書いた。",
         "furigana": "{忘|わす}れないように、{手|て}にメモを{書|か}いた。",
         "en": "I wrote a note on my hand so I wouldn't forget.",
-        "id": "I wrote a note on my hand so I wouldn't forget."
+        "id": "Saya menulis catatan di tangan agar tidak lupa."
       },
       {
         "ja": "かぜをひかないように、暖かくして寝てください。",
         "furigana": "かぜをひかないように、{暖|あたた}かくして{寝|ね}てください。",
         "en": "Keep warm when you sleep so you don't catch a cold.",
-        "id": "Keep warm when you sleep so you don't catch a cold."
+        "id": "Jaga tubuh tetap hangat saat tidur agar tidak masuk angin."
       }
     ],
     "tags": [
@@ -1714,8 +1714,8 @@
     ],
     "notes": "Used with verbs the subject can't directly control: potential forms, 分かる, 見える, negatives. For deliberate actions use ために.",
     "meaning_id": "agar; supaya",
-    "formation_id": "Verb-dict / Verb-nai + ように",
-    "notes_id": "Used with verbs the subject can't directly control: potential forms, 分かる, 見える, negatives. For deliberate actions use ために."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + ように",
+    "notes_id": "Digunakan bersama kata kerja yang hasilnya tidak dapat dikendalikan langsung oleh subjek, seperti bentuk potensial, 分かる, 見える, dan bentuk negatif. Untuk tindakan yang disengaja, gunakan ために."
   },
   {
     "id": "you-ni-suru",
@@ -1729,19 +1729,19 @@
         "ja": "毎日野菜を食べるようにしています。",
         "furigana": "{毎日|まいにち}{野菜|やさい}を{食|た}べるようにしています。",
         "en": "I make a point of eating vegetables every day.",
-        "id": "I make a point of eating vegetables every day."
+        "id": "Saya berusaha membiasakan diri makan sayuran setiap hari."
       },
       {
         "ja": "これからは遅刻しないようにします。",
         "furigana": "これからは{遅刻|ちこく}しないようにします。",
         "en": "From now on, I'll make sure not to be late.",
-        "id": "From now on, I'll make sure not to be late."
+        "id": "Mulai sekarang, saya akan memastikan untuk tidak terlambat."
       },
       {
         "ja": "寝る前にスマホを見ないようにしている。",
         "furigana": "{寝|ね}る{前|まえ}にスマホを{見|み}ないようにしている。",
         "en": "I try not to look at my phone before bed.",
-        "id": "I try not to look at my phone before bed."
+        "id": "Saya berusaha untuk tidak melihat ponsel sebelum tidur."
       }
     ],
     "tags": [
@@ -1750,8 +1750,8 @@
     ],
     "notes": "〜ようにしている describes a habit you keep up. Compare 〜ようになる, a change that comes about.",
     "meaning_id": "berusaha untuk; memastikan agar; membiasakan diri untuk",
-    "formation_id": "Verb-dict / Verb-nai + ようにする",
-    "notes_id": "〜ようにしている describes a habit you keep up. Compare 〜ようになる, a change that comes about."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + ようにする",
+    "notes_id": "〜ようにしている menggambarkan kebiasaan yang terus dijaga. Bandingkan dengan 〜ようになる yang menunjukkan perubahan yang terjadi."
   },
   {
     "id": "you-ni-naru",
@@ -1765,19 +1765,19 @@
         "ja": "練習して、自転車に乗れるようになりました。",
         "furigana": "{練習|れんしゅう}して、{自転車|じてんしゃ}に{乗|の}れるようになりました。",
         "en": "After practicing, I became able to ride a bike.",
-        "id": "After practicing, I became able to ride a bike."
+        "id": "Setelah berlatih, saya akhirnya bisa mengendarai sepeda."
       },
       {
         "ja": "日本に来てから、朝ご飯を食べるようになった。",
         "furigana": "{日本|にほん}に{来|き}てから、{朝|あさ}ご{飯|はん}を{食|た}べるようになった。",
         "en": "Since coming to Japan, I've started eating breakfast.",
-        "id": "Since coming to Japan, I've started eating breakfast."
+        "id": "Sejak datang ke Jepang, saya mulai terbiasa sarapan."
       },
       {
         "ja": "赤ちゃんが少しずつ話せるようになってきた。",
         "furigana": "{赤|あか}ちゃんが{少|すこ}しずつ{話|はな}せるようになってきた。",
         "en": "Our baby is gradually learning to talk.",
-        "id": "Our baby is gradually learning to talk."
+        "id": "Bayi kami perlahan-lahan mulai belajar berbicara."
       }
     ],
     "tags": [
@@ -1786,8 +1786,8 @@
     ],
     "notes": "Often used with potential verbs. For 'no longer', 〜なくなる is usually more natural than 〜ないようになる.",
     "meaning_id": "mulai bisa; menjadi terbiasa; mencapai keadaan di mana ...",
-    "formation_id": "Verb-dict / Verb-nai + ようになる",
-    "notes_id": "Often used with potential verbs. For 'no longer', 〜なくなる is usually more natural than 〜ないようになる."
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk ない + ようになる",
+    "notes_id": "Sering digunakan bersama kata kerja bentuk potensial. Untuk menyatakan 'tidak lagi', 〜なくなる biasanya lebih alami daripada 〜ないようになる."
   },
   {
     "id": "te-hoshii",
