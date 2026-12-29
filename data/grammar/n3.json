@@ -2911,19 +2911,19 @@
         "ja": "五年ぶりに高校の友達に会って、話が止まらなかった。",
         "furigana": "{五|ご}{年|ねん}ぶりに{高校|こうこう}の{友達|ともだち}に{会|あ}って、{話|はなし}が{止|と}まらなかった。",
         "en": "I saw my high school friends for the first time in five years, and we couldn't stop talking.",
-        "id": "I saw my high school friends for the first time in five years, and we couldn't stop talking."
+        "id": "Saya bertemu teman-teman SMA untuk pertama kalinya dalam lima tahun, dan kami tidak berhenti mengobrol."
       },
       {
         "ja": "久しぶりですね。お元気でしたか。",
         "furigana": "{久|ひさ}しぶりですね。お{元気|げんき}でしたか。",
         "en": "It's been a long time. How have you been?",
-        "id": "It's been a long time. How have you been?"
+        "id": "Sudah lama tidak bertemu. Bagaimana kabarmu?"
       },
       {
         "ja": "新入社員の仕事ぶりを見て、部長は安心したようだ。",
         "furigana": "{新入|しんにゅう}{社員|しゃいん}の{仕事|しごと}ぶりを{見|み}て、{部長|ぶちょう}は{安心|あんしん}したようだ。",
         "en": "The manager seemed relieved after seeing how the new employee works.",
-        "id": "The manager seemed relieved after seeing how the new employee works."
+        "id": "Manajer tampak lega setelah melihat cara pegawai baru bekerja."
       }
     ],
     "tags": [
@@ -2931,9 +2931,9 @@
       "manner"
     ],
     "notes": "Time span + ぶり: the first time in that long (〜ぶりに / 〜ぶりの). Noun or Verb-stem + ぶり: the way someone does something (仕事ぶり, 話しぶり).",
-    "meaning_id": "untuk pertama kalinya setelah (jangka waktu); cara atau gaya melakukan",
-    "formation_id": "Noun + ぶり / Verb-stem + ぶり",
-    "notes_id": "Time span + ぶり: the first time in that long (〜ぶりに / 〜ぶりの). Noun or Verb-stem + ぶり: the way someone does something (仕事ぶり, 話しぶり)."
+    "meaning_id": "setelah ... tahun/bulan; cara atau gaya melakukan sesuatu",
+    "formation_id": "Nomina + ぶり / akar kata kerja + ぶり",
+    "notes_id": "Rentang waktu + ぶり: pertama kalinya setelah selama itu (〜ぶりに / 〜ぶりの). Nomina atau akar kata kerja + ぶり: cara seseorang melakukan sesuatu (仕事ぶり, 話しぶり)."
   },
   {
     "id": "kke",
@@ -2947,19 +2947,19 @@
         "ja": "あれ、会議って何時からだっけ？",
         "furigana": "あれ、{会議|かいぎ}って{何|なん}{時|じ}からだっけ？",
         "en": "Wait, what time does the meeting start again?",
-        "id": "Wait, what time does the meeting start again?"
+        "id": "Sebentar, rapatnya mulai pukul berapa tadi?"
       },
       {
         "ja": "すみません、お名前、何とおっしゃいましたっけ。",
         "furigana": "すみません、お{名前|なまえ}、{何|なん}とおっしゃいましたっけ。",
         "en": "I'm sorry, what did you say your name was?",
-        "id": "I'm sorry, what did you say your name was?"
+        "id": "Maaf, tadi nama Anda siapa, ya?"
       },
       {
         "ja": "子どものころ、よくこの公園で遊んだっけ。",
         "furigana": "{子|こ}どものころ、よくこの{公園|こうえん}で{遊|あそ}んだっけ。",
         "en": "I used to play in this park a lot as a kid, didn't I.",
-        "id": "I used to play in this park a lot as a kid, didn't I."
+        "id": "Waktu kecil, saya sering bermain di taman ini, ya?"
       }
     ],
     "tags": [
@@ -2968,9 +2968,9 @@
       "casual"
     ],
     "notes": "Checks something you've forgotten, or recalls the past fondly (〜たっけ). Polite forms: 〜でしたっけ, 〜ましたっけ.",
-    "meaning_id": "ya ... tadi?; apakah ...? (mengingat kembali sesuatu)",
-    "formation_id": "Verb-ta / Noun + だ / Noun + だった + っけ",
-    "notes_id": "Checks something you've forgotten, or recalls the past fondly (〜たっけ). Polite forms: 〜でしたっけ, 〜ましたっけ."
+    "meaning_id": "apa tadi?; bukankah ...?; mencoba mengingat kembali",
+    "formation_id": "Kata kerja bentuk た / nomina + だ / nomina + だった + っけ",
+    "notes_id": "Digunakan untuk memastikan sesuatu yang terlupa atau mengenang masa lalu (〜たっけ). Bentuk sopan: 〜でしたっけ, 〜ましたっけ."
   },
   {
     "id": "masu-you-ni",
@@ -2984,28 +2984,28 @@
         "ja": "試験に合格できますように。",
         "furigana": "{試験|しけん}に{合格|ごうかく}できますように。",
         "en": "I hope I pass the exam.",
-        "id": "I hope I pass the exam."
+        "id": "Semoga saya lulus ujian."
       },
       {
         "ja": "明日の遠足、雨が降りませんように。",
         "furigana": "{明日|あした}の{遠足|えんそく}、{雨|あめ}が{降|ふ}りませんように。",
         "en": "Please don't let it rain on tomorrow's school outing.",
-        "id": "Please don't let it rain on tomorrow's school outing."
+        "id": "Semoga hujan tidak turun saat acara wisata sekolah besok."
       },
       {
         "ja": "家族みんなが元気で過ごせますように。",
         "furigana": "{家族|かぞく}みんなが{元気|げんき}で{過|す}ごせますように。",
         "en": "May everyone in my family stay healthy.",
-        "id": "May everyone in my family stay healthy."
+        "id": "Semoga semua anggota keluarga saya selalu sehat."
       }
     ],
     "tags": [
       "wish"
     ],
     "notes": "Used for wishes and prayers, e.g. at a shrine or on tanabata strips, and at the end of letters wishing someone well.",
-    "meaning_id": "semoga; mudah-mudahan (harapan atau doa)",
-    "formation_id": "Verb-stem + ますように / Verb-stem + ませんように",
-    "notes_id": "Used for wishes and prayers, e.g. at a shrine or on tanabata strips, and at the end of letters wishing someone well."
+    "meaning_id": "semoga; mudah-mudahan; kiranya (harapan atau doa)",
+    "formation_id": "Akar kata kerja + ますように / akar kata kerja + ませんように",
+    "notes_id": "Digunakan untuk menyampaikan harapan atau doa, misalnya di kuil, pada kertas harapan Tanabata, dan di akhir surat untuk mendoakan seseorang."
   },
   {
     "id": "furi-o-suru",
@@ -3019,19 +3019,19 @@
         "ja": "母に呼ばれたが、聞こえないふりをしてゲームを続けた。",
         "furigana": "{母|はは}に{呼|よ}ばれたが、{聞|き}こえないふりをしてゲームを{続|つづ}けた。",
         "en": "My mother called me, but I pretended not to hear and kept playing my game.",
-        "id": "My mother called me, but I pretended not to hear and kept playing my game."
+        "id": "Ibu memanggil saya, tetapi saya berpura-pura tidak mendengar dan terus bermain gim."
       },
       {
         "ja": "彼は本当は知っているのに、知らないふりをしている。",
         "furigana": "{彼|かれ}は{本当|ほんとう}は{知|し}っているのに、{知|し}らないふりをしている。",
         "en": "He actually knows, but he's pretending not to.",
-        "id": "He actually knows, but he's pretending not to."
+        "id": "Sebenarnya dia tahu, tetapi dia berpura-pura tidak tahu."
       },
       {
         "ja": "電車の中で、寝たふりをして席を譲らない人がいる。",
         "furigana": "{電車|でんしゃ}の{中|なか}で、{寝|ね}たふりをして{席|せき}を{譲|ゆず}らない{人|ひと}がいる。",
         "en": "Some people on the train pretend to be asleep so they don't have to give up their seats.",
-        "id": "Some people on the train pretend to be asleep so they don't have to give up their seats."
+        "id": "Beberapa orang di kereta berpura-pura tidur agar tidak perlu memberikan tempat duduknya."
       }
     ],
     "tags": [
@@ -3039,9 +3039,9 @@
       "manner"
     ],
     "notes": "Deliberately giving a false impression. Verb-ta is common: 寝たふり, 死んだふり.",
-    "meaning_id": "berpura-pura; bertingkah seolah-olah",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / Noun + の + ふりをする",
-    "notes_id": "Deliberately giving a false impression. Verb-ta is common: 寝たふり, 死んだふり."
+    "meaning_id": "berpura-pura; bersikap seolah-olah",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + ふりをする",
+    "notes_id": "Sengaja memberikan kesan yang tidak sesuai kenyataan. Bentuk kata kerja lampau sering digunakan, misalnya 寝たふり (berpura-pura tidur) dan 死んだふり (berpura-pura mati)."
   },
   {
     "id": "muki-muke",
@@ -3056,19 +3056,19 @@
         "ja": "この料理は作り方が簡単なので、初心者向きだ。",
         "furigana": "この{料理|りょうり}は{作|つく}り{方|かた}が{簡単|かんたん}なので、{初心者|しょしんしゃ}{向|む}きだ。",
         "en": "This dish is easy to make, so it's well suited to beginners.",
-        "id": "This dish is easy to make, so it's well suited to beginners."
+        "id": "Hidangan ini mudah dibuat, jadi cocok untuk pemula."
       },
       {
         "ja": "この雑誌は、若い女性向けに作られている。",
         "furigana": "この{雑誌|ざっし}は、{若|わか}い{女性|じょせい}{向|む}けに{作|つく}られている。",
         "en": "This magazine is made for young women.",
-        "id": "This magazine is made for young women."
+        "id": "Majalah ini dibuat untuk perempuan muda."
       },
       {
         "ja": "子ども向けの番組だが、大人が見ても十分楽しめる。",
         "furigana": "{子|こ}ども{向|む}けの{番組|ばんぐみ}だが、{大人|おとな}が{見|み}ても{十分|じゅうぶん}{楽|たの}しめる。",
         "en": "It's a program aimed at children, but adults can enjoy it too.",
-        "id": "It's a program aimed at children, but adults can enjoy it too."
+        "id": "Program ini ditujukan untuk anak-anak, tetapi orang dewasa juga bisa menikmatinya."
       }
     ],
     "tags": [
@@ -3076,9 +3076,9 @@
       "relation"
     ],
     "notes": "向き: happens to suit X well. 向け: made on purpose for X. 向き also means 'facing' (南向きの部屋).",
-    "meaning_id": "cocok untuk; ditujukan bagi",
-    "formation_id": "Noun + 向き / Noun + 向け",
-    "notes_id": "向き: happens to suit X well. 向け: made on purpose for X. 向き also means 'facing' (南向きの部屋)."
+    "meaning_id": "cocok untuk; ditujukan bagi; dirancang untuk",
+    "formation_id": "Nomina + 向き / nomina + 向け",
+    "notes_id": "向き: kebetulan cocok untuk X. 向け: sengaja dibuat atau ditujukan untuk X. 向き juga berarti 'menghadap ke arah', misalnya 南向きの部屋 (kamar yang menghadap selatan)."
   },
   {
     "id": "gachi",
@@ -3092,28 +3092,28 @@
         "ja": "冬になると、つい家にこもりがちになる。",
         "furigana": "{冬|ふゆ}になると、つい{家|いえ}にこもりがちになる。",
         "en": "When winter comes, I tend to stay cooped up at home.",
-        "id": "When winter comes, I tend to stay cooped up at home."
+        "id": "Ketika musim dingin tiba, saya cenderung mengurung diri di rumah."
       },
       {
         "ja": "娘は小さいころ病気がちだったが、今はとても元気だ。",
         "furigana": "{娘|むすめ}は{小|ちい}さいころ{病気|びょうき}がちだったが、{今|いま}はとても{元気|げんき}だ。",
         "en": "My daughter was often sick when she was little, but now she's very healthy.",
-        "id": "My daughter was often sick when she was little, but now she's very healthy."
+        "id": "Putri saya sering sakit ketika masih kecil, tetapi sekarang sangat sehat."
       },
       {
         "ja": "一人暮らしだと、野菜が不足しがちです。",
         "furigana": "{一人暮|ひとりぐ}らしだと、{野菜|やさい}が{不足|ふそく}しがちです。",
         "en": "When you live alone, you tend not to get enough vegetables.",
-        "id": "When you live alone, you tend not to get enough vegetables."
+        "id": "Jika tinggal sendiri, seseorang cenderung kekurangan asupan sayuran."
       }
     ],
     "tags": [
       "tendency"
     ],
     "notes": "A frequent tendency toward something undesirable. Compare 〜やすい (easily happens, can be neutral) and 〜気味 (a slight sign of a condition now).",
-    "meaning_id": "cenderung; sering mengalami (umumnya hal negatif)",
-    "formation_id": "Verb-stem / Noun + がち",
-    "notes_id": "A frequent tendency toward something undesirable. Compare 〜やすい (easily happens, can be neutral) and 〜気味 (a slight sign of a condition now)."
+    "meaning_id": "cenderung; mudah mengalami; sering",
+    "formation_id": "Akar kata kerja / nomina + がち",
+    "notes_id": "Menunjukkan kecenderungan yang sering terjadi dan biasanya tidak diinginkan. Bandingkan dengan 〜やすい (mudah terjadi, bisa netral) dan 〜気味 (sedikit menunjukkan kondisi tertentu saat ini)."
   },
   {
     "id": "gimi",
@@ -3128,19 +3128,19 @@
         "ja": "少し風邪気味なので、今日は早めに帰ります。",
         "furigana": "{少|すこ}し{風邪|かぜ}{気味|ぎみ}なので、{今日|きょう}は{早|はや}めに{帰|かえ}ります。",
         "en": "I have a bit of a cold, so I'll head home early today.",
-        "id": "I have a bit of a cold, so I'll head home early today."
+        "id": "Saya agak flu, jadi hari ini akan pulang lebih awal."
       },
       {
         "ja": "最近、仕事が忙しくて疲れ気味だ。",
         "furigana": "{最近|さいきん}、{仕事|しごと}が{忙|いそが}しくて{疲|つか}れ{気味|ぎみ}だ。",
         "en": "Work has been busy lately, and I'm feeling a little worn out.",
-        "id": "Work has been busy lately, and I'm feeling a little worn out."
+        "id": "Akhir-akhir ini pekerjaan sangat sibuk dan saya merasa sedikit kelelahan."
       },
       {
         "ja": "人手が足りず、工事は予定より遅れ気味だ。",
         "furigana": "{人手|ひとで}が{足|た}りず、{工事|こうじ}は{予定|よてい}より{遅|おく}れ{気味|ぎみ}だ。",
         "en": "They're short-handed, so the construction is running a little behind schedule.",
-        "id": "They're short-handed, so the construction is running a little behind schedule."
+        "id": "Tenaga kerja mereka kurang, jadi pembangunan sedikit terlambat dari jadwal."
       }
     ],
     "tags": [
@@ -3149,9 +3149,9 @@
       "state"
     ],
     "notes": "A slight sign of a (usually negative) condition at present. Compare 〜がち, which means something happens often.",
-    "meaning_id": "agak; sedikit; menunjukkan kecenderungan",
-    "formation_id": "Noun / Verb-stem + 気味",
-    "notes_id": "A slight sign of a (usually negative) condition at present. Compare 〜がち, which means something happens often."
+    "meaning_id": "agak; sedikit; sedikit menunjukkan kondisi tertentu",
+    "formation_id": "Nomina / akar kata kerja + 気味",
+    "notes_id": "Menunjukkan gejala ringan dari suatu kondisi (biasanya negatif) yang sedang dialami saat ini. Bandingkan dengan 〜がち yang berarti sesuatu sering terjadi."
   },
   {
     "id": "darake",
@@ -3165,19 +3165,19 @@
         "ja": "子どもたちは、泥だらけになって帰ってきた。",
         "furigana": "{子|こ}どもたちは、{泥|どろ}だらけになって{帰|かえ}ってきた。",
         "en": "The children came home covered in mud.",
-        "id": "The children came home covered in mud."
+        "id": "Anak-anak pulang ke rumah dengan tubuh penuh lumpur."
       },
       {
         "ja": "急いで書いたレポートは、間違いだらけだった。",
         "furigana": "{急|いそ}いで{書|か}いたレポートは、{間違|まちが}いだらけだった。",
         "en": "The report I wrote in a hurry was full of mistakes.",
-        "id": "The report I wrote in a hurry was full of mistakes."
+        "id": "Laporan yang saya tulis terburu-buru penuh dengan kesalahan."
       },
       {
         "ja": "引っ越したばかりで、部屋はまだ段ボールだらけだ。",
         "furigana": "{引|ひ}っ{越|こ}したばかりで、{部屋|へや}はまだ{段|だん}ボールだらけだ。",
         "en": "I've just moved, so my place is still full of cardboard boxes.",
-        "id": "I've just moved, so my place is still full of cardboard boxes."
+        "id": "Saya baru saja pindah, jadi tempat tinggal saya masih penuh dengan kardus."
       }
     ],
     "tags": [
@@ -3185,9 +3185,9 @@
       "state"
     ],
     "notes": "An unpleasantly large amount of something covering or filling a place; usually negative. Compare N1 〜まみれ (covered in something sticky or dirty).",
-    "meaning_id": "penuh dengan; berlumuran; dipenuhi (sering bermakna negatif)",
-    "formation_id": "Noun + だらけ",
-    "notes_id": "An unpleasantly large amount of something covering or filling a place; usually negative. Compare N1 〜まみれ (covered in something sticky or dirty)."
+    "meaning_id": "penuh dengan; dipenuhi; berlumuran",
+    "formation_id": "Nomina + だらけ",
+    "notes_id": "Menunjukkan jumlah sesuatu yang tidak menyenangkan dalam jumlah besar hingga menutupi atau memenuhi suatu tempat; biasanya bernuansa negatif. Bandingkan dengan pola N1 〜まみれ yang berarti tertutup sesuatu yang lengket atau kotor."
   },
   {
     "id": "kiru-kirenai",
@@ -3202,19 +3202,19 @@
         "ja": "三時間かけて、長い小説を最後まで読み切った。",
         "furigana": "{三|さん}{時間|じかん}かけて、{長|なが}い{小説|しょうせつ}を{最後|さいご}まで{読|よ}み{切|き}った。",
         "en": "It took three hours, but I read the long novel right to the end.",
-        "id": "It took three hours, but I read the long novel right to the end."
+        "id": "Memang membutuhkan waktu tiga jam, tetapi saya membaca novel panjang itu sampai selesai."
       },
       {
         "ja": "注文しすぎて、料理を食べ切れなかった。",
         "furigana": "{注文|ちゅうもん}しすぎて、{料理|りょうり}を{食|た}べ{切|き}れなかった。",
         "en": "We ordered too much and couldn't finish all the food.",
-        "id": "We ordered too much and couldn't finish all the food."
+        "id": "Kami memesan terlalu banyak makanan dan tidak sanggup menghabiskannya."
       },
       {
         "ja": "山の上では、数え切れないほどの星が見えた。",
         "furigana": "{山|やま}の{上|うえ}では、{数|かぞ}え{切|き}れないほどの{星|ほし}が{見|み}えた。",
         "en": "From the mountaintop we could see more stars than we could count.",
-        "id": "From the mountaintop we could see more stars than we could count."
+        "id": "Dari puncak gunung, terlihat lebih banyak bintang daripada yang bisa dihitung."
       }
     ],
     "tags": [
@@ -3222,9 +3222,9 @@
       "ability"
     ],
     "notes": "Doing something through to the very end. Also describes a total state: 疲れ切る ('be utterly exhausted'). Often written in kana: 〜きる / 〜きれない.",
-    "meaning_id": "menyelesaikan sepenuhnya; tidak sanggup menyelesaikan semuanya",
-    "formation_id": "Verb-stem + 切る / Verb-stem + 切れない",
-    "notes_id": "Doing something through to the very end. Also describes a total state: 疲れ切る ('be utterly exhausted'). Often written in kana: 〜きる / 〜きれない."
+    "meaning_id": "menyelesaikan sepenuhnya; tidak sanggup menyelesaikan; terlalu banyak untuk",
+    "formation_id": "Akar kata kerja + 切る / akar kata kerja + 切れない",
+    "notes_id": "Menunjukkan bahwa suatu tindakan dilakukan sampai benar-benar tuntas. Juga menggambarkan keadaan yang sangat ekstrem, seperti 疲れ切る (sangat kelelahan). Sering ditulis dengan kana: 〜きる / 〜きれない."
   },
   {
     "id": "kakeru",
@@ -3238,19 +3238,19 @@
         "ja": "読みかけの本が、机の上に置いてある。",
         "furigana": "{読|よ}みかけの{本|ほん}が、{机|つくえ}の{上|うえ}に{置|お}いてある。",
         "en": "There's a half-read book on the desk.",
-        "id": "There's a half-read book on the desk."
+        "id": "Mari saling membantu ketika keadaan menjadi sulit."
       },
       {
         "ja": "彼女は何か言いかけたが、そのまま黙ってしまった。",
         "furigana": "{彼女|かのじょ}は{何|なに}か{言|い}いかけたが、そのまま{黙|だま}ってしまった。",
         "en": "She started to say something, but then fell silent.",
-        "id": "She started to say something, but then fell silent."
+        "id": "Kami sekeluarga membicarakan rencana perjalanan bersama-sama."
       },
       {
         "ja": "この花は枯れかけていたが、水をやったら元気になった。",
         "furigana": "この{花|はな}は{枯|か}れかけていたが、{水|みず}をやったら{元気|げんき}になった。",
         "en": "This flower was starting to wilt, but it perked up after I watered it.",
-        "id": "This flower was starting to wilt, but it perked up after I watered it."
+        "id": "Ketika kemenangan mereka dipastikan, para pemain saling berpelukan dengan gembira."
       }
     ],
     "tags": [
@@ -3258,9 +3258,9 @@
       "state"
     ],
     "notes": "An action has started but isn't finished, or something is on the verge of happening (死にかける). Verb-stem + かけの + noun describes the half-finished thing.",
-    "meaning_id": "mulai melakukan; setengah selesai; hampir melakukan",
-    "formation_id": "Verb-stem + かける / Verb-stem + かけの + Noun",
-    "notes_id": "An action has started but isn't finished, or something is on the verge of happening (死にかける). Verb-stem + かけの + noun describes the half-finished thing."
+    "meaning_id": "saling melakukan; melakukan bersama-sama",
+    "formation_id": "Akar kata kerja + 合う",
+    "notes_id": "Menunjukkan tindakan timbal balik atau yang dilakukan bersama. Banyak kata gabungan yang sudah menjadi kosakata tetap, seperti 話し合う, 知り合う, 付き合う, dan 助け合う."
   },
   {
     "id": "au",
@@ -3275,19 +3275,19 @@
         "ja": "困ったときは、お互いに助け合いましょう。",
         "furigana": "{困|こま}ったときは、お{互|たが}いに{助|たす}け{合|あ}いましょう。",
         "en": "Let's help each other out when things get tough.",
-        "id": "Let's help each other out when things get tough."
+        "id": "Saya salah menulis nama, jadi saya menulis ulang dokumen itu."
       },
       {
         "ja": "旅行の計画について、家族で話し合った。",
         "furigana": "{旅行|りょこう}の{計画|けいかく}について、{家族|かぞく}で{話|はな}し{合|あ}った。",
         "en": "We talked over the travel plans as a family.",
-        "id": "We talked over the travel plans as a family."
+        "id": "Maaf, sinyalnya buruk, jadi nanti saya akan menelepon kembali."
       },
       {
         "ja": "優勝が決まると、選手たちは抱き合って喜んだ。",
         "furigana": "{優勝|ゆうしょう}が{決|き}まると、{選手|せんしゅ}たちは{抱|だ}き{合|あ}って{喜|よろこ}んだ。",
         "en": "When their victory was confirmed, the players hugged each other in joy.",
-        "id": "When their victory was confirmed, the players hugged each other in joy."
+        "id": "Itu adalah impian yang pernah saya lepaskan, tetapi sekarang saya memutuskan untuk mempertimbangkannya kembali."
       }
     ],
     "tags": [
@@ -3295,9 +3295,9 @@
       "relation"
     ],
     "notes": "Reciprocal or shared action. Many compounds are set words: 話し合う, 知り合う, 付き合う, 助け合う.",
-    "meaning_id": "saling melakukan; melakukan bersama",
-    "formation_id": "Verb-stem + 合う",
-    "notes_id": "Reciprocal or shared action. Many compounds are set words: 話し合う, 知り合う, 付き合う, 助け合う."
+    "meaning_id": "mengulang; melakukan kembali untuk memperbaiki",
+    "formation_id": "Akar kata kerja + 直す",
+    "notes_id": "Melakukan sesuatu kembali dengan tujuan memperbaiki atau meningkatkannya. Pengulangan biasa (もう一度〜する) tidak memiliki nuansa memperbaiki tersebut."
   },
   {
     "id": "naosu",
