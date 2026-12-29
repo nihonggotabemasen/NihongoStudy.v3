@@ -1463,28 +1463,28 @@
         "ja": "忙しくて、昼ご飯を食べる時間さえなかった。",
         "furigana": "{忙|いそが}しくて、{昼|ひる}ご{飯|はん}を{食|た}べる{時間|じかん}さえなかった。",
         "en": "I was so busy I didn't even have time to eat lunch.",
-        "id": "I was so busy I didn't even have time to eat lunch."
+        "id": "Saya sangat sibuk sampai bahkan tidak sempat makan siang."
       },
       {
         "ja": "こんな簡単な問題は、小学生でさえ解ける。",
         "furigana": "こんな{簡単|かんたん}な{問題|もんだい}は、{小学生|しょうがくせい}でさえ{解|と}ける。",
         "en": "Even an elementary school student could solve such an easy problem.",
-        "id": "Even an elementary school student could solve such an easy problem."
+        "id": "Bahkan murid sekolah dasar pun bisa menyelesaikan soal semudah itu."
       },
       {
         "ja": "彼女は親友にさえ本当のことを話さなかった。",
         "furigana": "{彼女|かのじょ}は{親友|しんゆう}にさえ{本当|ほんとう}のことを{話|はな}さなかった。",
         "en": "She didn't tell the truth even to her best friend.",
-        "id": "She didn't tell the truth even to her best friend."
+        "id": "Dia tidak mengatakan yang sebenarnya bahkan kepada sahabatnya sendiri."
       }
     ],
     "tags": [
       "emphasis"
     ],
     "notes": "Gives an extreme example, implying 'so naturally the others too'. More formal than 〜も or 〜でも in this sense. As a subject: 〜でさえ. Compare N1 〜すら.",
-    "meaning_id": "bahkan; sampai-sampai",
-    "formation_id": "Noun + さえ / Noun + でさえ / Noun + にさえ",
-    "notes_id": "Gives an extreme example, implying 'so naturally the others too'. More formal than 〜も or 〜でも in this sense. As a subject: 〜でさえ. Compare N1 〜すら."
+    "meaning_id": "bahkan",
+    "formation_id": "Nomina + さえ / nomina + でさえ / nomina + にさえ",
+    "notes_id": "Memberikan contoh ekstrem yang menyiratkan bahwa hal-hal lain tentu juga demikian. Dalam makna ini, bentuknya lebih formal daripada 〜も atau 〜でも. Sebagai subjek: 〜でさえ. Bandingkan dengan pola N1 〜すら."
   },
   {
     "id": "sae-ba",
@@ -1498,19 +1498,19 @@
         "ja": "このアプリさえあれば、どこでも日本語の勉強ができる。",
         "furigana": "このアプリさえあれば、どこでも{日本語|にほんご}の{勉強|べんきょう}ができる。",
         "en": "As long as you have this app, you can study Japanese anywhere.",
-        "id": "As long as you have this app, you can study Japanese anywhere."
+        "id": "Asalkan memiliki aplikasi ini, kamu bisa belajar bahasa Jepang di mana saja."
       },
       {
         "ja": "時間さえあれば、もっと旅行に行きたいんですが。",
         "furigana": "{時間|じかん}さえあれば、もっと{旅行|りょこう}に{行|い}きたいんですが。",
         "en": "If only I had the time, I'd love to travel more.",
-        "id": "If only I had the time, I'd love to travel more."
+        "id": "Seandainya saya punya waktu, saya ingin lebih sering bepergian."
       },
       {
         "ja": "薬を飲んで寝てさえいれば、すぐに治りますよ。",
         "furigana": "{薬|くすり}を{飲|の}んで{寝|ね}てさえいれば、すぐに{治|なお}りますよ。",
         "en": "As long as you take your medicine and stay in bed, you'll be better in no time.",
-        "id": "As long as you take your medicine and stay in bed, you'll be better in no time."
+        "id": "Asalkan kamu minum obat dan tetap beristirahat di tempat tidur, kamu akan segera sembuh."
       }
     ],
     "tags": [
@@ -1518,9 +1518,9 @@
       "emphasis"
     ],
     "notes": "Stresses that this one condition is enough by itself, or is the only thing missing.",
-    "meaning_id": "asalkan; jika saja ...",
-    "formation_id": "Noun + さえ + Verb-ba / Verb-stem + さえ + すれば / Verb-te + さえ + いれば",
-    "notes_id": "Stresses that this one condition is enough by itself, or is the only thing missing."
+    "meaning_id": "asalkan; jika hanya; dengan syarat",
+    "formation_id": "Nomina + さえ + kata kerja bentuk ば / akar kata kerja + さえ + すれば / kata kerja bentuk て + さえ + いれば",
+    "notes_id": "Menekankan bahwa satu syarat ini saja sudah cukup, atau merupakan satu-satunya hal yang masih kurang."
   },
   {
     "id": "koso",
@@ -1533,28 +1533,28 @@
       {
         "ja": "「いつもありがとう。」「いえ、こちらこそ。」",
         "en": "'Thanks for everything.' 'No, thank you!'",
-        "id": "'Thanks for everything.' 'No, thank you!'"
+        "id": "'Terima kasih atas semuanya.' 'Tidak, justru saya yang berterima kasih!'"
       },
       {
         "ja": "今年こそ、たばこをやめるつもりだ。",
         "furigana": "{今年|ことし}こそ、たばこをやめるつもりだ。",
         "en": "This year, for sure, I'm going to quit smoking.",
-        "id": "This year, for sure, I'm going to quit smoking."
+        "id": "Tahun ini, saya benar-benar akan berhenti merokok."
       },
       {
         "ja": "毎日の小さな努力こそが、大きな成功につながる。",
         "furigana": "{毎日|まいにち}の{小|ちい}さな{努力|どりょく}こそが、{大|おお}きな{成功|せいこう}につながる。",
         "en": "It's precisely small daily efforts that lead to great success.",
-        "id": "It's precisely small daily efforts that lead to great success."
+        "id": "Justru usaha kecil setiap hari yang membawa kesuksesan besar."
       }
     ],
     "tags": [
       "emphasis"
     ],
     "notes": "Singles out one thing as the very one that matters. こちらこそ is a set reply: 'the thanks/pleasure is mine'. Related N2 forms: 〜からこそ, 〜てこそ.",
-    "meaning_id": "justru; tepatnya; penegasan kuat",
-    "formation_id": "Noun + こそ",
-    "notes_id": "Singles out one thing as the very one that matters. こちらこそ is a set reply: 'the thanks/pleasure is mine'. Related N2 forms: 〜からこそ, 〜てこそ."
+    "meaning_id": "justru; tepatnya; yang benar-benar ... (penekanan kuat)",
+    "formation_id": "Nomina + こそ",
+    "notes_id": "Menyoroti satu hal sebagai hal yang paling penting. こちらこそ merupakan ungkapan balasan tetap yang berarti 'justru saya yang berterima kasih/senang'. Bentuk terkait N2: 〜からこそ dan 〜てこそ."
   },
   {
     "id": "to-shite",
@@ -1568,19 +1568,19 @@
         "ja": "兄は、エンジニアとしてアメリカの会社で働いている。",
         "furigana": "{兄|あに}は、エンジニアとしてアメリカの{会社|かいしゃ}で{働|はたら}いている。",
         "en": "My older brother works as an engineer at an American company.",
-        "id": "My older brother works as an engineer at an American company."
+        "id": "Kakak laki-laki saya bekerja sebagai insinyur di perusahaan Amerika."
       },
       {
         "ja": "この町は、温泉地として有名です。",
         "furigana": "この{町|まち}は、{温泉|おんせん}{地|ち}として{有名|ゆうめい}です。",
         "en": "This town is famous as a hot-spring resort.",
-        "id": "This town is famous as a hot-spring resort."
+        "id": "Kota ini terkenal sebagai kawasan pemandian air panas."
       },
       {
         "ja": "社会人としての責任を持って行動してください。",
         "furigana": "{社会|しゃかい}{人|じん}としての{責任|せきにん}を{持|も}って{行動|こうどう}してください。",
         "en": "Please act with the responsibility expected of a working adult.",
-        "id": "Please act with the responsibility expected of a working adult."
+        "id": "Bertindaklah dengan tanggung jawab yang diharapkan dari seorang pekerja dewasa."
       }
     ],
     "tags": [
@@ -1588,9 +1588,9 @@
       "relation"
     ],
     "notes": "States a role, status or category. Compare 〜にとって, which states from whose point of view a judgment is made.",
-    "meaning_id": "sebagai; dalam kapasitas atau peran sebagai",
-    "formation_id": "Noun + として / Noun + としての + Noun",
-    "notes_id": "States a role, status or category. Compare 〜にとって, which states from whose point of view a judgment is made."
+    "meaning_id": "sebagai; dalam peran atau kapasitas sebagai",
+    "formation_id": "Nomina + として / nomina + としての + nomina",
+    "notes_id": "Menyatakan peran, status, atau kategori. Bandingkan dengan 〜にとって yang menyatakan sudut pandang seseorang dalam membuat penilaian."
   },
   {
     "id": "ni-totte",
@@ -1604,28 +1604,28 @@
         "ja": "私にとって、家族は何よりも大切なものです。",
         "furigana": "{私|わたし}にとって、{家族|かぞく}は{何|なに}よりも{大切|たいせつ}なものです。",
         "en": "To me, family is more important than anything.",
-        "id": "To me, family is more important than anything."
+        "id": "Bagi saya, keluarga lebih penting daripada apa pun."
       },
       {
         "ja": "このあたりの坂道は、お年寄りにとってはかなり大変だ。",
         "furigana": "このあたりの{坂道|さかみち}は、お{年寄|としよ}りにとってはかなり{大変|たいへん}だ。",
         "en": "The slopes around here are quite tough for elderly people.",
-        "id": "The slopes around here are quite tough for elderly people."
+        "id": "Jalur menanjak di sekitar sini cukup berat bagi orang lanjut usia."
       },
       {
         "ja": "留学は、彼にとっていい経験になったようだ。",
         "furigana": "{留学|りゅうがく}は、{彼|かれ}にとっていい{経験|けいけん}になったようだ。",
         "en": "Studying abroad seems to have been a good experience for him.",
-        "id": "Studying abroad seems to have been a good experience for him."
+        "id": "Pengalaman belajar di luar negeri tampaknya merupakan pengalaman yang baik baginya."
       }
     ],
     "tags": [
       "standpoint"
     ],
     "notes": "Followed by an evaluation (大切だ, 難しい, 便利だ). Not for actions or attitudes toward someone; use 〜に対して for those.",
-    "meaning_id": "bagi; menurut sudut pandang ...",
-    "formation_id": "Noun + にとって / Noun + にとっての + Noun",
-    "notes_id": "Followed by an evaluation (大切だ, 難しい, 便利だ). Not for actions or attitudes toward someone; use 〜に対して for those."
+    "meaning_id": "bagi; untuk (dari sudut pandang)",
+    "formation_id": "Nomina + にとって / nomina + にとっての + nomina",
+    "notes_id": "Biasanya diikuti penilaian seperti 大切だ (penting), 難しい (sulit), atau 便利だ (praktis). Tidak digunakan untuk tindakan atau sikap terhadap seseorang; gunakan 〜に対して untuk itu."
   },
   {
     "id": "ni-shite-wa",
@@ -1639,19 +1639,19 @@
         "ja": "初めて作ったにしては、このケーキはよくできている。",
         "furigana": "{初|はじ}めて{作|つく}ったにしては、このケーキはよくできている。",
         "en": "For a first attempt, this cake turned out really well.",
-        "id": "For a first attempt, this cake turned out really well."
+        "id": "Untuk percobaan pertama, kue ini hasilnya sangat bagus."
       },
       {
         "ja": "彼は小学生にしては、ずいぶん難しい言葉を知っている。",
         "furigana": "{彼|かれ}は{小学生|しょうがくせい}にしては、ずいぶん{難|むずか}しい{言葉|ことば}を{知|し}っている。",
         "en": "For an elementary school kid, he knows some pretty difficult words.",
-        "id": "For an elementary school kid, he knows some pretty difficult words."
+        "id": "Untuk anak sekolah dasar, dia mengetahui beberapa kosakata yang cukup sulit."
       },
       {
         "ja": "十月にしては、今日はずいぶん暑いね。",
         "furigana": "{十月|じゅうがつ}にしては、{今日|きょう}はずいぶん{暑|あつ}いね。",
         "en": "It's pretty hot today for October.",
-        "id": "It's pretty hot today for October."
+        "id": "Hari ini cukup panas untuk ukuran bulan Oktober."
       }
     ],
     "tags": [
@@ -1659,9 +1659,9 @@
       "concession"
     ],
     "notes": "The result is different from what you'd expect of X. Doesn't follow adjectives; compare 〜わりに, which can and focuses on degree (price, age, effort).",
-    "meaning_id": "untuk ukuran ...; jika mempertimbangkan ..., ternyata ...",
-    "formation_id": "Verb-plain / Noun + にしては",
-    "notes_id": "The result is different from what you'd expect of X. Doesn't follow adjectives; compare 〜わりに, which can and focuses on degree (price, age, effort)."
+    "meaning_id": "untuk ukuran; tidak seperti yang diharapkan dari",
+    "formation_id": "Kata kerja bentuk biasa / nomina + にしては",
+    "notes_id": "Hasilnya berbeda dari apa yang biasanya diharapkan dari X. Tidak digunakan setelah kata sifat. Bandingkan dengan 〜わりに yang dapat digunakan bersama kata sifat dan menekankan tingkat, seperti harga, usia, atau usaha."
   },
   {
     "id": "ni-shite-mo",
@@ -1675,28 +1675,28 @@
         "ja": "忙しかったにしても、電話一本ぐらいできたでしょう。",
         "furigana": "{忙|いそが}しかったにしても、{電話|でんわ}{一本|いっぽん}ぐらいできたでしょう。",
         "en": "Even if you were busy, you could at least have made one phone call.",
-        "id": "Even if you were busy, you could at least have made one phone call."
+        "id": "Meskipun kamu sibuk, setidaknya kamu bisa menelepon sekali."
       },
       {
         "ja": "冗談にしても、そんな言い方はひどいよ。",
         "furigana": "{冗談|じょうだん}にしても、そんな{言|い}い{方|かた}はひどいよ。",
         "en": "Even if it was a joke, that was a terrible thing to say.",
-        "id": "Even if it was a joke, that was a terrible thing to say."
+        "id": "Meskipun hanya bercanda, perkataan itu sangat keterlaluan."
       },
       {
         "ja": "引っ越すにしても、来年の春以降になると思います。",
         "furigana": "{引|ひ}っ{越|こ}すにしても、{来年|らいねん}の{春|はる}{以降|いこう}になると{思|おも}います。",
         "en": "Even if we do move, I think it'll be after next spring.",
-        "id": "Even if we do move, I think it'll be after next spring."
+        "id": "Sekalipun kita pindah, menurut saya itu baru akan terjadi setelah musim semi tahun depan."
       }
     ],
     "tags": [
       "concession"
     ],
     "notes": "Accepts a point, then says it doesn't change the speaker's view. Often accepts a fact; compare 〜としても, which is more purely hypothetical.",
-    "meaning_id": "meskipun; sekalipun mempertimbangkan ...",
-    "formation_id": "Verb-plain / Noun + にしても",
-    "notes_id": "Accepts a point, then says it doesn't change the speaker's view. Often accepts a fact; compare 〜としても, which is more purely hypothetical."
+    "meaning_id": "meskipun; sekalipun mempertimbangkan; sekalipun diakui bahwa",
+    "formation_id": "Kata kerja bentuk biasa / nomina + にしても",
+    "notes_id": "Menerima suatu poin, kemudian menyatakan bahwa hal itu tidak mengubah pandangan pembicara. Sering menerima fakta yang sudah terjadi. Bandingkan dengan 〜としても yang lebih bersifat pengandaian."
   },
   {
     "id": "ni-kanshite-ni-kansuru",
@@ -1711,19 +1711,19 @@
         "ja": "新しいサービスに関してご質問がある方は、受付までどうぞ。",
         "furigana": "{新|あたら}しいサービスに{関|かん}してご{質問|しつもん}がある{方|かた}は、{受付|うけつけ}までどうぞ。",
         "en": "Anyone with questions regarding the new service, please come to the reception desk.",
-        "id": "Anyone with questions regarding the new service, please come to the reception desk."
+        "id": "Bagi siapa pun yang memiliki pertanyaan mengenai layanan baru, silakan datang ke meja resepsionis."
       },
       {
         "ja": "彼は日本の歴史に関する本をたくさん持っている。",
         "furigana": "{彼|かれ}は{日本|にほん}の{歴史|れきし}に{関|かん}する{本|ほん}をたくさん{持|も}っている。",
         "en": "He owns a lot of books on Japanese history.",
-        "id": "He owns a lot of books on Japanese history."
+        "id": "Dia memiliki banyak buku mengenai sejarah Jepang."
       },
       {
         "ja": "事故の原因に関しては、現在調査中です。",
         "furigana": "{事故|じこ}の{原因|げんいん}に{関|かん}しては、{現在|げんざい}{調査|ちょうさ}{中|ちゅう}です。",
         "en": "The cause of the accident is currently under investigation.",
-        "id": "The cause of the accident is currently under investigation."
+        "id": "Penyebab kecelakaan saat ini sedang diselidiki."
       }
     ],
     "tags": [
@@ -1731,9 +1731,9 @@
       "formal"
     ],
     "notes": "More formal than 〜について; common in business, news and writing. Before a noun, use に関する (or に関しての).",
-    "meaning_id": "mengenai; berkaitan dengan",
-    "formation_id": "Noun + に関して / Noun + に関する + Noun",
-    "notes_id": "More formal than 〜について; common in business, news and writing. Before a noun, use に関する (or に関しての)."
+    "meaning_id": "mengenai; terkait dengan; sehubungan dengan",
+    "formation_id": "Nomina + に関して / nomina + に関する + nomina",
+    "notes_id": "Lebih formal daripada 〜について dan umum digunakan dalam bisnis, berita, serta tulisan. Sebelum nomina, gunakan に関する (atau に関しての)."
   },
   {
     "id": "ni-kurabete",
@@ -1748,28 +1748,28 @@
         "ja": "今年の夏は、去年に比べてずいぶん涼しい。",
         "furigana": "{今年|ことし}の{夏|なつ}は、{去年|きょねん}に{比|くら}べてずいぶん{涼|すず}しい。",
         "en": "This summer is much cooler compared to last year.",
-        "id": "This summer is much cooler compared to last year."
+        "id": "Musim panas tahun ini jauh lebih sejuk dibandingkan tahun lalu."
       },
       {
         "ja": "都会に比べて、田舎は家賃が安い。",
         "furigana": "{都会|とかい}に{比|くら}べて、{田舎|いなか}は{家賃|やちん}が{安|やす}い。",
         "en": "Compared to the city, rent in the countryside is cheap.",
-        "id": "Compared to the city, rent in the countryside is cheap."
+        "id": "Dibandingkan dengan kota, biaya sewa di pedesaan lebih murah."
       },
       {
         "ja": "電車で行くのに比べて、車で行くと三十分ほど長くかかる。",
         "furigana": "{電車|でんしゃ}で{行|い}くのに{比|くら}べて、{車|くるま}で{行|い}くと{三十分|さんじゅっぷん}ほど{長|なが}くかかる。",
         "en": "Compared to going by train, driving takes about thirty minutes longer.",
-        "id": "Compared to going by train, driving takes about thirty minutes longer."
+        "id": "Dibandingkan naik kereta, perjalanan dengan mobil memerlukan waktu sekitar tiga puluh menit lebih lama."
       }
     ],
     "tags": [
       "comparison"
     ],
     "notes": "Also 〜と比べて, 〜に比べると and 〜に比べれば. Sets two things side by side more explicitly than 〜より.",
-    "meaning_id": "dibandingkan dengan",
-    "formation_id": "Noun + に比べて / Verb-dict + のに比べて",
-    "notes_id": "Also 〜と比べて, 〜に比べると and 〜に比べれば. Sets two things side by side more explicitly than 〜より."
+    "meaning_id": "dibandingkan dengan; jika dibandingkan",
+    "formation_id": "Nomina + に比べて / kata kerja bentuk kamus + のに比べて",
+    "notes_id": "Bentuk lain: 〜と比べて, 〜に比べると, dan 〜に比べれば. Membandingkan dua hal secara lebih eksplisit daripada 〜より."
   },
   {
     "id": "ni-kawatte",
@@ -1784,19 +1784,19 @@
         "ja": "入院中の社長に代わって、副社長があいさつをした。",
         "furigana": "{入院|にゅういん}{中|ちゅう}の{社長|しゃちょう}に{代|か}わって、{副|ふく}{社長|しゃちょう}があいさつをした。",
         "en": "The vice president gave the speech on behalf of the president, who is in hospital.",
-        "id": "The vice president gave the speech on behalf of the president, who is in hospital."
+        "id": "Wakil presiden menyampaikan pidato mewakili presiden yang sedang dirawat di rumah sakit."
       },
       {
         "ja": "最近は、紙の新聞に代わって、スマホでニュースを読む人が増えている。",
         "furigana": "{最近|さいきん}は、{紙|かみ}の{新聞|しんぶん}に{代|か}わって、スマホでニュースを{読|よ}む{人|ひと}が{増|ふ}えている。",
         "en": "More and more people these days read the news on their phones instead of in paper newspapers.",
-        "id": "More and more people these days read the news on their phones instead of in paper newspapers."
+        "id": "Akhir-akhir ini semakin banyak orang membaca berita melalui ponsel sebagai pengganti koran cetak."
       },
       {
         "ja": "父に代わって、私が町内会の会議に出席しました。",
         "furigana": "{父|ちち}に{代|か}わって、{私|わたし}が{町内|ちょうない}{会|かい}の{会議|かいぎ}に{出席|しゅっせき}しました。",
         "en": "I attended the neighborhood association meeting in place of my father.",
-        "id": "I attended the neighborhood association meeting in place of my father."
+        "id": "Saya menghadiri rapat rukun warga menggantikan ayah."
       }
     ],
     "tags": [
@@ -1804,9 +1804,9 @@
       "change"
     ],
     "notes": "Someone acts for another person, or something new replaces something old. Written form: 〜に代わり. Compare 〜代わりに (instead of doing; in exchange for).",
-    "meaning_id": "menggantikan; atas nama; mewakili",
-    "formation_id": "Noun + に代わって / Noun + に代わり",
-    "notes_id": "Someone acts for another person, or something new replaces something old. Written form: 〜に代わり. Compare 〜代わりに (instead of doing; in exchange for)."
+    "meaning_id": "menggantikan; mewakili; sebagai pengganti",
+    "formation_id": "Nomina + に代わって / nomina + に代わり",
+    "notes_id": "Seseorang bertindak mewakili orang lain, atau sesuatu yang baru menggantikan sesuatu yang lama. Bentuk tulisan: 〜に代わり. Bandingkan dengan 〜代わりに (sebagai pengganti melakukan sesuatu; sebagai imbalan)."
   },
   {
     "id": "kawari-ni",
