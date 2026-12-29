@@ -1966,28 +1966,28 @@
         "ja": "音楽を聞きながら勉強します。",
         "furigana": "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
         "en": "I study while listening to music.",
-        "id": "I study while listening to music."
+        "id": "Saya belajar sambil mendengarkan musik."
       },
       {
         "ja": "父はいつも新聞を読みながら朝ご飯を食べます。",
         "furigana": "{父|ちち}はいつも{新聞|しんぶん}を{読|よ}みながら{朝|あさ}ご{飯|はん}を{食|た}べます。",
         "en": "My father always eats breakfast while reading the newspaper.",
-        "id": "My father always eats breakfast while reading the newspaper."
+        "id": "Ayah selalu sarapan sambil membaca koran."
       },
       {
         "ja": "コーヒーを飲みながら話しましょう。",
         "furigana": "コーヒーを{飲|の}みながら{話|はな}しましょう。",
         "en": "Let's talk over coffee.",
-        "id": "Let's talk over coffee."
+        "id": "Mari kita mengobrol sambil minum kopi."
       }
     ],
     "tags": [
       "simultaneity"
     ],
     "notes": "Both actions are done by the same person. The main action comes last: in A-ながら B, B is the main activity.",
-    "meaning_id": "sambil (melakukan dua kegiatan bersamaan)",
-    "formation_id": "Verb-stem + ながら",
-    "notes_id": "Both actions are done by the same person. The main action comes last: in A-ながら B, B is the main activity."
+    "meaning_id": "sambil (melakukan dua kegiatan pada waktu yang sama)",
+    "formation_id": "Batang kata kerja + ながら",
+    "notes_id": "Kedua kegiatan dilakukan oleh orang yang sama. Kegiatan utama diletakkan di bagian akhir. Dalam pola A-ながら-B, kegiatan B merupakan kegiatan utama."
   },
   {
     "id": "ni-iku",
@@ -2002,28 +2002,28 @@
         "ja": "デパートへ服を買いに行きます。",
         "furigana": "デパートへ{服|ふく}を{買|か}いに{行|い}きます。",
         "en": "I'm going to the department store to buy clothes.",
-        "id": "I'm going to the department store to buy clothes."
+        "id": "Saya pergi ke pusat perbelanjaan untuk membeli pakaian."
       },
       {
         "ja": "週末、海へ泳ぎに行きました。",
         "furigana": "{週末|しゅうまつ}、{海|うみ}へ{泳|およ}ぎに{行|い}きました。",
         "en": "I went to the beach to swim on the weekend.",
-        "id": "I went to the beach to swim on the weekend."
+        "id": "Akhir pekan lalu saya pergi ke pantai untuk berenang."
       },
       {
         "ja": "友達がうちへ遊びに来ました。",
         "furigana": "{友達|ともだち}がうちへ{遊|あそ}びに{来|き}ました。",
         "en": "A friend came over to my place to hang out.",
-        "id": "A friend came over to my place to hang out."
+        "id": "Teman saya datang ke rumah untuk bermain."
       }
     ],
     "tags": [
       "purpose"
     ],
     "notes": "来る and 帰る work the same way: 遊びに来る. With する-nouns the noun can come directly: 買い物に行く, 散歩に行く.",
-    "meaning_id": "pergi ke suatu tempat untuk melakukan ...",
-    "formation_id": "Verb-stem + に行く / Noun + に行く",
-    "notes_id": "来る and 帰る work the same way: 遊びに来る. With する-nouns the noun can come directly: 買い物に行く, 散歩に行く."
+    "meaning_id": "pergi untuk melakukan sesuatu",
+    "formation_id": "Batang kata kerja + に行く / kata benda + に行く",
+    "notes_id": "来る (datang) dan 帰る (pulang) juga dapat digunakan dengan pola yang sama, misalnya 遊びに来る (datang untuk bermain). Kata benda yang berasal dari kata kerja する dapat langsung digunakan, misalnya 買い物に行く (pergi berbelanja)."
   },
   {
     "id": "ga-suki-ga-kirai",
@@ -2038,19 +2038,19 @@
         "ja": "私は甘いものが好きです。",
         "furigana": "{私|わたし}は{甘|あま}いものが{好|す}きです。",
         "en": "I like sweet things.",
-        "id": "I like sweet things."
+        "id": "Saya suka makanan manis."
       },
       {
         "ja": "弟は野菜が嫌いです。",
         "furigana": "{弟|おとうと}は{野菜|やさい}が{嫌|きら}いです。",
         "en": "My younger brother doesn't like vegetables.",
-        "id": "My younger brother doesn't like vegetables."
+        "id": "Adik laki-laki saya tidak suka sayuran."
       },
       {
         "ja": "母は料理をするのが好きです。",
         "furigana": "{母|はは}は{料理|りょうり}をするのが{好|す}きです。",
         "en": "My mother likes cooking.",
-        "id": "My mother likes cooking."
+        "id": "Ibu saya suka memasak."
       }
     ],
     "tags": [
@@ -2058,8 +2058,8 @@
     ],
     "notes": "好き and 嫌い are な-adjectives, so the thing liked takes が, not を. 大好き and 大嫌い are stronger. 嫌い can sound blunt; あまり好きじゃない is softer.",
     "meaning_id": "suka; tidak suka",
-    "formation_id": "Noun + が好き / Noun + が嫌い / Verb-dict + の + が好き",
-    "notes_id": "好き and 嫌い are な-adjectives, so the thing liked takes が, not を. 大好き and 大嫌い are stronger. 嫌い can sound blunt; あまり好きじゃない is softer."
+    "formation_id": "Kata benda + が好き / kata benda + が嫌い / kata kerja bentuk kamus + の + が好き",
+    "notes_id": "好き dan 嫌い adalah kata sifat-na, sehingga hal yang disukai ditandai dengan が, bukan を. 大好き dan 大嫌い menyatakan tingkat yang lebih kuat. 嫌い dapat terdengar blak-blakan; あまり好きじゃない (tidak terlalu suka) terdengar lebih halus."
   },
   {
     "id": "ga-jouzu-ga-heta",
@@ -2074,28 +2074,28 @@
         "ja": "姉はピアノが上手です。",
         "furigana": "{姉|あね}はピアノが{上手|じょうず}です。",
         "en": "My older sister is good at the piano.",
-        "id": "My older sister is good at the piano."
+        "id": "Kakak perempuan saya pandai bermain piano."
       },
       {
         "ja": "私は歌が下手です。",
         "furigana": "{私|わたし}は{歌|うた}が{下手|へた}です。",
         "en": "I'm bad at singing.",
-        "id": "I'm bad at singing."
+        "id": "Saya tidak pandai bernyanyi."
       },
       {
         "ja": "マイクさんは日本語が上手ですね。",
         "furigana": "マイクさんは{日本語|にほんご}が{上手|じょうず}ですね。",
         "en": "Mike, your Japanese is really good.",
-        "id": "Mike, your Japanese is really good."
+        "id": "Mike, bahasa Jepangmu bagus sekali, ya."
       }
     ],
     "tags": [
       "ability"
     ],
     "notes": "Mostly used about other people; calling yourself 上手 can sound like bragging. Both are な-adjectives: 料理が上手な人.",
-    "meaning_id": "pandai; kurang mahir",
-    "formation_id": "Noun + が上手 / Noun + が下手",
-    "notes_id": "Mostly used about other people; calling yourself 上手 can sound like bragging. Both are な-adjectives: 料理が上手な人."
+    "meaning_id": "pandai; mahir; tidak pandai dalam sesuatu",
+    "formation_id": "Kata benda + が上手 / kata benda + が下手",
+    "notes_id": "Umumnya digunakan untuk membicarakan kemampuan orang lain. Mengatakan diri sendiri 上手 (pandai) dapat terdengar seperti menyombongkan diri. Keduanya merupakan kata sifat-na, misalnya 料理が上手な人 (orang yang pandai memasak)."
   },
   {
     "id": "ga-aru-ga-iru",
@@ -2109,28 +2109,28 @@
         "ja": "公園に大きい木があります。",
         "furigana": "{公園|こうえん}に{大|おお}きい{木|き}があります。",
         "en": "There is a big tree in the park.",
-        "id": "There is a big tree in the park."
+        "id": "Ada pohon besar di taman."
       },
       {
         "ja": "私は妹が一人います。",
         "furigana": "{私|わたし}は{妹|いもうと}が{一人|ひとり}います。",
         "en": "I have one younger sister.",
-        "id": "I have one younger sister."
+        "id": "Saya mempunyai seorang adik perempuan."
       },
       {
         "ja": "明日、日本語のテストがあります。",
         "furigana": "{明日|あした}、{日本語|にほんご}のテストがあります。",
         "en": "There's a Japanese test tomorrow.",
-        "id": "There's a Japanese test tomorrow."
+        "id": "Besok ada ujian bahasa Jepang."
       }
     ],
     "tags": [
       "state"
     ],
     "notes": "ある is for things, plants and events; いる is for people and animals. Negatives: ない / いない (polite: ありません / いません).",
-    "meaning_id": "ada; terdapat; mempunyai (ある untuk benda, いる untuk orang/hewan)",
-    "formation_id": "Noun + がある / Noun + がいる",
-    "notes_id": "ある is for things, plants and events; いる is for people and animals. Negatives: ない / いない (polite: ありません / いません)."
+    "meaning_id": "ada; memiliki (ある untuk benda, いる untuk manusia dan hewan)",
+    "formation_id": "Kata benda + がある / kata benda + がいる",
+    "notes_id": "ある digunakan untuk benda, tumbuhan, dan peristiwa; いる digunakan untuk manusia dan hewan. Bentuk negatifnya adalah ない dan いない. Bentuk sopannya: ありません dan いません."
   },
   {
     "id": "kara-reason",
@@ -2144,28 +2144,28 @@
         "ja": "今日は寒いから、コートを着ます。",
         "furigana": "{今日|きょう}は{寒|さむ}いから、コートを{着|き}ます。",
         "en": "It's cold today, so I'll wear a coat.",
-        "id": "It's cold today, so I'll wear a coat."
+        "id": "Karena hari ini dingin, saya akan memakai mantel."
       },
       {
         "ja": "時間がありませんから、タクシーで行きましょう。",
         "furigana": "{時間|じかん}がありませんから、タクシーで{行|い}きましょう。",
         "en": "We don't have time, so let's take a taxi.",
-        "id": "We don't have time, so let's take a taxi."
+        "id": "Karena kita tidak punya waktu, mari naik taksi."
       },
       {
         "ja": "「どうして休みましたか。」「頭が痛かったからです。」",
         "furigana": "「どうして{休|やす}みましたか。」「{頭|あたま}が{痛|いた}かったからです。」",
         "en": "\"Why were you absent?\" \"Because I had a headache.\"",
-        "id": "\"Why were you absent?\" \"Because I had a headache.\""
+        "id": "“Mengapa kamu tidak masuk?” “Karena kepala saya sakit.”"
       }
     ],
     "tags": [
       "reason"
     ],
     "notes": "The reason comes first: A から B (A, so B). Answer どうして with 〜からです. Nouns and な-adjectives need だ: 雨だから.",
-    "meaning_id": "karena; sebab",
-    "formation_id": "Sentence + から",
-    "notes_id": "The reason comes first: A から B (A, so B). Answer どうして with 〜からです. Nouns and な-adjectives need だ: 雨だから."
+    "meaning_id": "karena; sebab; jadi",
+    "formation_id": "Kalimat + から",
+    "notes_id": "Alasan diletakkan terlebih dahulu, lalu diikuti akibat: A から B berarti 'karena A, maka B'. Untuk menjawab どうして (mengapa), gunakan 〜からです. Setelah kata benda dan kata sifat-na, tambahkan だ, misalnya 雨だから (karena hujan)."
   },
   {
     "id": "ga-but",
@@ -2179,19 +2179,19 @@
         "ja": "この店は安いですが、あまりおいしくないです。",
         "furigana": "この{店|みせ}は{安|やす}いですが、あまりおいしくないです。",
         "en": "This restaurant is cheap, but the food isn't very good.",
-        "id": "This restaurant is cheap, but the food isn't very good."
+        "id": "Restoran ini murah, tetapi makanannya tidak terlalu enak."
       },
       {
         "ja": "日本語は難しいですが、おもしろいです。",
         "furigana": "{日本語|にほんご}は{難|むずか}しいですが、おもしろいです。",
         "en": "Japanese is difficult, but interesting.",
-        "id": "Japanese is difficult, but interesting."
+        "id": "Bahasa Jepang sulit, tetapi menarik."
       },
       {
         "ja": "すみませんが、ちょっと静かにしてください。",
         "furigana": "すみませんが、ちょっと{静|しず}かにしてください。",
         "en": "Excuse me, but please be a little quieter.",
-        "id": "Excuse me, but please be a little quieter."
+        "id": "Permisi, tetapi tolong sedikit lebih tenang."
       }
     ],
     "tags": [
@@ -2200,8 +2200,8 @@
     ],
     "notes": "Also used just to soften a request or lead into a topic: すみませんが…. A little more formal than けど (N4).",
     "meaning_id": "tetapi; namun; meskipun",
-    "formation_id": "Sentence + が",
-    "notes_id": "Also used just to soften a request or lead into a topic: すみませんが…. A little more formal than けど (N4)."
+    "formation_id": "Kalimat + が",
+    "notes_id": "Juga digunakan untuk memperhalus permintaan atau mengawali topik, misalnya すみませんが (permisi, tetapi...). Terdengar sedikit lebih formal dibandingkan けど yang dipelajari pada N4."
   },
   {
     "id": "deshou",
@@ -2215,18 +2215,18 @@
         "ja": "明日は雨が降るでしょう。",
         "furigana": "{明日|あした}は{雨|あめ}が{降|ふ}るでしょう。",
         "en": "It will probably rain tomorrow.",
-        "id": "It will probably rain tomorrow."
+        "id": "Besok mungkin akan turun hujan."
       },
       {
         "ja": "山の上は寒いでしょう。",
         "furigana": "{山|やま}の{上|うえ}は{寒|さむ}いでしょう。",
         "en": "It's probably cold at the top of the mountain.",
-        "id": "It's probably cold at the top of the mountain."
+        "id": "Di puncak gunung mungkin udaranya dingin."
       },
       {
         "ja": "このかばん、かわいいでしょう？",
         "en": "This bag is cute, isn't it?",
-        "id": "This bag is cute, isn't it?"
+        "id": "Tas ini lucu, bukan?"
       }
     ],
     "tags": [
@@ -2234,8 +2234,8 @@
     ],
     "notes": "Typical of weather forecasts. Said with rising intonation, it asks the listener to agree. Plain form: だろう (N4).",
     "meaning_id": "mungkin; sepertinya; ..., bukan?",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + でしょう",
-    "notes_id": "Typical of weather forecasts. Said with rising intonation, it asks the listener to agree. Plain form: だろう (N4)."
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / kata benda + でしょう",
+    "notes_id": "Sering digunakan dalam prakiraan cuaca. Jika diucapkan dengan intonasi naik, pola ini meminta persetujuan lawan bicara. Bentuk biasa atau santainya adalah だろう (materi JLPT N4)."
   },
   {
     "id": "ku-naru-ni-naru",
