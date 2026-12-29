@@ -2563,19 +2563,19 @@
         "ja": "この作品は、大人の鑑賞にも十分堪える完成度の高いアニメだ。",
         "furigana": "この{作品|さくひん}は、{大人|おとな}の{鑑賞|かんしょう}にも{十分|じゅうぶん}{堪|た}える{完成|かんせい}{度|ど}の{高|たか}いアニメだ。",
         "en": "This is a polished anime that stands up well to viewing by adults too.",
-        "id": "This is a polished anime that stands up well to viewing by adults too."
+        "id": "Ini adalah anime berkualitas tinggi yang juga layak ditonton oleh orang dewasa."
       },
       {
         "ja": "被災地の惨状は、見るに堪えないものだった。",
         "furigana": "{被災|ひさい}{地|ち}の{惨状|さんじょう}は、{見|み}るに{堪|た}えないものだった。",
         "en": "The devastation in the disaster zone was unbearable to look at.",
-        "id": "The devastation in the disaster zone was unbearable to look at."
+        "id": "Kehancuran di daerah bencana terlalu menyakitkan untuk dilihat."
       },
       {
         "ja": "皆様から温かいご支援をいただき、感謝に堪えません。",
         "furigana": "{皆様|みなさま}から{温|あたた}かいご{支援|しえん}をいただき、{感謝|かんしゃ}に{堪|た}えません。",
         "en": "I am deeply grateful for the warm support you have all given me.",
-        "id": "I am deeply grateful for the warm support you have all given me."
+        "id": "Saya sangat berterima kasih atas dukungan hangat yang telah kalian berikan kepada saya."
       }
     ],
     "tags": [
@@ -2584,9 +2584,9 @@
       "written"
     ],
     "notes": "に堪える: 'worth (reading, seeing)'. Verb + に堪えない: 'too awful to (see, hear)'. Emotion noun + に堪えない (感謝, 遺憾): 'feel deeply', in formal speech.",
-    "meaning_id": "layak untuk; pantas untuk / tidak tahan untuk dilihat atau didengar; sangat ...",
-    "formation_id": "Verb-dict + に堪える / Noun + に堪える / Verb-dict + に堪えない / Noun + に堪えない",
-    "notes_id": "に堪える: 'worth (reading, seeing)'. Verb + に堪えない: 'too awful to (see, hear)'. Emotion noun + に堪えない (感謝, 遺憾): 'feel deeply', in formal speech."
+    "meaning_id": "layak untuk; tidak tahan untuk (dilihat/didengar); sangat merasa",
+    "formation_id": "Kata kerja bentuk kamus + に堪える / nomina + に堪える / kata kerja bentuk kamus + に堪えない / nomina + に堪えない",
+    "notes_id": "に堪える: 'layak untuk dibaca/dilihat'. Kata kerja + に堪えない: 'terlalu buruk untuk dilihat/didengar'. Nomina emosi + に堪えない (感謝, 遺憾): 'sangat merasa', dalam tuturan formal."
   },
   {
     "id": "ni-taru",
@@ -2601,19 +2601,19 @@
         "ja": "彼は、部下からも取引先からも信頼に足る人物だと評価されている。",
         "furigana": "{彼|かれ}は、{部下|ぶか}からも{取引|とりひき}{先|さき}からも{信頼|しんらい}に{足|た}る{人物|じんぶつ}だと{評価|ひょうか}されている。",
         "en": "He is regarded by subordinates and clients alike as someone worthy of trust.",
-        "id": "He is regarded by subordinates and clients alike as someone worthy of trust."
+        "id": "Dia dianggap sebagai orang yang layak dipercaya baik oleh bawahannya maupun klien."
       },
       {
         "ja": "残念ながら、その主張を裏付けるに足る証拠は見つかっていない。",
         "furigana": "{残念|ざんねん}ながら、その{主張|しゅちょう}を{裏付|うらづ}けるに{足|た}る{証拠|しょうこ}は{見|み}つかっていない。",
         "en": "Unfortunately, no evidence sufficient to support that claim has been found.",
-        "id": "Unfortunately, no evidence sufficient to support that claim has been found."
+        "id": "Sayangnya, belum ditemukan bukti yang cukup untuk mendukung klaim tersebut."
       },
       {
         "ja": "取るに足らないうわさなど、気にする必要はない。",
         "furigana": "{取|と}るに{足|た}らないうわさなど、{気|き}にする{必要|ひつよう}はない。",
         "en": "There's no need to worry about trivial rumors.",
-        "id": "There's no need to worry about trivial rumors."
+        "id": "Tidak perlu mengkhawatirkan rumor yang sepele."
       }
     ],
     "tags": [
@@ -2621,9 +2621,9 @@
       "written"
     ],
     "notes": "Mostly before a noun (信頼に足る人物). The negative 取るに足らない ('trivial') is a common set phrase.",
-    "meaning_id": "layak; pantas; cukup memenuhi syarat untuk",
-    "formation_id": "Verb-dict + に足る + Noun / Noun + に足る + Noun",
-    "notes_id": "Mostly before a noun (信頼に足る人物). The negative 取るに足らない ('trivial') is a common set phrase."
+    "meaning_id": "layak; pantas; cukup untuk",
+    "formation_id": "Kata kerja bentuk kamus + に足る + nomina / nomina + に足る + nomina",
+    "notes_id": "Umumnya digunakan sebelum nomina (信頼に足る人物: orang yang layak dipercaya). Bentuk negatif 取るに足らない ('sepele') merupakan ungkapan tetap yang umum."
   },
   {
     "id": "ni-todomarazu",
@@ -2637,19 +2637,19 @@
         "ja": "感染症の影響は一国にとどまらず、世界経済全体に及んだ。",
         "furigana": "{感染|かんせん}{症|しょう}の{影響|えいきょう}は{一国|いっこく}にとどまらず、{世界|せかい}{経済|けいざい}{全体|ぜんたい}に{及|およ}んだ。",
         "en": "The impact of the epidemic was not confined to one country; it spread to the entire world economy.",
-        "id": "The impact of the epidemic was not confined to one country; it spread to the entire world economy."
+        "id": "Dampak epidemi tidak terbatas pada satu negara; penyebarannya memengaruhi seluruh perekonomian dunia."
       },
       {
         "ja": "この運動は一時的なブームにとどまらず、社会の意識を大きく変えた。",
         "furigana": "この{運動|うんどう}は{一時|いちじ}{的|てき}なブームにとどまらず、{社会|しゃかい}の{意識|いしき}を{大|おお}きく{変|か}えた。",
         "en": "This movement was more than a passing fad; it greatly changed society's awareness.",
-        "id": "This movement was more than a passing fad; it greatly changed society's awareness."
+        "id": "Gerakan ini bukan sekadar tren sesaat; gerakan ini sangat mengubah kesadaran masyarakat."
       },
       {
         "ja": "彼の研究は、学問の世界にとどまらず、産業界からも注目を集めている。",
         "furigana": "{彼|かれ}の{研究|けんきゅう}は、{学問|がくもん}の{世界|せかい}にとどまらず、{産業|さんぎょう}{界|かい}からも{注目|ちゅうもく}を{集|あつ}めている。",
         "en": "His research is drawing attention not only in academia but from industry as well.",
-        "id": "His research is drawing attention not only in academia but from industry as well."
+        "id": "Penelitiannya menarik perhatian bukan hanya di dunia akademis, tetapi juga di kalangan industri."
       }
     ],
     "tags": [
@@ -2658,9 +2658,9 @@
       "written"
     ],
     "notes": "Stresses that something spreads beyond an expected scope or area. Close to 〜に限らず (N2) but with a stronger sense of expansion.",
-    "meaning_id": "tidak terbatas pada; melampaui",
-    "formation_id": "Noun / Verb-plain + にとどまらず",
-    "notes_id": "Stresses that something spreads beyond an expected scope or area. Close to 〜に限らず (N2) but with a stronger sense of expansion."
+    "meaning_id": "tidak terbatas pada; melampaui; berkembang lebih jauh dari",
+    "formation_id": "Nomina / kata kerja bentuk biasa + にとどまらず",
+    "notes_id": "Menekankan bahwa sesuatu menyebar melampaui cakupan atau wilayah yang diperkirakan. Mirip dengan 〜に限らず (N2), tetapi memiliki nuansa perluasan yang lebih kuat."
   },
   {
     "id": "ni-hikikae",
@@ -2674,19 +2674,19 @@
         "ja": "しっかり者の姉にひきかえ、妹はのんびり屋でいつも忘れ物ばかりしている。",
         "furigana": "しっかり{者|もの}の{姉|あね}にひきかえ、{妹|いもうと}はのんびり{屋|や}でいつも{忘|わす}れ{物|もの}ばかりしている。",
         "en": "Unlike her dependable older sister, the younger one is easygoing and always forgetting things.",
-        "id": "Unlike her dependable older sister, the younger one is easygoing and always forgetting things."
+        "id": "Berbeda dengan kakak perempuannya yang dapat diandalkan, adiknya santai dan selalu pelupa."
       },
       {
         "ja": "去年の猛暑にひきかえ、今年の夏はずいぶん過ごしやすい。",
         "furigana": "{去年|きょねん}の{猛暑|もうしょ}にひきかえ、{今年|ことし}の{夏|なつ}はずいぶん{過|す}ごしやすい。",
         "en": "In contrast to last year's scorching heat, this summer has been quite comfortable.",
-        "id": "In contrast to last year's scorching heat, this summer has been quite comfortable."
+        "id": "Berbeda dengan panas terik tahun lalu, musim panas tahun ini cukup nyaman."
       },
       {
         "ja": "兄が勉強熱心なのにひきかえ、弟は漫画ばかり読んでいる。",
         "furigana": "{兄|あに}が{勉強|べんきょう}{熱心|ねっしん}なのにひきかえ、{弟|おとうと}は{漫画|まんが}ばかり{読|よ}んでいる。",
         "en": "While the older brother is studious, the younger one does nothing but read manga.",
-        "id": "While the older brother is studious, the younger one does nothing but read manga."
+        "id": "Sementara kakak laki-lakinya rajin belajar, adiknya hanya membaca manga."
       }
     ],
     "tags": [
@@ -2694,9 +2694,9 @@
       "comparison"
     ],
     "notes": "Contrasts two opposite things with the speaker's evaluation (one good, one bad). More subjective than 〜に対して.",
-    "meaning_id": "berbeda dengan; sebagai kebalikan dari",
-    "formation_id": "Noun + にひきかえ / Verb-plain + の + にひきかえ",
-    "notes_id": "Contrasts two opposite things with the speaker's evaluation (one good, one bad). More subjective than 〜に対して."
+    "meaning_id": "berbeda dengan; bertolak belakang dengan",
+    "formation_id": "Nomina + にひきかえ / kata kerja bentuk biasa + の + にひきかえ",
+    "notes_id": "Membandingkan dua hal yang berlawanan disertai penilaian pembicara (satu baik, satu buruk). Lebih subjektif daripada 〜に対して."
   },
   {
     "id": "ni-mo-mashite",
@@ -2710,19 +2710,19 @@
         "ja": "今年の夏は、例年にもまして暑さが厳しい。",
         "furigana": "{今年|ことし}の{夏|なつ}は、{例年|れいねん}にもまして{暑|あつ}さが{厳|きび}しい。",
         "en": "The heat this summer is even more severe than usual.",
-        "id": "The heat this summer is even more severe than usual."
+        "id": "Panas musim panas tahun ini bahkan lebih parah daripada biasanya."
       },
       {
         "ja": "合格の知らせは、何にもましてうれしかった。",
         "furigana": "{合格|ごうかく}の{知|し}らせは、{何|なに}にもましてうれしかった。",
         "en": "The news that I'd passed made me happier than anything.",
-        "id": "The news that I'd passed made me happier than anything."
+        "id": "Berita bahwa saya lulus membuat saya lebih bahagia daripada apa pun."
       },
       {
         "ja": "前回にもまして、今回の選挙は投票率の低さが目立った。",
         "furigana": "{前回|ぜんかい}にもまして、{今回|こんかい}の{選挙|せんきょ}は{投票|とうひょう}{率|りつ}の{低|ひく}さが{目立|めだ}った。",
         "en": "Even more than last time, this election stood out for its low turnout.",
-        "id": "Even more than last time, this election stood out for its low turnout."
+        "id": "Bahkan lebih dari pemilu sebelumnya, pemilu kali ini ditandai oleh rendahnya tingkat partisipasi pemilih."
       }
     ],
     "tags": [
@@ -2730,9 +2730,9 @@
       "degree"
     ],
     "notes": "Often 以前にもまして, 例年にもまして. With a question word (何にもまして, 誰にもまして) it means 'more than anything / anyone'.",
-    "meaning_id": "lebih daripada; bahkan lebih ...",
-    "formation_id": "Noun + にもまして / Question word + にもまして",
-    "notes_id": "Often 以前にもまして, 例年にもまして. With a question word (何にもまして, 誰にもまして) it means 'more than anything / anyone'."
+    "meaning_id": "lebih dari; bahkan melebihi; di atas segalanya",
+    "formation_id": "Nomina + にもまして / kata tanya + にもまして",
+    "notes_id": "Sering digunakan sebagai 以前にもまして dan 例年にもまして. Dengan kata tanya (何にもまして, 誰にもまして), artinya menjadi 'lebih dari apa pun/siapa pun'."
   },
   {
     "id": "no-itari",
@@ -2747,19 +2747,19 @@
         "ja": "このような席でご挨拶させていただけるとは、光栄の至りでございます。",
         "furigana": "このような{席|せき}でご{挨拶|あいさつ}させていただけるとは、{光栄|こうえい}の{至|いた}りでございます。",
         "en": "It is the greatest honor to be able to address you on such an occasion.",
-        "id": "It is the greatest honor to be able to address you on such an occasion."
+        "id": "Merupakan kehormatan terbesar bagi saya untuk dapat menyampaikan pidato pada kesempatan seperti ini."
       },
       {
         "ja": "学生時代に派手な髪型をしていたのは、若気の至りだった。",
         "furigana": "{学生|がくせい}{時代|じだい}に{派手|はで}な{髪型|かみがた}をしていたのは、{若気|わかげ}の{至|いた}りだった。",
         "en": "My flashy hairstyle in my student days was just youthful folly.",
-        "id": "My flashy hairstyle in my student days was just youthful folly."
+        "id": "Gaya rambut mencolok saya saat masih kuliah hanyalah kebodohan masa muda."
       },
       {
         "ja": "皆様にご迷惑をおかけし、誠に恐縮の至りです。",
         "furigana": "{皆様|みなさま}にご{迷惑|めいわく}をおかけし、{誠|まこと}に{恐縮|きょうしゅく}の{至|いた}りです。",
         "en": "I am truly sorry for having caused you all such trouble.",
-        "id": "I am truly sorry for having caused you all such trouble."
+        "id": "Saya sungguh meminta maaf karena telah menyusahkan kalian semua."
       }
     ],
     "tags": [
@@ -2768,9 +2768,9 @@
       "formal"
     ],
     "notes": "Mostly in set phrases: 光栄の至り, 恐縮の至り, 感激の至り, and 若気の至り ('youthful folly'). Used in formal speeches and letters.",
-    "meaning_id": "puncak dari; tingkat tertinggi (ungkapan tetap)",
-    "formation_id": "Noun + の至り",
-    "notes_id": "Mostly in set phrases: 光栄の至り, 恐縮の至り, 感激の至り, and 若気の至り ('youthful folly'). Used in formal speeches and letters."
+    "meaning_id": "puncak; tingkat tertinggi (dalam ungkapan tetap)",
+    "formation_id": "Nomina + の至り",
+    "notes_id": "Umumnya digunakan dalam ungkapan tetap: 光栄の至り, 恐縮の至り, 感激の至り, dan 若気の至り ('kebodohan masa muda'). Digunakan dalam pidato dan surat formal."
   },
   {
     "id": "nomi-narazu",
@@ -2784,19 +2784,19 @@
         "ja": "この問題は日本のみならず、多くの先進国が抱える課題である。",
         "furigana": "この{問題|もんだい}は{日本|にほん}のみならず、{多|おお}くの{先進|せんしん}{国|こく}が{抱|かか}える{課題|かだい}である。",
         "en": "This issue is a challenge faced not only by Japan but by many developed countries.",
-        "id": "This issue is a challenge faced not only by Japan but by many developed countries."
+        "id": "Masalah ini merupakan tantangan yang dihadapi bukan hanya oleh Jepang, tetapi juga oleh banyak negara maju."
       },
       {
         "ja": "彼女は優れた研究者であるのみならず、学生の指導にも熱心だ。",
         "furigana": "{彼女|かのじょ}は{優|すぐ}れた{研究|けんきゅう}{者|しゃ}であるのみならず、{学生|がくせい}の{指導|しどう}にも{熱心|ねっしん}だ。",
         "en": "She is not only an excellent researcher but also dedicated to mentoring students.",
-        "id": "She is not only an excellent researcher but also dedicated to mentoring students."
+        "id": "Dia bukan hanya peneliti yang hebat, tetapi juga berdedikasi dalam membimbing para mahasiswa."
       },
       {
         "ja": "震災は建物を破壊したのみならず、住民の暮らしそのものを奪った。",
         "furigana": "{震災|しんさい}は{建物|たてもの}を{破壊|はかい}したのみならず、{住民|じゅうみん}の{暮|く}らしそのものを{奪|うば}った。",
         "en": "The earthquake not only destroyed buildings but took away the residents' very way of life.",
-        "id": "The earthquake not only destroyed buildings but took away the residents' very way of life."
+        "id": "Gempa bumi itu bukan hanya menghancurkan bangunan, tetapi juga merenggut cara hidup para penduduk."
       }
     ],
     "tags": [
@@ -2805,9 +2805,9 @@
       "written"
     ],
     "notes": "Formal written equivalent of 〜だけでなく / 〜ばかりでなく. Can also open a sentence: のみならず、…",
-    "meaning_id": "tidak hanya ... tetapi juga ...",
-    "formation_id": "Noun / Verb-plain / i-Adj + のみならず / na-Adj + である + のみならず / Noun + である + のみならず",
-    "notes_id": "Formal written equivalent of 〜だけでなく / 〜ばかりでなく. Can also open a sentence: のみならず、…"
+    "meaning_id": "tidak hanya ... tetapi juga",
+    "formation_id": "Nomina / kata kerja bentuk biasa / kata sifat-i + のみならず / kata sifat-na + である + のみならず / nomina + である + のみならず",
+    "notes_id": "Padanan formal dalam tulisan dari 〜だけでなく / 〜ばかりでなく. Dapat juga digunakan untuk mengawali kalimat: のみならず、…"
   },
   {
     "id": "wa-oroka",
@@ -2821,19 +2821,19 @@
         "ja": "足を骨折してしまい、走ることはおろか、歩くことさえままならない。",
         "furigana": "{足|あし}を{骨折|こっせつ}してしまい、{走|はし}ることはおろか、{歩|ある}くことさえままならない。",
         "en": "I broke my leg, so I can barely even walk, let alone run.",
-        "id": "I broke my leg, so I can barely even walk, let alone run."
+        "id": "Kaki saya patah, jadi berjalan saja hampir tidak bisa, apalagi berlari."
       },
       {
         "ja": "祖父は海外はおろか、東京にも行ったことがない。",
         "furigana": "{祖父|そふ}は{海外|かいがい}はおろか、{東京|とうきょう}にも{行|い}ったことがない。",
         "en": "My grandfather has never even been to Tokyo, let alone abroad.",
-        "id": "My grandfather has never even been to Tokyo, let alone abroad."
+        "id": "Kakek saya bahkan belum pernah pergi ke Tokyo, apalagi ke luar negeri."
       },
       {
         "ja": "給料日前で、外食はおろか、コンビニの弁当を買う余裕もない。",
         "furigana": "{給料|きゅうりょう}{日|び}{前|まえ}で、{外食|がいしょく}はおろか、コンビニの{弁当|べんとう}を{買|か}う{余裕|よゆう}もない。",
         "en": "It's right before payday, so I can't even afford a convenience-store bento, let alone eat out.",
-        "id": "It's right before payday, so I can't even afford a convenience-store bento, let alone eat out."
+        "id": "Ini sudah menjelang hari gajian, jadi saya bahkan tidak mampu membeli bento minimarket, apalagi makan di luar."
       }
     ],
     "tags": [
@@ -2841,9 +2841,9 @@
       "addition"
     ],
     "notes": "AはおろかBも / さえ / まで: B is an even more basic case; usually about negative or surprising facts. Unlike 〜どころか, not used with commands or wishes.",
-    "meaning_id": "apalagi; jangankan ...",
-    "formation_id": "Noun + はおろか",
-    "notes_id": "AはおろかBも / さえ / まで: B is an even more basic case; usually about negative or surprising facts. Unlike 〜どころか, not used with commands or wishes."
+    "meaning_id": "jangankan; apalagi; belum lagi",
+    "formation_id": "Nomina + はおろか",
+    "notes_id": "AはおろかBも / さえ / まで: B merupakan hal yang bahkan lebih mendasar; biasanya mengenai fakta negatif atau mengejutkan. Berbeda dengan 〜どころか, pola ini tidak digunakan bersama perintah atau harapan."
   },
   {
     "id": "ba-koso",
@@ -2857,19 +2857,19 @@
         "ja": "君の将来を思えばこそ、厳しいことを言うのだ。",
         "furigana": "{君|きみ}の{将来|しょうらい}を{思|おも}えばこそ、{厳|きび}しいことを{言|い}うのだ。",
         "en": "It's precisely because I care about your future that I'm being so strict with you.",
-        "id": "It's precisely because I care about your future that I'm being so strict with you."
+        "id": "Justru karena saya peduli dengan masa depanmu, saya bersikap sangat tegas kepadamu."
       },
       {
         "ja": "健康であればこそ、好きな仕事にも打ち込める。",
         "furigana": "{健康|けんこう}であればこそ、{好|す}きな{仕事|しごと}にも{打|う}ち{込|こ}める。",
         "en": "It's only because you are healthy that you can throw yourself into the work you love.",
-        "id": "It's only because you are healthy that you can throw yourself into the work you love."
+        "id": "Hanya karena kamu sehat, kamu bisa mencurahkan seluruh tenaga pada pekerjaan yang kamu sukai."
       },
       {
         "ja": "信頼していればこそ、この大役を彼女に任せたのです。",
         "furigana": "{信頼|しんらい}していればこそ、この{大役|たいやく}を{彼女|かのじょ}に{任|まか}せたのです。",
         "en": "It's precisely because I trust her that I entrusted her with this important role.",
-        "id": "It's precisely because I trust her that I entrusted her with this important role."
+        "id": "Justru karena saya memercayainya, saya mempercayakan peran penting ini kepadanya."
       }
     ],
     "tags": [
@@ -2879,8 +2879,8 @@
     ],
     "notes": "Stresses a positive or well-meant reason, often to explain something that might be misunderstood. More literary than 〜からこそ.",
     "meaning_id": "justru karena; semata-mata karena",
-    "formation_id": "Verb-ba + こそ / i-Adj stem + ければこそ / na-Adj + であればこそ / Noun + であればこそ",
-    "notes_id": "Stresses a positive or well-meant reason, often to explain something that might be misunderstood. More literary than 〜からこそ."
+    "formation_id": "Kata kerja bentuk ば + こそ / akar kata sifat-i + ければこそ / kata sifat-na + であればこそ / nomina + であればこそ",
+    "notes_id": "Menekankan alasan yang positif atau bermaksud baik, sering untuk menjelaskan sesuatu yang mungkin disalahpahami. Lebih bernuansa sastra daripada 〜からこそ."
   },
   {
     "id": "ba-sore-made-da",
@@ -2894,19 +2894,19 @@
         "ja": "どんなに高価な機械でも、壊れてしまえばそれまでだ。",
         "furigana": "どんなに{高価|こうか}な{機械|きかい}でも、{壊|こわ}れてしまえばそれまでだ。",
         "en": "No matter how expensive a machine is, once it breaks, that's the end of it.",
-        "id": "No matter how expensive a machine is, once it breaks, that's the end of it."
+        "id": "Semahal apa pun sebuah mesin, begitu rusak, semuanya berakhir."
       },
       {
         "ja": "いくら準備をしても、本番で緊張して何も言えなければそれまでだ。",
         "furigana": "いくら{準備|じゅんび}をしても、{本番|ほんばん}で{緊張|きんちょう}して{何|なに}も{言|い}えなければそれまでだ。",
         "en": "However much you prepare, if you freeze up and can't say anything on the day, it's all for nothing.",
-        "id": "However much you prepare, if you freeze up and can't say anything on the day, it's all for nothing."
+        "id": "Sebanyak apa pun persiapanmu, jika kamu gugup dan tidak bisa berkata apa-apa pada hari itu, semuanya sia-sia."
       },
       {
         "ja": "運が悪かったと言ってしまえばそれまでだが、防げた事故だったのではないか。",
         "furigana": "{運|うん}が{悪|わる}かったと{言|い}ってしまえばそれまでだが、{防|ふせ}げた{事故|じこ}だったのではないか。",
         "en": "You could just call it bad luck and leave it at that, but wasn't this an accident that could have been prevented?",
-        "id": "You could just call it bad luck and leave it at that, but wasn't this an accident that could have been prevented?"
+        "id": "Kita bisa saja menyebutnya nasib buruk dan berhenti di situ, tetapi bukankah ini kecelakaan yang sebenarnya bisa dicegah?"
       }
     ],
     "tags": [
@@ -2914,9 +2914,9 @@
       "result"
     ],
     "notes": "Two uses: all effort is wasted if X happens; or 〜と言ってしまえばそれまでだ, 'saying X ends the discussion (but ...)'. Often with 〜てしまえば.",
-    "meaning_id": "jika ... maka semuanya berakhir; kalau begitu, habislah",
-    "formation_id": "Verb-ba + それまでだ",
-    "notes_id": "Two uses: all effort is wasted if X happens; or 〜と言ってしまえばそれまでだ, 'saying X ends the discussion (but ...)'. Often with 〜てしまえば."
+    "meaning_id": "jika ..., semuanya berakhir; percuma jika ...",
+    "formation_id": "Kata kerja bentuk ば + それまでだ",
+    "notes_id": "Dua penggunaan: semua usaha sia-sia jika X terjadi; atau 〜と言ってしまえばそれまでだ ('jika hanya mengatakan X, diskusi selesai, tetapi ...'). Sering digunakan bersama 〜てしまえば."
   },
   {
     "id": "bekarazu-bekarazaru",
