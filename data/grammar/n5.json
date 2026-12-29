@@ -2248,28 +2248,28 @@
       {
         "ja": "あたたかくなりましたね。",
         "en": "It's gotten warmer, hasn't it?",
-        "id": "It's gotten warmer, hasn't it?"
+        "id": "Cuacanya sudah menjadi lebih hangat, ya."
       },
       {
         "ja": "部屋がきれいになりました。",
         "furigana": "{部屋|へや}がきれいになりました。",
         "en": "The room has become clean.",
-        "id": "The room has become clean."
+        "id": "Kamarnya sudah menjadi bersih."
       },
       {
         "ja": "兄は来年、医者になります。",
         "furigana": "{兄|あに}は{来年|らいねん}、{医者|いしゃ}になります。",
         "en": "My older brother will become a doctor next year.",
-        "id": "My older brother will become a doctor next year."
+        "id": "Kakak laki-laki saya akan menjadi dokter tahun depan."
       }
     ],
     "tags": [
       "change"
     ],
     "notes": "いい becomes よくなる. Often used in the past to describe a change that has happened: 大きくなりました.",
-    "meaning_id": "menjadi; berubah menjadi",
-    "formation_id": "i-Adj-ku + なる / na-Adj + になる / Noun + になる",
-    "notes_id": "いい becomes よくなる. Often used in the past to describe a change that has happened: 大きくなりました."
+    "meaning_id": "menjadi; berubah menjadi; semakin ...",
+    "formation_id": "Kata sifat-i: batang + くなる / kata sifat-na + になる / kata benda + になる",
+    "notes_id": "いい berubah menjadi よくなる. Pola ini sering digunakan dalam bentuk lampau untuk menjelaskan perubahan yang sudah terjadi, misalnya 大きくなりました (sudah menjadi besar)."
   },
   {
     "id": "ni-suru",
@@ -2283,28 +2283,28 @@
         "ja": "私はカレーにします。",
         "furigana": "{私|わたし}はカレーにします。",
         "en": "I'll have the curry.",
-        "id": "I'll have the curry."
+        "id": "Saya pilih kari."
       },
       {
         "ja": "飲み物は何にしますか。",
         "furigana": "{飲|の}み{物|もの}は{何|なに}にしますか。",
         "en": "What would you like to drink?",
-        "id": "What would you like to drink?"
+        "id": "Kamu ingin minum apa?"
       },
       {
         "ja": "旅行は来月にしましょう。",
         "furigana": "{旅行|りょこう}は{来月|らいげつ}にしましょう。",
         "en": "Let's plan the trip for next month.",
-        "id": "Let's plan the trip for next month."
+        "id": "Mari kita jadwalkan perjalanan untuk bulan depan."
       }
     ],
     "tags": [
       "decision"
     ],
     "notes": "Common when ordering food or picking from options. Past: 〜にしました (I decided on ...).",
-    "meaning_id": "memutuskan; memilih (sesuatu)",
-    "formation_id": "Noun + にする",
-    "notes_id": "Common when ordering food or picking from options. Past: 〜にしました (I decided on ...)."
+    "meaning_id": "memilih; memutuskan untuk mengambil atau menggunakan ...",
+    "formation_id": "Kata benda + にする",
+    "notes_id": "Sering digunakan saat memesan makanan atau memilih dari beberapa pilihan. Bentuk lampaunya adalah 〜にしました, yang berarti 'saya memilih ...' atau 'saya memutuskan ...'."
   },
   {
     "id": "mada-te-inai",
@@ -2318,19 +2318,19 @@
         "ja": "まだ昼ご飯を食べていません。",
         "furigana": "まだ{昼|ひる}ご{飯|はん}を{食|た}べていません。",
         "en": "I haven't eaten lunch yet.",
-        "id": "I haven't eaten lunch yet."
+        "id": "Saya belum makan siang."
       },
       {
         "ja": "「宿題はもうしましたか。」「いいえ、まだしていません。」",
         "furigana": "「{宿題|しゅくだい}はもうしましたか。」「いいえ、まだしていません。」",
         "en": "\"Have you done your homework yet?\" \"No, not yet.\"",
-        "id": "\"Have you done your homework yet?\" \"No, not yet.\""
+        "id": "“Apakah kamu sudah mengerjakan PR?” “Belum, saya belum mengerjakannya.”"
       },
       {
         "ja": "電車はまだ来ていません。",
         "furigana": "{電車|でんしゃ}はまだ{来|き}ていません。",
         "en": "The train hasn't come yet.",
-        "id": "The train hasn't come yet."
+        "id": "Kereta belum datang."
       }
     ],
     "tags": [
@@ -2339,8 +2339,8 @@
     ],
     "notes": "Use ていない, not ませんでした, for something that may still happen. The short answer is いいえ、まだです.",
     "meaning_id": "belum (melakukan sesuatu)",
-    "formation_id": "まだ + Verb-te + いない / まだ + Verb-te + いません",
-    "notes_id": "Use ていない, not ませんでした, for something that may still happen. The short answer is いいえ、まだです."
+    "formation_id": "まだ + kata kerja bentuk て + いない / まだ + kata kerja bentuk て + いません",
+    "notes_id": "Gunakan ていない, bukan ませんでした, untuk sesuatu yang masih mungkin dilakukan nanti. Jawaban singkatnya adalah いいえ、まだです (Belum)."
   },
   {
     "id": "mou-ta",
@@ -2354,19 +2354,19 @@
         "ja": "「もう晩ご飯を食べましたか。」「はい、もう食べました。」",
         "furigana": "「もう{晩|ばん}ご{飯|はん}を{食|た}べましたか。」「はい、もう{食|た}べました。」",
         "en": "\"Have you eaten dinner yet?\" \"Yes, I already have.\"",
-        "id": "\"Have you eaten dinner yet?\" \"Yes, I already have.\""
+        "id": "“Apakah kamu sudah makan malam?” “Ya, saya sudah makan.”"
       },
       {
         "ja": "妹はもう寝ました。",
         "furigana": "{妹|いもうと}はもう{寝|ね}ました。",
         "en": "My younger sister has already gone to bed.",
-        "id": "My younger sister has already gone to bed."
+        "id": "Adik perempuan saya sudah tidur."
       },
       {
         "ja": "映画はもう始まりましたよ。",
         "furigana": "{映画|えいが}はもう{始|はじ}まりましたよ。",
         "en": "The movie has already started.",
-        "id": "The movie has already started."
+        "id": "Filmnya sudah dimulai, lho."
       }
     ],
     "tags": [
@@ -2374,9 +2374,9 @@
       "time"
     ],
     "notes": "In questions もう means 'yet'. With a negative verb, もう means 'no longer': もう食べません.",
-    "meaning_id": "sudah (melakukan sesuatu); dalam pertanyaan: sudah ... belum?",
-    "formation_id": "もう + Verb-ta / もう + Verb-stem + ました",
-    "notes_id": "In questions もう means 'yet'. With a negative verb, もう means 'no longer': もう食べません."
+    "meaning_id": "sudah (melakukan sesuatu); (dalam pertanyaan) sudah ...?",
+    "formation_id": "もう + kata kerja bentuk た / もう + batang kata kerja + ました",
+    "notes_id": "Dalam pertanyaan, もう berarti 'sudah'. Jika digunakan bersama kata kerja negatif, もう dapat berarti 'tidak lagi', misalnya もう食べません (saya tidak makan lagi)."
   },
   {
     "id": "amari-nai",
@@ -2390,19 +2390,19 @@
         "ja": "私はあまりテレビを見ません。",
         "furigana": "{私|わたし}はあまりテレビを{見|み}ません。",
         "en": "I don't watch much TV.",
-        "id": "I don't watch much TV."
+        "id": "Saya tidak terlalu sering menonton televisi."
       },
       {
         "ja": "このりんごはあまり甘くないです。",
         "furigana": "このりんごはあまり{甘|あま}くないです。",
         "en": "This apple isn't very sweet.",
-        "id": "This apple isn't very sweet."
+        "id": "Apel ini tidak terlalu manis."
       },
       {
         "ja": "今日はあまり忙しくありません。",
         "furigana": "{今日|きょう}はあまり{忙|いそが}しくありません。",
         "en": "I'm not very busy today.",
-        "id": "I'm not very busy today."
+        "id": "Hari ini saya tidak terlalu sibuk."
       }
     ],
     "tags": [
@@ -2410,9 +2410,9 @@
       "degree"
     ],
     "notes": "Always followed by a negative form. あまり好きじゃない is a softer way to say you dislike something.",
-    "meaning_id": "tidak terlalu; tidak banyak; jarang",
-    "formation_id": "あまり + Verb-nai / あまり + i-Adj-ku + ない / あまり + na-Adj + じゃない",
-    "notes_id": "Always followed by a negative form. あまり好きじゃない is a softer way to say you dislike something."
+    "meaning_id": "tidak terlalu; tidak banyak; tidak sering",
+    "formation_id": "あまり + kata kerja bentuk ない / kata sifat-i bentuk くない / kata sifat-na + じゃない",
+    "notes_id": "Pola あまり selalu diikuti bentuk negatif. Ungkapan あまり好きじゃない (tidak terlalu suka) terdengar lebih halus daripada mengatakan tidak suka secara langsung."
   },
   {
     "id": "zenzen-nai",
@@ -2427,19 +2427,19 @@
         "ja": "この問題は全然わかりません。",
         "furigana": "この{問題|もんだい}は{全然|ぜんぜん}わかりません。",
         "en": "I don't understand this question at all.",
-        "id": "I don't understand this question at all."
+        "id": "Saya sama sekali tidak mengerti soal ini."
       },
       {
         "ja": "今日は全然寒くないです。",
         "furigana": "{今日|きょう}は{全然|ぜんぜん}{寒|さむ}くないです。",
         "en": "It's not cold at all today.",
-        "id": "It's not cold at all today."
+        "id": "Hari ini sama sekali tidak dingin."
       },
       {
         "ja": "弟は全然勉強しません。",
         "furigana": "{弟|おとうと}は{全然|ぜんぜん}{勉強|べんきょう}しません。",
         "en": "My younger brother doesn't study at all.",
-        "id": "My younger brother doesn't study at all."
+        "id": "Adik laki-laki saya sama sekali tidak belajar."
       }
     ],
     "tags": [
@@ -2447,9 +2447,9 @@
       "degree"
     ],
     "notes": "Stronger than あまり〜ない. In casual speech 全然 is sometimes used with positive words (全然大丈夫), but with a negative is the standard use.",
-    "meaning_id": "sama sekali tidak",
-    "formation_id": "全然 + Verb-nai / 全然 + i-Adj-ku + ない / 全然 + na-Adj + じゃない",
-    "notes_id": "Stronger than あまり〜ない. In casual speech 全然 is sometimes used with positive words (全然大丈夫), but with a negative is the standard use."
+    "meaning_id": "sama sekali tidak; tidak sedikit pun",
+    "formation_id": "全然 + kata kerja bentuk ない / kata sifat-i bentuk くない / kata sifat-na + じゃない",
+    "notes_id": "Maknanya lebih kuat daripada あまり〜ない. Dalam percakapan santai, 全然 terkadang digunakan bersama ungkapan positif seperti 全然大丈夫 (sama sekali tidak masalah), tetapi penggunaan standar pada tingkat ini adalah bersama bentuk negatif."
   },
   {
     "id": "dake",
@@ -2463,28 +2463,28 @@
         "ja": "財布に100円だけあります。",
         "furigana": "{財布|さいふ}に100{円|えん}だけあります。",
         "en": "I only have 100 yen in my wallet.",
-        "id": "I only have 100 yen in my wallet."
+        "id": "Di dompet saya hanya ada 100 yen."
       },
       {
         "ja": "朝はコーヒーだけ飲みます。",
         "furigana": "{朝|あさ}はコーヒーだけ{飲|の}みます。",
         "en": "In the morning I only have coffee.",
-        "id": "In the morning I only have coffee."
+        "id": "Pagi hari saya hanya minum kopi."
       },
       {
         "ja": "日曜日だけ休みです。",
         "furigana": "{日曜日|にちようび}だけ{休|やす}みです。",
         "en": "Sunday is my only day off.",
-        "id": "Sunday is my only day off."
+        "id": "Saya hanya libur pada hari Minggu."
       }
     ],
     "tags": [
       "limitation"
     ],
     "notes": "Neutral in tone. Compare しか〜ない (N4), which stresses that the amount is small.",
-    "meaning_id": "hanya; sebatas",
-    "formation_id": "Noun + だけ / Verb-dict + だけ",
-    "notes_id": "Neutral in tone. Compare しか〜ない (N4), which stresses that the amount is small."
+    "meaning_id": "hanya; cuma",
+    "formation_id": "Kata benda + だけ / kata kerja bentuk kamus + だけ",
+    "notes_id": "Memiliki nada netral. Bandingkan dengan しか〜ない (materi N4), yang lebih menekankan bahwa jumlahnya sedikit atau terbatas."
   },
   {
     "id": "kurai-gurai",
@@ -2498,19 +2498,19 @@
         "ja": "駅まで歩いて10分ぐらいです。",
         "furigana": "{駅|えき}まで{歩|ある}いて10{分|ぷん}ぐらいです。",
         "en": "It's about a ten-minute walk to the station.",
-        "id": "It's about a ten-minute walk to the station."
+        "id": "Jarak ke stasiun sekitar sepuluh menit berjalan kaki."
       },
       {
         "ja": "毎日2時間くらい勉強します。",
         "furigana": "{毎日|まいにち}2{時間|じかん}くらい{勉強|べんきょう}します。",
         "en": "I study for about two hours every day.",
-        "id": "I study for about two hours every day."
+        "id": "Saya belajar sekitar dua jam setiap hari."
       },
       {
         "ja": "このかばんは5000円ぐらいでした。",
         "furigana": "このかばんは5000{円|えん}ぐらいでした。",
         "en": "This bag was about 5,000 yen.",
-        "id": "This bag was about 5,000 yen."
+        "id": "Tas ini harganya sekitar 5.000 yen."
       }
     ],
     "tags": [
@@ -2518,9 +2518,9 @@
       "degree"
     ],
     "notes": "Used with amounts and durations. For a point in time (around three o'clock), use ごろ: 3時ごろ.",
-    "meaning_id": "sekitar; kira-kira (jumlah atau durasi)",
-    "formation_id": "Noun + くらい / Noun + ぐらい",
-    "notes_id": "Used with amounts and durations. For a point in time (around three o'clock), use ごろ: 3時ごろ."
+    "meaning_id": "sekitar; kira-kira (jumlah atau durasi waktu)",
+    "formation_id": "Kata benda + くらい / ぐらい",
+    "notes_id": "Digunakan untuk menyatakan perkiraan jumlah atau durasi. Untuk memperkirakan titik waktu, seperti sekitar pukul tiga, gunakan ごろ: 3時ごろ."
   },
   {
     "id": "goro",
@@ -2534,28 +2534,28 @@
         "ja": "毎晩11時ごろ寝ます。",
         "furigana": "{毎晩|まいばん}11{時|じ}ごろ{寝|ね}ます。",
         "en": "I go to bed around eleven every night.",
-        "id": "I go to bed around eleven every night."
+        "id": "Saya tidur sekitar pukul sebelas setiap malam."
       },
       {
         "ja": "4月ごろ、桜が咲きます。",
         "furigana": "4{月|がつ}ごろ、{桜|さくら}が{咲|さ}きます。",
         "en": "The cherry blossoms bloom around April.",
-        "id": "The cherry blossoms bloom around April."
+        "id": "Bunga sakura bermekaran sekitar bulan April."
       },
       {
         "ja": "夕方6時ごろに家に帰ります。",
         "furigana": "{夕方|ゆうがた}6{時|じ}ごろに{家|いえ}に{帰|かえ}ります。",
         "en": "I get home around six in the evening.",
-        "id": "I get home around six in the evening."
+        "id": "Saya pulang ke rumah sekitar pukul enam sore."
       }
     ],
     "tags": [
       "time"
     ],
     "notes": "Attaches to clock times, dates and months. に after ごろ is optional: 7時ごろ(に)起きます.",
-    "meaning_id": "sekitar; kira-kira (waktu tertentu)",
-    "formation_id": "Noun + ごろ",
-    "notes_id": "Attaches to clock times, dates and months. に after ごろ is optional: 7時ごろ(に)起きます."
+    "meaning_id": "sekitar; kira-kira (titik waktu)",
+    "formation_id": "Kata benda yang menunjukkan waktu + ごろ",
+    "notes_id": "Dilekatkan pada jam, tanggal, dan bulan. Partikel に setelah ごろ boleh digunakan atau dihilangkan. Contoh: 7時ごろ(に)起きます (saya bangun sekitar pukul tujuh)."
   },
   {
     "id": "nani-mo-nai-dare-mo-nai",
