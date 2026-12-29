@@ -3348,19 +3348,19 @@
         "ja": "この靴は少し小さくて、歩きづらい。",
         "furigana": "この{靴|くつ}は{少|すこ}し{小|ちい}さくて、{歩|ある}きづらい。",
         "en": "These shoes are a bit small, so they're hard to walk in.",
-        "id": "These shoes are a bit small, so they're hard to walk in."
+        "id": "Sepatu ini agak sempit, jadi sulit dipakai berjalan."
       },
       {
         "ja": "先輩にお金を貸してほしいとは、ちょっと言いづらい。",
         "furigana": "{先輩|せんぱい}にお{金|かね}を{貸|か}してほしいとは、ちょっと{言|い}いづらい。",
         "en": "It's a bit awkward to ask a senior colleague to lend me money.",
-        "id": "It's a bit awkward to ask a senior colleague to lend me money."
+        "id": "Agak sungkan meminta pinjaman uang kepada rekan kerja yang lebih senior."
       },
       {
         "ja": "字が小さくて読みづらいので、もう少し大きくしてもらえますか。",
         "furigana": "{字|じ}が{小|ちい}さくて{読|よ}みづらいので、もう{少|すこ}し{大|おお}きくしてもらえますか。",
         "en": "The text is too small to read comfortably. Could you make it a bit bigger?",
-        "id": "The text is too small to read comfortably. Could you make it a bit bigger?"
+        "id": "Teksnya terlalu kecil untuk dibaca dengan nyaman. Bisakah diperbesar sedikit?"
       }
     ],
     "tags": [
@@ -3368,9 +3368,9 @@
       "emotion"
     ],
     "notes": "Stresses the doer's physical or psychological discomfort. 〜にくい (N4) is more objective, describing a thing's nature. Formal N2: 〜がたい.",
-    "meaning_id": "sulit atau tidak nyaman untuk dilakukan",
-    "formation_id": "Verb-stem + づらい",
-    "notes_id": "Stresses the doer's physical or psychological discomfort. 〜にくい (N4) is more objective, describing a thing's nature. Formal N2: 〜がたい."
+    "meaning_id": "sulit; tidak nyaman untuk dilakukan",
+    "formation_id": "Akar kata kerja + づらい",
+    "notes_id": "Menekankan ketidaknyamanan fisik atau psikologis pelaku tindakan. 〜にくい (N4) lebih objektif dan menggambarkan sifat suatu hal. Bentuk formal N2: 〜がたい."
   },
   {
     "id": "beki-da-beki-de-wa-nai",
@@ -3384,19 +3384,19 @@
         "ja": "自分が悪いと思ったら、すぐに謝るべきだ。",
         "furigana": "{自分|じぶん}が{悪|わる}いと{思|おも}ったら、すぐに{謝|あやま}るべきだ。",
         "en": "If you think you were in the wrong, you should apologize right away.",
-        "id": "If you think you were in the wrong, you should apologize right away."
+        "id": "Jika kamu merasa bersalah, sebaiknya segera meminta maaf."
       },
       {
         "ja": "環境のために、私たちはもっとエネルギーを大切に使うべきだ。",
         "furigana": "{環境|かんきょう}のために、{私|わたし}たちはもっとエネルギーを{大切|たいせつ}に{使|つか}うべきだ。",
         "en": "For the sake of the environment, we should use energy more carefully.",
-        "id": "For the sake of the environment, we should use energy more carefully."
+        "id": "Demi lingkungan, kita seharusnya menggunakan energi dengan lebih bijak."
       },
       {
         "ja": "病院の中では、大きな声で話すべきではない。",
         "furigana": "{病院|びょういん}の{中|なか}では、{大|おお}きな{声|こえ}で{話|はな}すべきではない。",
         "en": "You shouldn't talk loudly inside a hospital.",
-        "id": "You shouldn't talk loudly inside a hospital."
+        "id": "Kamu tidak seharusnya berbicara keras di dalam rumah sakit."
       }
     ],
     "tags": [
@@ -3404,9 +3404,9 @@
       "advice"
     ],
     "notes": "A strong opinion about what is right or one's duty; too blunt to use toward superiors. する → すべき or するべき. Compare 〜ほうがいい (advice) and 〜ものだ (social norm).",
-    "meaning_id": "seharusnya; patut untuk ... / tidak seharusnya",
-    "formation_id": "Verb-dict + べきだ / Verb-dict + べきではない",
-    "notes_id": "A strong opinion about what is right or one's duty; too blunt to use toward superiors. する → すべき or するべき. Compare 〜ほうがいい (advice) and 〜ものだ (social norm)."
+    "meaning_id": "seharusnya; wajib; tidak seharusnya",
+    "formation_id": "Kata kerja bentuk kamus + べきだ / kata kerja bentuk kamus + べきではない",
+    "notes_id": "Menyatakan pendapat tegas tentang hal yang benar atau kewajiban seseorang; terlalu blak-blakan jika digunakan kepada atasan. する → すべき atau するべき. Bandingkan dengan 〜ほうがいい (saran) dan 〜ものだ (norma sosial)."
   },
   {
     "id": "hodo-wa-nai",
@@ -3420,19 +3420,19 @@
         "ja": "仕事の後に飲む冷たいビールほどおいしいものはない。",
         "furigana": "{仕事|しごと}の{後|あと}に{飲|の}む{冷|つめ}たいビールほどおいしいものはない。",
         "en": "Nothing tastes as good as an ice-cold beer after work.",
-        "id": "Nothing tastes as good as an ice-cold beer after work."
+        "id": "Tidak ada yang terasa seenak bir dingin setelah bekerja."
       },
       {
         "ja": "この町で、あの店ほど安くておいしいラーメン屋はない。",
         "furigana": "この{町|まち}で、あの{店|みせ}ほど{安|やす}くておいしいラーメン{屋|や}はない。",
         "en": "There's no ramen shop in this town as cheap and tasty as that one.",
-        "id": "There's no ramen shop in this town as cheap and tasty as that one."
+        "id": "Tidak ada kedai ramen di kota ini yang semurah dan selezat kedai itu."
       },
       {
         "ja": "健康ほど大切なものはないと、病気になって気づいた。",
         "furigana": "{健康|けんこう}ほど{大切|たいせつ}なものはないと、{病気|びょうき}になって{気|き}づいた。",
         "en": "When I got sick, I realized that nothing is as important as good health.",
-        "id": "When I got sick, I realized that nothing is as important as good health."
+        "id": "Ketika jatuh sakit, saya menyadari bahwa tidak ada yang lebih penting daripada kesehatan."
       }
     ],
     "tags": [
@@ -3440,9 +3440,9 @@
       "emphasis"
     ],
     "notes": "Says X is the most ... of all, usually from personal experience or feeling. Also 〜くらい〜はない.",
-    "meaning_id": "tidak ada yang se ...; tidak ada ... yang melebihi ...",
-    "formation_id": "Noun + ほど + i-Adj / na-Adj + な + Noun + はない",
-    "notes_id": "Says X is the most ... of all, usually from personal experience or feeling. Also 〜くらい〜はない."
+    "meaning_id": "tidak ada yang se ...; tidak ada ... yang seperti",
+    "formation_id": "Nomina + ほど + kata sifat-i / kata sifat-na + な + nomina + はない",
+    "notes_id": "Menyatakan bahwa X adalah yang paling ... dibandingkan semuanya, biasanya berdasarkan pengalaman atau perasaan pribadi. Bentuk lain: 〜くらい〜はない."
   },
   {
     "id": "shika-nai-no-choice",
@@ -3456,19 +3456,19 @@
         "ja": "終電に乗り遅れたから、タクシーで帰るしかない。",
         "furigana": "{終電|しゅうでん}に{乗|の}り{遅|おく}れたから、タクシーで{帰|かえ}るしかない。",
         "en": "I missed the last train, so I have no choice but to take a taxi home.",
-        "id": "I missed the last train, so I have no choice but to take a taxi home."
+        "id": "Saya ketinggalan kereta terakhir, jadi tidak punya pilihan selain naik taksi pulang."
       },
       {
         "ja": "誰も手伝ってくれないなら、一人でやるしかない。",
         "furigana": "{誰|だれ}も{手伝|てつだ}ってくれないなら、{一人|ひとり}でやるしかない。",
         "en": "If nobody will help me, I'll just have to do it myself.",
-        "id": "If nobody will help me, I'll just have to do it myself."
+        "id": "Jika tidak ada yang mau membantu, saya hanya bisa mengerjakannya sendiri."
       },
       {
         "ja": "ここまで来たら、もう最後まで頑張るしかないね。",
         "furigana": "ここまで{来|き}たら、もう{最後|さいご}まで{頑張|がんば}るしかないね。",
         "en": "Now that we've come this far, all we can do is give it our all to the end.",
-        "id": "Now that we've come this far, all we can do is give it our all to the end."
+        "id": "Karena sudah sampai sejauh ini, yang bisa kita lakukan hanyalah berusaha sekuat tenaga sampai akhir."
       }
     ],
     "tags": [
@@ -3476,9 +3476,9 @@
       "limitation"
     ],
     "notes": "No other option exists, so the speaker accepts this one. Differs from Noun + しか〜ない ('only'). Formal N2 equivalent: 〜ほかない.",
-    "meaning_id": "tidak punya pilihan selain; terpaksa harus",
-    "formation_id": "Verb-dict + しかない",
-    "notes_id": "No other option exists, so the speaker accepts this one. Differs from Noun + しか〜ない ('only'). Formal N2 equivalent: 〜ほかない."
+    "meaning_id": "tidak punya pilihan selain; hanya bisa",
+    "formation_id": "Kata kerja bentuk kamus + しかない",
+    "notes_id": "Tidak ada pilihan lain, sehingga pembicara menerima satu-satunya pilihan tersebut. Berbeda dengan nomina + しか〜ない ('hanya'). Padanan formal N2: 〜ほかない."
   },
   {
     "id": "made-even",
@@ -3492,19 +3492,19 @@
         "ja": "最近は、小学生までスマホを持っている。",
         "furigana": "{最近|さいきん}は、{小学生|しょうがくせい}までスマホを{持|も}っている。",
         "en": "These days even elementary school kids have smartphones.",
-        "id": "These days even elementary school kids have smartphones."
+        "id": "Akhir-akhir ini bahkan anak sekolah dasar pun memiliki ponsel pintar."
       },
       {
         "ja": "親友にまでうそをつかれて、とてもショックだった。",
         "furigana": "{親友|しんゆう}にまでうそをつかれて、とてもショックだった。",
         "en": "I was really shocked that even my best friend lied to me.",
-        "id": "I was really shocked that even my best friend lied to me."
+        "id": "Saya benar-benar terkejut karena bahkan sahabat saya sendiri berbohong kepada saya."
       },
       {
         "ja": "雨だけでなく、風まで強くなってきた。",
         "furigana": "{雨|あめ}だけでなく、{風|かぜ}まで{強|つよ}くなってきた。",
         "en": "It's not just the rain; now even the wind is getting stronger.",
-        "id": "It's not just the rain; now even the wind is getting stronger."
+        "id": "Bukan hanya hujan, sekarang anginnya pun semakin kencang."
       }
     ],
     "tags": [
@@ -3512,9 +3512,9 @@
       "addition"
     ],
     "notes": "Adds an extreme item on top of others, often with surprise or dismay. Compare 〜さえ, which picks out one extreme example on its own.",
-    "meaning_id": "bahkan; sampai-sampai (menekankan hal ekstrem)",
-    "formation_id": "Noun + まで / Noun + にまで",
-    "notes_id": "Adds an extreme item on top of others, often with surprise or dismay. Compare 〜さえ, which picks out one extreme example on its own."
+    "meaning_id": "bahkan; sampai pada contoh yang ekstrem",
+    "formation_id": "Nomina + まで / nomina + にまで",
+    "notes_id": "Menambahkan hal yang ekstrem di antara hal-hal lainnya, sering dengan nuansa terkejut atau kecewa. Bandingkan dengan 〜さえ yang menyoroti satu contoh ekstrem secara tersendiri."
   },
   {
     "id": "tokoro-datta",
@@ -3528,19 +3528,19 @@
         "ja": "考え事をしていて、もう少しで車にひかれるところだった。",
         "furigana": "{考|かんが}え{事|ごと}をしていて、もう{少|すこ}しで{車|くるま}にひかれるところだった。",
         "en": "I was lost in thought and nearly got hit by a car.",
-        "id": "I was lost in thought and nearly got hit by a car."
+        "id": "Saya terlalu larut dalam pikiran sampai hampir tertabrak mobil."
       },
       {
         "ja": "目覚ましが鳴らなくて、危うく飛行機に乗り遅れるところだった。",
         "furigana": "{目覚|めざ}ましが{鳴|な}らなくて、{危|あや}うく{飛行機|ひこうき}に{乗|の}り{遅|おく}れるところだった。",
         "en": "My alarm didn't go off, and I very nearly missed my flight.",
-        "id": "My alarm didn't go off, and I very nearly missed my flight."
+        "id": "Alarm saya tidak berbunyi dan saya hampir saja ketinggalan pesawat."
       },
       {
         "ja": "君が教えてくれなかったら、大事な書類を出し忘れるところだったよ。",
         "furigana": "{君|きみ}が{教|おし}えてくれなかったら、{大事|だいじ}な{書類|しょるい}を{出|だ}し{忘|わす}れるところだったよ。",
         "en": "If you hadn't reminded me, I would have forgotten to hand in the important documents.",
-        "id": "If you hadn't reminded me, I would have forgotten to hand in the important documents."
+        "id": "Jika kamu tidak mengingatkan saya, saya pasti lupa menyerahkan dokumen penting itu."
       }
     ],
     "tags": [
@@ -3549,8 +3549,8 @@
     ],
     "notes": "Something (usually bad) came very close to happening but didn't. Often with もう少しで, 危うく or a 〜たら clause. Compare 〜そうになった.",
     "meaning_id": "hampir saja; nyaris (tetapi tidak terjadi)",
-    "formation_id": "Verb-dict + ところだった",
-    "notes_id": "Something (usually bad) came very close to happening but didn't. Often with もう少しで, 危うく or a 〜たら clause. Compare 〜そうになった."
+    "formation_id": "Kata kerja bentuk kamus + ところだった",
+    "notes_id": "Sesuatu (biasanya hal buruk) hampir terjadi, tetapi akhirnya tidak terjadi. Sering digunakan bersama もう少しで, 危うく, atau klausa 〜たら. Bandingkan dengan 〜そうになった."
   },
   {
     "id": "kara-to-itte",
@@ -3564,19 +3564,19 @@
         "ja": "日本人だからといって、みんなが敬語を正しく使えるわけではない。",
         "furigana": "{日本人|にほんじん}だからといって、みんなが{敬語|けいご}を{正|ただ}しく{使|つか}えるわけではない。",
         "en": "Just because someone is Japanese doesn't mean they can use keigo correctly.",
-        "id": "Just because someone is Japanese doesn't mean they can use keigo correctly."
+        "id": "Hanya karena seseorang orang Jepang, bukan berarti dia bisa menggunakan keigo dengan benar."
       },
       {
         "ja": "忙しいからといって、朝ご飯を食べないのは体によくない。",
         "furigana": "{忙|いそが}しいからといって、{朝|あさ}ご{飯|はん}を{食|た}べないのは{体|からだ}によくない。",
         "en": "Skipping breakfast just because you're busy isn't good for you.",
-        "id": "Skipping breakfast just because you're busy isn't good for you."
+        "id": "Melewatkan sarapan hanya karena sibuk bukanlah hal yang baik untuk kesehatan."
       },
       {
         "ja": "一回負けたからといって、あきらめる必要はない。",
         "furigana": "{一回|いっかい}{負|ま}けたからといって、あきらめる{必要|ひつよう}はない。",
         "en": "There's no need to give up just because you lost once.",
-        "id": "There's no need to give up just because you lost once."
+        "id": "Tidak perlu menyerah hanya karena pernah kalah sekali."
       }
     ],
     "tags": [
@@ -3584,9 +3584,9 @@
       "reason"
     ],
     "notes": "Denies that a reason automatically leads to a conclusion. Usually followed by a negative such as 〜わけではない or 〜とは限らない. Casual: 〜からって.",
-    "meaning_id": "hanya karena ... bukan berarti ...",
-    "formation_id": "Sentence + からといって",
-    "notes_id": "Denies that a reason automatically leads to a conclusion. Usually followed by a negative such as 〜わけではない or 〜とは限らない. Casual: 〜からって."
+    "meaning_id": "hanya karena ... bukan berarti; semata-mata karena",
+    "formation_id": "Kalimat + からといって",
+    "notes_id": "Menyangkal bahwa suatu alasan otomatis menghasilkan kesimpulan tertentu. Biasanya diikuti bentuk negatif seperti 〜わけではない atau 〜とは限らない. Bentuk santai: 〜からって."
   },
   {
     "id": "toori-ni-doori-ni",
@@ -3600,28 +3600,28 @@
         "ja": "説明書に書いてあるとおりに組み立てたのに、うまく動かない。",
         "furigana": "{説明|せつめい}{書|しょ}に{書|か}いてあるとおりに{組|く}み{立|た}てたのに、うまく{動|うご}かない。",
         "en": "I put it together exactly as the manual says, but it doesn't work properly.",
-        "id": "I put it together exactly as the manual says, but it doesn't work properly."
+        "id": "Saya merakitnya persis seperti yang tertulis di buku petunjuk, tetapi tidak berfungsi dengan baik."
       },
       {
         "ja": "先生が言ったとおり、試験には去年と似た問題が出た。",
         "furigana": "{先生|せんせい}が{言|い}ったとおり、{試験|しけん}には{去年|きょねん}と{似|に}た{問題|もんだい}が{出|で}た。",
         "en": "Just as the teacher said, questions similar to last year's came up on the exam.",
-        "id": "Just as the teacher said, questions similar to last year's came up on the exam."
+        "id": "Seperti yang dikatakan guru, soal-soal yang mirip dengan tahun lalu muncul dalam ujian."
       },
       {
         "ja": "工事は予定どおりに進んでいる。",
         "furigana": "{工事|こうじ}は{予定|よてい}どおりに{進|すす}んでいる。",
         "en": "The construction is going according to schedule.",
-        "id": "The construction is going according to schedule."
+        "id": "Pembangunan berjalan sesuai jadwal."
       }
     ],
     "tags": [
       "manner"
     ],
     "notes": "Doing something exactly like a model, instruction or prediction. Directly after a noun it becomes どおり (予定どおり, 思いどおり). に is often dropped. そのとおりだ = 'exactly'.",
-    "meaning_id": "sesuai dengan; tepat seperti; sebagaimana",
-    "formation_id": "Verb-dict / Verb-ta / Noun + の + とおりに / Noun + どおりに",
-    "notes_id": "Doing something exactly like a model, instruction or prediction. Directly after a noun it becomes どおり (予定どおり, 思いどおり). に is often dropped. そのとおりだ = 'exactly'."
+    "meaning_id": "sesuai dengan; seperti; persis sebagaimana",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk た / nomina + の + とおりに / nomina + どおりに",
+    "notes_id": "Melakukan sesuatu persis seperti contoh, instruksi, atau perkiraan. Langsung setelah nomina bentuknya menjadi どおり, misalnya 予定どおり dan 思いどおり. Partikel に sering dihilangkan. そのとおりだ berarti 'tepat sekali'."
   },
   {
     "id": "nanka-nante",
@@ -3635,19 +3635,19 @@
         "ja": "私なんか、まだまだ初心者です。",
         "furigana": "{私|わたし}なんか、まだまだ{初心者|しょしんしゃ}です。",
         "en": "Someone like me is still just a beginner.",
-        "id": "Someone like me is still just a beginner."
+        "id": "Orang seperti saya ini masih pemula."
       },
       {
         "ja": "幽霊なんて、いるわけがないよ。",
         "furigana": "{幽霊|ゆうれい}なんて、いるわけがないよ。",
         "en": "Ghosts? There's no way they exist.",
-        "id": "Ghosts? There's no way they exist."
+        "id": "Hantu? Tidak mungkin hal seperti itu benar-benar ada."
       },
       {
         "ja": "あの二人が結婚するなんて、びっくりした。",
         "furigana": "あの{二人|ふたり}が{結婚|けっこん}するなんて、びっくりした。",
         "en": "Those two are getting married? I was so surprised!",
-        "id": "Those two are getting married? I was so surprised!"
+        "id": "Dua orang itu akan menikah? Saya benar-benar terkejut!"
       }
     ],
     "tags": [
@@ -3656,8 +3656,8 @@
       "casual"
     ],
     "notes": "Casual version of など with a dismissive, humble or surprised tone. なんか also softens suggestions (お茶なんかどう？). Sentence + なんて shows surprise or disbelief.",
-    "meaning_id": "hal seperti ...; yang seperti ... (merendahkan atau meremehkan); masa ...! (terkejut)",
-    "formation_id": "Noun + なんか / Noun + なんて / Sentence + なんて",
-    "notes_id": "Casual version of など with a dismissive, humble or surprised tone. なんか also softens suggestions (お茶なんかどう？). Sentence + なんて shows surprise or disbelief."
+    "meaning_id": "hal seperti; orang seperti; betapa ... (meremehkan, merendahkan diri, atau terkejut)",
+    "formation_id": "Nomina + なんか / nomina + なんて / kalimat + なんて",
+    "notes_id": "Bentuk kasual dari など dengan nuansa meremehkan, merendahkan diri, atau terkejut. なんか juga dapat memperhalus saran (お茶なんかどう？). Kalimat + なんて menunjukkan keterkejutan atau ketidakpercayaan."
   }
 ]
