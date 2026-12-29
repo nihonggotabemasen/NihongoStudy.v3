@@ -33,3 +33,5 @@ jobs:
             git pull --rebase origin upgrade-indonesia-kanji-grammar
             git push
           fi
+
+# Re-run after Indonesian sentence fallback update.
