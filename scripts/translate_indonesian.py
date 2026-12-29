@@ -5,6 +5,14 @@ Translations are machine-generated; review before treating as authoritative.
 import json, pathlib, time, re, sys
 import argostranslate.package
 import argostranslate.translate
+# Argos' bundled legacy Stanza tokenizer checkpoints require the pre-2.6
+# torch.load default. These model files come from the Argos package index.
+import torch
+_original_torch_load = torch.load
+def _trusted_model_load(*args, **kwargs):
+    kwargs.setdefault("weights_only", False)
+    return _original_torch_load(*args, **kwargs)
+torch.load = _trusted_model_load
 
 ROOT=pathlib.Path(__file__).resolve().parents[1]
 
