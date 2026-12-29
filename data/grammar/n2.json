@@ -727,19 +727,19 @@
         "ja": "できるものなら、学生時代に戻ってもう一度やり直したい。",
         "furigana": "できるものなら、{学生|がくせい}{時代|じだい}に{戻|もど}ってもう{一度|いちど}やり{直|なお}したい。",
         "en": "If only I could, I'd go back to my student days and do it all over again.",
-        "id": "If only I could, I'd go back to my student days and do it all over again."
+        "id": "Andai saja bisa, saya ingin kembali ke masa kuliah dan mengulang semuanya."
       },
       {
         "ja": "行けるものなら行きたいが、その日はどうしても仕事を休めない。",
         "furigana": "{行|い}けるものなら{行|い}きたいが、その{日|ひ}はどうしても{仕事|しごと}を{休|やす}めない。",
         "en": "I'd go if I could, but I just can't take that day off work.",
-        "id": "I'd go if I could, but I just can't take that day off work."
+        "id": "Saya akan pergi jika bisa, tetapi saya benar-benar tidak bisa mengambil cuti pada hari itu."
       },
       {
         "ja": "止められるものなら止めてみろ。",
         "furigana": "{止|と}められるものなら{止|と}めてみろ。",
         "en": "Stop me if you can.",
-        "id": "Stop me if you can."
+        "id": "Coba hentikan saya kalau kamu bisa."
       }
     ],
     "tags": [
@@ -747,9 +747,9 @@
       "wish"
     ],
     "notes": "For something hard or impossible to do; the main clause is often 〜たい or a challenge. Don't confuse with N1 〜(よ)うものなら ('if one dared to ..., something bad would happen').",
-    "meaning_id": "jika memang bisa; seandainya memungkinkan",
-    "formation_id": "Verb-dict (potential form) + ものなら",
-    "notes_id": "For something hard or impossible to do; the main clause is often 〜たい or a challenge. Don't confuse with N1 〜(よ)うものなら ('if one dared to ..., something bad would happen')."
+    "meaning_id": "jika (seandainya memungkinkan); andai saja bisa",
+    "formation_id": "Kata kerja bentuk kamus (bentuk potensial) + ものなら",
+    "notes_id": "Digunakan untuk sesuatu yang sulit atau mustahil dilakukan; klausa utama sering berupa 〜たい atau tantangan. Jangan tertukar dengan pola N1 〜(よ)うものなら ('jika sampai berani melakukan ..., sesuatu yang buruk akan terjadi')."
   },
   {
     "id": "kurai-nara-gurai-nara",
@@ -763,13 +763,13 @@
         "ja": "あんな人に頭を下げるくらいなら、会社を辞めたほうがましだ。",
         "furigana": "あんな{人|ひと}に{頭|あたま}を{下|さ}げるくらいなら、{会社|かいしゃ}を{辞|や}めたほうがましだ。",
         "en": "I'd rather quit my job than bow my head to someone like him.",
-        "id": "I'd rather quit my job than bow my head to someone like him."
+        "id": "Daripada menundukkan kepala kepada orang seperti dia, saya lebih baik berhenti dari pekerjaan."
       },
       {
         "ja": "途中で投げ出すぐらいなら、最初から引き受けないほうがいい。",
         "furigana": "{途中|とちゅう}で{投|な}げ{出|だ}すぐらいなら、{最初|さいしょ}から{引|ひ}き{受|う}けないほうがいい。",
         "en": "If you're going to give up halfway, it's better not to take it on in the first place.",
-        "id": "If you're going to give up halfway, it's better not to take it on in the first place."
+        "id": "Jika pada akhirnya akan menyerah di tengah jalan, lebih baik jangan mengambilnya sejak awal."
       }
     ],
     "tags": [
@@ -777,9 +777,9 @@
       "condition"
     ],
     "notes": "A is something the speaker strongly dislikes; B is the lesser evil or better choice, often with 〜ほうがいい / 〜ほうがましだ.",
-    "meaning_id": "daripada ... lebih baik ...",
-    "formation_id": "Verb-dict + くらいなら / Verb-dict + ぐらいなら",
-    "notes_id": "A is something the speaker strongly dislikes; B is the lesser evil or better choice, often with 〜ほうがいい / 〜ほうがましだ."
+    "meaning_id": "daripada; jika harus melakukan ..., lebih baik",
+    "formation_id": "Kata kerja bentuk kamus + くらいなら / kata kerja bentuk kamus + ぐらいなら",
+    "notes_id": "A merupakan sesuatu yang sangat tidak disukai pembicara; B adalah pilihan yang lebih baik atau lebih ringan, sering diikuti 〜ほうがいい / 〜ほうがましだ."
   },
   {
     "id": "mono-ga-aru",
@@ -793,19 +793,19 @@
         "ja": "この画家の初期の作品には、見る人の心を強く打つものがある。",
         "furigana": "この{画家|がか}の{初期|しょき}の{作品|さくひん}には、{見|み}る{人|ひと}の{心|こころ}を{強|つよ}く{打|う}つものがある。",
         "en": "There is something in this painter's early works that deeply moves the viewer.",
-        "id": "There is something in this painter's early works that deeply moves the viewer."
+        "id": "Ada sesuatu dalam karya-karya awal pelukis ini yang sangat menyentuh perasaan penonton."
       },
       {
         "ja": "毎日二時間かけて通勤するのは、正直つらいものがある。",
         "furigana": "{毎日|まいにち}{二|に}{時間|じかん}かけて{通勤|つうきん}するのは、{正直|しょうじき}つらいものがある。",
         "en": "Honestly, commuting two hours every day is pretty tough.",
-        "id": "Honestly, commuting two hours every day is pretty tough."
+        "id": "Sejujurnya, perjalanan ke kantor selama dua jam setiap hari memang sangat melelahkan."
       },
       {
         "ja": "若い選手たちの成長ぶりには、目を見張るものがある。",
         "furigana": "{若|わか}い{選手|せんしゅ}たちの{成長|せいちょう}ぶりには、{目|め}を{見張|みは}るものがある。",
         "en": "The progress of the young players is truly remarkable.",
-        "id": "The progress of the young players is truly remarkable."
+        "id": "Kemajuan para pemain muda benar-benar luar biasa."
       }
     ],
     "tags": [
@@ -814,8 +814,8 @@
     ],
     "notes": "Expresses the speaker's strong impression of a quality sensed in something. It's an evaluation, not a statement about literal existence.",
     "meaning_id": "ada sesuatu yang ...; benar-benar terasa ...",
-    "formation_id": "Verb-dict / i-Adj / na-Adj + な + ものがある",
-    "notes_id": "Expresses the speaker's strong impression of a quality sensed in something. It's an evaluation, not a statement about literal existence."
+    "formation_id": "Kata kerja bentuk kamus / kata sifat-i / kata sifat-na + な + ものがある",
+    "notes_id": "Menyatakan kesan kuat pembicara terhadap suatu kualitas yang dirasakan pada sesuatu. Ini merupakan penilaian, bukan pernyataan tentang keberadaan secara harfiah."
   },
   {
     "id": "koto-ka",
@@ -829,19 +829,19 @@
         "ja": "この日が来るのを、どれほど待ち望んだことか。",
         "furigana": "この{日|ひ}が{来|く}るのを、どれほど{待|ま}ち{望|のぞ}んだことか。",
         "en": "How long I've waited for this day to come!",
-        "id": "How long I've waited for this day to come!"
+        "id": "Betapa lamanya saya menunggu datangnya hari ini!"
       },
       {
         "ja": "一人暮らしを始めて、家族のありがたさを何度感じたことか。",
         "furigana": "{一人暮|ひとりぐ}らしを{始|はじ}めて、{家族|かぞく}のありがたさを{何|なん}{度|ど}{感|かん}じたことか。",
         "en": "Since I started living alone, I can't count how many times I've felt grateful for my family.",
-        "id": "Since I started living alone, I can't count how many times I've felt grateful for my family."
+        "id": "Sejak mulai tinggal sendiri, saya tidak bisa menghitung berapa kali saya merasa bersyukur atas keluarga saya."
       },
       {
         "ja": "無事だと聞いて、どんなに安心したことか。",
         "furigana": "{無事|ぶじ}だと{聞|き}いて、どんなに{安心|あんしん}したことか。",
         "en": "What a relief it was to hear you were safe!",
-        "id": "What a relief it was to hear you were safe!"
+        "id": "Betapa leganya mendengar bahwa kamu selamat!"
       }
     ],
     "tags": [
@@ -851,8 +851,8 @@
     ],
     "notes": "Usually paired with どんなに, どれほど, 何度, etc. Not a real question; it conveys deep feeling. Slightly written or dramatic in tone.",
     "meaning_id": "betapa ...!; sungguh ...!",
-    "formation_id": "Question word + … + Verb-plain / i-Adj / na-Adj + な + ことか",
-    "notes_id": "Usually paired with どんなに, どれほど, 何度, etc. Not a real question; it conveys deep feeling. Slightly written or dramatic in tone."
+    "formation_id": "Kata tanya + ... + kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な + ことか",
+    "notes_id": "Biasanya dipasangkan dengan どんなに, どれほど, 何度, dan sebagainya. Bukan pertanyaan sungguhan; pola ini menyampaikan perasaan yang mendalam. Sedikit bernuansa tulisan atau dramatis."
   },
   {
     "id": "koto-ni-wa",
@@ -866,19 +866,19 @@
         "ja": "驚いたことに、彼は会社を辞めてパン屋を開いたそうだ。",
         "furigana": "{驚|おどろ}いたことに、{彼|かれ}は{会社|かいしゃ}を{辞|や}めてパン{屋|や}を{開|ひら}いたそうだ。",
         "en": "Surprisingly, I heard he quit his company and opened a bakery.",
-        "id": "Surprisingly, I heard he quit his company and opened a bakery."
+        "id": "Yang mengejutkan, saya mendengar bahwa dia berhenti dari perusahaan dan membuka toko roti."
       },
       {
         "ja": "残念なことに、その美しい建物は来月取り壊されることになった。",
         "furigana": "{残念|ざんねん}なことに、その{美|うつく}しい{建物|たてもの}は{来月|らいげつ}{取|と}り{壊|こわ}されることになった。",
         "en": "Sadly, it has been decided that the beautiful building will be torn down next month.",
-        "id": "Sadly, it has been decided that the beautiful building will be torn down next month."
+        "id": "Yang disayangkan, bangunan indah itu telah diputuskan akan dibongkar bulan depan."
       },
       {
         "ja": "うれしいことには、応募作品が予想の倍以上も集まった。",
         "furigana": "うれしいことには、{応募|おうぼ}{作品|さくひん}が{予想|よそう}の{倍|ばい}{以上|いじょう}も{集|あつ}まった。",
         "en": "To our delight, we received more than twice as many entries as expected.",
-        "id": "To our delight, we received more than twice as many entries as expected."
+        "id": "Yang menggembirakan, kami menerima jumlah pendaftar lebih dari dua kali lipat perkiraan."
       }
     ],
     "tags": [
@@ -886,9 +886,9 @@
       "written"
     ],
     "notes": "An emotion word (驚いた, 残念な, うれしい, 不思議な) states the speaker's feeling before giving the fact. Fairly written.",
-    "meaning_id": "yang mengejutkan/menyedihkan/dll. adalah bahwa ...",
-    "formation_id": "Verb-ta / i-Adj / na-Adj + な + ことに（は）",
-    "notes_id": "An emotion word (驚いた, 残念な, うれしい, 不思議な) states the speaker's feeling before giving the fact. Fairly written."
+    "meaning_id": "yang ... adalah (menyatakan emosi); sungguh ...",
+    "formation_id": "Kata kerja bentuk た / kata sifat-i / kata sifat-na + な + ことに（は）",
+    "notes_id": "Kata yang menyatakan emosi (驚いた, 残念な, うれしい, 不思議な) menyampaikan perasaan pembicara sebelum fakta dijelaskan. Cukup umum dalam tulisan."
   },
   {
     "id": "koto-dakara",
@@ -902,13 +902,13 @@
         "ja": "几帳面な彼のことだから、書類はもう準備してあるだろう。",
         "furigana": "{几帳面|きちょうめん}な{彼|かれ}のことだから、{書類|しょるい}はもう{準備|じゅんび}してあるだろう。",
         "en": "Knowing how meticulous he is, he's probably got the documents ready already.",
-        "id": "Knowing how meticulous he is, he's probably got the documents ready already."
+        "id": "Mengingat dia sangat teliti, dokumennya mungkin sudah disiapkan."
       },
       {
         "ja": "あの子のことだから、きっとどこかで寄り道をしているんだよ。",
         "furigana": "あの{子|こ}のことだから、きっとどこかで{寄|よ}り{道|みち}をしているんだよ。",
         "en": "Knowing that kid, I bet they've stopped off somewhere on the way.",
-        "id": "Knowing that kid, I bet they've stopped off somewhere on the way."
+        "id": "Mengenal anak itu, saya yakin mereka berhenti di suatu tempat dalam perjalanan."
       }
     ],
     "tags": [
@@ -916,9 +916,9 @@
       "conjecture"
     ],
     "notes": "From what the speaker knows of a person's character, it leads to a guess about their behavior. Usually followed by だろう, きっと or に違いない.",
-    "meaning_id": "karena mengenal sifat ...; mengingat ... tentu ...",
-    "formation_id": "Noun + の + ことだから",
-    "notes_id": "From what the speaker knows of a person's character, it leads to a guess about their behavior. Usually followed by だろう, きっと or に違いない."
+    "meaning_id": "mengingat sifat seseorang; karena memang ...",
+    "formation_id": "Nomina + の + ことだから",
+    "notes_id": "Berdasarkan pengetahuan pembicara tentang karakter seseorang, pola ini menghasilkan dugaan tentang perilakunya. Biasanya diikuti だろう, きっと, atau に違いない."
   },
   {
     "id": "koto-naku",
@@ -932,13 +932,13 @@
         "ja": "彼は三十年間、一日も休むことなく店を開け続けた。",
         "furigana": "{彼|かれ}は{三|さん}{十|じゅう}{年間|ねんかん}、{一|いち}{日|にち}も{休|やす}むことなく{店|みせ}を{開|あ}け{続|つづ}けた。",
         "en": "For thirty years, he kept his shop open without taking a single day off.",
-        "id": "For thirty years, he kept his shop open without taking a single day off."
+        "id": "Selama tiga puluh tahun, dia tetap membuka tokonya tanpa mengambil libur satu hari pun."
       },
       {
         "ja": "失敗を恐れることなく、新しいことに挑戦してほしい。",
         "furigana": "{失敗|しっぱい}を{恐|おそ}れることなく、{新|あたら}しいことに{挑戦|ちょうせん}してほしい。",
         "en": "I want you to take on new challenges without fearing failure.",
-        "id": "I want you to take on new challenges without fearing failure."
+        "id": "Saya ingin kamu mencoba tantangan baru tanpa takut gagal."
       }
     ],
     "tags": [
@@ -947,9 +947,9 @@
       "written"
     ],
     "notes": "A written equivalent of 〜ないで / 〜ずに, often implying that something one might expect to happen did not.",
-    "meaning_id": "tanpa melakukan; tanpa pernah ...",
-    "formation_id": "Verb-dict + ことなく",
-    "notes_id": "A written equivalent of 〜ないで / 〜ずに, often implying that something one might expect to happen did not."
+    "meaning_id": "tanpa melakukan; tanpa pernah",
+    "formation_id": "Kata kerja bentuk kamus + ことなく",
+    "notes_id": "Bentuk tulisan dari 〜ないで / 〜ずに, sering menyiratkan bahwa sesuatu yang mungkin diperkirakan terjadi ternyata tidak dilakukan."
   },
   {
     "id": "koto-kara",
@@ -963,13 +963,13 @@
         "ja": "この坂は、昔から桜の名所であることから「桜坂」と呼ばれている。",
         "furigana": "この{坂|さか}は、{昔|むかし}から{桜|さくら}の{名所|めいしょ}であることから「{桜|さくら}{坂|ざか}」と{呼|よ}ばれている。",
         "en": "This slope is called 'Sakura-zaka' because it has long been a famous spot for cherry blossoms.",
-        "id": "This slope is called 'Sakura-zaka' because it has long been a famous spot for cherry blossoms."
+        "id": "Jalan menanjak ini disebut 'Sakura-zaka' karena sejak lama menjadi tempat terkenal untuk melihat bunga sakura."
       },
       {
         "ja": "現場に靴の跡が残っていたことから、犯人は外から侵入したと考えられる。",
         "furigana": "{現場|げんば}に{靴|くつ}の{跡|あと}が{残|のこ}っていたことから、{犯人|はんにん}は{外|そと}から{侵入|しんにゅう}したと{考|かんが}えられる。",
         "en": "Given the footprints left at the scene, the culprit is thought to have entered from outside.",
-        "id": "Given the footprints left at the scene, the culprit is thought to have entered from outside."
+        "id": "Berdasarkan jejak kaki yang tertinggal di lokasi, pelaku diduga masuk dari luar."
       }
     ],
     "tags": [
@@ -977,9 +977,9 @@
       "written"
     ],
     "notes": "Gives the evidence or origin behind a name, judgment or conclusion. Common in explanations of place names and in reports.",
-    "meaning_id": "berdasarkan fakta bahwa; karena; dilihat dari",
-    "formation_id": "Verb-plain / i-Adj / na-Adj + な / na-Adj + である / Noun + である + ことから",
-    "notes_id": "Gives the evidence or origin behind a name, judgment or conclusion. Common in explanations of place names and in reports."
+    "meaning_id": "dari fakta bahwa; karena; berdasarkan",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / kata sifat-na + である / nomina + である + ことから",
+    "notes_id": "Memberikan bukti atau asal-usul di balik nama, penilaian, atau kesimpulan. Umum digunakan dalam penjelasan nama tempat dan laporan."
   },
   {
     "id": "nai-koto-ni-wa",
@@ -993,13 +993,13 @@
         "ja": "実際に会って話してみないことには、どんな人か分からない。",
         "furigana": "{実際|じっさい}に{会|あ}って{話|はな}してみないことには、どんな{人|ひと}か{分|わ}からない。",
         "en": "You can't tell what someone is like unless you actually meet and talk to them.",
-        "id": "You can't tell what someone is like unless you actually meet and talk to them."
+        "id": "Kita tidak bisa mengetahui sifat seseorang jika belum benar-benar bertemu dan berbicara dengannya."
       },
       {
         "ja": "社長の許可が出ないことには、このプロジェクトは始められない。",
         "furigana": "{社長|しゃちょう}の{許可|きょか}が{出|で}ないことには、このプロジェクトは{始|はじ}められない。",
         "en": "We can't start this project unless the president gives permission.",
-        "id": "We can't start this project unless the president gives permission."
+        "id": "Proyek ini tidak bisa dimulai kecuali presiden memberikan izin."
       }
     ],
     "tags": [
@@ -1007,9 +1007,9 @@
       "negation"
     ],
     "notes": "The main clause is negative (分からない, できない, 始まらない): without A, B can't happen. More emphatic than 〜なければ.",
-    "meaning_id": "jika tidak ... maka tidak bisa; kecuali ...",
-    "formation_id": "Verb-nai / i-Adj-ku + ない / na-Adj + でない / Noun + でない + ことには",
-    "notes_id": "The main clause is negative (分からない, できない, 始まらない): without A, B can't happen. More emphatic than 〜なければ."
+    "meaning_id": "jika tidak ...; kecuali jika ... (maka tidak bisa terjadi)",
+    "formation_id": "Kata kerja bentuk ない / kata sifat-i bentuk く + ない / kata sifat-na + でない / nomina + でない + ことには",
+    "notes_id": "Klausa utama berbentuk negatif (分からない, できない, 始まらない): tanpa A, B tidak dapat terjadi. Lebih tegas daripada 〜なければ."
   },
   {
     "id": "koto-wa-ga",
@@ -1023,19 +1023,19 @@
         "ja": "あの映画、見たことは見たけど、途中で寝てしまった。",
         "furigana": "あの{映画|えいが}、{見|み}たことは{見|み}たけど、{途中|とちゅう}で{寝|ね}てしまった。",
         "en": "I did watch that movie, but I fell asleep halfway through.",
-        "id": "I did watch that movie, but I fell asleep halfway through."
+        "id": "Saya memang menonton film itu, tetapi tertidur di tengah-tengah."
       },
       {
         "ja": "この部屋は広いことは広いが、駅からかなり遠い。",
         "furigana": "この{部屋|へや}は{広|ひろ}いことは{広|ひろ}いが、{駅|えき}からかなり{遠|とお}い。",
         "en": "This apartment is spacious, sure, but it's quite far from the station.",
-        "id": "This apartment is spacious, sure, but it's quite far from the station."
+        "id": "Apartemen ini memang luas, tetapi jaraknya cukup jauh dari stasiun."
       },
       {
         "ja": "彼の説明は、分かることは分かるが、納得はできない。",
         "furigana": "{彼|かれ}の{説明|せつめい}は、{分|わ}かることは{分|わ}かるが、{納得|なっとく}はできない。",
         "en": "I do understand his explanation, but I'm not convinced.",
-        "id": "I do understand his explanation, but I'm not convinced."
+        "id": "Saya memang memahami penjelasannya, tetapi belum sepenuhnya yakin."
       }
     ],
     "tags": [
@@ -1043,9 +1043,9 @@
       "emphasis"
     ],
     "notes": "The same word is repeated to admit something only partly before adding a reservation. けど replaces が in speech.",
-    "meaning_id": "memang benar ..., tetapi ...; melakukan ..., tetapi ...",
-    "formation_id": "Verb-plain + ことは + Verb-plain + が / i-Adj + ことは + i-Adj + が / na-Adj + な + ことは + na-Adj + だ + が",
-    "notes_id": "The same word is repeated to admit something only partly before adding a reservation. けど replaces が in speech."
+    "meaning_id": "memang benar ..., tetapi; memang melakukan ..., tetapi",
+    "formation_id": "Kata kerja bentuk biasa + ことは + kata kerja bentuk biasa + が / kata sifat-i + ことは + kata sifat-i + が / kata sifat-na + な + ことは + kata sifat-na + だ + が",
+    "notes_id": "Kata yang sama diulang untuk mengakui sesuatu secara terbatas sebelum menambahkan pengecualian atau keberatan. Dalam percakapan, が dapat diganti dengan けど."
   },
   {
     "id": "ageku",
