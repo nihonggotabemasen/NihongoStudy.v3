@@ -107,3 +107,5 @@ for level in ["n5","n4","n3","n2","n1"]:
     for g in rows: g.pop("_translation_tasks",None)
     path.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(level,"grammar patterns:",len(rows),"translated fields:",len(tasks),flush=True)
+
+# translation backend compatibility patch marker
