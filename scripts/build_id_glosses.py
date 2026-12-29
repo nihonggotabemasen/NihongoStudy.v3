@@ -13,7 +13,7 @@ for level in LEVELS:
 URL = "https://github.com/philiaspaceai/jitendex-jp-id/releases/latest/download/jitendex-jp-id.zip"
 def collect(node, out):
     if isinstance(node, str):
-        value = re.sub(r"\\s+", " ", node).strip()
+        value = re.sub(r"\s+", " ", node).strip()
         if value and len(value) > 1 and not value.startswith(("http://", "https://")):
             out.append(value)
     elif isinstance(node, list):
@@ -28,7 +28,7 @@ with tempfile.TemporaryDirectory() as tmp:
     urllib.request.urlretrieve(URL, archive)
     result = {}
     with zipfile.ZipFile(archive) as zf:
-        banks = [n for n in zf.namelist() if re.search(r"term_bank_\\d+\\.json$", n)]
+        banks = [n for n in zf.namelist() if re.search(r"term_bank_\d+\.json$", n)]
         if not banks: raise SystemExit("No Yomitan term banks found in dictionary archive")
         for name in banks:
             print("Reading", name, flush=True)
