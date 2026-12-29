@@ -37,6 +37,7 @@ def setup_translation():
 
 TRANSLATOR = setup_translation()
 TRANSLATION_CACHE = {}
+UNRESOLVED_TRANSLATIONS = []
 
 # Kata serapan yang memang lazim dan sah digunakan dalam bahasa Indonesia.
 # Argos kadang mengembalikannya tanpa perubahan; itu bukan kegagalan terjemahan.
@@ -142,12 +143,25 @@ def translate_batch(items):
         if cache_key in TRANSLATION_CACHE:
             results.append(TRANSLATION_CACHE[cache_key])
             continue
-        value = TRANSLATOR.translate(source_text)
-        if not value:
-            raise RuntimeError("Translation returned empty text: " + str(item)[:100])
-        if value.strip().lower() == str(item).strip().lower():
-            source = str(item).strip()
-            key = source.lower()
+        value = None
+        last_error = None
+        # Retry transient model/runtime errors without aborting the whole dataset.
+        for attempt in range(3):
+            try:
+                value = TRANSLATOR.translate(source_text)
+                if value and value.strip():
+                    break
+                last_error = "empty translation"
+            except Exception as exc:
+                last_error = f"{type(exc).__name__}: {exc}"
+            time.sleep(0.4 * (attempt + 1))
+        source = source_text.strip()
+        key = source.lower()
+        if not value or not value.strip():
+            UNRESOLVED_TRANSLATIONS.append({"source": source, "reason": last_error or "empty translation"})
+            results.append("")
+            continue
+        if value.strip().lower() == key:
             if key in INDONESIAN_SENTENCE_FALLBACKS:
                 value = INDONESIAN_SENTENCE_FALLBACKS[key]
             elif key in INDONESIAN_WORD_FALLBACKS:
@@ -155,7 +169,9 @@ def translate_batch(items):
             elif key in INDONESIAN_UNCHANGED_TERMS:
                 value = source
             else:
-                raise RuntimeError("Translation returned unchanged text with no verified Indonesian fallback: " + source[:100])
+                UNRESOLVED_TRANSLATIONS.append({"source": source, "reason": "model returned unchanged English"})
+                results.append("")
+                continue
         TRANSLATION_CACHE[cache_key] = value
         results.append(value)
     return results
@@ -171,7 +187,8 @@ for level in ["n1","n2","n3","n4","n5"]:
         source=["; ".join(x.get("meanings",[])) for x in batch]
         translated=translate_batch(source)
         for item,meaning in zip(batch,translated):
-            item["meaning_id"]=meaning
+            if meaning:
+                item["meaning_id"]=meaning
     if missing:
         path.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(level, "fallbacks:",len(missing),flush=True)
@@ -189,7 +206,8 @@ for level in ["n1", "n2", "n3", "n4", "n5"]:
         batch = tasks[start:start+25]
         translated = translate_batch([x[2] for x in batch])
         for (item, index, _), value in zip(batch, translated):
-            item["examples"][index]["id"] = value
+            if value:
+                item["examples"][index]["id"] = value
     if tasks:
         path.write_text(json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(level, "vocabulary example sentences translated:", len(tasks), flush=True)
@@ -211,6 +229,8 @@ for level in ["n5","n4","n3","n2","n1"]:
         batch=tasks[start:start+20]
         results=translate_batch([x[2] for x in batch])
         for (g,key,_),value in zip(batch,results):
+            if not value:
+                continue
             if key.startswith("example_"):
                 g["examples"][int(key.split("_")[1])]["id"]=value
             else:
@@ -219,4 +239,15 @@ for level in ["n5","n4","n3","n2","n1"]:
     path.write_text(json.dumps(rows,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     print(level,"grammar patterns:",len(rows),"translated fields:",len(tasks),flush=True)
 
-# translation backend compatibility patch marker
+# Save one consolidated review report instead of stopping at the first unsupported phrase.
+report_path = ROOT / "translation-review.json"
+unique = {}
+for entry in UNRESOLVED_TRANSLATIONS:
+    unique.setdefault(entry["source"].strip().lower(), entry)
+report = sorted(unique.values(), key=lambda x: x["source"].lower())
+report_path.write_text(json.dumps({
+    "unresolved_count": len(report),
+    "items": report,
+}, ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+print("Unresolved translations collected:", len(report), flush=True)
+print("Review report:", report_path.name, flush=True)
