@@ -44,6 +44,7 @@ INDONESIAN_UNCHANGED_TERMS = {"absurd"}
 INDONESIAN_SENTENCE_FALLBACKS = {
     "spiders spin webs.": "Laba-laba membuat jaring.",
     "stick it out.": "Bertahanlah sampai akhir.",
+    "post no bills.": "Dilarang menempelkan pengumuman.",
 }
 # Fallback terverifikasi untuk token tunggal yang tidak dikenali model Argos.
 INDONESIAN_WORD_FALLBACKS = {
