@@ -11,19 +11,19 @@
         "ja": "私は弟に古いゲームをあげた。",
         "furigana": "{私|わたし}は{弟|おとうと}に{古|ふる}いゲームをあげた。",
         "en": "I gave my old game to my little brother.",
-        "id": "I gave my old game to my little brother."
+        "id": "Saya memberikan permainan lama kepada adik laki-laki saya."
       },
       {
         "ja": "姉が誕生日にかわいいかばんをくれました。",
         "furigana": "{姉|あね}が{誕生|たんじょう}{日|び}にかわいいかばんをくれました。",
         "en": "My older sister gave me a cute bag for my birthday.",
-        "id": "My older sister gave me a cute bag for my birthday."
+        "id": "Kakak perempuan saya memberi saya tas lucu untuk ulang tahun saya."
       },
       {
         "ja": "友達から旅行のおみやげをもらった。",
         "furigana": "{友達|ともだち}から{旅行|りょこう}のおみやげをもらった。",
         "en": "I got a souvenir from my friend's trip.",
-        "id": "I got a souvenir from my friend's trip."
+        "id": "Saya menerima oleh-oleh dari perjalanan teman saya."
       }
     ],
     "tags": [
@@ -31,8 +31,8 @@
     ],
     "notes": "くれる is used only when the receiver is the speaker or someone in the speaker's group. With もらう the giver can be marked with に or から.",
     "meaning_id": "memberi (kepada orang lain); memberi (kepada saya/kelompok saya); menerima",
-    "formation_id": "Noun (receiver) + に + Noun + を + あげる / Noun (giver) + が + Noun + を + くれる / Noun (giver) + に + Noun + を + もらう",
-    "notes_id": "くれる is used only when the receiver is the speaker or someone in the speaker's group. With もらう the giver can be marked with に or から."
+    "formation_id": "Nomina (penerima) + に + nomina + を + あげる / Nomina (pemberi) + が + nomina + を + くれる / Nomina (pemberi) + に + nomina + を + もらう",
+    "notes_id": "くれる hanya digunakan ketika penerimanya adalah pembicara atau orang dalam kelompok pembicara. Pada pola もらう, pemberi dapat ditandai dengan に atau から."
   },
   {
     "id": "te-ageru",
@@ -46,19 +46,19 @@
         "ja": "妹の宿題を手伝ってあげました。",
         "furigana": "{妹|いもうと}の{宿題|しゅくだい}を{手伝|てつだ}ってあげました。",
         "en": "I helped my little sister with her homework.",
-        "id": "I helped my little sister with her homework."
+        "id": "Saya membantu adik perempuan mengerjakan PR-nya."
       },
       {
         "ja": "道に迷っている人に、駅までの行き方を教えてあげた。",
         "furigana": "{道|みち}に{迷|まよ}っている{人|ひと}に、{駅|えき}までの{行|い}き{方|かた}を{教|おし}えてあげた。",
         "en": "I showed someone who was lost how to get to the station.",
-        "id": "I showed someone who was lost how to get to the station."
+        "id": "Saya menunjukkan kepada orang yang tersesat cara menuju stasiun."
       },
       {
         "ja": "重そうだね。持ってあげようか。",
         "furigana": "{重|おも}そうだね。{持|も}ってあげようか。",
         "en": "That looks heavy. Want me to carry it for you?",
-        "id": "That looks heavy. Want me to carry it for you?"
+        "id": "Kelihatannya berat. Mau saya bawakan?"
       }
     ],
     "tags": [
@@ -67,7 +67,7 @@
     "notes": "Said directly to a superior it can sound condescending; use the humble お〜しましょうか (お持ちしましょうか) instead.",
     "meaning_id": "melakukan sesuatu untuk orang lain sebagai bantuan",
     "formation_id": "Verb-te + あげる",
-    "notes_id": "Said directly to a superior it can sound condescending; use the humble お〜しましょうか (お持ちしましょうか) instead."
+    "notes_id": "Jika diucapkan langsung kepada atasan, pola ini dapat terdengar merendahkan atau seolah-olah merasa berjasa. Gunakan bentuk rendah hati お〜しましょうか, misalnya お持ちしましょうか (Bolehkah saya membawakannya?)."
   },
   {
     "id": "te-kureru",
@@ -81,19 +81,19 @@
         "ja": "友達が引っ越しを手伝ってくれた。",
         "furigana": "{友達|ともだち}が{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれた。",
         "en": "A friend helped me move.",
-        "id": "A friend helped me move."
+        "id": "Teman membantu saya pindahan."
       },
       {
         "ja": "父が駅まで車で送ってくれました。",
         "furigana": "{父|ちち}が{駅|えき}まで{車|くるま}で{送|おく}ってくれました。",
         "en": "My father drove me to the station.",
-        "id": "My father drove me to the station."
+        "id": "Ayah mengantar saya ke stasiun dengan mobil."
       },
       {
         "ja": "母が毎朝お弁当を作ってくれます。",
         "furigana": "{母|はは}が{毎朝|まいあさ}お{弁当|べんとう}を{作|つく}ってくれます。",
         "en": "My mother makes me a boxed lunch every morning.",
-        "id": "My mother makes me a boxed lunch every morning."
+        "id": "Ibu membuatkan bekal untuk saya setiap pagi."
       }
     ],
     "tags": [
@@ -102,7 +102,7 @@
     "notes": "The subject is the person doing the favor; the one who benefits is the speaker or someone close to them.",
     "meaning_id": "seseorang melakukan sesuatu untuk saya atau kelompok saya",
     "formation_id": "Verb-te + くれる",
-    "notes_id": "The subject is the person doing the favor; the one who benefits is the speaker or someone close to them."
+    "notes_id": "Subjek kalimat adalah orang yang melakukan bantuan. Pihak yang menerima manfaat adalah pembicara atau orang yang dekat dengannya."
   },
   {
     "id": "te-morau",
@@ -116,19 +116,19 @@
         "ja": "先輩にレポートを見てもらった。",
         "furigana": "{先輩|せんぱい}にレポートを{見|み}てもらった。",
         "en": "I had a senior student look over my report.",
-        "id": "I had a senior student look over my report."
+        "id": "Saya meminta kakak tingkat memeriksa laporan saya."
       },
       {
         "ja": "友達に写真を撮ってもらった。",
         "furigana": "{友達|ともだち}に{写真|しゃしん}を{撮|と}ってもらった。",
         "en": "I had a friend take my picture.",
-        "id": "I had a friend take my picture."
+        "id": "Saya meminta teman mengambilkan foto saya."
       },
       {
         "ja": "分からないところを先生に説明してもらいました。",
         "furigana": "{分|わ}からないところを{先生|せんせい}に{説明|せつめい}してもらいました。",
         "en": "I had the teacher explain the parts I didn't understand.",
-        "id": "I had the teacher explain the parts I didn't understand."
+        "id": "Saya meminta guru menjelaskan bagian yang tidak saya pahami."
       }
     ],
     "tags": [
@@ -137,7 +137,7 @@
     "notes": "The receiver of the favor is the subject, and the person who does the action is marked with に.",
     "meaning_id": "meminta atau menerima bantuan seseorang untuk melakukan sesuatu",
     "formation_id": "Verb-te + もらう",
-    "notes_id": "The receiver of the favor is the subject, and the person who does the action is marked with に."
+    "notes_id": "Penerima bantuan menjadi subjek kalimat, sedangkan orang yang melakukan tindakan ditandai dengan partikel に."
   },
   {
     "id": "te-kudasaru-te-itadaku",
@@ -151,19 +151,19 @@
         "ja": "先生が私の作文を直してくださいました。",
         "furigana": "{先生|せんせい}が{私|わたし}の{作文|さくぶん}を{直|なお}してくださいました。",
         "en": "My teacher kindly corrected my essay.",
-        "id": "My teacher kindly corrected my essay."
+        "id": "Guru berkenan mengoreksi karangan saya."
       },
       {
         "ja": "ホテルの方に、おいしい店を教えていただきました。",
         "furigana": "ホテルの{方|かた}に、おいしい{店|みせ}を{教|おし}えていただきました。",
         "en": "The hotel staff kindly told me about a good restaurant.",
-        "id": "The hotel staff kindly told me about a good restaurant."
+        "id": "Petugas hotel berbaik hati memberi tahu saya restoran yang enak."
       },
       {
         "ja": "今日は来ていただいて、ありがとうございました。",
         "furigana": "{今日|きょう}は{来|き}ていただいて、ありがとうございました。",
         "en": "Thank you very much for coming today.",
-        "id": "Thank you very much for coming today."
+        "id": "Terima kasih banyak sudah berkenan datang hari ini."
       }
     ],
     "tags": [
@@ -174,7 +174,7 @@
     "notes": "くださる is the honorific version of くれる (ます-form: くださいます); いただく is the humble version of もらう.",
     "meaning_id": "bentuk hormat: seseorang berkenan melakukan sesuatu untuk saya; bentuk rendah hati: menerima bantuan seseorang",
     "formation_id": "Verb-te + くださる / Verb-te + いただく",
-    "notes_id": "くださる is the honorific version of くれる (ます-form: くださいます); いただく is the humble version of もらう."
+    "notes_id": "くださる adalah bentuk hormat dari くれる (bentuk ます: くださいます), sedangkan いただく adalah bentuk rendah hati dari もらう."
   },
   {
     "id": "te-iku",
@@ -188,19 +188,19 @@
         "ja": "雨が降りそうだから、傘を持っていきます。",
         "furigana": "{雨|あめ}が{降|ふ}りそうだから、{傘|かさ}を{持|も}っていきます。",
         "en": "It looks like rain, so I'll take an umbrella.",
-        "id": "It looks like rain, so I'll take an umbrella."
+        "id": "Sepertinya akan hujan, jadi saya akan membawa payung."
       },
       {
         "ja": "これからもっと寒くなっていくでしょう。",
         "furigana": "これからもっと{寒|さむ}くなっていくでしょう。",
         "en": "It will probably keep getting colder from now on.",
-        "id": "It will probably keep getting colder from now on."
+        "id": "Mulai sekarang, cuaca mungkin akan semakin dingin."
       },
       {
         "ja": "時間があるなら、お茶を飲んでいきませんか。",
         "furigana": "{時間|じかん}があるなら、お{茶|ちゃ}を{飲|の}んでいきませんか。",
         "en": "If you have time, won't you have some tea before you go?",
-        "id": "If you have time, won't you have some tea before you go?"
+        "id": "Kalau ada waktu, bagaimana kalau minum teh dulu sebelum pergi?"
       }
     ],
     "tags": [
@@ -210,7 +210,7 @@
     "notes": "Movement or change away from the speaker, or from now toward the future. Compare 〜てくる.",
     "meaning_id": "melakukan sesuatu lalu pergi; terus berlangsung dari sekarang ke masa depan",
     "formation_id": "Verb-te + いく",
-    "notes_id": "Movement or change away from the speaker, or from now toward the future. Compare 〜てくる."
+    "notes_id": "Menunjukkan gerakan atau perubahan menjauh dari pembicara, atau perkembangan dari sekarang menuju masa depan. Bandingkan dengan pola 〜てくる."
   },
   {
     "id": "te-kuru",
@@ -224,18 +224,18 @@
         "ja": "ちょっとコンビニに行ってきます。",
         "furigana": "ちょっとコンビニに{行|い}ってきます。",
         "en": "I'm just popping out to the convenience store.",
-        "id": "I'm just popping out to the convenience store."
+        "id": "Saya pergi sebentar ke minimarket."
       },
       {
         "ja": "日本語が少しずつ分かってきた。",
         "furigana": "{日本語|にほんご}が{少|すこ}しずつ{分|わ}かってきた。",
         "en": "I've gradually started to understand Japanese.",
-        "id": "I've gradually started to understand Japanese."
+        "id": "Saya mulai sedikit demi sedikit memahami bahasa Jepang."
       },
       {
         "ja": "おなかがすいてきた。",
         "en": "I'm starting to get hungry.",
-        "id": "I'm starting to get hungry."
+        "id": "Saya mulai merasa lapar."
       }
     ],
     "tags": [
@@ -245,7 +245,7 @@
     "notes": "Movement or change toward the speaker, or from the past up to now. 行ってきます literally means 'I'll go and come back.'",
     "meaning_id": "melakukan sesuatu lalu kembali; perubahan yang berlangsung hingga sekarang; mulai ...",
     "formation_id": "Verb-te + くる",
-    "notes_id": "Movement or change toward the speaker, or from the past up to now. 行ってきます literally means 'I'll go and come back.'"
+    "notes_id": "Menunjukkan gerakan atau perubahan menuju pembicara, atau perkembangan dari masa lalu hingga saat ini. 行ってきます secara harfiah berarti 'saya pergi lalu kembali'."
   },
   {
     "id": "te-shimau-chau",
@@ -259,19 +259,19 @@
         "ja": "電車に傘を忘れてしまいました。",
         "furigana": "{電車|でんしゃ}に{傘|かさ}を{忘|わす}れてしまいました。",
         "en": "I left my umbrella on the train.",
-        "id": "I left my umbrella on the train."
+        "id": "Saya tidak sengaja meninggalkan payung di kereta."
       },
       {
         "ja": "この本はおもしろくて、一晩で読んでしまった。",
         "furigana": "この{本|ほん}はおもしろくて、{一晩|ひとばん}で{読|よ}んでしまった。",
         "en": "This book was so interesting that I read the whole thing in one night.",
-        "id": "This book was so interesting that I read the whole thing in one night."
+        "id": "Buku ini sangat menarik sehingga saya menghabiskannya dalam satu malam."
       },
       {
         "ja": "あ、ケーキを全部食べちゃった。",
         "furigana": "あ、ケーキを{全部|ぜんぶ}{食|た}べちゃった。",
         "en": "Oops, I ate all the cake.",
-        "id": "Oops, I ate all the cake."
+        "id": "Wah, saya menghabiskan semua kuenya."
       }
     ],
     "tags": [
@@ -282,7 +282,7 @@
     "notes": "In speech 〜てしまう contracts to 〜ちゃう, and 〜でしまう to 〜じゃう (飲んじゃう).",
     "meaning_id": "menyelesaikan sepenuhnya; tidak sengaja melakukan; terlanjur melakukan (sering disertai penyesalan)",
     "formation_id": "Verb-te + しまう",
-    "notes_id": "In speech 〜てしまう contracts to 〜ちゃう, and 〜でしまう to 〜じゃう (飲んじゃう)."
+    "notes_id": "Dalam percakapan, 〜てしまう sering disingkat menjadi 〜ちゃう, sedangkan 〜でしまう menjadi 〜じゃう, misalnya 飲んじゃう."
   },
   {
     "id": "te-oku",
@@ -296,18 +296,18 @@
         "ja": "旅行の前に、ホテルを予約しておきます。",
         "furigana": "{旅行|りょこう}の{前|まえ}に、ホテルを{予約|よやく}しておきます。",
         "en": "I'll book the hotel before the trip.",
-        "id": "I'll book the hotel before the trip."
+        "id": "Saya akan memesan hotel sebelum perjalanan."
       },
       {
         "ja": "パーティーのために、飲み物を冷やしておいた。",
         "furigana": "パーティーのために、{飲|の}み{物|もの}を{冷|ひ}やしておいた。",
         "en": "I chilled the drinks for the party.",
-        "id": "I chilled the drinks for the party."
+        "id": "Saya sudah mendinginkan minuman untuk pesta."
       },
       {
         "ja": "エアコンはつけておいてください。",
         "en": "Please leave the air conditioner on.",
-        "id": "Please leave the air conditioner on."
+        "id": "Tolong biarkan AC tetap menyala."
       }
     ],
     "tags": [
@@ -317,7 +317,7 @@
     "notes": "In casual speech 〜ておく often becomes 〜とく (買っとく), and 〜でおく becomes 〜どく (読んどく).",
     "meaning_id": "melakukan sesuatu terlebih dahulu sebagai persiapan; membiarkannya dalam keadaan tertentu",
     "formation_id": "Verb-te + おく",
-    "notes_id": "In casual speech 〜ておく often becomes 〜とく (買っとく), and 〜でおく becomes 〜どく (読んどく)."
+    "notes_id": "Dalam percakapan santai, 〜ておく sering disingkat menjadi 〜とく (買っとく), sedangkan 〜でおく menjadi 〜どく (読んどく)."
   },
   {
     "id": "te-miru",
@@ -331,19 +331,19 @@
         "ja": "このシャツ、着てみてもいいですか。",
         "furigana": "このシャツ、{着|き}てみてもいいですか。",
         "en": "May I try this shirt on?",
-        "id": "May I try this shirt on?"
+        "id": "Bolehkah saya mencoba mengenakan kemeja ini?"
       },
       {
         "ja": "新しくできたラーメン屋に行ってみた。",
         "furigana": "{新|あたら}しくできたラーメン{屋|や}に{行|い}ってみた。",
         "en": "I went to check out the new ramen shop.",
-        "id": "I went to check out the new ramen shop."
+        "id": "Saya mencoba mengunjungi kedai ramen yang baru dibuka."
       },
       {
         "ja": "日本の料理を自分で作ってみたいです。",
         "furigana": "{日本|にほん}の{料理|りょうり}を{自分|じぶん}で{作|つく}ってみたいです。",
         "en": "I want to try making Japanese food myself.",
-        "id": "I want to try making Japanese food myself."
+        "id": "Saya ingin mencoba memasak masakan Jepang sendiri."
       }
     ],
     "tags": [
@@ -352,7 +352,7 @@
     "notes": "Means trying something out to see the result, not making an effort to do something difficult.",
     "meaning_id": "mencoba melakukan sesuatu untuk melihat hasilnya",
     "formation_id": "Verb-te + みる",
-    "notes_id": "Means trying something out to see the result, not making an effort to do something difficult."
+    "notes_id": "Pola ini berarti mencoba melakukan sesuatu untuk mengetahui bagaimana hasil atau rasanya, bukan berusaha keras melakukan sesuatu yang sulit."
   },
   {
     "id": "te-aru",
