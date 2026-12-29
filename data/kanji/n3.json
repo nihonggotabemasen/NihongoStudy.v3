@@ -31,7 +31,8 @@
       "財政",
       "政権",
       "政策"
-    ]
+    ],
+    "meaning_id": "pemerintahan, politik"
   },
   {
     "character": "議",
@@ -64,7 +65,8 @@
       "議論",
       "不思議",
       "異議"
-    ]
+    ],
+    "meaning_id": "musyawarah, rapat"
   },
   {
     "character": "民",
@@ -98,7 +100,8 @@
       "民謡",
       "移民",
       "庶民"
-    ]
+    ],
+    "meaning_id": "rakyat"
   },
   {
     "character": "連",
@@ -141,7 +144,8 @@
       "連続",
       "連合",
       "一連"
-    ]
+    ],
+    "meaning_id": "membawa serta, menghubungkan"
   },
   {
     "character": "対",
@@ -184,7 +188,8 @@
       "応対",
       "対策",
       "対照"
-    ]
+    ],
+    "meaning_id": "berhadapan, lawan"
   },
   {
     "character": "部",
@@ -225,7 +230,8 @@
       "外部",
       "学部",
       "部首"
-    ]
+    ],
+    "meaning_id": "bagian, departemen"
   },
   {
     "character": "合",
@@ -278,7 +284,8 @@
       "割合",
       "間に合う",
       "合図"
-    ]
+    ],
+    "meaning_id": "cocok, bergabung"
   },
   {
     "character": "市",
@@ -309,7 +316,8 @@
       "市場",
       "都市",
       "市街"
-    ]
+    ],
+    "meaning_id": "pasar, kota"
   },
   {
     "character": "内",
@@ -349,7 +357,8 @@
       "内線",
       "内訳",
       "内閣"
-    ]
+    ],
+    "meaning_id": "dalam"
   },
   {
     "character": "相",
@@ -394,7 +403,8 @@
       "相撲",
       "相違",
       "相互"
-    ]
+    ],
+    "meaning_id": "saling, rupa"
   },
   {
     "character": "定",
@@ -431,7 +441,8 @@
       "否定",
       "一定",
       "仮定"
-    ]
+    ],
+    "meaning_id": "menetapkan"
   },
   {
     "character": "回",
@@ -472,7 +483,8 @@
       "回り",
       "回数",
       "回転"
-    ]
+    ],
+    "meaning_id": "kali, berputar"
   },
   {
     "character": "選",
@@ -504,7 +516,8 @@
       "選考",
       "抽選",
       "当選"
-    ]
+    ],
+    "meaning_id": "memilih"
   },
   {
     "character": "米",
@@ -542,7 +555,8 @@
       "米",
       "欧米",
       "南米"
-    ]
+    ],
+    "meaning_id": "beras"
   },
   {
     "character": "実",
@@ -583,7 +597,8 @@
       "実現",
       "実行",
       "実際"
-    ]
+    ],
+    "meaning_id": "kenyataan, buah"
   },
   {
     "character": "関",
@@ -619,7 +634,8 @@
       "関する",
       "関西",
       "関東"
-    ]
+    ],
+    "meaning_id": "hubungan, gerbang"
   },
   {
     "character": "決",
@@ -653,7 +669,8 @@
       "決定",
       "決まり",
       "可決"
-    ]
+    ],
+    "meaning_id": "memutuskan"
   },
   {
     "character": "全",
@@ -690,7 +707,8 @@
       "全員",
       "全国",
       "全体"
-    ]
+    ],
+    "meaning_id": "seluruh"
   },
   {
     "character": "表",
@@ -725,7 +743,8 @@
       "表情",
       "表面",
       "公表"
-    ]
+    ],
+    "meaning_id": "permukaan, tabel"
   },
   {
     "character": "戦",
@@ -762,7 +781,8 @@
       "休戦",
       "作戦",
       "戦災"
-    ]
+    ],
+    "meaning_id": "perang, bertempur"
   },
   {
     "character": "経",
@@ -804,7 +824,8 @@
       "経つ",
       "経度",
       "経緯"
-    ]
+    ],
+    "meaning_id": "melewati, bujur"
   },
   {
     "character": "最",
@@ -839,7 +860,8 @@
       "最中",
       "最低",
       "最善"
-    ]
+    ],
+    "meaning_id": "paling"
   },
   {
     "character": "現",
@@ -876,7 +898,8 @@
       "現象",
       "現状",
       "現代"
-    ]
+    ],
+    "meaning_id": "sekarang, nyata"
   },
   {
     "character": "調",
@@ -920,7 +943,8 @@
       "調整",
       "調節",
       "調味料"
-    ]
+    ],
+    "meaning_id": "menyelaraskan, menyelidiki"
   },
   {
     "character": "化",
@@ -957,7 +981,8 @@
       "消化",
       "悪化",
       "化合"
-    ]
+    ],
+    "meaning_id": "berubah"
   },
   {
     "character": "当",
@@ -996,7 +1021,8 @@
       "当時",
       "弁当",
       "当たる"
-    ]
+    ],
+    "meaning_id": "mengenai, tepat"
   },
   {
     "character": "約",
@@ -1028,7 +1054,8 @@
       "節約",
       "規約",
       "倹約"
-    ]
+    ],
+    "meaning_id": "janji, kira-kira"
   },
   {
     "character": "首",
@@ -1062,7 +1089,8 @@
       "首輪",
       "元首",
       "自首"
-    ]
+    ],
+    "meaning_id": "leher, kepala"
   },
   {
     "character": "法",
@@ -1101,7 +1129,8 @@
       "方法",
       "寸法",
       "法則"
-    ]
+    ],
+    "meaning_id": "cara, hukum"
   },
   {
     "character": "性",
@@ -1132,7 +1161,8 @@
       "性質",
       "性能",
       "性別"
-    ]
+    ],
+    "meaning_id": "sifat, jenis kelamin"
   },
   {
     "character": "的",
@@ -1169,7 +1199,8 @@
       "静的",
       "知的"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "sasaran, tanda"
   },
   {
     "character": "要",
@@ -1205,7 +1236,8 @@
       "要求",
       "要素",
       "要点"
-    ]
+    ],
+    "meaning_id": "perlu, pokok"
   },
   {
     "character": "制",
@@ -1233,7 +1265,8 @@
       "制",
       "規制",
       "強制"
-    ]
+    ],
+    "meaning_id": "sistem, aturan"
   },
   {
     "character": "治",
@@ -1281,7 +1314,8 @@
       "退治",
       "治安",
       "治療"
-    ]
+    ],
+    "meaning_id": "memerintah, damai"
   },
   {
     "character": "務",
@@ -1314,7 +1348,8 @@
       "公務",
       "務める",
       "業務"
-    ]
+    ],
+    "meaning_id": "tugas, kewajiban"
   },
   {
     "character": "成",
@@ -1365,7 +1400,8 @@
       "成績",
       "成長",
       "作成"
-    ]
+    ],
+    "meaning_id": "menjadi"
   },
   {
     "character": "期",
@@ -1395,7 +1431,8 @@
       "長期",
       "定期",
       "予期"
-    ]
+    ],
+    "meaning_id": "periode, jangka"
   },
   {
     "character": "取",
@@ -1432,7 +1469,8 @@
       "受取",
       "書取",
       "取り消す"
-    ]
+    ],
+    "meaning_id": "mengambil"
   },
   {
     "character": "都",
@@ -1469,7 +1507,8 @@
       "都会",
       "都市",
       "都心"
-    ]
+    ],
+    "meaning_id": "ibu kota, metropolis"
   },
   {
     "character": "和",
@@ -1526,7 +1565,8 @@
       "和",
       "温和",
       "緩和"
-    ]
+    ],
+    "meaning_id": "harmoni, gaya Jepang"
   },
   {
     "character": "機",
@@ -1561,7 +1601,8 @@
       "機能",
       "ジェット機",
       "機関車"
-    ]
+    ],
+    "meaning_id": "mesin, kesempatan"
   },
   {
     "character": "平",
@@ -1604,7 +1645,8 @@
       "平和",
       "地平線",
       "水平"
-    ]
+    ],
+    "meaning_id": "rata, datar"
   },
   {
     "character": "加",
@@ -1638,7 +1680,8 @@
       "加速",
       "加熱",
       "追加"
-    ]
+    ],
+    "meaning_id": "menambah"
   },
   {
     "character": "受",
@@ -1677,7 +1720,8 @@
       "受話器",
       "受け持つ",
       "引き受ける"
-    ]
+    ],
+    "meaning_id": "menerima"
   },
   {
     "character": "続",
@@ -1715,7 +1759,8 @@
       "継続",
       "接続",
       "続々"
-    ]
+    ],
+    "meaning_id": "melanjutkan, bersambung"
   },
   {
     "character": "進",
@@ -1750,7 +1795,8 @@
       "行進",
       "昇進",
       "進化"
-    ]
+    ],
+    "meaning_id": "maju"
   },
   {
     "character": "数",
@@ -1793,7 +1839,8 @@
       "偶数",
       "算数",
       "小数"
-    ]
+    ],
+    "meaning_id": "angka, jumlah"
   },
   {
     "character": "記",
@@ -1826,7 +1873,8 @@
       "記入",
       "記念",
       "記録"
-    ]
+    ],
+    "meaning_id": "mencatat, catatan"
   },
   {
     "character": "初",
@@ -1865,7 +1913,8 @@
       "初めに",
       "初",
       "初版"
-    ]
+    ],
+    "meaning_id": "pertama, awal"
   },
   {
     "character": "指",
@@ -1906,7 +1955,8 @@
       "薬指",
       "小指",
       "指定"
-    ]
+    ],
+    "meaning_id": "jari, menunjuk"
   },
   {
     "character": "権",
@@ -1939,7 +1989,8 @@
       "権力",
       "主権",
       "政権"
-    ]
+    ],
+    "meaning_id": "hak, kuasa"
   },
   {
     "character": "支",
@@ -1972,7 +2023,8 @@
       "支払",
       "支える",
       "支払う"
-    ]
+    ],
+    "meaning_id": "menopang, cabang"
   },
   {
     "character": "産",
@@ -2012,7 +2064,8 @@
       "土産",
       "原産",
       "産地"
-    ]
+    ],
+    "meaning_id": "hasil, melahirkan"
   },
   {
     "character": "点",
@@ -2050,7 +2103,8 @@
       "弱点",
       "終点",
       "重点"
-    ]
+    ],
+    "meaning_id": "titik, poin"
   },
   {
     "character": "報",
@@ -2081,7 +2135,8 @@
       "報酬",
       "報道",
       "報じる"
-    ]
+    ],
+    "meaning_id": "laporan, kabar"
   },
   {
     "character": "済",
@@ -2127,7 +2182,8 @@
       "救済",
       "返済",
       "済ます"
-    ]
+    ],
+    "meaning_id": "menyelesaikan, melunasi"
   },
   {
     "character": "活",
@@ -2160,7 +2216,8 @@
       "活躍",
       "活力",
       "活発"
-    ]
+    ],
+    "meaning_id": "hidup, aktif"
   },
   {
     "character": "原",
@@ -2202,7 +2259,8 @@
       "原理",
       "原料",
       "原形"
-    ]
+    ],
+    "meaning_id": "dataran, asal"
   },
   {
     "character": "共",
@@ -2238,7 +2296,8 @@
       "共学",
       "共感",
       "共産"
-    ]
+    ],
+    "meaning_id": "bersama"
   },
   {
     "character": "得",
@@ -2281,7 +2340,8 @@
       "獲得",
       "心得",
       "所得"
-    ]
+    ],
+    "meaning_id": "memperoleh"
   },
   {
     "character": "解",
@@ -2332,7 +2392,8 @@
       "理解",
       "解ける",
       "解散"
-    ]
+    ],
+    "meaning_id": "menguraikan, memahami"
   },
   {
     "character": "交",
@@ -2375,7 +2436,8 @@
       "交際",
       "交差",
       "交替"
-    ]
+    ],
+    "meaning_id": "bergaul, bertukar"
   },
   {
     "character": "資",
@@ -2411,7 +2473,8 @@
       "資産",
       "投資",
       "物資"
-    ]
+    ],
+    "meaning_id": "modal, sumber daya"
   },
   {
     "character": "予",
@@ -2443,7 +2506,8 @@
       "予算",
       "予測",
       "予報"
-    ]
+    ],
+    "meaning_id": "sebelumnya, terlebih dahulu"
   },
   {
     "character": "向",
@@ -2495,7 +2559,8 @@
       "向かい",
       "向ける",
       "意向"
-    ]
+    ],
+    "meaning_id": "menghadap, menuju"
   },
   {
     "character": "際",
@@ -2532,7 +2597,8 @@
       "交際",
       "実際",
       "手際"
-    ]
+    ],
+    "meaning_id": "saat, kesempatan"
   },
   {
     "character": "勝",
@@ -2572,7 +2638,8 @@
       "決勝",
       "勝利",
       "勝る"
-    ]
+    ],
+    "meaning_id": "menang"
   },
   {
     "character": "面",
@@ -2612,7 +2679,8 @@
       "方面",
       "面積",
       "面接"
-    ]
+    ],
+    "meaning_id": "muka, permukaan"
   },
   {
     "character": "告",
@@ -2646,7 +2714,8 @@
       "申告",
       "忠告",
       "布告"
-    ]
+    ],
+    "meaning_id": "memberitahu"
   },
   {
     "character": "反",
@@ -2685,7 +2754,8 @@
       "反省",
       "反",
       "反り"
-    ]
+    ],
+    "meaning_id": "melawan, kebalikan"
   },
   {
     "character": "判",
@@ -2718,7 +2788,8 @@
       "判子",
       "判事",
       "判"
-    ]
+    ],
+    "meaning_id": "menilai, memutuskan"
   },
   {
     "character": "認",
@@ -2749,7 +2820,8 @@
       "認める",
       "公認",
       "認識"
-    ]
+    ],
+    "meaning_id": "mengakui, mengenali"
   },
   {
     "character": "参",
@@ -2794,7 +2866,8 @@
       "参照",
       "参上",
       "参議院"
-    ]
+    ],
+    "meaning_id": "ikut serta, mengunjungi"
   },
   {
     "character": "利",
@@ -2832,7 +2905,8 @@
       "利益",
       "利口",
       "利害"
-    ]
+    ],
+    "meaning_id": "keuntungan, tajam"
   },
   {
     "character": "組",
@@ -2869,7 +2943,8 @@
       "組合せ",
       "組み立てる",
       "仕組み"
-    ]
+    ],
+    "meaning_id": "kelompok, rakitan"
   },
   {
     "character": "信",
@@ -2909,7 +2984,8 @@
       "信じる",
       "迷信",
       "信ずる"
-    ]
+    ],
+    "meaning_id": "percaya"
   },
   {
     "character": "在",
@@ -2943,7 +3019,8 @@
       "在庫",
       "自在",
       "所在"
-    ]
+    ],
+    "meaning_id": "ada, berada"
   },
   {
     "character": "件",
@@ -2970,7 +3047,8 @@
       "条件",
       "件",
       "用件"
-    ]
+    ],
+    "meaning_id": "perkara, hal"
   },
   {
     "character": "側",
@@ -2999,7 +3077,8 @@
       "側",
       "縁側",
       "側面"
-    ]
+    ],
+    "meaning_id": "sisi"
   },
   {
     "character": "任",
@@ -3037,7 +3116,8 @@
       "転任",
       "任務",
       "任命"
-    ]
+    ],
+    "meaning_id": "tugas, mempercayakan"
   },
   {
     "character": "引",
@@ -3078,7 +3158,8 @@
       "引退",
       "引用",
       "引っ張る"
-    ]
+    ],
+    "meaning_id": "menarik"
   },
   {
     "character": "求",
@@ -3106,7 +3187,8 @@
       "請求",
       "要求",
       "求める"
-    ]
+    ],
+    "meaning_id": "meminta, menginginkan"
   },
   {
     "character": "所",
@@ -3141,7 +3223,8 @@
       "事務所",
       "停留所",
       "個所"
-    ]
+    ],
+    "meaning_id": "tempat"
   },
   {
     "character": "次",
@@ -3178,7 +3261,8 @@
       "目次",
       "次いで",
       "取り次ぐ"
-    ]
+    ],
+    "meaning_id": "berikutnya"
   },
   {
     "character": "昨",
@@ -3202,7 +3286,8 @@
       "一昨日",
       "一昨年",
       "昨"
-    ]
+    ],
+    "meaning_id": "kemarin, lalu"
   },
   {
     "character": "論",
@@ -3231,7 +3316,8 @@
       "概論",
       "評論",
       "論ずる"
-    ]
+    ],
+    "meaning_id": "pendapat, membahas"
   },
   {
     "character": "官",
@@ -3256,7 +3342,8 @@
       "官僚",
       "器官",
       "長官"
-    ]
+    ],
+    "meaning_id": "pejabat, pemerintah"
   },
   {
     "character": "増",
@@ -3295,7 +3382,8 @@
       "増大",
       "増やす",
       "増強"
-    ]
+    ],
+    "meaning_id": "bertambah"
   },
   {
     "character": "係",
@@ -3324,7 +3412,8 @@
       "関係",
       "係",
       "係わる"
-    ]
+    ],
+    "meaning_id": "petugas, berkaitan"
   },
   {
     "character": "感",
@@ -3352,7 +3441,8 @@
       "感動",
       "感じる",
       "感激"
-    ]
+    ],
+    "meaning_id": "perasaan, merasa"
   },
   {
     "character": "情",
@@ -3386,7 +3476,8 @@
       "友情",
       "苦情",
       "純情"
-    ]
+    ],
+    "meaning_id": "perasaan, emosi"
   },
   {
     "character": "投",
@@ -3421,7 +3512,8 @@
       "投資",
       "投入",
       "投げ出す"
-    ]
+    ],
+    "meaning_id": "melempar"
   },
   {
     "character": "示",
@@ -3452,7 +3544,8 @@
       "指示",
       "提示",
       "展示"
-    ]
+    ],
+    "meaning_id": "menunjukkan"
   },
   {
     "character": "変",
@@ -3484,7 +3577,8 @@
       "一変",
       "変革",
       "変遷"
-    ]
+    ],
+    "meaning_id": "aneh, berubah"
   },
   {
     "character": "打",
@@ -3522,7 +3616,8 @@
       "値打ち",
       "打ち切る",
       "打ち消し"
-    ]
+    ],
+    "meaning_id": "memukul"
   },
   {
     "character": "直",
@@ -3567,7 +3662,8 @@
       "直接",
       "直ちに",
       "垂直"
-    ]
+    ],
+    "meaning_id": "langsung, memperbaiki"
   },
   {
     "character": "両",
@@ -3600,7 +3696,8 @@
       "両側",
       "両極",
       "両立"
-    ]
+    ],
+    "meaning_id": "kedua"
   },
   {
     "character": "式",
@@ -3636,7 +3733,8 @@
       "葬式",
       "方程式",
       "株式"
-    ]
+    ],
+    "meaning_id": "upacara, gaya"
   },
   {
     "character": "確",
@@ -3673,7 +3771,8 @@
       "確かめる",
       "確率",
       "的確"
-    ]
+    ],
+    "meaning_id": "pasti, tegas"
   },
   {
     "character": "果",
@@ -3716,7 +3815,8 @@
       "成果",
       "果て",
       "果たす"
-    ]
+    ],
+    "meaning_id": "buah, hasil"
   },
   {
     "character": "容",
@@ -3751,7 +3851,8 @@
       "形容詞",
       "形容動詞",
       "寛容"
-    ]
+    ],
+    "meaning_id": "memuat, rupa"
   },
   {
     "character": "必",
@@ -3780,7 +3881,8 @@
       "必需品",
       "必修",
       "必然"
-    ]
+    ],
+    "meaning_id": "pasti, harus"
   },
   {
     "character": "演",
@@ -3810,7 +3912,8 @@
       "演習",
       "演出",
       "公演"
-    ]
+    ],
+    "meaning_id": "tampil, menyampaikan"
   },
   {
     "character": "歳",
@@ -3839,7 +3942,8 @@
       "二十歳",
       "万歳",
       "歳"
-    ]
+    ],
+    "meaning_id": "umur, tahun"
   },
   {
     "character": "争",
@@ -3869,7 +3973,8 @@
       "争い",
       "抗争",
       "紛争"
-    ]
+    ],
+    "meaning_id": "bersaing, berebut"
   },
   {
     "character": "談",
@@ -3895,7 +4000,8 @@
       "雑談",
       "対談",
       "座談会"
-    ]
+    ],
+    "meaning_id": "berbincang"
   },
   {
     "character": "能",
@@ -3933,7 +4039,8 @@
       "能力",
       "有能",
       "芸能"
-    ]
+    ],
+    "meaning_id": "kemampuan"
   },
   {
     "character": "位",
@@ -3969,7 +4076,8 @@
       "下位",
       "上位",
       "優位"
-    ]
+    ],
+    "meaning_id": "peringkat, kedudukan"
   },
   {
     "character": "置",
@@ -4010,7 +4118,8 @@
       "設置",
       "措置",
       "配置"
-    ]
+    ],
+    "meaning_id": "menaruh"
   },
   {
     "character": "流",
@@ -4050,7 +4159,8 @@
       "交流",
       "合流",
       "流石"
-    ]
+    ],
+    "meaning_id": "mengalir, arus"
   },
   {
     "character": "格",
@@ -4087,7 +4197,8 @@
       "格",
       "格差",
       "規格"
-    ]
+    ],
+    "meaning_id": "kedudukan, standar"
   },
   {
     "character": "疑",
@@ -4114,7 +4225,8 @@
       "疑問",
       "疑惑",
       "質疑"
-    ]
+    ],
+    "meaning_id": "ragu, curiga"
   },
   {
     "character": "過",
@@ -4150,7 +4262,8 @@
       "過失",
       "過剰",
       "過程"
-    ]
+    ],
+    "meaning_id": "melewati, berlebihan"
   },
   {
     "character": "局",
@@ -4182,7 +4295,8 @@
       "結局",
       "薬局",
       "局限"
-    ]
+    ],
+    "meaning_id": "biro, kantor"
   },
   {
     "character": "放",
@@ -4224,7 +4338,8 @@
       "放れる",
       "追放",
       "放棄"
-    ]
+    ],
+    "meaning_id": "melepaskan, membebaskan"
   },
   {
     "character": "常",
@@ -4266,7 +4381,8 @@
       "非常",
       "正常",
       "通常"
-    ]
+    ],
+    "meaning_id": "biasa, selalu"
   },
   {
     "character": "状",
@@ -4294,7 +4410,8 @@
       "状態",
       "状",
       "白状"
-    ]
+    ],
+    "meaning_id": "keadaan, surat"
   },
   {
     "character": "球",
@@ -4323,7 +4440,8 @@
       "電球",
       "眼球",
       "球根"
-    ]
+    ],
+    "meaning_id": "bola"
   },
   {
     "character": "職",
@@ -4355,7 +4473,8 @@
       "辞職",
       "職員",
       "職務"
-    ]
+    ],
+    "meaning_id": "pekerjaan, jabatan"
   },
   {
     "character": "与",
@@ -4395,7 +4514,8 @@
       "関与",
       "寄与",
       "与党"
-    ]
+    ],
+    "meaning_id": "memberi"
   },
   {
     "character": "供",
@@ -4428,7 +4548,8 @@
       "供給",
       "お供",
       "提供"
-    ]
+    ],
+    "meaning_id": "menyuguhkan, menyertai"
   },
   {
     "character": "可",
@@ -4462,7 +4583,8 @@
       "可決",
       "不可欠"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "bisa, boleh"
   },
   {
     "character": "役",
@@ -4498,7 +4620,8 @@
       "役者",
       "役所",
       "役人"
-    ]
+    ],
+    "meaning_id": "peran, tugas"
   },
   {
     "character": "構",
@@ -4533,7 +4656,8 @@
       "機構",
       "構想",
       "構える"
-    ]
+    ],
+    "meaning_id": "susunan, membangun"
   },
   {
     "character": "割",
@@ -4570,7 +4694,8 @@
       "割と",
       "割引",
       "時間割"
-    ]
+    ],
+    "meaning_id": "membagi, persentase"
   },
   {
     "character": "身",
@@ -4601,7 +4726,8 @@
       "刺身",
       "心身"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "seseorang, orang"
   },
   {
     "character": "費",
@@ -4634,7 +4760,8 @@
       "出費",
       "浪費",
       "光熱費"
-    ]
+    ],
+    "meaning_id": "biaya, menghabiskan"
   },
   {
     "character": "付",
@@ -4682,7 +4809,8 @@
       "気付く",
       "付ける",
       "追い付く"
-    ]
+    ],
+    "meaning_id": "menempel, melekatkan"
   },
   {
     "character": "由",
@@ -4710,7 +4838,8 @@
       "理由",
       "経由",
       "不自由"
-    ]
+    ],
+    "meaning_id": "sebab, asal"
   },
   {
     "character": "説",
@@ -4746,7 +4875,8 @@
       "社説",
       "概説",
       "学説"
-    ]
+    ],
+    "meaning_id": "pendapat, menjelaskan"
   },
   {
     "character": "難",
@@ -4787,7 +4917,8 @@
       "難",
       "難い",
       "遭難"
-    ]
+    ],
+    "meaning_id": "sulit"
   },
   {
     "character": "優",
@@ -4827,7 +4958,8 @@
       "優れる",
       "優",
       "優位"
-    ]
+    ],
+    "meaning_id": "unggul, lembut"
   },
   {
     "character": "夫",
@@ -4864,7 +4996,8 @@
       "夫人",
       "工夫",
       "夫妻"
-    ]
+    ],
+    "meaning_id": "suami, pria"
   },
   {
     "character": "収",
@@ -4901,7 +5034,8 @@
       "回収",
       "収益",
       "収支"
-    ]
+    ],
+    "meaning_id": "menerima, mengumpulkan"
   },
   {
     "character": "断",
@@ -4940,7 +5074,8 @@
       "断定",
       "油断",
       "決断"
-    ]
+    ],
+    "meaning_id": "memutuskan, menolak"
   },
   {
     "character": "石",
@@ -4978,7 +5113,8 @@
       "磁石",
       "化石",
       "岩石"
-    ]
+    ],
+    "meaning_id": "batu"
   },
   {
     "character": "違",
@@ -5012,7 +5148,8 @@
       "違いない",
       "相違",
       "勘違い"
-    ]
+    ],
+    "meaning_id": "berbeda, salah"
   },
   {
     "character": "消",
@@ -5045,7 +5182,8 @@
       "消化",
       "消毒",
       "消耗"
-    ]
+    ],
+    "meaning_id": "menghilang, memadamkan"
   },
   {
     "character": "神",
@@ -5089,7 +5227,8 @@
       "神話",
       "神聖",
       "神殿"
-    ]
+    ],
+    "meaning_id": "dewa, roh"
   },
   {
     "character": "番",
@@ -5122,7 +5261,8 @@
       "当番",
       "番地",
       "留守番"
-    ]
+    ],
+    "meaning_id": "giliran, nomor"
   },
   {
     "character": "規",
@@ -5155,7 +5295,8 @@
       "規格",
       "規制",
       "規定"
-    ]
+    ],
+    "meaning_id": "aturan, standar"
   },
   {
     "character": "術",
@@ -5188,7 +5329,8 @@
       "学術",
       "戦術",
       "美術"
-    ]
+    ],
+    "meaning_id": "seni, teknik"
   },
   {
     "character": "備",
@@ -5224,7 +5366,8 @@
       "予備",
       "軍備",
       "守備"
-    ]
+    ],
+    "meaning_id": "menyiapkan, melengkapi"
   },
   {
     "character": "宅",
@@ -5259,7 +5402,8 @@
       "住宅",
       "社宅",
       "邸宅"
-    ]
+    ],
+    "meaning_id": "rumah"
   },
   {
     "character": "害",
@@ -5286,7 +5430,8 @@
       "利害",
       "危害",
       "災害"
-    ]
+    ],
+    "meaning_id": "bahaya, merugikan"
   },
   {
     "character": "配",
@@ -5317,7 +5462,8 @@
       "手配",
       "配給",
       "配置"
-    ]
+    ],
+    "meaning_id": "membagikan, mengatur"
   },
   {
     "character": "警",
@@ -5344,7 +5490,8 @@
       "警備",
       "警戒",
       "警部"
-    ]
+    ],
+    "meaning_id": "memperingatkan"
   },
   {
     "character": "育",
@@ -5381,7 +5528,8 @@
       "育成",
       "飼育",
       "生育"
-    ]
+    ],
+    "meaning_id": "membesarkan, tumbuh"
   },
   {
     "character": "席",
@@ -5410,7 +5558,8 @@
       "座席",
       "客席",
       "着席"
-    ]
+    ],
+    "meaning_id": "tempat duduk"
   },
   {
     "character": "訪",
@@ -5441,7 +5590,8 @@
       "訪ねる",
       "訪問",
       "訪れる"
-    ]
+    ],
+    "meaning_id": "mengunjungi"
   },
   {
     "character": "乗",
@@ -5482,7 +5632,8 @@
       "乗車",
       "乗換",
       "乗っ取る"
-    ]
+    ],
+    "meaning_id": "naik, menumpang"
   },
   {
     "character": "残",
@@ -5516,7 +5667,8 @@
       "残金",
       "残酷",
       "残高"
-    ]
+    ],
+    "meaning_id": "sisa, tertinggal"
   },
   {
     "character": "想",
@@ -5548,7 +5700,8 @@
       "空想",
       "発想",
       "愛想"
-    ]
+    ],
+    "meaning_id": "gagasan, membayangkan"
   },
   {
     "character": "声",
@@ -5573,7 +5726,8 @@
       "声",
       "歓声",
       "声明"
-    ]
+    ],
+    "meaning_id": "suara"
   },
   {
     "character": "念",
@@ -5603,7 +5757,8 @@
       "念",
       "概念",
       "無念"
-    ]
+    ],
+    "meaning_id": "pikiran, hasrat"
   },
   {
     "character": "助",
@@ -5636,7 +5791,8 @@
       "助かる",
       "助",
       "助言"
-    ]
+    ],
+    "meaning_id": "menolong"
   },
   {
     "character": "労",
@@ -5672,7 +5828,8 @@
       "勤労",
       "疲労",
       "労力"
-    ]
+    ],
+    "meaning_id": "bekerja keras, jerih payah"
   },
   {
     "character": "例",
@@ -5703,7 +5860,8 @@
       "慣例",
       "前例",
       "比例"
-    ]
+    ],
+    "meaning_id": "contoh"
   },
   {
     "character": "然",
@@ -5739,7 +5897,8 @@
       "依然",
       "公然",
       "然も"
-    ]
+    ],
+    "meaning_id": "demikian, begitu"
   },
   {
     "character": "限",
@@ -5771,7 +5930,8 @@
       "無限",
       "局限",
       "権限"
-    ]
+    ],
+    "meaning_id": "batas, membatasi"
   },
   {
     "character": "追",
@@ -5806,7 +5966,8 @@
       "追及",
       "追跡",
       "追放"
-    ]
+    ],
+    "meaning_id": "mengejar"
   },
   {
     "character": "商",
@@ -5839,7 +6000,8 @@
       "商社",
       "商店",
       "商"
-    ]
+    ],
+    "meaning_id": "dagang"
   },
   {
     "character": "葉",
@@ -5877,7 +6039,8 @@
       "紅葉",
       "言葉遣い",
       "落ち葉"
-    ]
+    ],
+    "meaning_id": "daun"
   },
   {
     "character": "伝",
@@ -5921,7 +6084,8 @@
       "伝記",
       "伝染",
       "伝わる"
-    ]
+    ],
+    "meaning_id": "menyampaikan, mewariskan"
   },
   {
     "character": "働",
@@ -5946,7 +6110,8 @@
       "働き",
       "労働",
       "共働き"
-    ]
+    ],
+    "meaning_id": "bekerja"
   },
   {
     "character": "形",
@@ -5983,7 +6148,8 @@
       "正方形",
       "長方形",
       "形容動詞"
-    ]
+    ],
+    "meaning_id": "bentuk"
   },
   {
     "character": "景",
@@ -6011,7 +6177,8 @@
       "風景",
       "背景",
       "不景気"
-    ]
+    ],
+    "meaning_id": "pemandangan"
   },
   {
     "character": "落",
@@ -6048,7 +6215,8 @@
       "落し物",
       "墜落",
       "転落"
-    ]
+    ],
+    "meaning_id": "jatuh"
   },
   {
     "character": "好",
@@ -6087,7 +6255,8 @@
       "好き嫌い",
       "好き好き",
       "好意"
-    ]
+    ],
+    "meaning_id": "suka"
   },
   {
     "character": "退",
@@ -6126,7 +6295,8 @@
       "後退",
       "辞退",
       "退化"
-    ]
+    ],
+    "meaning_id": "mundur, menarik diri"
   },
   {
     "character": "頭",
@@ -6166,7 +6336,8 @@
       "街頭",
       "口頭",
       "冒頭"
-    ]
+    ],
+    "meaning_id": "kepala"
   },
   {
     "character": "負",
@@ -6202,7 +6373,8 @@
       "負債",
       "負傷",
       "負担"
-    ]
+    ],
+    "meaning_id": "kalah, memikul"
   },
   {
     "character": "渡",
@@ -6243,7 +6415,8 @@
       "橋渡し",
       "見渡す",
       "渡り鳥"
-    ]
+    ],
+    "meaning_id": "menyeberang, menyerahkan"
   },
   {
     "character": "失",
@@ -6276,7 +6449,8 @@
       "失恋",
       "失格",
       "失調"
-    ]
+    ],
+    "meaning_id": "kehilangan, kesalahan"
   },
   {
     "character": "差",
@@ -6310,7 +6484,8 @@
       "交差",
       "日差し",
       "物差し"
-    ]
+    ],
+    "meaning_id": "perbedaan, selisih"
   },
   {
     "character": "末",
@@ -6345,7 +6520,8 @@
       "始末",
       "粉末",
       "末期"
-    ]
+    ],
+    "meaning_id": "ujung, akhir"
   },
   {
     "character": "守",
@@ -6385,7 +6561,8 @@
       "守衛",
       "守備",
       "保守"
-    ]
+    ],
+    "meaning_id": "menjaga, melindungi"
   },
   {
     "character": "若",
@@ -6425,7 +6602,8 @@
       "若々しい",
       "若干",
       "若しくは"
-    ]
+    ],
+    "meaning_id": "muda, jika"
   },
   {
     "character": "種",
@@ -6463,7 +6641,8 @@
       "各種",
       "種々",
       "品種"
-    ]
+    ],
+    "meaning_id": "jenis, benih"
   },
   {
     "character": "美",
@@ -6499,7 +6678,8 @@
       "華美",
       "賛美",
       "美術"
-    ]
+    ],
+    "meaning_id": "indah"
   },
   {
     "character": "命",
@@ -6533,7 +6713,8 @@
       "寿命",
       "人命",
       "命ずる"
-    ]
+    ],
+    "meaning_id": "nyawa, perintah"
   },
   {
     "character": "福",
@@ -6566,7 +6747,8 @@
       "幸福",
       "福",
       "福祉"
-    ]
+    ],
+    "meaning_id": "keberuntungan, berkah"
   },
   {
     "character": "望",
@@ -6605,7 +6787,8 @@
       "志望",
       "絶望",
       "待望"
-    ]
+    ],
+    "meaning_id": "harapan, bulan purnama"
   },
   {
     "character": "非",
@@ -6634,7 +6817,8 @@
       "非",
       "非行",
       "非難"
-    ]
+    ],
+    "meaning_id": "bukan, salah"
   },
   {
     "character": "観",
@@ -6667,7 +6851,8 @@
       "観",
       "外観",
       "観衆"
-    ]
+    ],
+    "meaning_id": "memandang, pandangan"
   },
   {
     "character": "察",
@@ -6694,7 +6879,8 @@
       "診察",
       "視察",
       "察する"
-    ]
+    ],
+    "meaning_id": "menduga, memahami"
   },
   {
     "character": "段",
@@ -6721,7 +6907,8 @@
       "普段",
       "段階",
       "一段と"
-    ]
+    ],
+    "meaning_id": "tingkat, tahap"
   },
   {
     "character": "横",
@@ -6751,7 +6938,8 @@
       "横断",
       "横切る",
       "横綱"
-    ]
+    ],
+    "meaning_id": "samping, lintang"
   },
   {
     "character": "深",
@@ -6785,7 +6973,8 @@
       "深める",
       "欲深い",
       "情け深い"
-    ]
+    ],
+    "meaning_id": "dalam"
   },
   {
     "character": "申",
@@ -6818,7 +7007,8 @@
       "申し訳ない",
       "申告",
       "申出"
-    ]
+    ],
+    "meaning_id": "mengatakan, menyatakan"
   },
   {
     "character": "様",
@@ -6852,7 +7042,8 @@
       "様子",
       "神様",
       "有様"
-    ]
+    ],
+    "meaning_id": "cara, tuan/nyonya"
   },
   {
     "character": "財",
@@ -6883,7 +7074,8 @@
       "財源",
       "財政",
       "文化財"
-    ]
+    ],
+    "meaning_id": "harta, kekayaan"
   },
   {
     "character": "港",
@@ -6905,7 +7097,8 @@
     "words": [
       "港",
       "空港"
-    ]
+    ],
+    "meaning_id": "pelabuhan"
   },
   {
     "character": "識",
@@ -6938,7 +7131,8 @@
       "標識",
       "認識",
       "良識"
-    ]
+    ],
+    "meaning_id": "mengenali, pengetahuan"
   },
   {
     "character": "呼",
@@ -6969,7 +7163,8 @@
       "呼び掛ける",
       "嗚呼",
       "呼び止める"
-    ]
+    ],
+    "meaning_id": "memanggil"
   },
   {
     "character": "達",
@@ -7009,7 +7204,8 @@
       "速達",
       "達者",
       "達成"
-    ]
+    ],
+    "meaning_id": "mencapai, jamak orang"
   },
   {
     "character": "良",
@@ -7051,7 +7247,8 @@
       "良識",
       "良質",
       "良心"
-    ]
+    ],
+    "meaning_id": "baik"
   },
   {
     "character": "候",
@@ -7078,7 +7275,8 @@
       "気候",
       "候補",
       "天候"
-    ]
+    ],
+    "meaning_id": "cuaca, musim"
   },
   {
     "character": "程",
@@ -7115,7 +7313,8 @@
       "日程",
       "方程式",
       "中程"
-    ]
+    ],
+    "meaning_id": "kadar, batas"
   },
   {
     "character": "満",
@@ -7155,7 +7354,8 @@
       "未満",
       "円満",
       "満月"
-    ]
+    ],
+    "meaning_id": "penuh"
   },
   {
     "character": "敗",
@@ -7182,7 +7382,8 @@
       "一敗",
       "敗戦",
       "腐敗"
-    ]
+    ],
+    "meaning_id": "kalah, gagal"
   },
   {
     "character": "値",
@@ -7213,7 +7414,8 @@
       "値する",
       "値打ち",
       "値引き"
-    ]
+    ],
+    "meaning_id": "harga, nilai"
   },
   {
     "character": "突",
@@ -7248,7 +7450,8 @@
       "突き当たり",
       "突き当たる",
       "突如"
-    ]
+    ],
+    "meaning_id": "menusuk, menonjol"
   },
   {
     "character": "光",
@@ -7287,7 +7490,8 @@
       "光線",
       "蛍光灯",
       "稲光"
-    ]
+    ],
+    "meaning_id": "cahaya"
   },
   {
     "character": "路",
@@ -7320,7 +7524,8 @@
       "海路",
       "経路",
       "進路"
-    ]
+    ],
+    "meaning_id": "jalan, rute"
   },
   {
     "character": "科",
@@ -7351,7 +7556,8 @@
       "内科",
       "理科",
       "自然科学"
-    ]
+    ],
+    "meaning_id": "jurusan, mata pelajaran"
   },
   {
     "character": "積",
@@ -7396,7 +7602,8 @@
       "容積",
       "蓄積",
       "見積り"
-    ]
+    ],
+    "meaning_id": "menumpuk, volume"
   },
   {
     "character": "他",
@@ -7423,7 +7630,8 @@
       "他意",
       "他方",
       "他動詞"
-    ]
+    ],
+    "meaning_id": "lain"
   },
   {
     "character": "処",
@@ -7457,7 +7665,8 @@
       "処罰",
       "処分",
       "対処"
-    ]
+    ],
+    "meaning_id": "menangani, tempat"
   },
   {
     "character": "太",
@@ -7490,7 +7699,8 @@
       "太る",
       "太陽",
       "太鼓"
-    ]
+    ],
+    "meaning_id": "gemuk, tebal"
   },
   {
     "character": "客",
@@ -7519,7 +7729,8 @@
       "客間",
       "客観",
       "旅客"
-    ]
+    ],
+    "meaning_id": "tamu, pelanggan"
   },
   {
     "character": "否",
@@ -7549,7 +7760,8 @@
       "否定",
       "拒否",
       "否決"
-    ]
+    ],
+    "meaning_id": "tidak, menolak"
   },
   {
     "character": "師",
@@ -7590,7 +7802,8 @@
       "講師",
       "漁師",
       "牧師"
-    ]
+    ],
+    "meaning_id": "guru, ahli"
   },
   {
     "character": "登",
@@ -7627,7 +7840,8 @@
       "登場",
       "登校",
       "登録"
-    ]
+    ],
+    "meaning_id": "mendaki"
   },
   {
     "character": "易",
@@ -7661,7 +7875,8 @@
       "交易",
       "辟易",
       "易い"
-    ]
+    ],
+    "meaning_id": "mudah, perdagangan"
   },
   {
     "character": "速",
@@ -7696,7 +7911,8 @@
       "早速",
       "時速",
       "速達"
-    ]
+    ],
+    "meaning_id": "cepat"
   },
   {
     "character": "存",
@@ -7736,7 +7952,8 @@
       "存ずる",
       "依存",
       "共存"
-    ]
+    ],
+    "meaning_id": "ada, mengira"
   },
   {
     "character": "飛",
@@ -7772,7 +7989,8 @@
       "飛び出す",
       "飛び込む",
       "蹴飛ばす"
-    ]
+    ],
+    "meaning_id": "terbang"
   },
   {
     "character": "殺",
@@ -7808,7 +8026,8 @@
       "自殺",
       "暗殺",
       "殺人"
-    ]
+    ],
+    "meaning_id": "membunuh"
   },
   {
     "character": "号",
@@ -7841,7 +8060,8 @@
       "符号",
       "号",
       "年号"
-    ]
+    ],
+    "meaning_id": "nomor, sebutan"
   },
   {
     "character": "単",
@@ -7872,7 +8092,8 @@
       "単なる",
       "単数",
       "単"
-    ]
+    ],
+    "meaning_id": "tunggal, sederhana"
   },
   {
     "character": "座",
@@ -7904,7 +8125,8 @@
       "星座",
       "座談会",
       "即座に"
-    ]
+    ],
+    "meaning_id": "duduk, tempat duduk"
   },
   {
     "character": "破",
@@ -7940,7 +8162,8 @@
       "突破",
       "破壊",
       "破棄"
-    ]
+    ],
+    "meaning_id": "merobek, merusak"
   },
   {
     "character": "除",
@@ -7975,7 +8198,8 @@
       "除外",
       "排除",
       "免除"
-    ]
+    ],
+    "meaning_id": "menghapus, mengecualikan"
   },
   {
     "character": "完",
@@ -7999,7 +8223,8 @@
       "完全",
       "完了",
       "完璧"
-    ]
+    ],
+    "meaning_id": "sempurna, selesai"
   },
   {
     "character": "降",
@@ -8040,7 +8265,8 @@
       "下降",
       "降水",
       "降伏"
-    ]
+    ],
+    "meaning_id": "turun, jatuh"
   },
   {
     "character": "責",
@@ -8065,7 +8291,8 @@
       "責任",
       "責める",
       "責務"
-    ]
+    ],
+    "meaning_id": "menyalahkan, tanggung jawab"
   },
   {
     "character": "捕",
@@ -8100,7 +8327,8 @@
       "捕獲",
       "捕鯨",
       "捕吏"
-    ]
+    ],
+    "meaning_id": "menangkap"
   },
   {
     "character": "危",
@@ -8130,7 +8358,8 @@
       "危害",
       "危機",
       "危ぶむ"
-    ]
+    ],
+    "meaning_id": "berbahaya"
   },
   {
     "character": "給",
@@ -8168,7 +8397,8 @@
       "給仕",
       "給食",
       "給う"
-    ]
+    ],
+    "meaning_id": "gaji, memberi"
   },
   {
     "character": "苦",
@@ -8206,7 +8436,8 @@
       "苦しむ",
       "苦情",
       "苦心"
-    ]
+    ],
+    "meaning_id": "pahit, penderitaan"
   },
   {
     "character": "迎",
@@ -8236,7 +8467,8 @@
       "迎え",
       "出迎え",
       "出迎える"
-    ]
+    ],
+    "meaning_id": "menyambut, menjemput"
   },
   {
     "character": "園",
@@ -8270,7 +8502,8 @@
       "幼稚園",
       "園",
       "田園"
-    ]
+    ],
+    "meaning_id": "taman, kebun"
   },
   {
     "character": "具",
@@ -8307,7 +8540,8 @@
       "絵の具",
       "文房具",
       "雨具"
-    ]
+    ],
+    "meaning_id": "perkakas, alat"
   },
   {
     "character": "辞",
@@ -8339,7 +8573,8 @@
       "辞退",
       "世辞",
       "お世辞"
-    ]
+    ],
+    "meaning_id": "mengundurkan diri, kata"
   },
   {
     "character": "因",
@@ -8369,7 +8604,8 @@
     "words": [
       "原因",
       "要因"
-    ]
+    ],
+    "meaning_id": "sebab"
   },
   {
     "character": "馬",
@@ -8402,7 +8638,8 @@
       "馬鹿",
       "競馬",
       "馬鹿馬鹿しい"
-    ]
+    ],
+    "meaning_id": "kuda"
   },
   {
     "character": "愛",
@@ -8445,7 +8682,8 @@
       "愛想",
       "愛憎",
       "恋愛"
-    ]
+    ],
+    "meaning_id": "cinta"
   },
   {
     "character": "富",
@@ -8478,7 +8716,8 @@
       "富",
       "富む",
       "富豪"
-    ]
+    ],
+    "meaning_id": "kekayaan, kaya"
   },
   {
     "character": "彼",
@@ -8508,7 +8747,8 @@
       "彼",
       "彼女",
       "彼ら"
-    ]
+    ],
+    "meaning_id": "dia, itu"
   },
   {
     "character": "未",
@@ -8546,7 +8786,8 @@
       "未婚",
       "未熟",
       "未知"
-    ]
+    ],
+    "meaning_id": "belum"
   },
   {
     "character": "舞",
@@ -8578,7 +8819,8 @@
       "見舞う",
       "仕舞",
       "舞う"
-    ]
+    ],
+    "meaning_id": "menari"
   },
   {
     "character": "亡",
@@ -8611,7 +8853,8 @@
       "亡くす",
       "逃亡",
       "滅亡"
-    ]
+    ],
+    "meaning_id": "meninggal, hilang"
   },
   {
     "character": "冷",
@@ -8648,7 +8891,8 @@
       "冷凍",
       "冷ます",
       "冷める"
-    ]
+    ],
+    "meaning_id": "dingin"
   },
   {
     "character": "適",
@@ -8680,7 +8924,8 @@
       "適する",
       "適確",
       "適応"
-    ]
+    ],
+    "meaning_id": "cocok"
   },
   {
     "character": "婦",
@@ -8711,7 +8956,8 @@
       "夫婦",
       "婦人",
       "産婦人科"
-    ]
+    ],
+    "meaning_id": "wanita, istri"
   },
   {
     "character": "寄",
@@ -8752,7 +8998,8 @@
       "寄せる",
       "寄贈",
       "寄与"
-    ]
+    ],
+    "meaning_id": "mendekat, mampir"
   },
   {
     "character": "込",
@@ -8790,7 +9037,8 @@
       "溶け込む",
       "飛び込む",
       "払い込む"
-    ]
+    ],
+    "meaning_id": "padat, masuk"
   },
   {
     "character": "顔",
@@ -8813,7 +9061,8 @@
     "words": [
       "笑顔",
       "顔付き"
-    ]
+    ],
+    "meaning_id": "wajah"
   },
   {
     "character": "類",
@@ -8845,7 +9094,8 @@
       "類",
       "衣類",
       "類似"
-    ]
+    ],
+    "meaning_id": "jenis"
   },
   {
     "character": "余",
@@ -8883,7 +9133,8 @@
       "余暇",
       "余興",
       "余地"
-    ]
+    ],
+    "meaning_id": "sisa, lebih"
   },
   {
     "character": "王",
@@ -8915,7 +9166,8 @@
       "女王",
       "王女",
       "国王"
-    ]
+    ],
+    "meaning_id": "raja"
   },
   {
     "character": "返",
@@ -8949,7 +9201,8 @@
       "ひっくり返す",
       "引っ繰り返る",
       "返る"
-    ]
+    ],
+    "meaning_id": "mengembalikan, membalas"
   },
   {
     "character": "妻",
@@ -8976,7 +9229,8 @@
     "words": [
       "妻",
       "夫妻"
-    ]
+    ],
+    "meaning_id": "istri"
   },
   {
     "character": "背",
@@ -9013,7 +9267,8 @@
       "背く",
       "背景",
       "背後"
-    ]
+    ],
+    "meaning_id": "punggung, tinggi badan"
   },
   {
     "character": "熱",
@@ -9048,7 +9303,8 @@
       "熱する",
       "情熱",
       "熱意"
-    ]
+    ],
+    "meaning_id": "panas, demam"
   },
   {
     "character": "宿",
@@ -9088,7 +9344,8 @@
       "宿泊",
       "宿命",
       "民宿"
-    ]
+    ],
+    "meaning_id": "penginapan, menginap"
   },
   {
     "character": "薬",
@@ -9121,7 +9378,8 @@
       "薬缶",
       "薬品",
       "薬局"
-    ]
+    ],
+    "meaning_id": "obat"
   },
   {
     "character": "険",
@@ -9149,7 +9407,8 @@
       "冒険",
       "険しい",
       "保険"
-    ]
+    ],
+    "meaning_id": "curam, berbahaya"
   },
   {
     "character": "頼",
@@ -9182,7 +9441,8 @@
       "頼る",
       "頼もしい",
       "頼み"
-    ]
+    ],
+    "meaning_id": "mengandalkan, meminta"
   },
   {
     "character": "覚",
@@ -9217,7 +9477,8 @@
       "目覚し",
       "覚え",
       "錯覚"
-    ]
+    ],
+    "meaning_id": "mengingat, menyadari"
   },
   {
     "character": "船",
@@ -9249,7 +9510,8 @@
       "汽船",
       "漁船",
       "船舶"
-    ]
+    ],
+    "meaning_id": "kapal"
   },
   {
     "character": "途",
@@ -9278,7 +9540,8 @@
       "前途",
       "途上",
       "途絶える"
-    ]
+    ],
+    "meaning_id": "jalan, rute"
   },
   {
     "character": "許",
@@ -9305,7 +9568,8 @@
       "許す",
       "許容",
       "特許"
-    ]
+    ],
+    "meaning_id": "mengizinkan"
   },
   {
     "character": "抜",
@@ -9346,7 +9610,8 @@
       "海抜",
       "抜かす",
       "抜け出す"
-    ]
+    ],
+    "meaning_id": "mencabut, melewati"
   },
   {
     "character": "便",
@@ -9380,7 +9645,8 @@
       "郵便",
       "小便",
       "便箋"
-    ]
+    ],
+    "meaning_id": "kemudahan, pos"
   },
   {
     "character": "留",
@@ -9419,7 +9685,8 @@
       "書留",
       "留まる",
       "留守番"
-    ]
+    ],
+    "meaning_id": "menahan, berhenti"
   },
   {
     "character": "罪",
@@ -9446,7 +9713,8 @@
     "words": [
       "罪",
       "犯罪"
-    ]
+    ],
+    "meaning_id": "dosa, kejahatan"
   },
   {
     "character": "努",
@@ -9471,7 +9739,8 @@
       "努力",
       "努める",
       "努めて"
-    ]
+    ],
+    "meaning_id": "berusaha keras"
   },
   {
     "character": "精",
@@ -9508,7 +9777,8 @@
       "精々",
       "精巧",
       "精密"
-    ]
+    ],
+    "meaning_id": "murni, roh"
   },
   {
     "character": "散",
@@ -9549,7 +9819,8 @@
       "散らかる",
       "拡散",
       "分散"
-    ]
+    ],
+    "meaning_id": "berhamburan, menyebar"
   },
   {
     "character": "静",
@@ -9582,7 +9853,8 @@
       "安静",
       "静止",
       "静的"
-    ]
+    ],
+    "meaning_id": "tenang"
   },
   {
     "character": "婚",
@@ -9606,7 +9878,8 @@
       "既婚",
       "新婚",
       "未婚"
-    ]
+    ],
+    "meaning_id": "pernikahan"
   },
   {
     "character": "喜",
@@ -9638,7 +9911,8 @@
       "喜ぶ",
       "喜び",
       "喜劇"
-    ]
+    ],
+    "meaning_id": "gembira"
   },
   {
     "character": "浮",
@@ -9671,7 +9945,8 @@
       "浮かべる",
       "浮気",
       "浮力"
-    ]
+    ],
+    "meaning_id": "mengapung"
   },
   {
     "character": "絶",
@@ -9710,7 +9985,8 @@
       "絶版",
       "絶望",
       "絶つ"
-    ]
+    ],
+    "meaning_id": "memutus, putus"
   },
   {
     "character": "幸",
@@ -9751,7 +10027,8 @@
       "幸い",
       "幸せ",
       "不幸"
-    ]
+    ],
+    "meaning_id": "bahagia"
   },
   {
     "character": "押",
@@ -9795,7 +10072,8 @@
       "押える",
       "押し込む",
       "押し寄せる"
-    ]
+    ],
+    "meaning_id": "mendorong, menekan"
   },
   {
     "character": "倒",
@@ -9829,7 +10107,8 @@
       "面倒",
       "面倒臭い",
       "倒産"
-    ]
+    ],
+    "meaning_id": "roboh, menjatuhkan"
   },
   {
     "character": "等",
@@ -9868,7 +10147,8 @@
       "等分",
       "等",
       "対等"
-    ]
+    ],
+    "meaning_id": "dan sebagainya, setara"
   },
   {
     "character": "老",
@@ -9901,7 +10181,8 @@
       "老衰",
       "老いる",
       "老ける"
-    ]
+    ],
+    "meaning_id": "tua"
   },
   {
     "character": "曲",
@@ -9943,7 +10224,8 @@
       "曲",
       "婉曲",
       "戯曲"
-    ]
+    ],
+    "meaning_id": "melengkung, lagu"
   },
   {
     "character": "払",
@@ -9980,7 +10262,8 @@
       "払い込む",
       "払い戻す",
       "酔っ払い"
-    ]
+    ],
+    "meaning_id": "membayar, menyingkirkan"
   },
   {
     "character": "庭",
@@ -10008,7 +10291,8 @@
       "庭",
       "家庭",
       "校庭"
-    ]
+    ],
+    "meaning_id": "halaman"
   },
   {
     "character": "徒",
@@ -10044,7 +10328,8 @@
     "words": [
       "生徒",
       "徒歩"
-    ]
+    ],
+    "meaning_id": "pengikut, berjalan kaki"
   },
   {
     "character": "勤",
@@ -10078,7 +10363,8 @@
       "勤務",
       "勤労",
       "転勤"
-    ]
+    ],
+    "meaning_id": "bekerja, rajin"
   },
   {
     "character": "遅",
@@ -10113,7 +10399,8 @@
       "遅らす",
       "手遅れ",
       "遅くとも"
-    ]
+    ],
+    "meaning_id": "lambat, terlambat"
   },
   {
     "character": "居",
@@ -10152,7 +10439,8 @@
       "隠居",
       "居住",
       "皇居"
-    ]
+    ],
+    "meaning_id": "berada, tinggal"
   },
   {
     "character": "雑",
@@ -10182,7 +10470,8 @@
       "雑",
       "雑貨",
       "雑談"
-    ]
+    ],
+    "meaning_id": "campur, beragam"
   },
   {
     "character": "招",
@@ -10208,7 +10497,8 @@
       "招待",
       "招く",
       "招き"
-    ]
+    ],
+    "meaning_id": "mengundang"
   },
   {
     "character": "困",
@@ -10233,7 +10523,8 @@
       "困る",
       "困難",
       "貧困"
-    ]
+    ],
+    "meaning_id": "kesulitan"
   },
   {
     "character": "欠",
@@ -10265,7 +10556,8 @@
       "欠く",
       "欠乏",
       "不可欠"
-    ]
+    ],
+    "meaning_id": "kurang, kekurangan"
   },
   {
     "character": "更",
@@ -10303,7 +10595,8 @@
       "尚更",
       "夜更け",
       "夜更かし"
-    ]
+    ],
+    "meaning_id": "lebih lagi, memperbarui"
   },
   {
     "character": "刻",
@@ -10336,7 +10629,8 @@
       "刻む",
       "彫刻",
       "時刻表"
-    ]
+    ],
+    "meaning_id": "mengukir, memotong halus"
   },
   {
     "character": "賛",
@@ -10363,7 +10657,8 @@
     "words": [
       "賛成",
       "賛美"
-    ]
+    ],
+    "meaning_id": "setuju, memuji"
   },
   {
     "character": "抱",
@@ -10394,7 +10689,8 @@
       "抱える",
       "介抱",
       "辛抱"
-    ]
+    ],
+    "meaning_id": "memeluk"
   },
   {
     "character": "犯",
@@ -10421,7 +10717,8 @@
       "犯人",
       "防犯",
       "犯す"
-    ]
+    ],
+    "meaning_id": "melanggar, kejahatan"
   },
   {
     "character": "恐",
@@ -10453,7 +10750,8 @@
       "恐縮",
       "恐れ",
       "恐れ入る"
-    ]
+    ],
+    "meaning_id": "takut"
   },
   {
     "character": "息",
@@ -10486,7 +10784,8 @@
       "消息",
       "窒息",
       "一息"
-    ]
+    ],
+    "meaning_id": "napas"
   },
   {
     "character": "遠",
@@ -10522,7 +10821,8 @@
       "望遠鏡",
       "遠方",
       "遠回り"
-    ]
+    ],
+    "meaning_id": "jauh"
   },
   {
     "character": "戻",
@@ -10552,7 +10852,8 @@
       "戻す",
       "払い戻す",
       "取り戻す"
-    ]
+    ],
+    "meaning_id": "kembali"
   },
   {
     "character": "願",
@@ -10584,7 +10885,8 @@
       "願い",
       "願う",
       "願書"
-    ]
+    ],
+    "meaning_id": "memohon, harapan"
   },
   {
     "character": "絵",
@@ -10610,7 +10912,8 @@
       "絵画",
       "絵の具",
       "油絵"
-    ]
+    ],
+    "meaning_id": "lukisan"
   },
   {
     "character": "越",
@@ -10655,7 +10958,8 @@
       "引越し",
       "追い越す",
       "優越"
-    ]
+    ],
+    "meaning_id": "melampaui, melintasi"
   },
   {
     "character": "欲",
@@ -10687,7 +10991,8 @@
       "意欲",
       "欲望",
       "欲深い"
-    ]
+    ],
+    "meaning_id": "keinginan"
   },
   {
     "character": "痛",
@@ -10721,7 +11026,8 @@
       "痛感",
       "痛切",
       "痛める"
-    ]
+    ],
+    "meaning_id": "sakit"
   },
   {
     "character": "笑",
@@ -10751,7 +11057,8 @@
       "微笑む",
       "微笑",
       "あざ笑う"
-    ]
+    ],
+    "meaning_id": "tertawa"
   },
   {
     "character": "互",
@@ -10778,7 +11085,8 @@
       "お互い",
       "相互",
       "交互"
-    ]
+    ],
+    "meaning_id": "saling"
   },
   {
     "character": "束",
@@ -10813,7 +11121,8 @@
       "拘束",
       "束縛",
       "束の間"
-    ]
+    ],
+    "meaning_id": "ikatan, berkas"
   },
   {
     "character": "似",
@@ -10847,7 +11156,8 @@
       "真似る",
       "類似",
       "似通う"
-    ]
+    ],
+    "meaning_id": "mirip"
   },
   {
     "character": "列",
@@ -10881,7 +11191,8 @@
       "陳列",
       "配列",
       "並列"
-    ]
+    ],
+    "meaning_id": "barisan"
   },
   {
     "character": "探",
@@ -10907,7 +11218,8 @@
       "探す",
       "探る",
       "探検"
-    ]
+    ],
+    "meaning_id": "mencari"
   },
   {
     "character": "逃",
@@ -10942,7 +11254,8 @@
       "逃れる",
       "見逃す",
       "逃げ出す"
-    ]
+    ],
+    "meaning_id": "melarikan diri"
   },
   {
     "character": "遊",
@@ -10972,7 +11285,8 @@
       "遊び",
       "遊園地",
       "遊牧"
-    ]
+    ],
+    "meaning_id": "bermain"
   },
   {
     "character": "迷",
@@ -11000,7 +11314,8 @@
       "迷子",
       "迷惑",
       "迷信"
-    ]
+    ],
+    "meaning_id": "tersesat, bimbang"
   },
   {
     "character": "夢",
@@ -11027,7 +11342,8 @@
     "words": [
       "夢",
       "夢中"
-    ]
+    ],
+    "meaning_id": "mimpi"
   },
   {
     "character": "君",
@@ -11057,7 +11373,8 @@
       "君",
       "君主",
       "諸君"
-    ]
+    ],
+    "meaning_id": "tuan, kamu"
   },
   {
     "character": "閉",
@@ -11091,7 +11408,8 @@
       "閉会",
       "閉口",
       "閉鎖"
-    ]
+    ],
+    "meaning_id": "menutup"
   },
   {
     "character": "緒",
@@ -11124,7 +11442,8 @@
     "words": [
       "一緒",
       "情緒"
-    ]
+    ],
+    "meaning_id": "awal, benang"
   },
   {
     "character": "折",
@@ -11165,7 +11484,8 @@
       "折衷",
       "時折",
       "折り返す"
-    ]
+    ],
+    "meaning_id": "melipat, mematahkan"
   },
   {
     "character": "草",
@@ -11198,7 +11518,8 @@
     "words": [
       "草",
       "草履"
-    ]
+    ],
+    "meaning_id": "rumput"
   },
   {
     "character": "暮",
@@ -11234,7 +11555,8 @@
       "暮らし",
       "暮らす",
       "夕暮れ"
-    ]
+    ],
+    "meaning_id": "senja, hidup"
   },
   {
     "character": "酒",
@@ -11264,7 +11586,8 @@
       "お酒",
       "酒",
       "酒場"
-    ]
+    ],
+    "meaning_id": "minuman keras, sake"
   },
   {
     "character": "悲",
@@ -11294,7 +11617,8 @@
       "悲観",
       "悲惨",
       "悲鳴"
-    ]
+    ],
+    "meaning_id": "sedih"
   },
   {
     "character": "晴",
@@ -11327,7 +11651,8 @@
       "快晴",
       "晴天",
       "見晴らし"
-    ]
+    ],
+    "meaning_id": "cerah"
   },
   {
     "character": "掛",
@@ -11375,7 +11700,8 @@
       "腰掛ける",
       "追い掛ける",
       "通り掛かる"
-    ]
+    ],
+    "meaning_id": "menggantung"
   },
   {
     "character": "到",
@@ -11402,7 +11728,8 @@
       "到着",
       "到達",
       "到底"
-    ]
+    ],
+    "meaning_id": "tiba"
   },
   {
     "character": "寝",
@@ -11438,7 +11765,8 @@
       "寝間着",
       "朝寝坊",
       "寝かせる"
-    ]
+    ],
+    "meaning_id": "tidur"
   },
   {
     "character": "暗",
@@ -11472,7 +11800,8 @@
       "暗殺",
       "暗算",
       "暗示"
-    ]
+    ],
+    "meaning_id": "gelap"
   },
   {
     "character": "盗",
@@ -11499,7 +11828,8 @@
       "強盗",
       "盗難",
       "盗み"
-    ]
+    ],
+    "meaning_id": "mencuri"
   },
   {
     "character": "吸",
@@ -11525,7 +11855,8 @@
       "吸う",
       "吸収",
       "呼吸"
-    ]
+    ],
+    "meaning_id": "menghisap"
   },
   {
     "character": "陽",
@@ -11561,7 +11892,8 @@
     "words": [
       "太陽",
       "陽気"
-    ]
+    ],
+    "meaning_id": "matahari, yang"
   },
   {
     "character": "御",
@@ -11597,7 +11929,8 @@
       "御中",
       "御免",
       "御覧"
-    ]
+    ],
+    "meaning_id": "hormat, mengendalikan"
   },
   {
     "character": "歯",
@@ -11627,7 +11960,8 @@
       "歯車",
       "歯磨き",
       "歯科"
-    ]
+    ],
+    "meaning_id": "gigi"
   },
   {
     "character": "忘",
@@ -11650,7 +11984,8 @@
       "忘れる",
       "忘れ物",
       "度忘れ"
-    ]
+    ],
+    "meaning_id": "lupa"
   },
   {
     "character": "雪",
@@ -11677,7 +12012,8 @@
       "雪",
       "吹雪",
       "雪崩"
-    ]
+    ],
+    "meaning_id": "salju"
   },
   {
     "character": "吹",
@@ -11707,7 +12043,8 @@
       "吹く",
       "吹雪",
       "吹奏"
-    ]
+    ],
+    "meaning_id": "meniup"
   },
   {
     "character": "娘",
@@ -11730,7 +12067,8 @@
     ],
     "words": [
       "娘"
-    ]
+    ],
+    "meaning_id": "putri, gadis"
   },
   {
     "character": "誤",
@@ -11760,7 +12098,8 @@
       "誤差",
       "錯誤",
       "誤魔化す"
-    ]
+    ],
+    "meaning_id": "salah, keliru"
   },
   {
     "character": "洗",
@@ -11792,7 +12131,8 @@
       "洗剤",
       "手洗い",
       "水洗"
-    ]
+    ],
+    "meaning_id": "mencuci"
   },
   {
     "character": "畑",
@@ -11822,7 +12162,8 @@
     "words": [
       "畑"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "ladang, kebun"
   },
   {
     "character": "慣",
@@ -11853,7 +12194,8 @@
       "慣用",
       "慣例",
       "慣れ"
-    ]
+    ],
+    "meaning_id": "terbiasa"
   },
   {
     "character": "礼",
@@ -11887,7 +12229,8 @@
       "礼",
       "礼儀",
       "無礼"
-    ]
+    ],
+    "meaning_id": "salam, sopan santun"
   },
   {
     "character": "窓",
@@ -11913,7 +12256,8 @@
     "words": [
       "窓",
       "窓口"
-    ]
+    ],
+    "meaning_id": "jendela"
   },
   {
     "character": "昔",
@@ -11937,7 +12281,8 @@
     ],
     "words": [
       "昔"
-    ]
+    ],
+    "meaning_id": "dahulu"
   },
   {
     "character": "貧",
@@ -11963,7 +12308,8 @@
       "貧困",
       "貧弱",
       "貧乏"
-    ]
+    ],
+    "meaning_id": "miskin"
   },
   {
     "character": "怒",
@@ -11988,7 +12334,8 @@
     "words": [
       "怒る",
       "怒り"
-    ]
+    ],
+    "meaning_id": "marah"
   },
   {
     "character": "泳",
@@ -12012,7 +12359,8 @@
       "水泳",
       "泳ぎ方",
       "泳ぎ"
-    ]
+    ],
+    "meaning_id": "berenang"
   },
   {
     "character": "祖",
@@ -12040,7 +12388,8 @@
       "祖母",
       "先祖",
       "祖先"
-    ]
+    ],
+    "meaning_id": "leluhur"
   },
   {
     "character": "杯",
@@ -12065,7 +12414,8 @@
     "words": [
       "乾杯",
       "杯"
-    ]
+    ],
+    "meaning_id": "cangkir, gelas"
   },
   {
     "character": "疲",
@@ -12092,7 +12442,8 @@
       "疲れる",
       "疲れ",
       "疲労"
-    ]
+    ],
+    "meaning_id": "lelah"
   },
   {
     "character": "皆",
@@ -12119,7 +12470,8 @@
     "words": [
       "皆さん",
       "皆"
-    ]
+    ],
+    "meaning_id": "semua"
   },
   {
     "character": "鳴",
@@ -12156,7 +12508,8 @@
       "鳴らす",
       "共鳴",
       "悲鳴"
-    ]
+    ],
+    "meaning_id": "berbunyi, berkicau"
   },
   {
     "character": "腹",
@@ -12183,7 +12536,8 @@
       "山腹",
       "中腹",
       "腹立ち"
-    ]
+    ],
+    "meaning_id": "perut"
   },
   {
     "character": "煙",
@@ -12214,7 +12568,8 @@
       "煙い",
       "煙る",
       "煙たい"
-    ]
+    ],
+    "meaning_id": "asap"
   },
   {
     "character": "眠",
@@ -12246,7 +12601,8 @@
       "居眠り",
       "冬眠",
       "眠たい"
-    ]
+    ],
+    "meaning_id": "tidur"
   },
   {
     "character": "怖",
@@ -12274,7 +12630,8 @@
     "words": [
       "怖い",
       "恐怖"
-    ]
+    ],
+    "meaning_id": "menakutkan, takut"
   },
   {
     "character": "耳",
@@ -12300,7 +12657,8 @@
       "耳",
       "初耳",
       "耳鼻科"
-    ]
+    ],
+    "meaning_id": "telinga"
   },
   {
     "character": "頂",
@@ -12329,7 +12687,8 @@
       "頂上",
       "頂点",
       "頂"
-    ]
+    ],
+    "meaning_id": "puncak, menerima"
   },
   {
     "character": "箱",
@@ -12354,7 +12713,8 @@
     ],
     "words": [
       "箱"
-    ]
+    ],
+    "meaning_id": "kotak"
   },
   {
     "character": "晩",
@@ -12377,7 +12737,8 @@
       "今晩",
       "毎晩",
       "晩御飯"
-    ]
+    ],
+    "meaning_id": "malam"
   },
   {
     "character": "寒",
@@ -12404,7 +12765,8 @@
       "寒い",
       "寒帯",
       "寒気"
-    ]
+    ],
+    "meaning_id": "dingin"
   },
   {
     "character": "髪",
@@ -12431,7 +12793,8 @@
       "髪",
       "髪の毛",
       "白髪"
-    ]
+    ],
+    "meaning_id": "rambut"
   },
   {
     "character": "忙",
@@ -12459,7 +12822,8 @@
     "words": [
       "忙しい",
       "多忙"
-    ]
+    ],
+    "meaning_id": "sibuk"
   },
   {
     "character": "才",
@@ -12481,7 +12845,8 @@
     "words": [
       "才能",
       "天才"
-    ]
+    ],
+    "meaning_id": "bakat, umur"
   },
   {
     "character": "粧",
@@ -12505,7 +12870,8 @@
     "words": [
       "化粧"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "kosmetik"
   },
   {
     "character": "靴",
@@ -12527,7 +12893,8 @@
     "words": [
       "靴",
       "靴下"
-    ]
+    ],
+    "meaning_id": "sepatu"
   },
   {
     "character": "恥",
@@ -12555,7 +12922,8 @@
       "恥",
       "恥じる",
       "恥じらう"
-    ]
+    ],
+    "meaning_id": "malu"
   },
   {
     "character": "偶",
@@ -12583,7 +12951,8 @@
       "偶然",
       "偶数",
       "配偶者"
-    ]
+    ],
+    "meaning_id": "kebetulan, genap"
   },
   {
     "character": "偉",
@@ -12613,7 +12982,8 @@
     "words": [
       "偉大",
       "偉い"
-    ]
+    ],
+    "meaning_id": "hebat, agung"
   },
   {
     "character": "尻",
@@ -12641,7 +13011,8 @@
     "words": [
       "尻"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "pantat, bokong"
   },
   {
     "character": "猫",
@@ -12662,7 +13033,8 @@
     ],
     "words": [
       "猫"
-    ]
+    ],
+    "meaning_id": "kucing"
   },
   {
     "character": "幾",
@@ -12695,7 +13067,8 @@
     "words": [
       "幾分",
       "幾多"
-    ]
+    ],
+    "meaning_id": "berapa"
   },
   {
     "character": "脇",
@@ -12722,7 +13095,8 @@
     "words": [
       "脇"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "ketiak, samping"
   },
   {
     "character": "鍋",
@@ -12746,7 +13120,8 @@
     "words": [
       "鍋"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "panci, wajan"
   },
   {
     "character": "袖",
@@ -12771,7 +13146,8 @@
     "words": [
       "袖"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "lengan baju"
   },
   {
     "character": "頃",
@@ -12806,7 +13182,8 @@
       "日頃",
       "一頃"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "waktu, sekitar"
   },
   {
     "character": "謎",
@@ -12834,7 +13211,8 @@
       "謎",
       "謎謎"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "teka-teki"
   },
   {
     "character": "挨",
@@ -12858,7 +13236,8 @@
     "words": [
       "挨拶"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "mendekat, menghampiri"
   },
   {
     "character": "餌",
@@ -12887,7 +13266,8 @@
     "words": [
       "餌"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "makanan, umpan"
   },
   {
     "character": "膝",
@@ -12910,7 +13290,8 @@
     "words": [
       "膝"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "lutut, pangkuan"
   },
   {
     "character": "諦",
@@ -12939,7 +13320,8 @@
       "諦める",
       "諦め"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "kebenaran, kejernihan"
   },
   {
     "character": "僅",
@@ -12962,7 +13344,8 @@
     "words": [
       "僅か"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "sedikit saja"
   },
   {
     "character": "戚",
@@ -12988,7 +13371,8 @@
     "words": [
       "親戚"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "berduka, kerabat"
   },
   {
     "character": "拶",
@@ -13011,7 +13395,8 @@
     "words": [
       "挨拶"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "mendesak, mendekat"
   },
   {
     "character": "溺",
@@ -13037,7 +13422,8 @@
     "words": [
       "溺れる"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "tenggelam, hanyut"
   },
   {
     "character": "籠",
@@ -13072,6 +13458,7 @@
     "words": [
       "籠"
     ],
-    "supplementary": true
+    "supplementary": true,
+    "meaning_id": "keranjang, mengabdikan diri"
   }
 ]
