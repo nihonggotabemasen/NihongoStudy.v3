@@ -43,6 +43,7 @@ INDONESIAN_UNCHANGED_TERMS = {"absurd"}
 # Kalimat sumber yang gagal diproses model diterjemahkan secara manual.
 INDONESIAN_SENTENCE_FALLBACKS = {
     "spiders spin webs.": "Laba-laba membuat jaring.",
+    "stick it out.": "Bertahanlah sampai akhir.",
 }
 # Fallback terverifikasi untuk token tunggal yang tidak dikenali model Argos.
 INDONESIAN_WORD_FALLBACKS = {
