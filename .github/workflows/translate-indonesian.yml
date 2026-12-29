@@ -34,4 +34,4 @@ jobs:
             git push
           fi
 
-# Re-run after Indonesian sentence fallback update.
+# Translation is intentionally strict: unchanged English requires a reviewed Indonesian fallback.
