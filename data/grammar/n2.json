@@ -2441,19 +2441,19 @@
         "ja": "傘を持っていない日に限って、雨が降るんだよね。",
         "furigana": "{傘|かさ}を{持|も}っていない{日|ひ}に{限|かぎ}って、{雨|あめ}が{降|ふ}るんだよね。",
         "en": "It always rains on exactly the days I don't have an umbrella.",
-        "id": "It always rains on exactly the days I don't have an umbrella."
+        "id": "Justru pada hari ketika saya tidak membawa payung, hujan selalu turun."
       },
       {
         "ja": "急いでいるときに限って、電車が遅れる。",
         "furigana": "{急|いそ}いでいるときに{限|かぎ}って、{電車|でんしゃ}が{遅|おく}れる。",
         "en": "The train is always late precisely when I'm in a hurry.",
-        "id": "The train is always late precisely when I'm in a hurry."
+        "id": "Kereta selalu terlambat tepat ketika saya sedang terburu-buru."
       },
       {
         "ja": "うちの子に限って、そんなことをするはずがない。",
         "furigana": "うちの{子|こ}に{限|かぎ}って、そんなことをするはずがない。",
         "en": "My child, of all people, would never do such a thing.",
-        "id": "My child, of all people, would never do such a thing."
+        "id": "Anak saya, dari semua orang, tidak mungkin melakukan hal seperti itu."
       }
     ],
     "tags": [
@@ -2461,9 +2461,9 @@
       "emphasis"
     ],
     "notes": "Two uses: (1) 'just when', complaining that bad luck strikes at the worst time; (2) with はずがない / ない, firm trust that a particular person wouldn't do something.",
-    "meaning_id": "justru pada saat; dari semua orang/waktu, ...",
-    "formation_id": "Noun + に限って",
-    "notes_id": "Two uses: (1) 'just when', complaining that bad luck strikes at the worst time; (2) with はずがない / ない, firm trust that a particular person wouldn't do something."
+    "meaning_id": "justru pada saat; dari semua waktu/orang; orang itu tidak mungkin",
+    "formation_id": "Nomina + に限って",
+    "notes_id": "Dua penggunaan: (1) 'justru pada saat itu', mengeluhkan nasib buruk yang datang pada waktu terburuk; (2) bersama はずがない / ない, menyatakan keyakinan kuat bahwa orang tertentu tidak mungkin melakukan sesuatu."
   },
   {
     "id": "ni-kagiri",
@@ -2478,19 +2478,19 @@
         "ja": "本日ご来店のお客様に限り、全商品を二割引きいたします。",
         "furigana": "{本日|ほんじつ}ご{来店|らいてん}のお{客様|きゃくさま}に{限|かぎ}り、{全|ぜん}{商品|しょうひん}を{二|に}{割|わり}{引|び}きいたします。",
         "en": "For customers visiting today only, all items are 20% off.",
-        "id": "For customers visiting today only, all items are 20% off."
+        "id": "Khusus pelanggan yang berkunjung hari ini, semua barang mendapat diskon 20%."
       },
       {
         "ja": "先着百名様に限り、記念品を差し上げます。",
         "furigana": "{先着|せんちゃく}{百|ひゃく}{名|めい}{様|さま}に{限|かぎ}り、{記念|きねん}{品|ひん}を{差|さ}し{上|あ}げます。",
         "en": "Commemorative gifts will be given to the first hundred people only.",
-        "id": "Commemorative gifts will be given to the first hundred people only."
+        "id": "Hadiah kenang-kenangan hanya diberikan kepada seratus orang pertama."
       },
       {
         "ja": "この駐車場は、住民に限り無料で利用できる。",
         "furigana": "この{駐車|ちゅうしゃ}{場|じょう}は、{住民|じゅうみん}に{限|かぎ}り{無料|むりょう}で{利用|りよう}できる。",
         "en": "Parking here is free for residents only.",
-        "id": "Parking here is free for residents only."
+        "id": "Parkir di sini gratis khusus untuk warga setempat."
       }
     ],
     "tags": [
@@ -2498,9 +2498,9 @@
       "formal"
     ],
     "notes": "Formal; typical of notices, ads and rules to state who or what a condition applies to.",
-    "meaning_id": "khusus untuk; terbatas pada",
-    "formation_id": "Noun + に限り",
-    "notes_id": "Formal; typical of notices, ads and rules to state who or what a condition applies to."
+    "meaning_id": "khusus; terbatas hanya untuk",
+    "formation_id": "Nomina + に限り",
+    "notes_id": "Bentuk formal yang umum digunakan dalam pengumuman, iklan, dan peraturan untuk menyatakan siapa atau apa yang dikenai suatu ketentuan."
   },
   {
     "id": "kagiri",
@@ -2514,19 +2514,19 @@
         "ja": "私の知るかぎり、彼が約束を破ったことは一度もない。",
         "furigana": "{私|わたし}の{知|し}るかぎり、{彼|かれ}が{約束|やくそく}を{破|やぶ}ったことは{一|いち}{度|ど}もない。",
         "en": "As far as I know, he has never once broken a promise.",
-        "id": "As far as I know, he has never once broken a promise."
+        "id": "Sejauh yang saya ketahui, dia tidak pernah sekalipun mengingkari janji."
       },
       {
         "ja": "体が動くかぎり、この仕事を続けたい。",
         "furigana": "{体|からだ}が{動|うご}くかぎり、この{仕事|しごと}を{続|つづ}けたい。",
         "en": "As long as my body keeps working, I want to continue this job.",
-        "id": "As long as my body keeps working, I want to continue this job."
+        "id": "Selama tubuh saya masih mampu, saya ingin terus melakukan pekerjaan ini."
       },
       {
         "ja": "できるかぎりのことはやったので、結果がどうなっても悔いはない。",
         "furigana": "できるかぎりのことはやったので、{結果|けっか}がどうなっても{悔|く}いはない。",
         "en": "I did everything I could, so whatever the result, I have no regrets.",
-        "id": "I did everything I could, so whatever the result, I have no regrets."
+        "id": "Saya sudah melakukan semua yang saya bisa, jadi apa pun hasilnya, saya tidak menyesal."
       }
     ],
     "tags": [
@@ -2535,9 +2535,9 @@
       "range"
     ],
     "notes": "'As long as' a condition holds, or 'as far as' the limit of knowledge or ability (私の知るかぎり, できるかぎり). Also written 限り. Different from 〜に限り (limited to).",
-    "meaning_id": "selama; sejauh; sepanjang batas ...",
-    "formation_id": "Verb-dict / Verb-te + いる / i-Adj / na-Adj + である / Noun + である + かぎり",
-    "notes_id": "'As long as' a condition holds, or 'as far as' the limit of knowledge or ability (私の知るかぎり, できるかぎり). Also written 限り. Different from 〜に限り (limited to)."
+    "meaning_id": "selama; sejauh; sebatas (hingga batas tertentu)",
+    "formation_id": "Kata kerja bentuk kamus / kata kerja bentuk て + いる / kata sifat-i / kata sifat-na + である / nomina + である + かぎり",
+    "notes_id": "Berarti 'selama' suatu kondisi berlaku, atau 'sejauh' batas pengetahuan maupun kemampuan (私の知るかぎり, できるかぎり). Juga ditulis 限り. Berbeda dari 〜に限り yang berarti 'terbatas hanya untuk'."
   },
   {
     "id": "nai-kagiri",
@@ -2551,13 +2551,13 @@
         "ja": "よほどのことがないかぎり、明日の会議には出席します。",
         "furigana": "よほどのことがないかぎり、{明日|あした}の{会議|かいぎ}には{出席|しゅっせき}します。",
         "en": "Unless something serious comes up, I'll attend tomorrow's meeting.",
-        "id": "Unless something serious comes up, I'll attend tomorrow's meeting."
+        "id": "Kecuali ada hal serius yang terjadi, saya akan menghadiri rapat besok."
       },
       {
         "ja": "本人が反省しないかぎり、同じ問題は何度でも起こるだろう。",
         "furigana": "{本人|ほんにん}が{反省|はんせい}しないかぎり、{同|おな}じ{問題|もんだい}は{何|なん}{度|ど}でも{起|お}こるだろう。",
         "en": "Unless he genuinely reflects on it, the same problem will keep happening.",
-        "id": "Unless he genuinely reflects on it, the same problem will keep happening."
+        "id": "Selama dia tidak benar-benar introspeksi, masalah yang sama akan terus terjadi."
       }
     ],
     "tags": [
@@ -2565,9 +2565,9 @@
       "negation"
     ],
     "notes": "B holds as long as A doesn't happen. More emphatic and formal than 〜なければ.",
-    "meaning_id": "selama tidak ...; kecuali jika ...",
-    "formation_id": "Verb-nai + かぎり",
-    "notes_id": "B holds as long as A doesn't happen. More emphatic and formal than 〜なければ."
+    "meaning_id": "kecuali jika; selama tidak",
+    "formation_id": "Kata kerja bentuk ない + かぎり",
+    "notes_id": "B berlaku selama A tidak terjadi. Lebih tegas dan formal daripada 〜なければ."
   },
   {
     "id": "ni-kakete-wa",
@@ -2581,13 +2581,13 @@
         "ja": "料理の腕にかけては、うちの父は誰にも負けない。",
         "furigana": "{料理|りょうり}の{腕|うで}にかけては、うちの{父|ちち}は{誰|だれ}にも{負|ま}けない。",
         "en": "When it comes to cooking, my father is second to none.",
-        "id": "When it comes to cooking, my father is second to none."
+        "id": "Kalau soal memasak, ayah saya tidak ada duanya."
       },
       {
         "ja": "彼女は数字の分析にかけては、社内で右に出る者がいない。",
         "furigana": "{彼女|かのじょ}は{数字|すうじ}の{分析|ぶんせき}にかけては、{社内|しゃない}で{右|みぎ}に{出|で}る{者|もの}がいない。",
         "en": "When it comes to analyzing numbers, no one in the company can match her.",
-        "id": "When it comes to analyzing numbers, no one in the company can match her."
+        "id": "Dalam hal menganalisis angka, tidak ada seorang pun di perusahaan yang bisa menandinginya."
       }
     ],
     "tags": [
@@ -2595,9 +2595,9 @@
       "ability"
     ],
     "notes": "Praises someone's ability in a specific field; typically followed by 誰にも負けない, 一番だ, 自信がある.",
-    "meaning_id": "kalau soal ...; dalam hal kemampuan ...",
-    "formation_id": "Noun + にかけては / Noun + にかけても",
-    "notes_id": "Praises someone's ability in a specific field; typically followed by 誰にも負けない, 一番だ, 自信がある."
+    "meaning_id": "kalau soal; dalam hal (kemampuan atau keahlian)",
+    "formation_id": "Nomina + にかけては / nomina + にかけても",
+    "notes_id": "Memuji kemampuan seseorang dalam bidang tertentu; biasanya diikuti 誰にも負けない (tidak kalah dari siapa pun), 一番だ (nomor satu), atau 自信がある (percaya diri)."
   },
   {
     "id": "ni-kotaete",
@@ -2611,19 +2611,19 @@
         "ja": "ファンの声援にこたえて、選手たちは手を振った。",
         "furigana": "ファンの{声援|せいえん}にこたえて、{選手|せんしゅ}たちは{手|て}を{振|ふ}った。",
         "en": "The players waved in response to the fans' cheers.",
-        "id": "The players waved in response to the fans' cheers."
+        "id": "Para pemain melambaikan tangan sebagai tanggapan atas sorakan para penggemar."
       },
       {
         "ja": "利用者の要望にこたえて、図書館の開館時間が延長された。",
         "furigana": "{利用|りよう}{者|しゃ}の{要望|ようぼう}にこたえて、{図書館|としょかん}の{開館|かいかん}{時間|じかん}が{延長|えんちょう}された。",
         "en": "In response to users' requests, the library's opening hours were extended.",
-        "id": "In response to users' requests, the library's opening hours were extended."
+        "id": "Sebagai tanggapan atas permintaan pengguna, jam buka perpustakaan diperpanjang."
       },
       {
         "ja": "彼は周囲の期待にこたえる結果を出した。",
         "furigana": "{彼|かれ}は{周囲|しゅうい}の{期待|きたい}にこたえる{結果|けっか}を{出|だ}した。",
         "en": "He produced results that lived up to everyone's expectations.",
-        "id": "He produced results that lived up to everyone's expectations."
+        "id": "Dia menghasilkan prestasi yang memenuhi harapan semua orang."
       }
     ],
     "tags": [
@@ -2631,9 +2631,9 @@
       "formal"
     ],
     "notes": "Used with nouns like 期待, 要望, 声援, 要求. Also written 〜に応えて. Compare 〜に応じて, which means adjusting to a condition.",
-    "meaning_id": "sebagai tanggapan terhadap; memenuhi harapan atau permintaan",
-    "formation_id": "Noun + にこたえて / Noun + にこたえる + Noun",
-    "notes_id": "Used with nouns like 期待, 要望, 声援, 要求. Also written 〜に応えて. Compare 〜に応じて, which means adjusting to a condition."
+    "meaning_id": "sebagai tanggapan terhadap; memenuhi (harapan atau permintaan)",
+    "formation_id": "Nomina + にこたえて / nomina + にこたえる + nomina",
+    "notes_id": "Digunakan bersama nomina seperti 期待 (harapan), 要望 (permintaan), 声援 (dukungan), dan 要求 (tuntutan). Juga ditulis 〜に応えて. Bandingkan dengan 〜に応じて yang berarti menyesuaikan dengan suatu kondisi."
   },
   {
     "id": "ni-sakidatte",
@@ -2648,13 +2648,13 @@
         "ja": "新作映画の公開に先立って、完成披露試写会が開かれた。",
         "furigana": "{新作|しんさく}{映画|えいが}の{公開|こうかい}に{先立|さきだ}って、{完成|かんせい}{披露|ひろう}{試写|ししゃ}{会|かい}が{開|ひら}かれた。",
         "en": "Prior to the release of the new film, a premiere screening was held.",
-        "id": "Prior to the release of the new film, a premiere screening was held."
+        "id": "Menjelang perilisan film baru, pemutaran perdana khusus diadakan."
       },
       {
         "ja": "試合開始に先立ち、全員で黙とうをささげた。",
         "furigana": "{試合|しあい}{開始|かいし}に{先立|さきだ}ち、{全員|ぜんいん}で{黙|もく}とうをささげた。",
         "en": "Before the start of the match, everyone observed a moment of silence.",
-        "id": "Before the start of the match, everyone observed a moment of silence."
+        "id": "Sebelum pertandingan dimulai, semua orang mengheningkan cipta sejenak."
       }
     ],
     "tags": [
@@ -2663,9 +2663,9 @@
       "formal"
     ],
     "notes": "Formal; for preparations or events that come before an important occasion. 〜に先立ち is the written form.",
-    "meaning_id": "sebelum; mendahului",
-    "formation_id": "Noun + に先立って / Verb-dict + に先立って / Noun + に先立つ + Noun",
-    "notes_id": "Formal; for preparations or events that come before an important occasion. 〜に先立ち is the written form."
+    "meaning_id": "sebelum; menjelang; mendahului",
+    "formation_id": "Nomina + に先立って / kata kerja bentuk kamus + に先立って / nomina + に先立つ + nomina",
+    "notes_id": "Bentuk formal untuk persiapan atau peristiwa yang dilakukan sebelum acara penting. 〜に先立ち merupakan bentuk tulisan."
   },
   {
     "id": "ni-shiro-ni-seyo",
@@ -2679,19 +2679,19 @@
         "ja": "たとえ冗談にしろ、そんなことを言うべきではない。",
         "furigana": "たとえ{冗談|じょうだん}にしろ、そんなことを{言|い}うべきではない。",
         "en": "Even if it was a joke, you shouldn't say something like that.",
-        "id": "Even if it was a joke, you shouldn't say something like that."
+        "id": "Sekalipun hanya bercanda, kamu tidak seharusnya mengatakan hal seperti itu."
       },
       {
         "ja": "参加するにせよしないにせよ、今週中に返事をください。",
         "furigana": "{参加|さんか}するにせよしないにせよ、{今週|こんしゅう}{中|ちゅう}に{返事|へんじ}をください。",
         "en": "Whether you take part or not, please reply by the end of this week.",
-        "id": "Whether you take part or not, please reply by the end of this week."
+        "id": "Entah kamu ikut atau tidak, tolong berikan jawaban paling lambat akhir minggu ini."
       },
       {
         "ja": "いずれにせよ、もう一度話し合う必要がある。",
         "furigana": "いずれにせよ、もう{一度|いちど}{話|はな}し{合|あ}う{必要|ひつよう}がある。",
         "en": "In any case, we need to talk it over again.",
-        "id": "In any case, we need to talk it over again."
+        "id": "Bagaimanapun juga, kita perlu membicarakannya kembali."
       }
     ],
     "tags": [
@@ -2699,9 +2699,9 @@
       "formal"
     ],
     "notes": "Same meaning as 〜にしても (N3) but more formal; にせよ is the most written. The paired form AにしろBにしろ means 'whether A or B'.",
-    "meaning_id": "baik ... maupun ...; sekalipun; bagaimanapun juga",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + にしろ・にせよ",
-    "notes_id": "Same meaning as 〜にしても (N3) but more formal; にせよ is the most written. The paired form AにしろBにしろ means 'whether A or B'."
+    "meaning_id": "sekalipun; entah ... atau ...; bagaimanapun juga",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + にしろ・にせよ",
+    "notes_id": "Maknanya sama dengan 〜にしても (N3), tetapi lebih formal; にせよ paling sering digunakan dalam tulisan. Bentuk berpasangan AにしろBにしろ berarti 'entah A atau B'."
   },
   {
     "id": "ni-sureba-ni-shitara",
@@ -2715,22 +2715,22 @@
         "ja": "子どもにすれば、親の小言はうるさいだけなのだろう。",
         "furigana": "{子|こ}どもにすれば、{親|おや}の{小言|こごと}はうるさいだけなのだろう。",
         "en": "From a child's point of view, parents' nagging is probably just annoying.",
-        "id": "From a child's point of view, parents' nagging is probably just annoying."
+        "id": "Dari sudut pandang anak-anak, omelan orang tua mungkin hanya terasa menjengkelkan."
       },
       {
         "ja": "毎日遅くまで残業させられる社員にしたら、たまったものではない。",
         "furigana": "{毎日|まいにち}{遅|おそ}くまで{残業|ざんぎょう}させられる{社員|しゃいん}にしたら、たまったものではない。",
         "en": "For employees made to work late every day, it's unbearable.",
-        "id": "For employees made to work late every day, it's unbearable."
+        "id": "Bagi karyawan yang dipaksa bekerja lembur setiap hari, keadaan itu tidak tertahankan."
       }
     ],
     "tags": [
       "standpoint"
     ],
     "notes": "Imagines how things feel from another person's position (usually not the speaker's). Unlike 〜にとって, it focuses on that person's feelings or opinion.",
-    "meaning_id": "dari sudut pandang ...; bagi ...",
-    "formation_id": "Noun + にすれば / Noun + にしたら",
-    "notes_id": "Imagines how things feel from another person's position (usually not the speaker's). Unlike 〜にとって, it focuses on that person's feelings or opinion."
+    "meaning_id": "dari sudut pandang; bagi seseorang (menurut perasaannya)",
+    "formation_id": "Nomina + にすれば / nomina + にしたら",
+    "notes_id": "Membayangkan bagaimana sesuatu dirasakan dari posisi orang lain (biasanya bukan pembicara). Berbeda dengan 〜にとって, pola ini berfokus pada perasaan atau pendapat orang tersebut."
   },
   {
     "id": "ni-soui-nai",
@@ -2745,13 +2745,13 @@
         "ja": "この筆跡は、父のものに相違ない。",
         "furigana": "この{筆跡|ひっせき}は、{父|ちち}のものに{相違|そうい}ない。",
         "en": "This handwriting is without doubt my father's.",
-        "id": "This handwriting is without doubt my father's."
+        "id": "Tulisan tangan ini tidak diragukan lagi milik ayah saya."
       },
       {
         "ja": "彼の証言が事実なら、事件の背後には別の人物がいるに相違ない。",
         "furigana": "{彼|かれ}の{証言|しょうげん}が{事実|じじつ}なら、{事件|じけん}の{背後|はいご}には{別|べつ}の{人物|じんぶつ}がいるに{相違|そうい}ない。",
         "en": "If his testimony is true, there must be someone else behind the incident.",
-        "id": "If his testimony is true, there must be someone else behind the incident."
+        "id": "Jika kesaksiannya benar, pasti ada orang lain yang berada di balik insiden tersebut."
       }
     ],
     "tags": [
@@ -2760,9 +2760,9 @@
       "written"
     ],
     "notes": "A written, formal equivalent of 〜に違いない (N3). Also seen on forms: 上記の通り相違ありません ('the above is correct').",
-    "meaning_id": "tidak diragukan lagi; pasti",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + に相違ない",
-    "notes_id": "A written, formal equivalent of 〜に違いない (N3). Also seen on forms: 上記の通り相違ありません ('the above is correct')."
+    "meaning_id": "tidak diragukan lagi; pasti; tentu",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + に相違ない",
+    "notes_id": "Padanan formal dalam tulisan dari 〜に違いない (N3). Juga ditemukan pada formulir: 上記の通り相違ありません ('keterangan di atas benar')."
   },
   {
     "id": "ni-koshita-koto-wa-nai",
