@@ -17,6 +17,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+      - name: Install offline translation engine
+        run: pip install argostranslate
       - name: Generate Indonesian fields
         run: python scripts/translate_indonesian.py
       - name: Commit translated data
