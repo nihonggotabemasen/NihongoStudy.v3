@@ -4096,19 +4096,19 @@
         "ja": "安全点検を怠っていたのだから、あの事故は起こるべくして起こったと言える。",
         "furigana": "{安全|あんぜん}{点検|てんけん}を{怠|おこた}っていたのだから、あの{事故|じこ}は{起|お}こるべくして{起|お}こったと{言|い}える。",
         "en": "Since safety inspections had been neglected, you could say that accident was bound to happen.",
-        "id": "Since safety inspections had been neglected, you could say that accident was bound to happen."
+        "id": "Karena pemeriksaan keselamatan diabaikan, kecelakaan itu bisa dikatakan memang sudah pasti akan terjadi."
       },
       {
         "ja": "誰よりも練習を重ねてきた彼女は、勝つべくして勝ったのだ。",
         "furigana": "{誰|だれ}よりも{練習|れんしゅう}を{重|かさ}ねてきた{彼女|かのじょ}は、{勝|か}つべくして{勝|か}ったのだ。",
         "en": "Having practiced harder than anyone, she won, just as she was bound to.",
-        "id": "Having practiced harder than anyone, she won, just as she was bound to."
+        "id": "Karena berlatih lebih keras daripada siapa pun, dia menang sebagaimana yang memang sudah seharusnya."
       },
       {
         "ja": "もともと無理のある計画だったので、失敗すべくして失敗した。",
         "furigana": "もともと{無理|むり}のある{計画|けいかく}だったので、{失敗|しっぱい}すべくして{失敗|しっぱい}した。",
         "en": "It was an unrealistic plan from the start, so it failed as it was bound to.",
-        "id": "It was an unrealistic plan from the start, so it failed as it was bound to."
+        "id": "Sejak awal rencananya tidak realistis, jadi kegagalannya memang sudah dapat diperkirakan."
       }
     ],
     "tags": [
@@ -4117,9 +4117,9 @@
       "written"
     ],
     "notes": "The same verb is repeated (起こるべくして起こる); the outcome was the natural consequence of the circumstances.",
-    "meaning_id": "sebagaimana sudah sewajarnya terjadi; tak terelakkan",
-    "formation_id": "Verb-dict + べくして + Verb-ta (same verb)",
-    "notes_id": "The same verb is repeated (起こるべくして起こる); the outcome was the natural consequence of the circumstances."
+    "meaning_id": "seperti yang sudah pasti; tak terelakkan; memang akan terjadi",
+    "formation_id": "Kata kerja bentuk kamus + べくして + kata kerja bentuk た (kata kerja yang sama)",
+    "notes_id": "Kata kerja yang sama diulang (起こるべくして起こる); hasilnya merupakan konsekuensi alami dari keadaan yang ada."
   },
   {
     "id": "jimiru-jimita",
@@ -4133,19 +4133,19 @@
         "ja": "いい大人が、そんな子どもじみた言い訳をするものではない。",
         "furigana": "いい{大人|おとな}が、そんな{子|こ}どもじみた{言|い}い{訳|わけ}をするものではない。",
         "en": "A grown adult shouldn't make such childish excuses.",
-        "id": "A grown adult shouldn't make such childish excuses."
+        "id": "Orang dewasa tidak seharusnya membuat alasan yang begitu kekanak-kanakan."
       },
       {
         "ja": "彼の話はどこか説教じみていて、素直に聞く気になれない。",
         "furigana": "{彼|かれ}の{話|はなし}はどこか{説教|せっきょう}じみていて、{素直|すなお}に{聞|き}く{気|き}になれない。",
         "en": "The way he talks is somehow preachy, so I can't bring myself to listen with an open mind.",
-        "id": "The way he talks is somehow preachy, so I can't bring myself to listen with an open mind."
+        "id": "Cara dia berbicara terasa seperti sedang menggurui, sehingga saya sulit mendengarkannya dengan pikiran terbuka."
       },
       {
         "ja": "彼はまだ二十代なのに、年寄りじみたことばかり言う。",
         "furigana": "{彼|かれ}はまだ{二|に}{十|じゅう}{代|だい}なのに、{年寄|としよ}りじみたことばかり{言|い}う。",
         "en": "He's still in his twenties, yet he talks like an old man.",
-        "id": "He's still in his twenties, yet he talks like an old man."
+        "id": "Usianya masih dua puluhan, tetapi dia berbicara seperti orang tua."
       }
     ],
     "tags": [
@@ -4153,9 +4153,9 @@
       "criticism"
     ],
     "notes": "Negative nuance: 子どもじみた, 年寄りじみた, 説教じみた, 芝居じみた. Compare neutral 〜めく and casual 〜っぽい. With 汗 or 油 it means 'stained with'.",
-    "meaning_id": "terkesan seperti; bernuansa ... (sering negatif)",
-    "formation_id": "Noun + じみる / Noun + じみた + Noun",
-    "notes_id": "Negative nuance: 子どもじみた, 年寄りじみた, 説教じみた, 芝居じみた. Compare neutral 〜めく and casual 〜っぽい. With 汗 or 油 it means 'stained with'."
+    "meaning_id": "berbau seperti; terkesan seperti (bernuansa negatif); -ish",
+    "formation_id": "Nomina + じみる / nomina + じみた + nomina",
+    "notes_id": "Memiliki nuansa negatif: 子どもじみた, 年寄りじみた, 説教じみた, 芝居じみた. Bandingkan dengan 〜めく yang netral dan 〜っぽい yang kasual. Dengan 汗 atau 油, artinya 'berlumuran'."
   },
   {
     "id": "gurumi",
@@ -4169,19 +4169,19 @@
         "ja": "隣の家とは、家族ぐるみで付き合っている。",
         "furigana": "{隣|となり}の{家|いえ}とは、{家族|かぞく}ぐるみで{付|つ}き{合|あ}っている。",
         "en": "Our whole family is close with the family next door.",
-        "id": "Our whole family is close with the family next door."
+        "id": "Seluruh keluarga kami akrab dengan keluarga tetangga sebelah."
       },
       {
         "ja": "この地域では、町ぐるみで子どもたちの登下校を見守っている。",
         "furigana": "この{地域|ちいき}では、{町|まち}ぐるみで{子|こ}どもたちの{登|とう}{下校|げこう}を{見守|みまも}っている。",
         "en": "In this area, the whole town watches over the children on their way to and from school.",
-        "id": "In this area, the whole town watches over the children on their way to and from school."
+        "id": "Di daerah ini, seluruh warga kota ikut menjaga anak-anak saat berangkat dan pulang sekolah."
       },
       {
         "ja": "調査の結果、会社ぐるみの不正であったことが明らかになった。",
         "furigana": "{調査|ちょうさ}の{結果|けっか}、{会社|かいしゃ}ぐるみの{不正|ふせい}であったことが{明|あき}らかになった。",
         "en": "The investigation revealed that the fraud involved the entire company.",
-        "id": "The investigation revealed that the fraud involved the entire company."
+        "id": "Penyelidikan mengungkap bahwa penipuan tersebut melibatkan seluruh perusahaan."
       }
     ],
     "tags": [
@@ -4189,9 +4189,9 @@
       "addition"
     ],
     "notes": "Works with a limited set of nouns: 家族, 町, 地域, 会社, 組織, 身ぐるみ. 会社ぐるみ / 組織ぐるみ often describe organized wrongdoing.",
-    "meaning_id": "termasuk seluruh; bersama seluruh kelompok",
-    "formation_id": "Noun + ぐるみ",
-    "notes_id": "Works with a limited set of nouns: 家族, 町, 地域, 会社, 組織, 身ぐるみ. 会社ぐるみ / 組織ぐるみ often describe organized wrongdoing."
+    "meaning_id": "termasuk semuanya; seluruh kelompok bersama-sama",
+    "formation_id": "Nomina + ぐるみ",
+    "notes_id": "Digunakan dengan kelompok nomina terbatas: 家族, 町, 地域, 会社, 組織, 身ぐるみ. 会社ぐるみ / 組織ぐるみ sering menggambarkan pelanggaran yang terorganisasi."
   },
   {
     "id": "ni-mo-hodo-ga-aru",
@@ -4205,19 +4205,19 @@
         "ja": "約束の時間に二時間も遅れてくるなんて、非常識にもほどがある。",
         "furigana": "{約束|やくそく}の{時間|じかん}に{二|に}{時間|じかん}も{遅|おく}れてくるなんて、{非常識|ひじょうしき}にもほどがある。",
         "en": "Showing up two hours late for an appointment — there's a limit to how inconsiderate you can be.",
-        "id": "Showing up two hours late for an appointment — there's a limit to how inconsiderate you can be."
+        "id": "Datang terlambat dua jam untuk janji temu — ada batasnya untuk sikap tidak tahu diri."
       },
       {
         "ja": "初対面の人に年収を聞くなんて、失礼にもほどがある。",
         "furigana": "{初対面|しょたいめん}の{人|ひと}に{年収|ねんしゅう}を{聞|き}くなんて、{失礼|しつれい}にもほどがある。",
         "en": "Asking someone's income the first time you meet them is beyond rude.",
-        "id": "Asking someone's income the first time you meet them is beyond rude."
+        "id": "Menanyakan penghasilan seseorang saat pertama kali bertemu benar-benar keterlaluan."
       },
       {
         "ja": "冗談にもほどがある。そんな話、誰が信じるものか。",
         "furigana": "{冗談|じょうだん}にもほどがある。そんな{話|はなし}、{誰|だれ}が{信|しん}じるものか。",
         "en": "That's taking a joke too far. Who would ever believe a story like that?",
-        "id": "That's taking a joke too far. Who would ever believe a story like that?"
+        "id": "Itu sudah kelewatan dalam bercanda. Siapa yang akan percaya cerita seperti itu?"
       }
     ],
     "tags": [
@@ -4226,9 +4226,9 @@
       "emotion"
     ],
     "notes": "Strong criticism or indignation that something has gone too far. Conversational and emotional.",
-    "meaning_id": "ada batasnya; terlalu ... sampai tidak bisa diterima",
-    "formation_id": "Noun / na-Adj / i-Adj / Verb-dict + にもほどがある",
-    "notes_id": "Strong criticism or indignation that something has gone too far. Conversational and emotional."
+    "meaning_id": "ada batasnya; terlalu ... (melewati batas yang dapat diterima)",
+    "formation_id": "Nomina / kata sifat-na / kata sifat-i / kata kerja bentuk kamus + にもほどがある",
+    "notes_id": "Kritik atau kemarahan yang kuat karena sesuatu sudah keterlaluan. Bersifat percakapan dan emosional."
   },
   {
     "id": "o-ii-koto-ni",
@@ -4242,19 +4242,19 @@
         "ja": "親が留守なのをいいことに、息子は友達を呼んで夜通し騒いでいた。",
         "furigana": "{親|おや}が{留守|るす}なのをいいことに、{息子|むすこ}は{友達|ともだち}を{呼|よ}んで{夜通|よどお}し{騒|さわ}いでいた。",
         "en": "Taking advantage of his parents being away, the son invited friends over and partied all night.",
-        "id": "Taking advantage of his parents being away, the son invited friends over and partied all night."
+        "id": "Memanfaatkan keadaan ketika orang tuanya pergi, anak itu mengundang teman-temannya dan berpesta sepanjang malam."
       },
       {
         "ja": "上司が何も言わないのをいいことに、彼は毎日のように遅刻してくる。",
         "furigana": "{上司|じょうし}が{何|なに}も{言|い}わないのをいいことに、{彼|かれ}は{毎日|まいにち}のように{遅刻|ちこく}してくる。",
         "en": "Taking advantage of the fact that his boss never says anything, he comes in late almost every day.",
-        "id": "Taking advantage of the fact that his boss never says anything, he comes in late almost every day."
+        "id": "Memanfaatkan kenyataan bahwa atasannya tidak pernah menegur, dia datang terlambat hampir setiap hari."
       },
       {
         "ja": "高齢者の知識不足をいいことに、業者は高額な契約を結ばせていた。",
         "furigana": "{高齢|こうれい}{者|しゃ}の{知識|ちしき}{不足|ふそく}をいいことに、{業者|ぎょうしゃ}は{高額|こうがく}な{契約|けいやく}を{結|むす}ばせていた。",
         "en": "Exploiting elderly people's lack of knowledge, the dealer had been getting them to sign expensive contracts.",
-        "id": "Exploiting elderly people's lack of knowledge, the dealer had been getting them to sign expensive contracts."
+        "id": "Dengan mengeksploitasi ketidaktahuan orang lanjut usia, pedagang itu membuat mereka menandatangani kontrak mahal."
       }
     ],
     "tags": [
@@ -4262,9 +4262,9 @@
       "criticism"
     ],
     "notes": "Critical: someone exploits a situation to do something improper. For a neutral 'taking the opportunity', use 〜を機に or 〜をきっかけに.",
-    "meaning_id": "memanfaatkan keadaan ... secara tidak adil",
-    "formation_id": "Noun + をいいことに / Verb-plain + の + をいいことに",
-    "notes_id": "Critical: someone exploits a situation to do something improper. For a neutral 'taking the opportunity', use 〜を機に or 〜をきっかけに."
+    "meaning_id": "memanfaatkan (situasi secara tidak adil); menjadikan keadaan sebagai kesempatan untuk",
+    "formation_id": "Nomina + をいいことに / kata kerja bentuk biasa + の + をいいことに",
+    "notes_id": "Bernuansa kritik: seseorang mengeksploitasi suatu keadaan untuk melakukan sesuatu yang tidak pantas. Untuk makna netral 'mengambil kesempatan', gunakan 〜を機に atau 〜をきっかけに."
   },
   {
     "id": "ni-nottotte",
@@ -4279,19 +4279,19 @@
         "ja": "大会は、国際ルールに則って公正に運営される。",
         "furigana": "{大会|たいかい}は、{国際|こくさい}ルールに{則|のっと}って{公正|こうせい}に{運営|うんえい}される。",
         "en": "The tournament will be run fairly in accordance with international rules.",
-        "id": "The tournament will be run fairly in accordance with international rules."
+        "id": "Turnamen akan diselenggarakan secara adil sesuai dengan peraturan internasional."
       },
       {
         "ja": "二人の結婚式は、古くからのしきたりに則って神社で執り行われた。",
         "furigana": "{二人|ふたり}の{結婚式|けっこんしき}は、{古|ふる}くからのしきたりに{則|のっと}って{神社|じんじゃ}で{執|と}り{行|おこな}われた。",
         "en": "Their wedding was held at a shrine according to long-standing custom.",
-        "id": "Their wedding was held at a shrine according to long-standing custom."
+        "id": "Pernikahan mereka dilaksanakan di kuil sesuai dengan adat istiadat yang telah lama berlaku."
       },
       {
         "ja": "本件については、社内規定に則った処分が下される予定だ。",
         "furigana": "{本件|ほんけん}については、{社内|しゃない}{規定|きてい}に{則|のっと}った{処分|しょぶん}が{下|くだ}される{予定|よてい}だ。",
         "en": "In this matter, disciplinary action in line with company regulations is expected.",
-        "id": "In this matter, disciplinary action in line with company regulations is expected."
+        "id": "Dalam masalah ini, tindakan disipliner sesuai peraturan perusahaan diharapkan akan diambil."
       }
     ],
     "tags": [
@@ -4300,9 +4300,9 @@
       "written"
     ],
     "notes": "The noun is a norm or model: 法律, 規則, 伝統, しきたり, 手順. Compare 〜に即して, used with facts and actual conditions.",
-    "meaning_id": "sesuai dengan; berdasarkan aturan, hukum, atau tradisi",
-    "formation_id": "Noun + に則って / Noun + に則った + Noun",
-    "notes_id": "The noun is a norm or model: 法律, 規則, 伝統, しきたり, 手順. Compare 〜に即して, used with facts and actual conditions."
+    "meaning_id": "sesuai dengan (aturan, hukum, tradisi)",
+    "formation_id": "Nomina + に則って / nomina + に則った + nomina",
+    "notes_id": "Nomina yang digunakan merupakan norma atau model: 法律, 規則, 伝統, しきたり, 手順. Bandingkan dengan 〜に即して yang digunakan bersama fakta dan keadaan sebenarnya."
   },
   {
     "id": "kare-kare",
@@ -4316,19 +4316,19 @@
         "ja": "遅かれ早かれ、この秘密はみんなに知られることになるだろう。",
         "furigana": "{遅|おそ}かれ{早|はや}かれ、この{秘密|ひみつ}はみんなに{知|し}られることになるだろう。",
         "en": "Sooner or later, everyone will probably find out this secret.",
-        "id": "Sooner or later, everyone will probably find out this secret."
+        "id": "Cepat atau lambat, semua orang mungkin akan mengetahui rahasia ini."
       },
       {
         "ja": "多かれ少なかれ、誰にでも人に言えない悩みはあるものだ。",
         "furigana": "{多|おお}かれ{少|すく}なかれ、{誰|だれ}にでも{人|ひと}に{言|い}えない{悩|なや}みはあるものだ。",
         "en": "Everyone has worries they can't share with others, to a greater or lesser degree.",
-        "id": "Everyone has worries they can't share with others, to a greater or lesser degree."
+        "id": "Setiap orang memiliki kekhawatiran yang tidak bisa mereka ceritakan kepada orang lain, dalam tingkat yang lebih besar atau lebih kecil."
       },
       {
         "ja": "良かれあしかれ、あの人の一言が会社の方向を決めてきた。",
         "furigana": "{良|よ}かれあしかれ、あの{人|ひと}の{一言|ひとこと}が{会社|かいしゃ}の{方向|ほうこう}を{決|き}めてきた。",
         "en": "For better or worse, a single word from that man has set the company's course.",
-        "id": "For better or worse, a single word from that man has set the company's course."
+        "id": "Baik atau buruk, satu perkataan dari pria itu telah menentukan arah perusahaan."
       }
     ],
     "tags": [
@@ -4336,9 +4336,9 @@
       "written"
     ],
     "notes": "A classical adjective form surviving only in fixed opposite pairs: 遅かれ早かれ, 多かれ少なかれ, 良かれあしかれ. Not productive.",
-    "meaning_id": "baik A maupun B; dalam kedua keadaan",
-    "formation_id": "i-Adj stem + かれ + i-Adj stem + かれ",
-    "notes_id": "A classical adjective form surviving only in fixed opposite pairs: 遅かれ早かれ, 多かれ少なかれ, 良かれあしかれ. Not productive."
+    "meaning_id": "entah A atau B; baik A maupun B (pasangan tetap)",
+    "formation_id": "Akar kata sifat-i + かれ + akar kata sifat-i + かれ",
+    "notes_id": "Bentuk kata sifat klasik yang hanya bertahan dalam pasangan berlawanan yang tetap: 遅かれ早かれ, 多かれ少なかれ, 良かれあしかれ. Tidak produktif untuk membentuk ungkapan baru."
   },
   {
     "id": "koto-kono-ue-nai",
@@ -4353,19 +4353,19 @@
         "ja": "深夜の山道を一人で運転するのは、心細いことこの上ない。",
         "furigana": "{深夜|しんや}の{山道|やまみち}を{一人|ひとり}で{運転|うんてん}するのは、{心細|こころぼそ}いことこの{上|うえ}ない。",
         "en": "Driving alone on a mountain road late at night is as unnerving as it gets.",
-        "id": "Driving alone on a mountain road late at night is as unnerving as it gets."
+        "id": "Mengemudi sendirian di jalan pegunungan larut malam benar-benar sangat menegangkan."
       },
       {
         "ja": "彼の説明は回りくどく、分かりにくいことこの上ない。",
         "furigana": "{彼|かれ}の{説明|せつめい}は{回|まわ}りくどく、{分|わ}かりにくいことこの{上|うえ}ない。",
         "en": "His explanation is roundabout and extremely hard to follow.",
-        "id": "His explanation is roundabout and extremely hard to follow."
+        "id": "Penjelasannya berputar-putar dan sangat sulit diikuti."
       },
       {
         "ja": "会議中に何度も携帯電話が鳴り、迷惑なことこの上なかった。",
         "furigana": "{会議|かいぎ}{中|ちゅう}に{何|なん}{度|ど}も{携帯|けいたい}{電話|でんわ}が{鳴|な}り、{迷惑|めいわく}なことこの{上|うえ}なかった。",
         "en": "A cell phone kept ringing during the meeting, which was extremely annoying.",
-        "id": "A cell phone kept ringing during the meeting, which was extremely annoying."
+        "id": "Ponsel terus berdering selama rapat, dan itu sangat menjengkelkan."
       }
     ],
     "tags": [
@@ -4374,9 +4374,9 @@
       "written"
     ],
     "notes": "A stiff, written way to say 'extremely'. Also この上ない + Noun (この上ない喜び 'the greatest joy'). Close to 〜極まりない.",
-    "meaning_id": "sangat; tidak ada yang lebih ... daripada ini",
-    "formation_id": "i-Adj + ことこの上ない / na-Adj + な + ことこの上ない",
-    "notes_id": "A stiff, written way to say 'extremely'. Also この上ない + Noun (この上ない喜び 'the greatest joy'). Close to 〜極まりない."
+    "meaning_id": "sangat; tidak ada yang lebih ... daripada",
+    "formation_id": "Kata sifat-i + ことこの上ない / kata sifat-na + な + ことこの上ない",
+    "notes_id": "Cara yang kaku dan bernuansa tulisan untuk mengatakan 'sangat'. Juga digunakan sebagai この上ない + nomina (この上ない喜び: kebahagiaan terbesar). Mirip dengan 〜極まりない."
   },
   {
     "id": "to-mieru-to-miete",
@@ -4390,19 +4390,19 @@
         "ja": "息子はよほど疲れていたとみえて、夕食も食べずに眠ってしまった。",
         "furigana": "{息子|むすこ}はよほど{疲|つか}れていたとみえて、{夕食|ゆうしょく}も{食|た}べずに{眠|ねむ}ってしまった。",
         "en": "My son must have been really tired — he fell asleep without even eating dinner.",
-        "id": "My son must have been really tired — he fell asleep without even eating dinner."
+        "id": "Anak laki-laki saya pasti sangat lelah — dia tertidur bahkan tanpa makan malam."
       },
       {
         "ja": "隣の家は留守とみえて、何度チャイムを鳴らしても返事がない。",
         "furigana": "{隣|となり}の{家|いえ}は{留守|るす}とみえて、{何|なん}{度|ど}チャイムを{鳴|な}らしても{返事|へんじ}がない。",
         "en": "The neighbors seem to be out; nobody answers no matter how many times I ring the bell.",
-        "id": "The neighbors seem to be out; nobody answers no matter how many times I ring the bell."
+        "id": "Tetangga sepertinya sedang tidak ada; saya sudah berkali-kali membunyikan bel tetapi tidak ada yang menjawab."
       },
       {
         "ja": "彼はこの結果にかなり満足しているとみえる。",
         "furigana": "{彼|かれ}はこの{結果|けっか}にかなり{満足|まんぞく}しているとみえる。",
         "en": "He seems to be quite satisfied with this result.",
-        "id": "He seems to be quite satisfied with this result."
+        "id": "Dia tampaknya cukup puas dengan hasil ini."
       }
     ],
     "tags": [
@@ -4410,9 +4410,9 @@
       "appearance"
     ],
     "notes": "An inference from what one observes; with 〜とみえて the observed evidence follows. More literary than 〜らしい / 〜ようだ. Also written と見える.",
-    "meaning_id": "tampaknya; kelihatannya (berdasarkan bukti)",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + とみえる / Verb-plain / i-Adj / na-Adj / Noun + とみえて",
-    "notes_id": "An inference from what one observes; with 〜とみえて the observed evidence follows. More literary than 〜らしい / 〜ようだ. Also written と見える."
+    "meaning_id": "tampaknya; sepertinya (berdasarkan bukti yang diamati)",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + とみえる / kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + とみえて",
+    "notes_id": "Kesimpulan berdasarkan apa yang diamati; dengan 〜とみえて, bukti yang diamati disebutkan setelahnya. Lebih bernuansa sastra daripada 〜らしい / 〜ようだ. Juga ditulis と見える."
   },
   {
     "id": "o-fumaete",
@@ -4427,19 +4427,19 @@
         "ja": "アンケートの結果を踏まえて、来年度のサービス内容を見直すことにした。",
         "furigana": "アンケートの{結果|けっか}を{踏|ふ}まえて、{来年度|らいねんど}のサービス{内容|ないよう}を{見直|みなお}すことにした。",
         "en": "Based on the survey results, we decided to review next year's service offerings.",
-        "id": "Based on the survey results, we decided to review next year's service offerings."
+        "id": "Berdasarkan hasil survei, kami memutuskan untuk meninjau kembali layanan yang akan ditawarkan tahun depan."
       },
       {
         "ja": "過去の失敗を踏まえたうえで、新たな計画を立てるべきだ。",
         "furigana": "{過去|かこ}の{失敗|しっぱい}を{踏|ふ}まえたうえで、{新|あら}たな{計画|けいかく}を{立|た}てるべきだ。",
         "en": "We should draw up a new plan that takes our past failures into account.",
-        "id": "We should draw up a new plan that takes our past failures into account."
+        "id": "Kita seharusnya menyusun rencana baru dengan mempertimbangkan kegagalan kita di masa lalu."
       },
       {
         "ja": "委員会は現地調査の結果を踏まえ、報告書をまとめた。",
         "furigana": "{委員|いいん}{会|かい}は{現地|げんち}{調査|ちょうさ}の{結果|けっか}を{踏|ふ}まえ、{報告|ほうこく}{書|しょ}をまとめた。",
         "en": "The committee compiled its report in light of the findings of its on-site investigation.",
-        "id": "The committee compiled its report in light of the findings of its on-site investigation."
+        "id": "Komite menyusun laporannya dengan mengacu pada temuan penyelidikan di lokasi."
       }
     ],
     "tags": [
@@ -4447,9 +4447,9 @@
       "formal"
     ],
     "notes": "Common in business and official writing. Unlike 〜に基づいて (N2), which follows a basis closely, it means building on or reflecting something.",
-    "meaning_id": "dengan mempertimbangkan; berdasarkan; memperhitungkan",
-    "formation_id": "Noun + を踏まえて / Noun + を踏まえた + Noun",
-    "notes_id": "Common in business and official writing. Unlike 〜に基づいて (N2), which follows a basis closely, it means building on or reflecting something."
+    "meaning_id": "berdasarkan; dengan mempertimbangkan; mengacu pada",
+    "formation_id": "Nomina + を踏まえて / nomina + を踏まえた + nomina",
+    "notes_id": "Umum digunakan dalam tulisan bisnis dan resmi. Berbeda dengan 〜に基づいて (N2) yang mengikuti suatu dasar secara ketat, pola ini berarti membangun atau menyusun sesuatu dengan mempertimbangkan hal tersebut."
   },
   {
     "id": "nai-to-mo-kagiranai",
@@ -4464,19 +4464,19 @@
         "ja": "途中で渋滞に巻き込まれないとも限らないから、早めに出発しよう。",
         "furigana": "{途中|とちゅう}で{渋滞|じゅうたい}に{巻|ま}き{込|こ}まれないとも{限|かぎ}らないから、{早|はや}めに{出発|しゅっぱつ}しよう。",
         "en": "We might get stuck in traffic on the way, so let's leave early.",
-        "id": "We might get stuck in traffic on the way, so let's leave early."
+        "id": "Kita mungkin terjebak kemacetan dalam perjalanan, jadi mari berangkat lebih awal."
       },
       {
         "ja": "誰が聞いていないとも限らないので、ここで仕事の話はやめておこう。",
         "furigana": "{誰|だれ}が{聞|き}いていないとも{限|かぎ}らないので、ここで{仕事|しごと}の{話|はなし}はやめておこう。",
         "en": "You never know who might be listening, so let's not talk about work here.",
-        "id": "You never know who might be listening, so let's not talk about work here."
+        "id": "Kita tidak pernah tahu siapa yang mungkin sedang mendengarkan, jadi sebaiknya jangan membicarakan pekerjaan di sini."
       },
       {
         "ja": "大きな地震がいつ起きないとも限らない。日頃から備えておくことが大切だ。",
         "furigana": "{大|おお}きな{地震|じしん}がいつ{起|お}きないとも{限|かぎ}らない。{日頃|ひごろ}から{備|そな}えておくことが{大切|たいせつ}だ。",
         "en": "A major earthquake could strike at any time, so it's important to be prepared every day.",
-        "id": "A major earthquake could strike at any time, so it's important to be prepared every day."
+        "id": "Gempa bumi besar dapat terjadi kapan saja, jadi penting untuk selalu siap setiap hari."
       }
     ],
     "tags": [
@@ -4484,8 +4484,8 @@
       "negation"
     ],
     "notes": "Warns of a small but real possibility, usually undesirable, and is often followed by a precaution. Different from 〜とは限らない ('not necessarily').",
-    "meaning_id": "bukan berarti tidak mungkin; masih ada kemungkinan bahwa ...",
-    "formation_id": "Verb-nai + とも限らない",
-    "notes_id": "Warns of a small but real possibility, usually undesirable, and is often followed by a precaution. Different from 〜とは限らない ('not necessarily')."
+    "meaning_id": "bukan tidak mungkin; ada kemungkinan bahwa",
+    "formation_id": "Kata kerja bentuk ない + とも限らない",
+    "notes_id": "Memperingatkan adanya kemungkinan kecil tetapi nyata, biasanya tidak diinginkan, dan sering diikuti langkah pencegahan. Berbeda dengan 〜とは限らない ('belum tentu')."
   }
 ]
