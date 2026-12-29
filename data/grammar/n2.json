@@ -3124,19 +3124,19 @@
         "ja": "今日は仕事の話抜きで、ゆっくり楽しみましょう。",
         "furigana": "{今日|きょう}は{仕事|しごと}の{話|はなし}{抜|ぬ}きで、ゆっくり{楽|たの}しみましょう。",
         "en": "Let's leave work talk out of it today and just relax and enjoy ourselves.",
-        "id": "Let's leave work talk out of it today and just relax and enjoy ourselves."
+        "id": "Hari ini mari kesampingkan urusan pekerjaan dan bersantai menikmati waktu bersama."
       },
       {
         "ja": "彼の協力抜きには、このプロジェクトは成功しなかっただろう。",
         "furigana": "{彼|かれ}の{協力|きょうりょく}{抜|ぬ}きには、このプロジェクトは{成功|せいこう}しなかっただろう。",
         "en": "Without his cooperation, this project probably wouldn't have succeeded.",
-        "id": "Without his cooperation, this project probably wouldn't have succeeded."
+        "id": "Tanpa kerja samanya, proyek ini mungkin tidak akan berhasil."
       },
       {
         "ja": "朝食抜きで出勤する人が増えている。",
         "furigana": "{朝食|ちょうしょく}{抜|ぬ}きで{出勤|しゅっきん}する{人|ひと}が{増|ふ}えている。",
         "en": "More and more people are going to work without breakfast.",
-        "id": "More and more people are going to work without breakfast."
+        "id": "Semakin banyak orang pergi bekerja tanpa sarapan."
       }
     ],
     "tags": [
@@ -3144,9 +3144,9 @@
       "manner"
     ],
     "notes": "Leaves out something normally included. 〜抜きには〜ない / 〜を抜きにしては〜ない means 'can't ... without'.",
-    "meaning_id": "tanpa; dengan mengecualikan; tidak menyertakan",
-    "formation_id": "Noun + 抜きで / Noun + 抜きに / Noun + 抜きの + Noun",
-    "notes_id": "Leaves out something normally included. 〜抜きには〜ない / 〜を抜きにしては〜ない means 'can't ... without'."
+    "meaning_id": "tanpa; dengan menghilangkan; tidak menyertakan",
+    "formation_id": "Nomina + 抜きで / nomina + 抜きに / nomina + 抜きの + nomina",
+    "notes_id": "Menghilangkan sesuatu yang biasanya disertakan. 〜抜きには〜ない / 〜を抜きにしては〜ない berarti 'tidak bisa ... tanpa'."
   },
   {
     "id": "o-komete",
@@ -3160,13 +3160,13 @@
         "ja": "母の誕生日に、感謝の気持ちをこめて手紙を書いた。",
         "furigana": "{母|はは}の{誕生|たんじょう}{日|び}に、{感謝|かんしゃ}の{気持|きも}ちをこめて{手紙|てがみ}を{書|か}いた。",
         "en": "For my mother's birthday, I wrote her a letter full of gratitude.",
-        "id": "For my mother's birthday, I wrote her a letter full of gratitude."
+        "id": "Untuk ulang tahun ibu, saya menulis surat yang penuh rasa terima kasih."
       },
       {
         "ja": "職人が一つ一つ心をこめて作った器です。",
         "furigana": "{職人|しょくにん}が{一|ひと}つ{一|ひと}つ{心|こころ}をこめて{作|つく}った{器|うつわ}です。",
         "en": "These bowls were made one by one, with great care, by craftsmen.",
-        "id": "These bowls were made one by one, with great care, by craftsmen."
+        "id": "Mangkuk-mangkuk ini dibuat satu per satu oleh para pengrajin dengan penuh perhatian."
       }
     ],
     "tags": [
@@ -3174,9 +3174,9 @@
       "manner"
     ],
     "notes": "Used with feelings or intentions (愛, 感謝, 願い, 心). Also written 〜を込めて.",
-    "meaning_id": "dengan penuh; disertai perasaan; mencurahkan ... ke dalam",
-    "formation_id": "Noun + をこめて",
-    "notes_id": "Used with feelings or intentions (愛, 感謝, 願い, 心). Also written 〜を込めて."
+    "meaning_id": "dengan penuh (perasaan); mencurahkan; disertai",
+    "formation_id": "Nomina + をこめて",
+    "notes_id": "Digunakan bersama perasaan atau niat seperti 愛 (cinta), 感謝 (rasa terima kasih), 願い (harapan), dan 心 (hati). Juga ditulis 〜を込めて."
   },
   {
     "id": "o-chuushin-ni",
@@ -3191,19 +3191,19 @@
         "ja": "今回の地震では、沿岸部を中心に大きな被害が出た。",
         "furigana": "{今回|こんかい}の{地震|じしん}では、{沿岸|えんがん}{部|ぶ}を{中心|ちゅうしん}に{大|おお}きな{被害|ひがい}が{出|で}た。",
         "en": "In this earthquake, serious damage occurred mainly in coastal areas.",
-        "id": "In this earthquake, serious damage occurred mainly in coastal areas."
+        "id": "Dalam gempa bumi ini, kerusakan parah terutama terjadi di daerah pesisir."
       },
       {
         "ja": "この講座では、会話を中心に実践的な日本語を学びます。",
         "furigana": "この{講座|こうざ}では、{会話|かいわ}を{中心|ちゅうしん}に{実践|じっせん}{的|てき}な{日本語|にほんご}を{学|まな}びます。",
         "en": "In this course, you'll learn practical Japanese with a focus on conversation.",
-        "id": "In this course, you'll learn practical Japanese with a focus on conversation."
+        "id": "Dalam kursus ini, kamu akan mempelajari bahasa Jepang praktis dengan fokus pada percakapan."
       },
       {
         "ja": "若者を中心とした新しいファッションが広がっている。",
         "furigana": "{若者|わかもの}を{中心|ちゅうしん}とした{新|あたら}しいファッションが{広|ひろ}がっている。",
         "en": "New fashions popular mainly among young people are spreading.",
-        "id": "New fashions popular mainly among young people are spreading."
+        "id": "Tren mode baru yang terutama populer di kalangan anak muda mulai menyebar."
       }
     ],
     "tags": [
@@ -3212,8 +3212,8 @@
     ],
     "notes": "A is the core or main part of a wider area, group or activity.",
     "meaning_id": "berpusat pada; dengan fokus pada; terutama",
-    "formation_id": "Noun + を中心に / Noun + を中心として / Noun + を中心とした + Noun",
-    "notes_id": "A is the core or main part of a wider area, group or activity."
+    "formation_id": "Nomina + を中心に / nomina + を中心として / nomina + を中心とした + nomina",
+    "notes_id": "A merupakan inti atau bagian utama dari wilayah, kelompok, atau kegiatan yang lebih luas."
   },
   {
     "id": "o-moto-ni",
@@ -3227,13 +3227,13 @@
         "ja": "この小説は、作者自身の体験をもとに書かれている。",
         "furigana": "この{小説|しょうせつ}は、{作者|さくしゃ}{自身|じしん}の{体験|たいけん}をもとに{書|か}かれている。",
         "en": "This novel is based on the author's own experiences.",
-        "id": "This novel is based on the author's own experiences."
+        "id": "Novel ini didasarkan pada pengalaman penulis sendiri."
       },
       {
         "ja": "集めたデータをもとにして、グラフを作成した。",
         "furigana": "{集|あつ}めたデータをもとにして、グラフを{作成|さくせい}した。",
         "en": "I made a graph based on the data I had collected.",
-        "id": "I made a graph based on the data I had collected."
+        "id": "Saya membuat grafik berdasarkan data yang telah saya kumpulkan."
       }
     ],
     "tags": [
@@ -3242,8 +3242,8 @@
     ],
     "notes": "A is the material or hint from which something new is made. 〜に基づいて is used when strictly following a rule or fact as a standard.",
     "meaning_id": "berdasarkan; menggunakan ... sebagai dasar atau sumber",
-    "formation_id": "Noun + をもとに / Noun + をもとにして / Noun + をもとにした + Noun",
-    "notes_id": "A is the material or hint from which something new is made. 〜に基づいて is used when strictly following a rule or fact as a standard."
+    "formation_id": "Nomina + をもとに / nomina + をもとにして / nomina + をもとにした + nomina",
+    "notes_id": "A merupakan bahan atau petunjuk yang digunakan untuk membuat sesuatu yang baru. 〜に基づいて digunakan ketika mengikuti aturan atau fakta secara ketat sebagai standar."
   },
   {
     "id": "o-towazu",
@@ -3258,19 +3258,19 @@
         "ja": "この仕事は、年齢や経験を問わず応募できます。",
         "furigana": "この{仕事|しごと}は、{年齢|ねんれい}や{経験|けいけん}を{問|と}わず{応募|おうぼ}できます。",
         "en": "Anyone can apply for this job regardless of age or experience.",
-        "id": "Anyone can apply for this job regardless of age or experience."
+        "id": "Siapa pun boleh melamar pekerjaan ini tanpa memandang usia atau pengalaman."
       },
       {
         "ja": "この曲は国内外を問わず、多くの人々に愛されている。",
         "furigana": "この{曲|きょく}は{国内外|こくないがい}を{問|と}わず、{多|おお}くの{人々|ひとびと}に{愛|あい}されている。",
         "en": "This song is loved by many people both in Japan and abroad.",
-        "id": "This song is loved by many people both in Japan and abroad."
+        "id": "Lagu ini dicintai banyak orang baik di Jepang maupun di luar negeri."
       },
       {
         "ja": "救急隊員は、昼夜を問わず出動に備えている。",
         "furigana": "{救急|きゅうきゅう}{隊員|たいいん}は、{昼夜|ちゅうや}を{問|と}わず{出動|しゅつどう}に{備|そな}えている。",
         "en": "Paramedics are ready to respond day or night.",
-        "id": "Paramedics are ready to respond day or night."
+        "id": "Petugas medis darurat siap memberikan bantuan siang maupun malam."
       }
     ],
     "tags": [
@@ -3278,9 +3278,9 @@
       "formal"
     ],
     "notes": "Used with nouns implying a range or an opposite pair (男女, 昼夜, 国内外). Very close to 〜にかかわらず; を問わず is typical of job ads and notices.",
-    "meaning_id": "tanpa memandang; tidak peduli",
-    "formation_id": "Noun + を問わず",
-    "notes_id": "Used with nouns implying a range or an opposite pair (男女, 昼夜, 国内外). Very close to 〜にかかわらず; を問わず is typical of job ads and notices."
+    "meaning_id": "tanpa memandang; terlepas dari; tidak bergantung pada",
+    "formation_id": "Nomina + を問わず",
+    "notes_id": "Digunakan bersama nomina yang menyiratkan rentang atau pasangan berlawanan (男女, 昼夜, 国内外). Sangat mirip dengan 〜にかかわらず; を問わず umum digunakan dalam iklan lowongan kerja dan pengumuman."
   },
   {
     "id": "o-hajime",
@@ -3294,19 +3294,19 @@
         "ja": "京都には、金閣寺をはじめ、多くの有名な寺がある。",
         "furigana": "{京都|きょうと}には、{金閣寺|きんかくじ}をはじめ、{多|おお}くの{有名|ゆうめい}な{寺|てら}がある。",
         "en": "Kyoto has many famous temples, including Kinkakuji.",
-        "id": "Kyoto has many famous temples, including Kinkakuji."
+        "id": "Kyoto memiliki banyak kuil terkenal, termasuk Kinkakuji."
       },
       {
         "ja": "社長をはじめとして、社員全員がこの計画に賛成した。",
         "furigana": "{社長|しゃちょう}をはじめとして、{社員|しゃいん}{全員|ぜんいん}がこの{計画|けいかく}に{賛成|さんせい}した。",
         "en": "Everyone in the company, starting with the president, agreed to this plan.",
-        "id": "Everyone in the company, starting with the president, agreed to this plan."
+        "id": "Semua orang di perusahaan, dimulai dari presiden direktur, menyetujui rencana ini."
       },
       {
         "ja": "米をはじめとする農産物の価格が上昇している。",
         "furigana": "{米|こめ}をはじめとする{農産物|のうさんぶつ}の{価格|かかく}が{上昇|じょうしょう}している。",
         "en": "Prices of farm products, rice among them, are rising.",
-        "id": "Prices of farm products, rice among them, are rising."
+        "id": "Harga produk pertanian, termasuk beras, sedang meningkat."
       }
     ],
     "tags": [
@@ -3315,8 +3315,8 @@
     ],
     "notes": "Names the most representative member of a group, then refers to the group as a whole. The main clause covers many items, not just A.",
     "meaning_id": "dimulai dari; termasuk; seperti (contoh yang mewakili)",
-    "formation_id": "Noun + をはじめ / Noun + をはじめとして / Noun + をはじめとする + Noun",
-    "notes_id": "Names the most representative member of a group, then refers to the group as a whole. The main clause covers many items, not just A."
+    "formation_id": "Nomina + をはじめ / nomina + をはじめとして / nomina + をはじめとする + nomina",
+    "notes_id": "Menyebutkan anggota kelompok yang paling mewakili, lalu merujuk pada kelompok secara keseluruhan. Klausa utama mencakup banyak hal, bukan hanya A."
   },
   {
     "id": "o-to-shite",
@@ -3330,13 +3330,13 @@
         "ja": "この大会は、地域の活性化を目的として開かれている。",
         "furigana": "この{大会|たいかい}は、{地域|ちいき}の{活性|かっせい}{化|か}を{目的|もくてき}として{開|ひら}かれている。",
         "en": "This event is held with the aim of revitalizing the local area.",
-        "id": "This event is held with the aim of revitalizing the local area."
+        "id": "Acara ini diadakan dengan tujuan menghidupkan kembali daerah setempat."
       },
       {
         "ja": "私たちのチームは、営業部の山口さんをリーダーとして新しい企画に取り組んでいる。",
         "furigana": "{私|わたし}たちのチームは、{営業|えいぎょう}{部|ぶ}の{山口|やまぐち}さんをリーダーとして{新|あたら}しい{企画|きかく}に{取|と}り{組|く}んでいる。",
         "en": "Our team is working on a new project with Ms. Yamaguchi from sales as leader.",
-        "id": "Our team is working on a new project with Ms. Yamaguchi from sales as leader."
+        "id": "Tim kami sedang mengerjakan proyek baru dengan Ibu Yamaguchi dari bagian penjualan sebagai pemimpin."
       }
     ],
     "tags": [
@@ -3344,9 +3344,9 @@
       "manner"
     ],
     "notes": "Puts A in the role or function of B; common B nouns are 目的, 目標, 中心, 対象, 条件. 〜を〜にして is a more casual variant.",
-    "meaning_id": "menjadikan A sebagai B; memperlakukan A sebagai B",
-    "formation_id": "Noun + を + Noun + として / Noun + を + Noun + とする",
-    "notes_id": "Puts A in the role or function of B; common B nouns are 目的, 目標, 中心, 対象, 条件. 〜を〜にして is a more casual variant."
+    "meaning_id": "menjadikan A sebagai B; dengan A berperan sebagai B",
+    "formation_id": "Nomina + を + nomina + として / nomina + を + nomina + とする",
+    "notes_id": "Menempatkan A dalam peran atau fungsi B. Nomina B yang umum digunakan antara lain 目的, 目標, 中心, 対象, dan 条件. 〜を〜にして merupakan bentuk yang lebih santai."
   },
   {
     "id": "ka-to-iu-to",
@@ -3360,19 +3360,19 @@
         "ja": "高い料理ならおいしいかというと、必ずしもそうではない。",
         "furigana": "{高|たか}い{料理|りょうり}ならおいしいかというと、{必|かなら}ずしもそうではない。",
         "en": "Is expensive food always delicious? Not necessarily.",
-        "id": "Is expensive food always delicious? Not necessarily."
+        "id": "Apakah makanan mahal selalu lezat? Belum tentu."
       },
       {
         "ja": "なぜこの仕事を選んだかというと、人の役に立ちたかったからです。",
         "furigana": "なぜこの{仕事|しごと}を{選|えら}んだかというと、{人|ひと}の{役|やく}に{立|た}ちたかったからです。",
         "en": "The reason I chose this job is that I wanted to help people.",
-        "id": "The reason I chose this job is that I wanted to help people."
+        "id": "Alasan saya memilih pekerjaan ini adalah karena ingin membantu orang lain."
       },
       {
         "ja": "では、彼の意見に全面的に賛成かというと、そういうわけでもない。",
         "furigana": "では、{彼|かれ}の{意見|いけん}に{全面|ぜんめん}{的|てき}に{賛成|さんせい}かというと、そういうわけでもない。",
         "en": "But does that mean I fully agree with his opinion? Not exactly.",
-        "id": "But does that mean I fully agree with his opinion? Not exactly."
+        "id": "Namun, apakah itu berarti saya sepenuhnya setuju dengan pendapatnya? Tidak juga."
       }
     ],
     "tags": [
@@ -3380,9 +3380,9 @@
       "topic"
     ],
     "notes": "With a question word (なぜ, どうして) it introduces an explanation. Without one, it raises a question only to deny the easy assumption (〜かというと、そうではない). Also 〜かといえば.",
-    "meaning_id": "kalau ditanya apakah ...; sebenarnya tidak; alasan ... adalah",
-    "formation_id": "Verb-plain / i-Adj / na-Adj / Noun + かというと / Question word + … + かというと",
-    "notes_id": "With a question word (なぜ, どうして) it introduces an explanation. Without one, it raises a question only to deny the easy assumption (〜かというと、そうではない). Also 〜かといえば."
+    "meaning_id": "kalau ditanya apakah; alasan mengapa ... adalah",
+    "formation_id": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + かというと / kata tanya + ... + かというと",
+    "notes_id": "Dengan kata tanya (なぜ, どうして), pola ini memperkenalkan penjelasan. Tanpa kata tanya, pola ini mengajukan pertanyaan hanya untuk menyangkal anggapan yang terlalu sederhana (〜かというと、そうではない). Bentuk lain: 〜かといえば."
   },
   {
     "id": "ka-to-omottara-ka-to-omou-to",
@@ -3397,19 +3397,19 @@
         "ja": "空が急に暗くなったかと思ったら、激しい雨が降り出した。",
         "furigana": "{空|そら}が{急|きゅう}に{暗|くら}くなったかと{思|おも}ったら、{激|はげ}しい{雨|あめ}が{降|ふ}り{出|だ}した。",
         "en": "No sooner had the sky suddenly gone dark than it started to pour.",
-        "id": "No sooner had the sky suddenly gone dark than it started to pour."
+        "id": "Begitu langit tiba-tiba menjadi gelap, hujan deras langsung turun."
       },
       {
         "ja": "息子は帰ってきたかと思うと、すぐにまた遊びに出かけた。",
         "furigana": "{息子|むすこ}は{帰|かえ}ってきたかと{思|おも}うと、すぐにまた{遊|あそ}びに{出|で}かけた。",
         "en": "My son had no sooner come home than he went straight back out to play.",
-        "id": "My son had no sooner come home than he went straight back out to play."
+        "id": "Begitu anak laki-laki saya pulang, dia langsung keluar lagi untuk bermain."
       },
       {
         "ja": "やっと静かになったかと思ったら、また隣の工事が始まった。",
         "furigana": "やっと{静|しず}かになったかと{思|おも}ったら、また{隣|となり}の{工事|こうじ}が{始|はじ}まった。",
         "en": "Just when I thought it had finally gotten quiet, the construction next door started up again.",
-        "id": "Just when I thought it had finally gotten quiet, the construction next door started up again."
+        "id": "Baru saja saya mengira suasana akhirnya tenang, pekerjaan konstruksi di sebelah kembali dimulai."
       }
     ],
     "tags": [
@@ -3418,9 +3418,9 @@
       "surprise"
     ],
     "notes": "B follows A immediately and unexpectedly. It describes what the speaker observes, so it isn't used for the speaker's own actions.",
-    "meaning_id": "baru saja ... tiba-tiba; tepat ketika ...",
-    "formation_id": "Verb-ta + かと思ったら / Verb-ta + かと思うと",
-    "notes_id": "B follows A immediately and unexpectedly. It describes what the speaker observes, so it isn't used for the speaker's own actions."
+    "meaning_id": "tepat ketika; baru saja ... lalu; begitu ... langsung",
+    "formation_id": "Kata kerja bentuk た + かと思ったら / kata kerja bentuk た + かと思うと",
+    "notes_id": "B terjadi segera setelah A dan secara tidak terduga. Pola ini menggambarkan sesuatu yang diamati pembicara, sehingga tidak digunakan untuk tindakan pembicara sendiri."
   },
   {
     "id": "ka-nai-ka-no-uchi-ni",
@@ -3434,13 +3434,13 @@
         "ja": "ベルが鳴るか鳴らないかのうちに、生徒たちは教室を飛び出した。",
         "furigana": "ベルが{鳴|な}るか{鳴|な}らないかのうちに、{生徒|せいと}たちは{教室|きょうしつ}を{飛|と}び{出|だ}した。",
         "en": "The bell had barely rung when the students rushed out of the classroom.",
-        "id": "The bell had barely rung when the students rushed out of the classroom."
+        "id": "Belum sempat bel berbunyi, para siswa sudah bergegas keluar dari ruang kelas."
       },
       {
         "ja": "彼は布団に入ったか入らないかのうちに、いびきをかき始めた。",
         "furigana": "{彼|かれ}は{布団|ふとん}に{入|はい}ったか{入|はい}らないかのうちに、いびきをかき{始|はじ}めた。",
         "en": "He had barely gotten into bed when he started snoring.",
-        "id": "He had barely gotten into bed when he started snoring."
+        "id": "Begitu masuk ke tempat tidur, dia langsung mulai mendengkur."
       }
     ],
     "tags": [
@@ -3448,9 +3448,9 @@
       "simultaneity"
     ],
     "notes": "The same verb is repeated in positive and negative: it's unclear whether A has even finished before B happens. Describes observed events.",
-    "meaning_id": "begitu ... langsung; sebelum sempat ...",
-    "formation_id": "Verb-dict + か + Verb-nai + かのうちに / Verb-ta + か + Verb-nai + かのうちに",
-    "notes_id": "The same verb is repeated in positive and negative: it's unclear whether A has even finished before B happens. Describes observed events."
+    "meaning_id": "begitu ... langsung; belum sempat ... sudah",
+    "formation_id": "Kata kerja bentuk kamus + か + kata kerja bentuk ない + かのうちに / kata kerja bentuk た + か + kata kerja bentuk ない + かのうちに",
+    "notes_id": "Kata kerja yang sama diulang dalam bentuk positif dan negatif: tidak jelas apakah A bahkan sudah selesai sebelum B terjadi. Menggambarkan peristiwa yang diamati."
   },
   {
     "id": "kiri",
