@@ -9308,7 +9308,10 @@
   "1595a18d12": "pembiusan; anestesi",
   "250e369af1": "media massa; komunikasi massa",
   "f97c0391b5": "selangkangan; pangkal paha",
-  "dc0658901e": "membentang melewati; mengangkangi",
+  "dc0658901e": [
+    "berguna; bermanfaat; membantu",
+    "berperan atau berfungsi untuk suatu tujuan"
+  ],
   "da545eed32": "kedipan; kelap-kelip bintang",
   "957434f95c": "janji bertemu; pertemuan terjadwal",
   "50dfb74464": "salah; keliru; membuat kesalahan",
