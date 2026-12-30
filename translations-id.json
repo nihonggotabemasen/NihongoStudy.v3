@@ -1389,5 +1389,374 @@
   "2f62b9db5e": [
     "tidak apa-apa; baik-baik saja; aman; tidak masalah",
     "tentu; pasti (sebagai penegasan)"
+  ],
+  "9ee7cd3382": [
+    "sangat suka; sangat menyukai; mencintai"
+  ],
+  "b3a8593e53": [
+    "penting; berarti; serius; berharga; bernilai; tersayang; disayangi; berhati-hati"
+  ],
+  "1c0b0f77b6": [
+    "dapur",
+    "keadaan keuangan; kondisi finansial"
+  ],
+  "e04372c490": [
+    "sangat; amat; luar biasa",
+    "besar; sangat luas",
+    "gawat; serius; mengerikan; berat"
+  ],
+  "c74892f565": [
+    "tinggi",
+    "mahal",
+    "tingkatnya tinggi; di atas rata-rata"
+  ],
+  "a7c72d9bb1": [
+    "banyak; sejumlah besar; melimpah",
+    "cukup; memadai",
+    "terlalu banyak"
+  ],
+  "2d5a93eb11": [
+    "taksi"
+  ],
+  "6298cfc5d6": [
+    "mengeluarkan; mengambil keluar",
+    "menaruh di luar; memperlihatkan; menunjukkan",
+    "menyerahkan; mengumpulkan (tugas/dokumen)"
+  ],
+  "932afda20b": [
+    "berdiri; bangkit; bangun",
+    "berdiri; terletak; berada",
+    "mengambil posisi; menjabat; berada dalam keadaan tertentu"
+  ],
+  "e7ca1b2fd5": [
+    "arah vertikal; tinggi",
+    "panjang (dari depan ke belakang)",
+    "arah utara–selatan"
+  ],
+  "372b08211e": [
+    "bangunan; gedung"
+  ],
+  "9b2d455dfe": [
+    "menyenangkan; seru; menggembirakan"
+  ],
+  "7e9d38afeb": [
+    "meminta; memohon; mengajukan permintaan",
+    "memesan; memanggil",
+    "mempercayakan; menitipkan"
+  ],
+  "80beed00bf": [
+    "tembakau; rokok; cerutu",
+    "tanaman tembakau"
+  ],
+  "d9eba03b7b": [
+    "mungkin; barangkali; kemungkinan besar",
+    "banyak; dalam jumlah besar"
+  ],
+  "5c89b3094a": [
+    "makanan; bahan makanan"
+  ],
+  "86f67e2dc3": [
+    "makan",
+    "hidup dari; mengandalkan (gaji/penghasilan)"
+  ],
+  "4d66739694": [
+    "telur; telur ikan; telur hewan",
+    "telur ayam",
+    "calon; orang yang sedang dipersiapkan menjadi (profesi tertentu)"
+  ],
+  "3d2ca62c5f": [
+    "siapa"
+  ],
+  "2e610178ae": [
+    "ulang tahun; hari kelahiran"
+  ],
+  "55dbb815ba": [
+    "secara bertahap; sedikit demi sedikit; semakin lama semakin",
+    "anak tangga; tangga; undakan"
+  ],
+  "d4779ac36c": [
+    "kecil; mungil",
+    "sedikit; ringan; di bawah rata-rata; tidak besar",
+    "pelan; lirih (suara)"
+  ],
+  "38a8411ec3": [
+    "kecil; mungil"
+  ],
+  "a21ba677f2": [
+    "dekat; tidak jauh",
+    "dekat (waktu); segera",
+    "akrab; dekat (hubungan)"
+  ],
+  "35e9881c22": [
+    "berbeda; tidak sama; berlainan; tidak sependapat",
+    "salah; keliru",
+    "menjadi tidak normal; mengalami gangguan"
+  ],
+  "6d7293f7cf": [
+    "dekat; sekitar; lingkungan sekitar",
+    "hampir; nyaris",
+    "sebentar lagi; segera"
+  ],
+  "3134199c25": [
+    "kereta bawah tanah; MRT; metro"
+  ],
+  "ffa3dda331": [
+    "peta; atlas; denah; bagan"
+  ],
+  "f9b377e253": [
+    "warna cokelat; cokelat muda"
+  ],
+  "3d12036023": [
+    "mangkuk nasi; cawan; cangkir teh"
+  ],
+  "9b08365493": [
+    "tepat; persis; kebetulan pada waktu yang tepat",
+    "persis seperti; seolah-olah"
+  ],
+  "602fdffbf2": [
+    "sedikit; agak",
+    "sebentar; sejenak",
+    "agak; cukup; lumayan"
+  ],
+  "c88e0ba104": [
+    "menggunakan; memakai; memanfaatkan (alat/metode)",
+    "mempekerjakan; mengendalikan; mengoperasikan",
+    "menggunakan; menghabiskan (waktu/uang); mengonsumsi"
+  ],
+  "156f17113e": [
+    "lelah; menjadi lelah; kelelahan",
+    "menjadi aus; usang (benda)",
+    "kelaparan"
+  ],
+  "d00ef0a9d5": [
+    "berikutnya; selanjutnya",
+    "tahap; stasiun"
+  ],
+  "9d4a68ce12": [
+    "tiba; sampai; mencapai",
+    "duduk di; menempati tempat duduk"
+  ],
+  "672321bac9": [
+    "meja; meja tulis"
+  ],
+  "6e922a750e": [
+    "membuat; menghasilkan; memproduksi; membangun",
+    "menyiapkan (makanan); menyeduh",
+    "menanam; membesarkan; melatih"
+  ],
+  "edc22b8d98": [
+    "menyalakan; menghidupkan (lampu/perangkat)"
+  ],
+  "ba6c46f68c": [
+    "bekerja di; bekerja untuk; menjadi pegawai",
+    "menjalani masa tugas; menjalani hukuman/magang sampai selesai",
+    "memimpin atau melaksanakan upacara/ritual"
+  ],
+  "3a94b5e981": [
+    "membosankan; tidak menarik; menjemukan",
+    "sepele; tidak penting; tidak berharga",
+    "konyol; bodoh; tidak masuk akal"
+  ],
+  "a23d308800": [
+    "dingin saat disentuh; sejuk; membeku",
+    "dingin (sikap/perasaan); tidak ramah; acuh tak acuh"
+  ],
+  "d99745fbb6": [
+    "kuat; tangguh; ampuh; kompeten",
+    "kuat secara fisik; bertenaga; sehat",
+    "mahir; pandai; menguasai"
+  ],
+  "5b9670420a": [
+    "tangan; lengan",
+    "kaki depan hewan",
+    "pegangan; gagang"
+  ],
+  "0cf2b43e9c": [
+    "selotip; pita perekat; pita"
+  ],
+  "ff161262dd": [
+    "meja; dudukan",
+    "tabel; bagan data",
+    "meja perundingan"
+  ],
+  "dc0ae29019": [
+    "alat perekam kaset; tape recorder"
+  ],
+  "375cfbefdd": [
+    "pergi keluar; bepergian; meninggalkan tempat; berangkat",
+    "hendak keluar; baru akan pergi"
+  ],
+  "218ea67735": [
+    "surat; surat pribadi; catatan tertulis"
+  ],
+  "69d0d632fa": [
+    "bisa; mampu; dapat dilakukan",
+    "mahir; pandai; cakap",
+    "terbentuk; muncul; terjadi; lahir; mendapat (teman/waktu luang)"
+  ],
+  "151fd72164": [
+    "pintu keluar; jalan keluar",
+    "saluran keluar; lubang ventilasi"
+  ],
+  "90e9410bff": [
+    "tes; ujian; kuis",
+    "uji coba; pengujian kinerja/kualitas",
+    "gladi bersih; latihan"
+  ],
+  "d33540fe8e": [
+    "kalau begitu; kalau demikian; baiklah",
+    "sampai jumpa kalau begitu",
+    "di; pada; dengan; menggunakan"
+  ],
+  "0144505953": [
+    "toserba; department store",
+    "departemen; bagian"
+  ],
+  "3f71089c32": [
+    "tetapi; namun; meskipun begitu",
+    "bahkan",
+    "bagaimanapun; sekalipun"
+  ],
+  "5ef4f7dde9": [
+    "keluar; meninggalkan; muncul",
+    "berangkat; memulai perjalanan",
+    "bergerak maju"
+  ],
+  "c7e14d8454": [
+    "televisi; TV",
+    "acara televisi; siaran TV"
+  ],
+  "679e34031e": [
+    "cuaca",
+    "cuaca cerah"
+  ],
+  "a7c36fdb70": [
+    "listrik",
+    "lampu listrik; penerangan"
+  ],
+  "62b5c13164": [
+    "kereta listrik; kereta api"
+  ],
+  "3c039918ba": [
+    "panggilan telepon",
+    "telepon; pesawat telepon"
+  ],
+  "6f4691297f": [
+    "pintu geser gaya Jepang",
+    "kerai; penutup jendela",
+    "pintu masuk rumah"
+  ],
+  "677d3c5fac": [
+    "pintu (gaya Barat)"
+  ],
+  "e1e7c2d290": [
+    "toilet; kamar kecil; kamar mandi",
+    "pergi ke toilet; buang air"
+  ],
+  "d0fb41651f": [
+    "bagaimana; dengan cara apa; bagaimana kalau"
+  ],
+  "a891b73f8b": [
+    "bagaimana; dengan cara apa",
+    "mengapa; karena alasan apa; untuk tujuan apa",
+    "sama sekali tidak mungkin"
+  ],
+  "a71cbc3ce4": [
+    "silakan; mohon",
+    "tentu saja; silakan saja; tidak apa-apa; ambil saja",
+    "ini dia; silakan diterima"
+  ],
+  "93b9cec3d4": [
+    "senang bertemu dengan Anda; salam kenal",
+    "salam saya untuk; salam hormat; mohon bantuannya"
+  ],
+  "03d03cf25d": [
+    "hewan; binatang; makhluk hidup",
+    "hewan selain manusia (terutama mamalia)"
+  ],
+  "d2cb14f88a": [
+    "terima kasih; makasih",
+    "sangat (berterima kasih/menyesal)",
+    "sangat; benar-benar; sebagian besar"
+  ],
+  "f840779b9e": [
+    "jauh; jauh letaknya",
+    "jauh di masa lalu; terpencil (waktu)",
+    "jauh hubungan kekerabatan; tidak banyak berkaitan"
+  ],
+  "e8579084ba": [
+    "tanggal 10",
+    "sepuluh hari"
+  ],
+  "978a2cefa5": [
+    "kadang-kadang; sesekali; dari waktu ke waktu",
+    "musiman; sesuai musim atau kesempatan"
+  ],
+  "e3ad76810f": [
+    "jam; arloji; penunjuk waktu"
+  ],
+  "ad884a3b70": [
+    "di mana; tempat apa",
+    "seberapa jauh; sampai sejauh mana"
+  ],
+  "ca332ac7b4": [
+    "tempat; lokasi; titik; lokasi kejadian",
+    "alamat",
+    "daerah; kawasan; wilayah"
+  ],
+  "358fc382cb": [
+    "tahun",
+    "usia; umur",
+    "masa tua; melewati masa kejayaan"
+  ],
+  "de5a452667": [
+    "perpustakaan"
+  ],
+  "5480c153dc": [
+    "arah yang mana; ke mana",
+    "yang mana (dari dua pilihan)",
+    "siapa (bentuk sopan)"
+  ],
+  "e8a4843059": [
+    "arah yang mana; ke mana",
+    "yang mana (dari dua pilihan)",
+    "siapa (bentuk kasual)"
+  ],
+  "a3679ee665": [
+    "sangat; amat; luar biasa",
+    "sama sekali tidak (dalam bentuk negatif)"
+  ],
+  "10fb2e55c0": [
+    "siapa (bentuk sangat sopan)"
+  ],
+  "c597c353cb": [
+    "di sebelah; bersebelahan; berdampingan",
+    "rumah sebelah; tetangga sebelah"
+  ],
+  "cd4b8c6381": [
+    "yang mana; apa (di depan kata benda)"
+  ],
+  "397b682fa7": [
+    "terbang; melayang",
+    "melompat; meloncat",
+    "memercik; berhamburan"
+  ],
+  "9d1aa046d6": [
+    "berhenti; terhenti (gerakan)",
+    "berhenti; berhenti bekerja/berlangsung; dihentikan",
+    "hinggap; bertengger"
+  ],
+  "72c525f37a": [
+    "teman; sahabat; kawan"
+  ],
+  "86e7fb81c6": [
+    "hari Sabtu"
+  ],
+  "7e4fccba7f": [
+    "burung",
+    "daging burung; unggas (terutama ayam)"
+  ],
+  "3669c65744": [
+    "daging ayam"
   ]
 }
