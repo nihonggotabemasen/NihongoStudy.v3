@@ -9718,28 +9718,28 @@
     "reading": "〜にさいして",
     "romaji": "ni saishite",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: on the occasion of; when; at the time of",
+    "meaning": "pada saat; ketika; dalam rangka (kesempatan penting)",
     "meaningEn": "on the occasion of; when; at the time of",
-    "form": "Noun + に際して / Verb-dict + に際して / Noun + に際しての + Noun",
-    "usage": "Formal; for special, one-off occasions (ceremonies, departures, contracts). Near-synonym of 〜にあたって, which adds a sense of preparing for or facing the event; に際して simply marks the occasion.",
+    "form": "Nomina + に際して / に際し / nomina + に際しての + nomina",
+    "usage": "Digunakan untuk menyatakan kesempatan atau tahap penting, seperti memulai pekerjaan, acara, atau perjalanan. Terdengar formal dan sering digunakan dalam pidato, pengumuman, atau tulisan resmi.",
     "example": "新製品の発売に際して、記者会見が開かれた。",
     "exampleReading": "{新|しん}{製品|せいひん}の{発売|はつばい}に{際|さい}して、{記者|きしゃ}{会見|かいけん}が{開|ひら}かれた。",
-    "translation": "A press conference was held on the occasion of the new product's launch.",
+    "translation": "Pada saat memulai pekerjaan baru, saya menerima penjelasan mengenai peraturan perusahaan.",
     "examples": [
       {
         "ja": "新製品の発売に際して、記者会見が開かれた。",
         "furigana": "{新|しん}{製品|せいひん}の{発売|はつばい}に{際|さい}して、{記者|きしゃ}{会見|かいけん}が{開|ひら}かれた。",
-        "en": "A press conference was held on the occasion of the new product's launch."
+        "en": "Pada saat memulai pekerjaan baru, saya menerima penjelasan mengenai peraturan perusahaan."
       },
       {
         "ja": "海外へ渡航するに際しては、現地の安全情報を必ず確認してください。",
         "furigana": "{海外|かいがい}へ{渡航|とこう}するに{際|さい}しては、{現地|げんち}の{安全|あんぜん}{情報|じょうほう}を{必|かなら}ず{確認|かくにん}してください。",
-        "en": "When traveling abroad, be sure to check the local safety information."
+        "en": "Dalam rangka perayaan ulang tahun perusahaan, akan diadakan acara khusus."
       },
       {
         "ja": "契約の更新に際しての注意事項をまとめました。",
         "furigana": "{契約|けいやく}の{更新|こうしん}に{際|さい}しての{注意|ちゅうい}{事項|じこう}をまとめました。",
-        "en": "We have summarized the points to note when renewing the contract."
+        "en": "Sebelum pindah ke luar negeri, ada beberapa prosedur yang harus diselesaikan."
       }
     ],
     "tags": [
@@ -9753,28 +9753,28 @@
     "reading": "〜にともなって",
     "romaji": "ni tomonatte",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: along with; as; accompanying",
+    "meaning": "seiring dengan; bersamaan dengan; mengikuti perubahan ...",
     "meaningEn": "along with; as; accompanying",
-    "form": "Noun + に伴って / Verb-dict + の + に伴って / Noun + に伴う + Noun",
-    "usage": "〜に伴い is the more written form. Like 〜につれて it can describe gradual change, but it also covers one-off events that bring about another (e.g. a relocation).",
+    "form": "Nomina + に伴って / kata kerja bentuk kamus + に伴って",
+    "usage": "Menyatakan bahwa perubahan atau peristiwa lain terjadi bersamaan sebagai akibat dari perubahan utama. Umum dalam tulisan formal, berita, dan penjelasan perubahan sosial atau teknologi.",
     "example": "高齢化に伴って、医療費は年々増加している。",
     "exampleReading": "{高齢|こうれい}{化|か}に{伴|ともな}って、{医療|いりょう}{費|ひ}は{年々|ねんねん}{増加|ぞうか}している。",
-    "translation": "Along with the aging of the population, medical costs are rising year by year.",
+    "translation": "Seiring dengan perkembangan teknologi, cara kita bekerja juga berubah.",
     "examples": [
       {
         "ja": "高齢化に伴って、医療費は年々増加している。",
         "furigana": "{高齢|こうれい}{化|か}に{伴|ともな}って、{医療|いりょう}{費|ひ}は{年々|ねんねん}{増加|ぞうか}している。",
-        "en": "Along with the aging of the population, medical costs are rising year by year."
+        "en": "Seiring dengan perkembangan teknologi, cara kita bekerja juga berubah."
       },
       {
         "ja": "工場の移転に伴い、約二百人の従業員が転勤することになった。",
         "furigana": "{工場|こうじょう}の{移転|いてん}に{伴|ともな}い、{約|やく}{二|に}{百|ひゃく}{人|にん}の{従業|じゅうぎょう}{員|いん}が{転勤|てんきん}することになった。",
-        "en": "With the relocation of the factory, about two hundred employees are to be transferred."
+        "en": "Bersamaan dengan pertumbuhan perusahaan, jumlah karyawan meningkat."
       },
       {
         "ja": "台風の接近に伴う大雨に注意してください。",
         "furigana": "{台風|たいふう}の{接近|せっきん}に{伴|ともな}う{大雨|おおあめ}に{注意|ちゅうい}してください。",
-        "en": "Please watch out for heavy rain accompanying the approaching typhoon."
+        "en": "Perubahan sistem ini disertai dengan revisi peraturan."
       }
     ],
     "tags": [
@@ -9789,28 +9789,28 @@
     "reading": "〜におうじて",
     "romaji": "ni oujite",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: according to; depending on; in response to",
+    "meaning": "sesuai dengan; berdasarkan; menanggapi",
     "meaningEn": "according to; depending on; in response to",
-    "form": "Noun + に応じて / Noun + に応じた + Noun",
-    "usage": "B is adjusted to match A (ability, budget, season, requests). Compare 〜次第で, which stresses that the outcome is decided entirely by A.",
+    "form": "Nomina + に応じて / nomina + に応じた + nomina",
+    "usage": "Menunjukkan bahwa tindakan atau respons disesuaikan dengan kondisi, kebutuhan, atau permintaan. Menekankan penyesuaian yang tepat terhadap situasi.",
     "example": "この奨学金は、家庭の収入に応じて支給額が変わる。",
     "exampleReading": "この{奨学|しょうがく}{金|きん}は、{家庭|かてい}の{収入|しゅうにゅう}に{応|おう}じて{支給|しきゅう}{額|がく}が{変|か}わる。",
-    "translation": "The amount of this scholarship varies according to household income.",
+    "translation": "Kami memberikan layanan sesuai dengan kebutuhan pelanggan.",
     "examples": [
       {
         "ja": "この奨学金は、家庭の収入に応じて支給額が変わる。",
         "furigana": "この{奨学|しょうがく}{金|きん}は、{家庭|かてい}の{収入|しゅうにゅう}に{応|おう}じて{支給|しきゅう}{額|がく}が{変|か}わる。",
-        "en": "The amount of this scholarship varies according to household income."
+        "en": "Kami memberikan layanan sesuai dengan kebutuhan pelanggan."
       },
       {
         "ja": "お客様のご予算に応じたプランをご提案いたします。",
         "furigana": "お{客様|きゃくさま}のご{予算|よさん}に{応|おう}じたプランをご{提案|ていあん}いたします。",
-        "en": "We will propose a plan that suits your budget."
+        "en": "Beban latihan disesuaikan dengan kemampuan masing-masing orang."
       },
       {
         "ja": "会社は社員の要望に応じて、在宅勤務の制度を導入した。",
         "furigana": "{会社|かいしゃ}は{社員|しゃいん}の{要望|ようぼう}に{応|おう}じて、{在宅|ざいたく}{勤務|きんむ}の{制度|せいど}を{導入|どうにゅう}した。",
-        "en": "In response to employees' requests, the company introduced a work-from-home system."
+        "en": "Perusahaan memberikan bonus berdasarkan hasil kerja."
       }
     ],
     "tags": [
@@ -9824,28 +9824,28 @@
     "reading": "〜にはんして",
     "romaji": "ni hanshite",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: contrary to; against; in violation of",
+    "meaning": "bertentangan dengan; berlawanan dengan; melanggar",
     "meaningEn": "contrary to; against; in violation of",
-    "form": "Noun + に反して / Noun + に反する + Noun / Noun + に反した + Noun",
-    "usage": "Used with nouns like 予想, 期待, 意思, 規則. With a rule or law as the noun, it means 'in violation of'.",
+    "form": "Nomina + に反して / nomina + に反する + nomina",
+    "usage": "Menunjukkan sesuatu yang tidak sesuai dengan harapan, perkiraan, aturan, atau keinginan. Sering dipakai dalam berita atau konteks formal.",
     "example": "大方の予想に反して、無名の新人が優勝した。",
     "exampleReading": "{大方|おおかた}の{予想|よそう}に{反|はん}して、{無名|むめい}の{新人|しんじん}が{優勝|ゆうしょう}した。",
-    "translation": "Contrary to most people's predictions, an unknown newcomer won the championship.",
+    "translation": "Bertentangan dengan perkiraan, hasil ujian saya sangat baik.",
     "examples": [
       {
         "ja": "大方の予想に反して、無名の新人が優勝した。",
         "furigana": "{大方|おおかた}の{予想|よそう}に{反|はん}して、{無名|むめい}の{新人|しんじん}が{優勝|ゆうしょう}した。",
-        "en": "Contrary to most people's predictions, an unknown newcomer won the championship."
+        "en": "Bertentangan dengan perkiraan, hasil ujian saya sangat baik."
       },
       {
         "ja": "本人の意思に反して、彼は地方の支店に異動させられた。",
         "furigana": "{本人|ほんにん}の{意思|いし}に{反|はん}して、{彼|かれ}は{地方|ちほう}の{支店|してん}に{異動|いどう}させられた。",
-        "en": "Against his own wishes, he was transferred to a regional branch."
+        "en": "Tindakan itu melanggar peraturan perusahaan."
       },
       {
         "ja": "たとえ上司の指示であっても、法律に反することはすべきではない。",
         "furigana": "たとえ{上司|じょうし}の{指示|しじ}であっても、{法律|ほうりつ}に{反|はん}することはすべきではない。",
-        "en": "Even if your boss tells you to, you shouldn't do anything that goes against the law."
+        "en": "Hasilnya berlawanan dengan harapan semua orang."
       }
     ],
     "tags": [
@@ -9859,28 +9859,28 @@
     "reading": "〜にもとづいて",
     "romaji": "ni motozuite",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: based on; on the basis of",
+    "meaning": "berdasarkan; dengan berlandaskan",
     "meaningEn": "based on; on the basis of",
-    "form": "Noun + に基づいて / Noun + に基づく + Noun / Noun + に基づいた + Noun",
-    "usage": "The basis is a firm standard such as data, law, facts or experience, and B follows it closely. Compare 〜をもとに, used for material from which something new is created.",
+    "form": "Nomina + に基づいて / nomina + に基づく + nomina",
+    "usage": "Menunjukkan bahwa keputusan, tindakan, atau penilaian dibuat dengan menjadikan data, fakta, aturan, atau dasar tertentu sebagai landasan.",
     "example": "この映画は実際に起きた事件に基づいて制作された。",
     "exampleReading": "この{映画|えいが}は{実際|じっさい}に{起|お}きた{事件|じけん}に{基|もと}づいて{制作|せいさく}された。",
-    "translation": "This film was made based on an incident that actually happened.",
+    "translation": "Keputusan dibuat berdasarkan hasil penelitian.",
     "examples": [
       {
         "ja": "この映画は実際に起きた事件に基づいて制作された。",
         "furigana": "この{映画|えいが}は{実際|じっさい}に{起|お}きた{事件|じけん}に{基|もと}づいて{制作|せいさく}された。",
-        "en": "This film was made based on an incident that actually happened."
+        "en": "Keputusan dibuat berdasarkan hasil penelitian."
       },
       {
         "ja": "アンケートの結果に基づき、来年度の計画を見直すことにした。",
         "furigana": "アンケートの{結果|けっか}に{基|もと}づき、{来年度|らいねんど}の{計画|けいかく}を{見直|みなお}すことにした。",
-        "en": "Based on the survey results, we decided to revise next year's plan."
+        "en": "Kami menyusun rencana berdasarkan data penjualan tahun lalu."
       },
       {
         "ja": "科学的な根拠に基づいた判断が求められている。",
         "furigana": "{科学|かがく}{的|てき}な{根拠|こんきょ}に{基|もと}づいた{判断|はんだん}が{求|もと}められている。",
-        "en": "Decisions grounded in scientific evidence are called for."
+        "en": "Penilaian harus dilakukan berdasarkan fakta, bukan prasangka."
       }
     ],
     "tags": [
@@ -9894,28 +9894,28 @@
     "reading": "〜にわたって",
     "romaji": "ni watatte",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: over; throughout; spanning (a whole period or area)",
+    "meaning": "selama; sepanjang; mencakup seluruh rentang ...",
     "meaningEn": "over; throughout; spanning (a whole period or area)",
-    "form": "Noun + にわたって / Noun + にわたる + Noun",
-    "usage": "Stresses the full extent of a long period, a wide area or many items (多岐にわたる). Not used for short or small spans.",
+    "form": "Nomina (waktu/tempat) + にわたって / にわたる + nomina",
+    "usage": "Menunjukkan rentang waktu atau wilayah yang luas dan mencakup keseluruhan periode atau area tersebut. Sering digunakan dalam laporan dan tulisan formal.",
     "example": "工事は三か月にわたって行われる予定だ。",
     "exampleReading": "{工事|こうじ}は{三|さん}か{月|げつ}にわたって{行|おこな}われる{予定|よてい}だ。",
-    "translation": "The construction is scheduled to take place over three months.",
+    "translation": "Hujan turun selama tiga hari berturut-turut di seluruh wilayah.",
     "examples": [
       {
         "ja": "工事は三か月にわたって行われる予定だ。",
         "furigana": "{工事|こうじ}は{三|さん}か{月|げつ}にわたって{行|おこな}われる{予定|よてい}だ。",
-        "en": "The construction is scheduled to take place over three months."
+        "en": "Hujan turun selama tiga hari berturut-turut di seluruh wilayah."
       },
       {
         "ja": "昨夜の大雪で、関東地方の広い範囲にわたって交通が乱れた。",
         "furigana": "{昨夜|さくや}の{大雪|おおゆき}で、{関東|かんとう}{地方|ちほう}の{広|ひろ}い{範囲|はんい}にわたって{交通|こうつう}が{乱|みだ}れた。",
-        "en": "Last night's heavy snow disrupted transportation over a wide area of the Kanto region."
+        "en": "Penelitian ini dilakukan selama lima tahun."
       },
       {
         "ja": "両国の首脳は、二日間にわたる会談を終えた。",
         "furigana": "{両国|りょうこく}の{首脳|しゅのう}は、{二日間|ふつかかん}にわたる{会談|かいだん}を{終|お}えた。",
-        "en": "The leaders of the two countries concluded two days of talks."
+        "en": "Jalan tersebut membentang sepanjang beberapa kilometer."
       }
     ],
     "tags": [
@@ -9930,28 +9930,28 @@
     "reading": "〜にそって",
     "romaji": "ni sotte",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: along; in line with; following",
+    "meaning": "sepanjang; sesuai dengan; mengikuti",
     "meaningEn": "along; in line with; following",
-    "form": "Noun + に沿って / Noun + に沿った + Noun",
-    "usage": "Literal use: along a road, river or coast. Abstract use: following a plan, policy, or someone's wishes.",
+    "form": "Nomina + に沿って / nomina + に沿った + nomina",
+    "usage": "Dapat berarti mengikuti garis atau jalur fisik, maupun bertindak sesuai rencana, kebijakan, atau harapan. Bentuk に沿った menerangkan nomina.",
     "example": "川に沿って桜並木が二キロほど続いている。",
     "exampleReading": "{川|かわ}に{沿|そ}って{桜|さくら}{並木|なみき}が{二|に}キロほど{続|つづ}いている。",
-    "translation": "A row of cherry trees stretches for about two kilometers along the river.",
+    "translation": "Kami melanjutkan pekerjaan sesuai dengan rencana awal.",
     "examples": [
       {
         "ja": "川に沿って桜並木が二キロほど続いている。",
         "furigana": "{川|かわ}に{沿|そ}って{桜|さくら}{並木|なみき}が{二|に}キロほど{続|つづ}いている。",
-        "en": "A row of cherry trees stretches for about two kilometers along the river."
+        "en": "Kami melanjutkan pekerjaan sesuai dengan rencana awal."
       },
       {
         "ja": "マニュアルに沿って作業を進めてください。",
         "furigana": "マニュアルに{沿|そ}って{作業|さぎょう}を{進|すす}めてください。",
-        "en": "Please proceed with the work according to the manual."
+        "en": "Rumah-rumah dibangun sepanjang sungai."
       },
       {
         "ja": "お客様のご要望に沿ったデザインを考えます。",
         "furigana": "お{客様|きゃくさま}のご{要望|ようぼう}に{沿|そ}ったデザインを{考|かんが}えます。",
-        "en": "We will come up with a design that meets the customer's wishes."
+        "en": "Silakan isi formulir sesuai petunjuk."
       }
     ],
     "tags": [
@@ -9965,23 +9965,23 @@
     "reading": "〜にくわえて",
     "romaji": "ni kuwaete",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: in addition to; on top of",
+    "meaning": "selain; ditambah dengan; di samping ...",
     "meaningEn": "in addition to; on top of",
-    "form": "Noun + に加えて",
-    "usage": "Somewhat formal; 〜に加え is the written form. The added item is often marked with も.",
+    "form": "Nomina + に加えて",
+    "usage": "Menambahkan unsur lain pada hal yang sudah disebutkan. Sering digunakan dalam tulisan formal atau penjelasan yang menyusun beberapa faktor.",
     "example": "今年は猛暑に加えて雨不足が続き、野菜の価格が高騰している。",
     "exampleReading": "{今年|ことし}は{猛暑|もうしょ}に{加|くわ}えて{雨不足|あめぶそく}が{続|つづ}き、{野菜|やさい}の{価格|かかく}が{高騰|こうとう}している。",
-    "translation": "This year, on top of the extreme heat, there has been a prolonged lack of rain, and vegetable prices have soared.",
+    "translation": "Selain biaya pengiriman, pajak juga harus dibayar.",
     "examples": [
       {
         "ja": "今年は猛暑に加えて雨不足が続き、野菜の価格が高騰している。",
         "furigana": "{今年|ことし}は{猛暑|もうしょ}に{加|くわ}えて{雨不足|あめぶそく}が{続|つづ}き、{野菜|やさい}の{価格|かかく}が{高騰|こうとう}している。",
-        "en": "This year, on top of the extreme heat, there has been a prolonged lack of rain, and vegetable prices have soared."
+        "en": "Selain biaya pengiriman, pajak juga harus dibayar."
       },
       {
         "ja": "この仕事には、語学力に加えて交渉力も必要だ。",
         "furigana": "この{仕事|しごと}には、{語学|ごがく}{力|りょく}に{加|くわ}えて{交渉|こうしょう}{力|りょく}も{必要|ひつよう}だ。",
-        "en": "This job requires negotiating skills in addition to language ability."
+        "en": "Dia fasih berbahasa Jepang, selain mampu berbahasa Inggris."
       }
     ],
     "tags": [
@@ -9995,28 +9995,28 @@
     "reading": "〜をめぐって",
     "romaji": "o megutte",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: over; concerning; surrounding (an issue of dispute)",
+    "meaning": "mengenai; seputar; terkait perselisihan tentang ...",
     "meaningEn": "over; concerning; surrounding (an issue of dispute)",
-    "form": "Noun + をめぐって / Noun + をめぐる + Noun",
-    "usage": "The verb that follows is about debate, conflict or competition (議論する, 対立する, 争う). Unlike 〜について, it isn't used for simply explaining a topic.",
+    "form": "Nomina + をめぐって / nomina + をめぐる + nomina",
+    "usage": "Digunakan ketika suatu masalah, pendapat, atau konflik berpusat pada topik tertentu. Sering menunjukkan adanya perdebatan, pertentangan, atau berbagai sudut pandang.",
     "example": "新しい空港の建設をめぐって、住民の意見が二つに分かれている。",
     "exampleReading": "{新|あたら}しい{空港|くうこう}の{建設|けんせつ}をめぐって、{住民|じゅうみん}の{意見|いけん}が{二|ふた}つに{分|わ}かれている。",
-    "translation": "Residents are divided over the construction of a new airport.",
+    "translation": "Perdebatan mengenai pembangunan bandara baru terus berlanjut.",
     "examples": [
       {
         "ja": "新しい空港の建設をめぐって、住民の意見が二つに分かれている。",
         "furigana": "{新|あたら}しい{空港|くうこう}の{建設|けんせつ}をめぐって、{住民|じゅうみん}の{意見|いけん}が{二|ふた}つに{分|わ}かれている。",
-        "en": "Residents are divided over the construction of a new airport."
+        "en": "Perdebatan mengenai pembangunan bandara baru terus berlanjut."
       },
       {
         "ja": "父の遺産をめぐって、兄弟の間でもめごとが起きた。",
         "furigana": "{父|ちち}の{遺産|いさん}をめぐって、{兄弟|きょうだい}の{間|あいだ}でもめごとが{起|お}きた。",
-        "en": "A dispute broke out between the siblings over their father's inheritance."
+        "en": "Kedua perusahaan berselisih mengenai hak paten."
       },
       {
         "ja": "首相の発言をめぐる議論は、今も続いている。",
         "furigana": "{首相|しゅしょう}の{発言|はつげん}をめぐる{議論|ぎろん}は、{今|いま}も{続|つづ}いている。",
-        "en": "The debate surrounding the prime minister's remarks is still going on."
+        "en": "Diskusi seputar kebijakan pendidikan berlangsung hingga malam."
       }
     ],
     "tags": [
@@ -10030,28 +10030,28 @@
     "reading": "〜をつうじて / 〜をとおして",
     "romaji": "o tsuujite / o tooshite",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: through; via; by way of; throughout (a period)",
+    "meaning": "melalui; lewat; sepanjang (suatu periode)",
     "meaningEn": "through; via; by way of; throughout (a period)",
-    "form": "Noun + を通じて / Noun + を通して",
-    "usage": "Largely interchangeable. 〜を通して tends to stress a deliberate process or experience; 〜を通じて is a little more formal and common with media, contacts and periods (一年を通じて).",
+    "form": "Nomina + を通じて / を通して",
+    "usage": "Menyatakan sarana atau perantara untuk memperoleh informasi atau melakukan sesuatu; juga berarti sepanjang seluruh periode waktu. を通じて sedikit lebih formal, tetapi keduanya sering dapat saling menggantikan.",
     "example": "共通の友人を通じて、今の妻と知り合った。",
     "exampleReading": "{共通|きょうつう}の{友人|ゆうじん}を{通|つう}じて、{今|いま}の{妻|つま}と{知|し}り{合|あ}った。",
-    "translation": "I got to know my wife through a mutual friend.",
+    "translation": "Saya mengetahui berita itu melalui seorang teman.",
     "examples": [
       {
         "ja": "共通の友人を通じて、今の妻と知り合った。",
         "furigana": "{共通|きょうつう}の{友人|ゆうじん}を{通|つう}じて、{今|いま}の{妻|つま}と{知|し}り{合|あ}った。",
-        "en": "I got to know my wife through a mutual friend."
+        "en": "Saya mengetahui berita itu melalui seorang teman."
       },
       {
         "ja": "ボランティア活動を通して、地域の人々とのつながりが深まった。",
         "furigana": "ボランティア{活動|かつどう}を{通|とお}して、{地域|ちいき}の{人々|ひとびと}とのつながりが{深|ふか}まった。",
-        "en": "Through volunteer work, my ties with people in the community grew stronger."
+        "en": "Sepanjang tahun, daerah ini memiliki iklim yang hangat."
       },
       {
         "ja": "この地域は一年を通じて雨が少ない。",
         "furigana": "この{地域|ちいき}は{一|いち}{年|ねん}を{通|つう}じて{雨|あめ}が{少|すく}ない。",
-        "en": "This region gets little rain throughout the year."
+        "en": "Melalui kegiatan sukarela, saya bertemu banyak orang baru."
       }
     ],
     "tags": [
@@ -10065,23 +10065,23 @@
     "reading": "〜をきっかけに",
     "romaji": "o kikkake ni",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: taking the opportunity of; triggered by; with ... as the start",
+    "meaning": "dengan ... sebagai pemicu; berawal dari; mengambil kesempatan dari",
     "meaningEn": "taking the opportunity of; triggered by; with ... as the start",
-    "form": "Noun + をきっかけに / Noun + をきっかけとして / Verb-plain + の + をきっかけに",
-    "usage": "Marks an event that led to a new start or change. The formal equivalent 〜を契機に is common in writing.",
+    "form": "Nomina + をきっかけに / をきっかけとして",
+    "usage": "Menunjukkan peristiwa yang menjadi titik awal perubahan, keputusan, atau tindakan baru. Sering digunakan untuk pengalaman yang mengubah kehidupan atau kebiasaan.",
     "example": "大学時代の留学をきっかけに、国際協力の仕事に興味を持つようになった。",
     "exampleReading": "{大学|だいがく}{時代|じだい}の{留学|りゅうがく}をきっかけに、{国際|こくさい}{協力|きょうりょく}の{仕事|しごと}に{興味|きょうみ}を{持|も}つようになった。",
-    "translation": "Studying abroad in college got me interested in international cooperation work.",
+    "translation": "Saya mulai belajar bahasa Jepang setelah menonton film Jepang.",
     "examples": [
       {
         "ja": "大学時代の留学をきっかけに、国際協力の仕事に興味を持つようになった。",
         "furigana": "{大学|だいがく}{時代|じだい}の{留学|りゅうがく}をきっかけに、{国際|こくさい}{協力|きょうりょく}の{仕事|しごと}に{興味|きょうみ}を{持|も}つようになった。",
-        "en": "Studying abroad in college got me interested in international cooperation work."
+        "en": "Saya mulai belajar bahasa Jepang setelah menonton film Jepang."
       },
       {
         "ja": "引っ越したのをきっかけに、家具をすべて買い替えた。",
         "furigana": "{引|ひ}っ{越|こ}したのをきっかけに、{家具|かぐ}をすべて{買|か}い{替|か}えた。",
-        "en": "I took the move as a chance to replace all my furniture."
+        "en": "Kecelakaan itu menjadi pemicu untuk meninjau kembali aturan keselamatan."
       }
     ],
     "tags": [
@@ -10095,28 +10095,28 @@
     "reading": "〜をのぞいて",
     "romaji": "o nozoite",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: except; excluding; apart from",
+    "meaning": "kecuali; selain; tidak termasuk",
     "meaningEn": "except; excluding; apart from",
-    "form": "Noun + を除いて / Noun + を除き / Noun + を除く + Noun",
-    "usage": "More formal than 〜以外. 〜を除き is the written form.",
+    "form": "Nomina + を除いて / を除き",
+    "usage": "Mengecualikan seseorang atau sesuatu dari kelompok atau cakupan yang sedang dibicarakan. Bentuk ini cenderung formal.",
     "example": "年末年始を除いて、図書館は毎日開いている。",
     "exampleReading": "{年末年始|ねんまつねんし}を{除|のぞ}いて、{図書館|としょかん}は{毎日|まいにち}{開|あ}いている。",
-    "translation": "The library is open every day except during the New Year holidays.",
+    "translation": "Semua peserta hadir kecuali Tanaka.",
     "examples": [
       {
         "ja": "年末年始を除いて、図書館は毎日開いている。",
         "furigana": "{年末年始|ねんまつねんし}を{除|のぞ}いて、{図書館|としょかん}は{毎日|まいにち}{開|あ}いている。",
-        "en": "The library is open every day except during the New Year holidays."
+        "en": "Semua peserta hadir kecuali Tanaka."
       },
       {
         "ja": "一部の地域を除き、明日は全国的に晴れるでしょう。",
         "furigana": "{一部|いちぶ}の{地域|ちいき}を{除|のぞ}き、{明日|あした}は{全国|ぜんこく}{的|てき}に{晴|は}れるでしょう。",
-        "en": "Except for some areas, it will be sunny nationwide tomorrow."
+        "en": "Kecuali hari Minggu, toko buka setiap hari."
       },
       {
         "ja": "この件について知っているのは、私を除いて三人しかいない。",
         "furigana": "この{件|けん}について{知|し}っているのは、{私|わたし}を{除|のぞ}いて{三|さん}{人|にん}しかいない。",
-        "en": "Apart from me, only three people know about this."
+        "en": "Selain biaya bahan, semua pengeluaran sudah termasuk."
       }
     ],
     "tags": [
@@ -10130,28 +10130,28 @@
     "reading": "〜かのようだ",
     "romaji": "ka no you da",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: as if; as though (when it isn't really so)",
+    "meaning": "seolah-olah; seperti ... padahal sebenarnya tidak",
     "meaningEn": "as if; as though (when it isn't really so)",
-    "form": "Verb-plain / i-Adj + かのようだ / na-Adj + である + かのようだ / Noun + である + かのようだ",
-    "usage": "More literary than 〜ようだ and clearly signals that the comparison is not literally true. Often paired with まるで. Also 〜かのように / 〜かのような.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + である / nomina + である + かのようだ",
+    "usage": "Menyatakan perbandingan atau kesan yang tidak benar-benar sesuai kenyataan. Lebih formal daripada みたいだ dan sering digunakan dalam tulisan atau ungkapan kiasan.",
     "example": "彼はまるで何も知らないかのような顔をしていた。",
     "exampleReading": "{彼|かれ}はまるで{何|なに}も{知|し}らないかのような{顔|かお}をしていた。",
-    "translation": "He wore a look as if he knew nothing at all.",
+    "translation": "Dia berbicara seolah-olah mengetahui semuanya.",
     "examples": [
       {
         "ja": "彼はまるで何も知らないかのような顔をしていた。",
         "furigana": "{彼|かれ}はまるで{何|なに}も{知|し}らないかのような{顔|かお}をしていた。",
-        "en": "He wore a look as if he knew nothing at all."
+        "en": "Dia berbicara seolah-olah mengetahui semuanya."
       },
       {
         "ja": "三月なのに、真冬に戻ったかのような寒さだ。",
         "furigana": "{三月|さんがつ}なのに、{真冬|まふゆ}に{戻|もど}ったかのような{寒|さむ}さだ。",
-        "en": "It's March, yet it's so cold it feels as if we'd gone back to midwinter."
+        "en": "Langit tampak seolah-olah akan runtuh karena awan hitam."
       },
       {
         "ja": "その記者は、うわさをまるで事実であるかのように報じた。",
         "furigana": "その{記者|きしゃ}は、うわさをまるで{事実|じじつ}であるかのように{報|ほう}じた。",
-        "en": "The reporter reported the rumor as though it were fact."
+        "en": "Dia tersenyum seakan tidak terjadi apa-apa."
       }
     ],
     "tags": [
@@ -10165,28 +10165,28 @@
     "reading": "〜かねない",
     "romaji": "kanenai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: could well; might (lead to something bad)",
+    "meaning": "bisa saja; berpotensi menyebabkan (hasil buruk)",
     "meaningEn": "could well; might (lead to something bad)",
-    "form": "Verb-stem + かねない",
-    "usage": "Only for undesirable outcomes. Despite the ない, the meaning is positive: 'there's a real risk that ...'. Don't confuse with 〜かねる (cannot).",
+    "form": "Akar kata kerja (stem) + かねない",
+    "usage": "Menyatakan kemungkinan terjadinya akibat buruk yang dikhawatirkan. Biasanya digunakan dalam peringatan atau penilaian negatif, bukan kemungkinan netral.",
     "example": "そんな無理な運転をしていたら、大事故を起こしかねない。",
     "exampleReading": "そんな{無理|むり}な{運転|うんてん}をしていたら、{大|だい}{事故|じこ}を{起|お}こしかねない。",
-    "translation": "If you keep driving that recklessly, you could end up causing a serious accident.",
+    "translation": "Jika dibiarkan, masalah kecil ini bisa saja menjadi masalah besar.",
     "examples": [
       {
         "ja": "そんな無理な運転をしていたら、大事故を起こしかねない。",
         "furigana": "そんな{無理|むり}な{運転|うんてん}をしていたら、{大|だい}{事故|じこ}を{起|お}こしかねない。",
-        "en": "If you keep driving that recklessly, you could end up causing a serious accident."
+        "en": "Jika dibiarkan, masalah kecil ini bisa saja menjadi masalah besar."
       },
       {
         "ja": "不用意な一言が、会社の信用を失うことにつながりかねない。",
         "furigana": "{不用意|ふようい}な{一言|ひとこと}が、{会社|かいしゃ}の{信用|しんよう}を{失|うしな}うことにつながりかねない。",
-        "en": "A careless remark could end up costing the company its credibility."
+        "en": "Perkataan seperti itu dapat melukai perasaan orang lain."
       },
       {
         "ja": "あの人なら、平気でうそをつきかねない。",
         "furigana": "あの{人|ひと}なら、{平気|へいき}でうそをつきかねない。",
-        "en": "He's just the kind of person who might lie without batting an eye."
+        "en": "Jika terus mengemudi dengan lelah, kecelakaan bisa saja terjadi."
       }
     ],
     "tags": [
@@ -10200,28 +10200,28 @@
     "reading": "〜かねる",
     "romaji": "kaneru",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: cannot; be unable to (polite refusal); find it hard to",
+    "meaning": "tidak dapat; sulit untuk (penolakan sopan)",
     "meaningEn": "cannot; be unable to (polite refusal); find it hard to",
-    "form": "Verb-stem + かねる",
-    "usage": "A soft, formal way to decline, very common in customer service. It expresses reluctance or difficulty for the speaker, not physical inability.",
+    "form": "Akar kata kerja (stem) + かねる",
+    "usage": "Digunakan untuk menyampaikan bahwa pembicara tidak dapat memenuhi permintaan atau mengambil keputusan, dengan nada formal dan sopan. Lebih halus daripada penolakan langsung.",
     "example": "申し訳ございませんが、そのご質問にはお答えしかねます。",
     "exampleReading": "{申|もう}し{訳|わけ}ございませんが、そのご{質問|しつもん}にはお{答|こた}えしかねます。",
-    "translation": "I'm very sorry, but I'm unable to answer that question.",
+    "translation": "Maaf, kami tidak dapat menerima permintaan tersebut.",
     "examples": [
       {
         "ja": "申し訳ございませんが、そのご質問にはお答えしかねます。",
         "furigana": "{申|もう}し{訳|わけ}ございませんが、そのご{質問|しつもん}にはお{答|こた}えしかねます。",
-        "en": "I'm very sorry, but I'm unable to answer that question."
+        "en": "Maaf, kami tidak dapat menerima permintaan tersebut."
       },
       {
         "ja": "個人情報に関するお問い合わせには、お電話では対応いたしかねます。",
         "furigana": "{個人|こじん}{情報|じょうほう}に{関|かん}するお{問|と}い{合|あ}わせには、お{電話|でんわ}では{対応|たいおう}いたしかねます。",
-        "en": "We are unable to respond to inquiries about personal information by phone."
+        "en": "Saya sulit memberikan jawaban sekarang karena informasinya belum lengkap."
       },
       {
         "ja": "彼のやり方には、どうしても賛成しかねる。",
         "furigana": "{彼|かれ}のやり{方|かた}には、どうしても{賛成|さんせい}しかねる。",
-        "en": "I just can't bring myself to agree with his methods."
+        "en": "Perusahaan tidak dapat mengungkapkan rincian kontrak tersebut."
       }
     ],
     "tags": [
@@ -10236,28 +10236,28 @@
     "reading": "〜ずにはいられない",
     "romaji": "zu ni wa irarenai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: can't help doing; can't resist doing",
+    "meaning": "tidak bisa menahan diri untuk; mau tidak mau melakukan",
     "meaningEn": "can't help doing; can't resist doing",
-    "form": "Verb-nai stem + ずにはいられない",
-    "usage": "する becomes せずにはいられない. 〜ないではいられない is a slightly more conversational equivalent. An inner urge, unlike 〜ざるを得ない (forced by circumstances).",
+    "form": "Akar kata kerja bentuk ない + ずにはいられない",
+    "usage": "Menyatakan bahwa perasaan atau dorongan begitu kuat sehingga seseorang tidak dapat menahan diri untuk melakukan sesuatu. Bentuk khusus する menjadi せずにはいられない.",
     "example": "あまりにひどいニュースに、怒りを感じずにはいられなかった。",
     "exampleReading": "あまりにひどいニュースに、{怒|いか}りを{感|かん}じずにはいられなかった。",
-    "translation": "I couldn't help feeling angry at such terrible news.",
+    "translation": "Ketika mendengar lagu itu, saya tidak bisa menahan diri untuk ikut bernyanyi.",
     "examples": [
       {
         "ja": "あまりにひどいニュースに、怒りを感じずにはいられなかった。",
         "furigana": "あまりにひどいニュースに、{怒|いか}りを{感|かん}じずにはいられなかった。",
-        "en": "I couldn't help feeling angry at such terrible news."
+        "en": "Ketika mendengar lagu itu, saya tidak bisa menahan diri untuk ikut bernyanyi."
       },
       {
         "ja": "彼女の苦労話を聞いて、泣かずにはいられなかった。",
         "furigana": "{彼女|かのじょ}の{苦労|くろう}{話|ばなし}を{聞|き}いて、{泣|な}かずにはいられなかった。",
-        "en": "Hearing about the hardships she'd been through, I couldn't help crying."
+        "en": "Melihat anak kecil itu menangis, saya tidak bisa menahan diri untuk membantunya."
       },
       {
         "ja": "このシリーズは、一度読み始めたら最後まで読まずにはいられない。",
         "furigana": "このシリーズは、{一度|いちど}{読|よ}み{始|はじ}めたら{最後|さいご}まで{読|よ}まずにはいられない。",
-        "en": "Once you start this series, you can't stop until you've read it to the end."
+        "en": "Cerita itu begitu lucu sampai saya tidak bisa menahan tawa."
       }
     ],
     "tags": [
@@ -10271,28 +10271,28 @@
     "reading": "〜ざるをえない",
     "romaji": "zaru o enai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: have no choice but to; cannot help but",
+    "meaning": "tidak punya pilihan selain; terpaksa harus",
     "meaningEn": "have no choice but to; cannot help but",
-    "form": "Verb-nai stem + ざるを得ない",
-    "usage": "Circumstances force an action the speaker doesn't really want to take. する becomes せざるを得ない. More formal than 〜しかない.",
+    "form": "Akar kata kerja bentuk ない + ざるを得ない (する menjadi せざるを得ない)",
+    "usage": "Menyatakan bahwa keadaan memaksa seseorang melakukan sesuatu meskipun sebenarnya tidak menginginkannya. Terdengar formal dan sering digunakan dalam tulisan atau penjelasan resmi.",
     "example": "予算が足りないので、計画を縮小せざるを得ない。",
     "exampleReading": "{予算|よさん}が{足|た}りないので、{計画|けいかく}を{縮小|しゅくしょう}せざるを{得|え}ない。",
-    "translation": "The budget is insufficient, so we have no choice but to scale back the plan.",
+    "translation": "Karena hujan sangat deras, pertandingan terpaksa dibatalkan.",
     "examples": [
       {
         "ja": "予算が足りないので、計画を縮小せざるを得ない。",
         "furigana": "{予算|よさん}が{足|た}りないので、{計画|けいかく}を{縮小|しゅくしょう}せざるを{得|え}ない。",
-        "en": "The budget is insufficient, so we have no choice but to scale back the plan."
+        "en": "Karena hujan sangat deras, pertandingan terpaksa dibatalkan."
       },
       {
         "ja": "上司の命令だったので、気が進まなくても行かざるを得なかった。",
         "furigana": "{上司|じょうし}の{命令|めいれい}だったので、{気|き}が{進|すす}まなくても{行|い}かざるを{得|え}なかった。",
-        "en": "It was my boss's order, so I had to go even though I didn't feel like it."
+        "en": "Saya tidak punya pilihan selain menerima keputusan tersebut."
       },
       {
         "ja": "彼の努力だけは認めざるを得ない。",
         "furigana": "{彼|かれ}の{努力|どりょく}だけは{認|みと}めざるを{得|え}ない。",
-        "en": "I have to admit, at least, that he made an effort."
+        "en": "Karena sakit, dia terpaksa berhenti bekerja sementara."
       }
     ],
     "tags": [
@@ -10306,23 +10306,23 @@
     "reading": "〜てはいられない",
     "romaji": "te wa irarenai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: can't afford to (keep) doing; can't just",
+    "meaning": "tidak bisa terus ...; tidak bisa tinggal diam; tidak boleh berlama-lama melakukan ...",
     "meaningEn": "can't afford to (keep) doing; can't just",
-    "form": "Verb-te + はいられない",
-    "usage": "The situation doesn't allow one to stay in state A, so one feels pushed to act. Casual: 〜ちゃいられない / 〜てらんない.",
+    "form": "Kata kerja bentuk て + はいられない",
+    "usage": "Menunjukkan bahwa pembicara tidak dapat melanjutkan keadaan atau tindakan karena waktu, keadaan, atau tanggung jawab. Menyiratkan perlunya segera bertindak.",
     "example": "締め切りが迫っているので、のんびりしてはいられない。",
     "exampleReading": "{締|し}め{切|き}りが{迫|せま}っているので、のんびりしてはいられない。",
-    "translation": "The deadline is approaching, so I can't afford to take it easy.",
+    "translation": "Sudah tidak ada waktu; saya tidak bisa terus duduk diam.",
     "examples": [
       {
         "ja": "締め切りが迫っているので、のんびりしてはいられない。",
         "furigana": "{締|し}め{切|き}りが{迫|せま}っているので、のんびりしてはいられない。",
-        "en": "The deadline is approaching, so I can't afford to take it easy."
+        "en": "Sudah tidak ada waktu; saya tidak bisa terus duduk diam."
       },
       {
         "ja": "困っている人を見ると、黙ってはいられない性格だ。",
         "furigana": "{困|こま}っている{人|ひと}を{見|み}ると、{黙|だま}ってはいられない{性格|せいかく}だ。",
-        "en": "I'm the type who can't stay quiet when I see someone in trouble."
+        "en": "Ujian sudah dekat, jadi saya tidak bisa terus bermain."
       }
     ],
     "tags": [
@@ -10336,28 +10336,28 @@
     "reading": "〜ものか",
     "romaji": "mono ka",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: no way (will I); as if; I'll never",
+    "meaning": "mana mungkin; tidak akan pernah; seolah-olah saya mau ...",
     "meaningEn": "no way (will I); as if; I'll never",
-    "form": "Verb-dict / i-Adj / na-Adj + な + ものか",
-    "usage": "Strong emotional denial or refusal; not a real question. Conversational form: 〜もんか; polite/feminine: 〜ものですか.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + な + ものか",
+    "usage": "Menyatakan penolakan atau penyangkalan yang sangat kuat, sering disertai kemarahan atau tekad. Bentuk kasualnya もんか.",
     "example": "あんな失礼な店には、二度と行くものか。",
     "exampleReading": "あんな{失礼|しつれい}な{店|みせ}には、{二度|にど}と{行|い}くものか。",
-    "translation": "No way am I ever going to that rude shop again.",
+    "translation": "Saya tidak akan pernah menyerah!",
     "examples": [
       {
         "ja": "あんな失礼な店には、二度と行くものか。",
         "furigana": "あんな{失礼|しつれい}な{店|みせ}には、{二度|にど}と{行|い}くものか。",
-        "en": "No way am I ever going to that rude shop again."
+        "en": "Saya tidak akan pernah menyerah!"
       },
       {
         "ja": "一度や二度失敗したくらいで、諦めるもんか。",
         "furigana": "{一|いち}{度|ど}や{二|に}{度|ど}{失敗|しっぱい}したくらいで、{諦|あきら}めるもんか。",
-        "en": "As if I'd give up just because I failed once or twice."
+        "en": "Mana mungkin saya melupakan bantuanmu."
       },
       {
         "ja": "あの人の気持ちなんて、君に分かるものか。",
         "furigana": "あの{人|ひと}の{気持|きも}ちなんて、{君|きみ}に{分|わ}かるものか。",
-        "en": "As if you could understand how she feels."
+        "en": "Setelah diperlakukan seperti itu, saya tidak akan pernah pergi ke toko itu lagi."
       }
     ],
     "tags": [
@@ -10372,28 +10372,28 @@
     "reading": "〜ものの",
     "romaji": "mono no",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: although; even though (but the expected result doesn't follow)",
+    "meaning": "meskipun; walaupun (hasil yang diharapkan tidak terjadi)",
     "meaningEn": "although; even though (but the expected result doesn't follow)",
-    "form": "Verb-plain / i-Adj / na-Adj + な / na-Adj + である / Noun + である + ものの",
-    "usage": "Admits the first fact, then says things didn't go as it would suggest. More written than 〜けれども.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + である + ものの",
+    "usage": "Mengakui suatu fakta, tetapi hasil atau keadaan berikutnya tidak sesuai harapan. Lebih sering digunakan dalam tulisan formal daripada percakapan.",
     "example": "免許は取ったものの、怖くてまだ一度も運転していない。",
     "exampleReading": "{免許|めんきょ}は{取|と}ったものの、{怖|こわ}くてまだ{一|いち}{度|ど}も{運転|うんてん}していない。",
-    "translation": "Although I got my license, I'm too scared and still haven't driven once.",
+    "translation": "Saya sudah membeli kamus, tetapi belum sempat menggunakannya.",
     "examples": [
       {
         "ja": "免許は取ったものの、怖くてまだ一度も運転していない。",
         "furigana": "{免許|めんきょ}は{取|と}ったものの、{怖|こわ}くてまだ{一|いち}{度|ど}も{運転|うんてん}していない。",
-        "en": "Although I got my license, I'm too scared and still haven't driven once."
+        "en": "Saya sudah membeli kamus, tetapi belum sempat menggunakannya."
       },
       {
         "ja": "新しい制度は導入されたものの、十分に活用されていないのが現状だ。",
         "furigana": "{新|あたら}しい{制度|せいど}は{導入|どうにゅう}されたものの、{十分|じゅうぶん}に{活用|かつよう}されていないのが{現状|げんじょう}だ。",
-        "en": "Although the new system has been introduced, the reality is that it isn't being fully used."
+        "en": "Meskipun sudah meminta maaf, dia masih terlihat marah."
       },
       {
         "ja": "この部屋は駅から近いものの、日当たりが悪いのが難点だ。",
         "furigana": "この{部屋|へや}は{駅|えき}から{近|ちか}いものの、{日当|ひあ}たりが{悪|わる}いのが{難点|なんてん}だ。",
-        "en": "This apartment is close to the station, but its drawback is that it gets little sunlight."
+        "en": "Walaupun perusahaan itu terkenal, produknya tidak terlalu bagus."
       }
     ],
     "tags": [
@@ -10407,28 +10407,28 @@
     "reading": "〜ものなら",
     "romaji": "mono nara",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: if (it were possible); if only one could",
+    "meaning": "jika memang bisa; seandainya memungkinkan; kalau saja ...",
     "meaningEn": "if (it were possible); if only one could",
-    "form": "Verb-dict (potential form) + ものなら",
-    "usage": "For something hard or impossible to do; the main clause is often 〜たい or a challenge. Don't confuse with N1 〜(よ)うものなら ('if one dared to ..., something bad would happen').",
+    "form": "Kata kerja bentuk potensial / kata kerja bentuk kamus + ものなら",
+    "usage": "Mengungkapkan keinginan yang sulit diwujudkan atau kondisi hipotetis yang hampir mustahil. Sering digunakan bersama できるものなら (kalau saja bisa).",
     "example": "できるものなら、学生時代に戻ってもう一度やり直したい。",
     "exampleReading": "できるものなら、{学生|がくせい}{時代|じだい}に{戻|もど}ってもう{一度|いちど}やり{直|なお}したい。",
-    "translation": "If only I could, I'd go back to my student days and do it all over again.",
+    "translation": "Kalau saja bisa, saya ingin kembali ke masa kecil.",
     "examples": [
       {
         "ja": "できるものなら、学生時代に戻ってもう一度やり直したい。",
         "furigana": "できるものなら、{学生|がくせい}{時代|じだい}に{戻|もど}ってもう{一度|いちど}やり{直|なお}したい。",
-        "en": "If only I could, I'd go back to my student days and do it all over again."
+        "en": "Kalau saja bisa, saya ingin kembali ke masa kecil."
       },
       {
         "ja": "行けるものなら行きたいが、その日はどうしても仕事を休めない。",
         "furigana": "{行|い}けるものなら{行|い}きたいが、その{日|ひ}はどうしても{仕事|しごと}を{休|やす}めない。",
-        "en": "I'd go if I could, but I just can't take that day off work."
+        "en": "Jika memungkinkan, saya ingin tinggal di Jepang selama setahun."
       },
       {
         "ja": "止められるものなら止めてみろ。",
         "furigana": "{止|と}められるものなら{止|と}めてみろ。",
-        "en": "Stop me if you can."
+        "en": "Kalau bisa bertemu sekali lagi, saya ingin menyampaikan terima kasih."
       }
     ],
     "tags": [
