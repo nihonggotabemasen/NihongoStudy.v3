@@ -662,12 +662,13 @@
     "form": "Kalimat + か",
     "usage": "Pertanyaan sopan biasanya diakhiri か dan ditulis dengan tanda 。. Dalam percakapan santai, か biasanya dihilangkan dan pertanyaan ditandai dengan intonasi naik.",
     "example": "これはあなたのかばんですか。",
-    "exampleReading": "",
+    "exampleReading": "これはあなたのかばんですか。",
     "translation": "Apakah ini tas milikmu?",
     "examples": [
       {
         "ja": "これはあなたのかばんですか。",
-        "en": "Apakah ini tas milikmu?"
+        "en": "Apakah ini tas milikmu?",
+        "furigana": "これはあなたのかばんですか。"
       },
       {
         "ja": "朝ご飯を食べましたか。",
@@ -676,7 +677,8 @@
       },
       {
         "ja": "トイレはどこですか。",
-        "en": "Di mana toilet?"
+        "en": "Di mana toilet?",
+        "furigana": "トイレはどこですか。"
       }
     ],
     "tags": [
@@ -705,7 +707,8 @@
       },
       {
         "ja": "このケーキ、おいしいですね。",
-        "en": "Kue ini enak, ya?"
+        "en": "Kue ini enak, ya?",
+        "furigana": "このケーキ、おいしいですね。"
       },
       {
         "ja": "明日のテストは10時からですね。",
@@ -728,12 +731,13 @@
     "form": "Kalimat + よ",
     "usage": "Digunakan untuk memberi tahu sesuatu yang mungkin belum diketahui lawan bicara. Jika terlalu sering digunakan kepada orang yang lebih tinggi kedudukannya, nada bicara dapat terdengar memaksa.",
     "example": "このラーメンはとてもおいしいですよ。",
-    "exampleReading": "",
+    "exampleReading": "このラーメンはとてもおいしいですよ。",
     "translation": "Ramen ini enak sekali, lho.",
     "examples": [
       {
         "ja": "このラーメンはとてもおいしいですよ。",
-        "en": "Ramen ini enak sekali, lho."
+        "en": "Ramen ini enak sekali, lho.",
+        "furigana": "このラーメンはとてもおいしいですよ。"
       },
       {
         "ja": "かさを忘れていますよ。",
@@ -1021,7 +1025,8 @@
       },
       {
         "ja": "テストはかんたんでした。",
-        "en": "Ujiannya mudah."
+        "en": "Ujiannya mudah.",
+        "furigana": "テストはかんたんでした。"
       }
     ],
     "tags": [
@@ -1443,7 +1448,8 @@
       },
       {
         "ja": "メニューをください。",
-        "en": "Boleh minta menunya?"
+        "en": "Boleh minta menunya?",
+        "furigana": "メニューをください。"
       }
     ],
     "tags": [
@@ -1471,7 +1477,8 @@
       },
       {
         "ja": "ここでくつをぬいでください。",
-        "en": "Tolong lepaskan sepatu di sini."
+        "en": "Tolong lepaskan sepatu di sini.",
+        "furigana": "ここでくつをぬいでください。"
       },
       {
         "ja": "すみません、駅までの道を教えてください。",
@@ -1545,7 +1552,8 @@
       },
       {
         "ja": "ここにすわってもいいですか。",
-        "en": "Apakah tidak apa-apa jika saya duduk di sini?"
+        "en": "Apakah tidak apa-apa jika saya duduk di sini?",
+        "furigana": "ここにすわってもいいですか。"
       }
     ],
     "tags": [
@@ -2161,7 +2169,8 @@
       },
       {
         "ja": "このかばん、かわいいでしょう？",
-        "en": "Tas ini lucu, bukan?"
+        "en": "Tas ini lucu, bukan?",
+        "furigana": "このかばん、かわいいでしょう？"
       }
     ],
     "tags": [
@@ -2179,12 +2188,13 @@
     "form": "Kata sifat-i (hilangkan い) + くなる / kata sifat-na + になる / nomina + になる",
     "usage": "いい berubah menjadi よくなる. Pola ini sering digunakan dalam bentuk lampau untuk menggambarkan perubahan yang sudah terjadi, misalnya 大きくなりました (sudah menjadi besar).",
     "example": "あたたかくなりましたね。",
-    "exampleReading": "",
+    "exampleReading": "あたたかくなりましたね。",
     "translation": "Cuacanya semakin hangat, ya.",
     "examples": [
       {
         "ja": "あたたかくなりましたね。",
-        "en": "Cuacanya semakin hangat, ya."
+        "en": "Cuacanya semakin hangat, ya.",
+        "furigana": "あたたかくなりましたね。"
       },
       {
         "ja": "部屋がきれいになりました。",
@@ -2590,12 +2600,13 @@
     "form": "この / その / あの / どの + nomina",
     "usage": "Bentuk ini harus diikuti nomina, misalnya この本 (buku ini); tidak dapat berdiri sendiri sebagai この. Jika tidak ada nomina setelahnya, gunakan これ, それ, あれ, atau どれ.",
     "example": "このケーキはおいしいです。",
-    "exampleReading": "",
+    "exampleReading": "このケーキはおいしいです。",
     "translation": "Kue ini enak.",
     "examples": [
       {
         "ja": "このケーキはおいしいです。",
-        "en": "Kue ini enak."
+        "en": "Kue ini enak.",
+        "furigana": "このケーキはおいしいです。"
       },
       {
         "ja": "その本はだれのですか。",
@@ -2633,7 +2644,8 @@
       },
       {
         "ja": "トイレはあそこです。",
-        "en": "Toilet ada di sana."
+        "en": "Toilet ada di sana.",
+        "furigana": "トイレはあそこです。"
       },
       {
         "ja": "すみません、駅はどこですか。",
@@ -3017,7 +3029,8 @@
       },
       {
         "ja": "おなかがすいてきた。",
-        "en": "Saya mulai merasa lapar."
+        "en": "Saya mulai merasa lapar.",
+        "furigana": "おなかがすいてきた。"
       }
     ],
     "tags": [
@@ -3087,7 +3100,8 @@
       },
       {
         "ja": "エアコンはつけておいてください。",
-        "en": "Tolong biarkan AC tetap menyala."
+        "en": "Tolong biarkan AC tetap menyala.",
+        "furigana": "エアコンはつけておいてください。"
       }
     ],
     "tags": [
@@ -7655,23 +7669,23 @@
     "meaningEn": "precisely; it is ... that; (strong emphasis)",
     "form": "Nomina + こそ / kata kerja bentuk て + こそ",
     "usage": "Memberi penekanan kuat pada kata atau tindakan sebelumnya. Sering digunakan dalam ungkapan seperti 今年こそ (tahun ini benar-benar) dan こちらこそ (justru saya yang berterima kasih).",
-    "example": "「いつもありがとう。」「いえ、こちらこそ。」",
-    "exampleReading": "",
-    "translation": "Tahun ini saya benar-benar ingin lulus ujian N2.",
+    "example": "今年こそ、N2に合格したいです。",
+    "exampleReading": "{今年|ことし}こそ、N2に{合格|ごうかく}したいです。",
+    "translation": "Tahun ini saya benar-benar ingin lulus N2.",
     "examples": [
       {
         "ja": "「いつもありがとう。」「いえ、こちらこそ。」",
-        "en": "Tahun ini saya benar-benar ingin lulus ujian N2."
+        "en": "“Terima kasih selalu.” “Tidak, justru saya yang berterima kasih.”"
       },
       {
         "ja": "今年こそ、たばこをやめるつもりだ。",
         "furigana": "{今年|ことし}こそ、たばこをやめるつもりだ。",
-        "en": "Justru karena sulit, hal ini menjadi pengalaman yang berharga."
+        "en": "Tahun ini saya benar-benar berniat berhenti merokok."
       },
       {
         "ja": "毎日の小さな努力こそが、大きな成功につながる。",
         "furigana": "{毎日|まいにち}の{小|ちい}さな{努力|どりょく}こそが、{大|おお}きな{成功|せいこう}につながる。",
-        "en": "Terima kasih. Justru saya yang berterima kasih."
+        "en": "Justru usaha kecil setiap hari yang mengarah pada kesuksesan besar."
       }
     ],
     "tags": [
