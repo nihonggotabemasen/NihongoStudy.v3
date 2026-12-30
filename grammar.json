@@ -11865,22 +11865,22 @@
     "usage": "Menyatakan perasaan yang muncul secara alami dan sulit dikendalikan, seperti rasa khawatir, penasaran, atau rindu. Mirip dengan 〜てしかたがない.",
     "example": "故郷の母のことが心配でならない。",
     "exampleReading": "{故郷|こきょう}の{母|はは}のことが{心配|しんぱい}でならない。",
-    "translation": "Saya sangat menyesal karena saat itu tidak mengatakan yang sebenarnya.",
+    "translation": "Saya sangat mengkhawatirkan ibu yang berada di kampung halaman.",
     "examples": [
       {
         "ja": "故郷の母のことが心配でならない。",
         "furigana": "{故郷|こきょう}の{母|はは}のことが{心配|しんぱい}でならない。",
-        "en": "Saya sangat menyesal karena saat itu tidak mengatakan yang sebenarnya."
+        "en": "Saya sangat mengkhawatirkan ibu yang berada di kampung halaman."
       },
       {
         "ja": "あのとき本当のことを言わなかったのが、悔やまれてならない。",
         "furigana": "あのとき{本当|ほんとう}のことを{言|い}わなかったのが、{悔|く}やまれてならない。",
-        "en": "Saya merasa tidak bisa menghilangkan kecurigaan bahwa ada sesuatu yang tersembunyi dalam rencana ini."
+        "en": "Saya terus merasa menyesal karena saat itu tidak mengatakan yang sebenarnya."
       },
       {
         "ja": "この計画には何か裏があるような気がしてならない。",
         "furigana": "この{計画|けいかく}には{何|なに}か{裏|うら}があるような{気|き}がしてならない。",
-        "en": "Saya sangat merindukan kampung halaman."
+        "en": "Saya tidak bisa menghilangkan perasaan bahwa ada sesuatu yang tersembunyi dalam rencana ini."
       }
     ],
     "tags": [
@@ -11900,17 +11900,17 @@
     "usage": "Menekankan bahwa suatu hasil atau makna baru dapat tercapai melalui tindakan atau pengalaman tertentu. Menyatakan syarat yang sangat penting.",
     "example": "自分で経験してこそ、本当の意味で理解できるのだ。",
     "exampleReading": "{自分|じぶん}で{経験|けいけん}してこそ、{本当|ほんとう}の{意味|いみ}で{理解|りかい}できるのだ。",
-    "translation": "Hanya dengan saling bekerja sama, sebuah tim dapat menjadi kuat.",
+    "translation": "Kita baru dapat memahami sesuatu dalam arti yang sebenarnya setelah mengalaminya sendiri.",
     "examples": [
       {
         "ja": "自分で経験してこそ、本当の意味で理解できるのだ。",
         "furigana": "{自分|じぶん}で{経験|けいけん}してこそ、{本当|ほんとう}の{意味|いみ}で{理解|りかい}できるのだ。",
-        "en": "Hanya dengan saling bekerja sama, sebuah tim dapat menjadi kuat."
+        "en": "Kita baru dapat memahami sesuatu dalam arti yang sebenarnya setelah mengalaminya sendiri."
       },
       {
         "ja": "お互いに協力し合ってこそ、チームは強くなる。",
         "furigana": "お{互|たが}いに{協力|きょうりょく}し{合|あ}ってこそ、チームは{強|つよ}くなる。",
-        "en": "Setelah mengalami kegagalan, barulah kita memahami arti keberhasilan."
+        "en": "Tim menjadi kuat justru karena para anggotanya saling bekerja sama."
       }
     ],
     "tags": [
@@ -12030,22 +12030,22 @@
     "usage": "Digunakan untuk menyatakan pilihan terbaik menurut pembicara. Sering digunakan untuk makanan, cara mengatasi keadaan, atau kebiasaan yang dianggap paling nyaman.",
     "example": "疲れたときは、早く寝るに限る。",
     "exampleReading": "{疲|つか}れたときは、{早|はや}く{寝|ね}るに{限|かぎ}る。",
-    "translation": "Pada hari-hari musim panas yang terik, tidak ada yang lebih nikmat daripada bir dingin.",
+    "translation": "Saat lelah, tidur lebih awal adalah pilihan terbaik.",
     "examples": [
       {
         "ja": "疲れたときは、早く寝るに限る。",
         "furigana": "{疲|つか}れたときは、{早|はや}く{寝|ね}るに{限|かぎ}る。",
-        "en": "Pada hari-hari musim panas yang terik, tidak ada yang lebih nikmat daripada bir dingin."
+        "en": "Saat lelah, tidur lebih awal adalah pilihan terbaik."
       },
       {
         "ja": "夏の暑い日は、冷たいビールに限る。",
         "furigana": "{夏|なつ}の{暑|あつ}い{日|ひ}は、{冷|つめ}たいビールに{限|かぎ}る。",
-        "en": "Sebaiknya kita tidak terlibat dalam urusan yang merepotkan."
+        "en": "Pada hari musim panas yang terik, tidak ada yang lebih nikmat daripada bir dingin."
       },
       {
         "ja": "面倒なことには関わらないに限る。",
         "furigana": "{面倒|めんどう}なことには{関|かか}わらないに{限|かぎ}る。",
-        "en": "Untuk kesehatan, olahraga teratur adalah yang paling baik."
+        "en": "Sebaiknya kita tidak terlibat dalam urusan yang merepotkan."
       }
     ],
     "tags": [
@@ -12130,22 +12130,22 @@
     "usage": "Menyatakan pembatasan yang berlaku hanya untuk orang, waktu, atau kondisi tertentu. Umum pada pengumuman, promosi, dan pemberitahuan formal.",
     "example": "本日ご来店のお客様に限り、全商品を二割引きいたします。",
     "exampleReading": "{本日|ほんじつ}ご{来店|らいてん}のお{客様|きゃくさま}に{限|かぎ}り、{全|ぜん}{商品|しょうひん}を{二|に}{割|わり}{引|び}きいたします。",
-    "translation": "Hanya bagi pelanggan yang datang hari ini, semua produk mendapat diskon 20%.",
+    "translation": "Hanya pelanggan yang datang hari ini yang mendapat diskon 20% untuk semua produk.",
     "examples": [
       {
         "ja": "本日ご来店のお客様に限り、全商品を二割引きいたします。",
         "furigana": "{本日|ほんじつ}ご{来店|らいてん}のお{客様|きゃくさま}に{限|かぎ}り、{全|ぜん}{商品|しょうひん}を{二|に}{割|わり}{引|び}きいたします。",
-        "en": "Hanya bagi pelanggan yang datang hari ini, semua produk mendapat diskon 20%."
+        "en": "Hanya pelanggan yang datang hari ini yang mendapat diskon 20% untuk semua produk."
       },
       {
         "ja": "先着百名様に限り、記念品を差し上げます。",
         "furigana": "{先着|せんちゃく}{百|ひゃく}{名|めい}{様|さま}に{限|かぎ}り、{記念|きねん}{品|ひん}を{差|さ}し{上|あ}げます。",
-        "en": "Hari ini saja, toko buka sampai pukul sembilan malam."
+        "en": "Khusus 100 orang pendaftar pertama, kami akan memberikan suvenir."
       },
       {
         "ja": "この駐車場は、住民に限り無料で利用できる。",
         "furigana": "この{駐車|ちゅうしゃ}{場|じょう}は、{住民|じゅうみん}に{限|かぎ}り{無料|むりょう}で{利用|りよう}できる。",
-        "en": "Pendaftaran hanya berlaku bagi peserta yang sudah mendaftar sebelumnya."
+        "en": "Hanya warga setempat yang dapat menggunakan tempat parkir ini secara gratis."
       }
     ],
     "tags": [
@@ -12231,17 +12231,17 @@
     "usage": "Menunjukkan bidang tertentu yang menjadi keunggulan atau keahlian seseorang. Sering diikuti ungkapan evaluasi positif seperti 自信がある atau 誰にも負けない.",
     "example": "料理の腕にかけては、うちの父は誰にも負けない。",
     "exampleReading": "{料理|りょうり}の{腕|うで}にかけては、うちの{父|ちち}は{誰|だれ}にも{負|ま}けない。",
-    "translation": "Dalam hal menganalisis angka, tidak ada orang di perusahaan yang dapat menandinginya.",
+    "translation": "Dalam hal memasak, ayah saya tidak kalah dari siapa pun.",
     "examples": [
       {
         "ja": "料理の腕にかけては、うちの父は誰にも負けない。",
         "furigana": "{料理|りょうり}の{腕|うで}にかけては、うちの{父|ちち}は{誰|だれ}にも{負|ま}けない。",
-        "en": "Dalam hal menganalisis angka, tidak ada orang di perusahaan yang dapat menandinginya."
+        "en": "Dalam hal memasak, ayah saya tidak kalah dari siapa pun."
       },
       {
         "ja": "彼女は数字の分析にかけては、社内で右に出る者がいない。",
         "furigana": "{彼女|かのじょ}は{数字|すうじ}の{分析|ぶんせき}にかけては、{社内|しゃない}で{右|みぎ}に{出|で}る{者|もの}がいない。",
-        "en": "Dalam hal kecepatan, dia lebih unggul daripada siapa pun di tim."
+        "en": "Dalam hal analisis angka, tidak ada orang di perusahaan yang mampu menandinginya."
       }
     ],
     "tags": [
@@ -12362,17 +12362,17 @@
     "usage": "Menunjukkan sudut pandang atau perasaan pihak tertentu. Sering digunakan untuk menjelaskan bahwa suatu keadaan mungkin terlihat berbeda bagi orang lain.",
     "example": "子どもにすれば、親の小言はうるさいだけなのだろう。",
     "exampleReading": "{子|こ}どもにすれば、{親|おや}の{小言|こごと}はうるさいだけなのだろう。",
-    "translation": "Bagi karyawan yang setiap hari dipaksa lembur hingga larut, keadaan itu sungguh tidak tertahankan.",
+    "translation": "Bagi anak-anak, omelan orang tua mungkin hanya terasa mengganggu.",
     "examples": [
       {
         "ja": "子どもにすれば、親の小言はうるさいだけなのだろう。",
         "furigana": "{子|こ}どもにすれば、{親|おや}の{小言|こごと}はうるさいだけなのだろう。",
-        "en": "Bagi karyawan yang setiap hari dipaksa lembur hingga larut, keadaan itu sungguh tidak tertahankan."
+        "en": "Bagi anak-anak, omelan orang tua mungkin hanya terasa mengganggu."
       },
       {
         "ja": "毎日遅くまで残業させられる社員にしたら、たまったものではない。",
         "furigana": "{毎日|まいにち}{遅|おそ}くまで{残業|ざんぎょう}させられる{社員|しゃいん}にしたら、たまったものではない。",
-        "en": "Dari sudut pandang pelanggan, harga tersebut cukup mahal."
+        "en": "Bagi karyawan yang setiap hari dipaksa lembur hingga larut malam, keadaan itu sungguh tidak tertahankan."
       }
     ],
     "tags": [
@@ -12457,17 +12457,17 @@
     "usage": "Menegaskan identitas atau alasan yang dianggap paling tepat dan tidak ada yang lain. Terdengar formal dan sering digunakan dalam tulisan argumentatif.",
     "example": "今回の成功は、社員一人ひとりの努力の結果にほかならない。",
     "exampleReading": "{今回|こんかい}の{成功|せいこう}は、{社員|しゃいん}{一人|ひとり}ひとりの{努力|どりょく}の{結果|けっか}にほかならない。",
-    "translation": "Dia bersikap keras dalam membimbing karena tidak lain adalah karena dia percaya pada bakat para atlet.",
+    "translation": "Keberhasilan kali ini tidak lain merupakan hasil usaha setiap karyawan.",
     "examples": [
       {
         "ja": "今回の成功は、社員一人ひとりの努力の結果にほかならない。",
         "furigana": "{今回|こんかい}の{成功|せいこう}は、{社員|しゃいん}{一人|ひとり}ひとりの{努力|どりょく}の{結果|けっか}にほかならない。",
-        "en": "Dia bersikap keras dalam membimbing karena tidak lain adalah karena dia percaya pada bakat para atlet."
+        "en": "Keberhasilan kali ini tidak lain merupakan hasil usaha setiap karyawan."
       },
       {
         "ja": "彼が厳しく指導するのは、選手の才能を信じているからにほかならない。",
         "furigana": "{彼|かれ}が{厳|きび}しく{指導|しどう}するのは、{選手|せんしゅ}の{才能|さいのう}を{信|しん}じているからにほかならない。",
-        "en": "Perubahan itu terjadi semata-mata karena kebutuhan masyarakat."
+        "en": "Alasan dia membimbing dengan tegas tidak lain karena dia percaya pada bakat para atlet."
       }
     ],
     "tags": [
@@ -12552,22 +12552,22 @@
     "usage": "Bentuk formal dari で atau に untuk menyatakan tempat, waktu, atau bidang. における digunakan sebelum nomina yang diterangkan.",
     "example": "卒業式は大講堂において行われます。",
     "exampleReading": "{卒業|そつぎょう}{式|しき}は{大|だい}{講堂|こうどう}において{行|おこな}われます。",
-    "translation": "Peran keluarga dalam masyarakat modern ingin saya bahas.",
+    "translation": "Upacara kelulusan akan diselenggarakan di aula besar.",
     "examples": [
       {
         "ja": "卒業式は大講堂において行われます。",
         "furigana": "{卒業|そつぎょう}{式|しき}は{大|だい}{講堂|こうどう}において{行|おこな}われます。",
-        "en": "Peran keluarga dalam masyarakat modern ingin saya bahas."
+        "en": "Upacara kelulusan akan diselenggarakan di aula besar."
       },
       {
         "ja": "現代社会における家族の役割について考えてみたい。",
         "furigana": "{現代|げんだい}{社会|しゃかい}における{家族|かぞく}の{役割|やくわり}について{考|かんが}えてみたい。",
-        "en": "Dia mendapat penilaian tinggi dalam bidang desain."
+        "en": "Saya ingin memikirkan peran keluarga dalam masyarakat modern."
       },
       {
         "ja": "彼女はデザインの分野において高く評価されている。",
         "furigana": "{彼女|かのじょ}はデザインの{分野|ぶんや}において{高|たか}く{評価|ひょうか}されている。",
-        "en": "Pada abad ke-21, komunikasi digital berkembang pesat."
+        "en": "Dia mendapat penilaian tinggi dalam bidang desain."
       }
     ],
     "tags": [
@@ -12624,17 +12624,17 @@
     "usage": "Digunakan untuk hal yang memiliki dampak atau kepentingan besar, seperti kehidupan, reputasi, keselamatan, atau masa depan.",
     "example": "これは人の命にかかわる問題だから、慎重に判断しなければならない。",
     "exampleReading": "これは{人|ひと}の{命|いのち}にかかわる{問題|もんだい}だから、{慎重|しんちょう}に{判断|はんだん}しなければならない。",
-    "translation": "Kesalahan yang dapat merusak kepercayaan terhadap perusahaan harus benar-benar dihindari.",
+    "translation": "Ini masalah yang menyangkut nyawa manusia, jadi harus diputuskan dengan hati-hati.",
     "examples": [
       {
         "ja": "これは人の命にかかわる問題だから、慎重に判断しなければならない。",
         "furigana": "これは{人|ひと}の{命|いのち}にかかわる{問題|もんだい}だから、{慎重|しんちょう}に{判断|はんだん}しなければならない。",
-        "en": "Kesalahan yang dapat merusak kepercayaan terhadap perusahaan harus benar-benar dihindari."
+        "en": "Ini masalah yang menyangkut nyawa manusia, jadi harus diputuskan dengan hati-hati."
       },
       {
         "ja": "会社の信用にかかわるようなミスは、絶対に避けたい。",
         "furigana": "{会社|かいしゃ}の{信用|しんよう}にかかわるようなミスは、{絶対|ぜったい}に{避|さ}けたい。",
-        "en": "Keputusan tersebut berkaitan dengan masa depan perusahaan."
+        "en": "Saya benar-benar ingin menghindari kesalahan yang dapat menyangkut reputasi perusahaan."
       }
     ],
     "tags": [
@@ -12689,22 +12689,22 @@
     "usage": "Menunjukkan arah tujuan fisik maupun target atau persiapan menuju suatu sasaran. Umum dalam konteks rencana, kampanye, dan target masa depan.",
     "example": "来年の全国大会に向けて、毎日練習に励んでいる。",
     "exampleReading": "{来年|らいねん}の{全国|ぜんこく}{大会|たいかい}に{向|む}けて、{毎日|まいにち}{練習|れんしゅう}に{励|はげ}んでいる。",
-    "translation": "Pemerintah mengumumkan rencana baru untuk mengurangi gas rumah kaca.",
+    "translation": "Saya berlatih dengan tekun setiap hari untuk menghadapi kejuaraan nasional tahun depan.",
     "examples": [
       {
         "ja": "来年の全国大会に向けて、毎日練習に励んでいる。",
         "furigana": "{来年|らいねん}の{全国|ぜんこく}{大会|たいかい}に{向|む}けて、{毎日|まいにち}{練習|れんしゅう}に{励|はげ}んでいる。",
-        "en": "Pemerintah mengumumkan rencana baru untuk mengurangi gas rumah kaca."
+        "en": "Saya berlatih dengan tekun setiap hari untuk menghadapi kejuaraan nasional tahun depan."
       },
       {
         "ja": "政府は、温室効果ガス削減に向けた新しい計画を発表した。",
         "furigana": "{政府|せいふ}は、{温室|おんしつ}{効果|こうか}ガス{削減|さくげん}に{向|む}けた{新|あたら}しい{計画|けいかく}を{発表|はっぴょう}した。",
-        "en": "Presiden menyampaikan pesan kepada rakyat."
+        "en": "Pemerintah mengumumkan rencana baru untuk mengurangi gas rumah kaca."
       },
       {
         "ja": "大統領は国民に向けてメッセージを発表した。",
         "furigana": "{大統領|だいとうりょう}は{国民|こくみん}に{向|む}けてメッセージを{発表|はっぴょう}した。",
-        "en": "Menjelang ujian, saya belajar lebih giat."
+        "en": "Presiden menyampaikan pesan kepada rakyat."
       }
     ],
     "tags": [
@@ -12795,17 +12795,17 @@
     "usage": "Menyatakan bahwa suatu tindakan dilakukan dengan memasukkan perasaan atau niat tertentu, seperti rasa terima kasih, cinta, atau harapan.",
     "example": "母の誕生日に、感謝の気持ちをこめて手紙を書いた。",
     "exampleReading": "{母|はは}の{誕生|たんじょう}{日|び}に、{感謝|かんしゃ}の{気持|きも}ちをこめて{手紙|てがみ}を{書|か}いた。",
-    "translation": "Ini adalah wadah yang dibuat oleh pengrajin dengan sepenuh hati, satu per satu.",
+    "translation": "Pada hari ulang tahun ibu, saya menulis surat dengan sepenuh hati untuk mengungkapkan rasa terima kasih.",
     "examples": [
       {
         "ja": "母の誕生日に、感謝の気持ちをこめて手紙を書いた。",
         "furigana": "{母|はは}の{誕生|たんじょう}{日|び}に、{感謝|かんしゃ}の{気持|きも}ちをこめて{手紙|てがみ}を{書|か}いた。",
-        "en": "Ini adalah wadah yang dibuat oleh pengrajin dengan sepenuh hati, satu per satu."
+        "en": "Pada hari ulang tahun ibu, saya menulis surat dengan sepenuh hati untuk mengungkapkan rasa terima kasih."
       },
       {
         "ja": "職人が一つ一つ心をこめて作った器です。",
         "furigana": "{職人|しょくにん}が{一|ひと}つ{一|ひと}つ{心|こころ}をこめて{作|つく}った{器|うつわ}です。",
-        "en": "Mereka menyanyikan lagu dengan sepenuh hati."
+        "en": "Ini adalah wadah yang dibuat pengrajin satu per satu dengan sepenuh hati."
       }
     ],
     "tags": [
@@ -12890,22 +12890,22 @@
     "usage": "Menyatakan bahwa suatu hal berlaku untuk semua kategori tanpa membedakan kondisi tertentu. Umum pada pengumuman, lowongan, dan informasi resmi.",
     "example": "この仕事は、年齢や経験を問わず応募できます。",
     "exampleReading": "この{仕事|しごと}は、{年齢|ねんれい}や{経験|けいけん}を{問|と}わず{応募|おうぼ}できます。",
-    "translation": "Lagu ini dicintai banyak orang, baik di dalam maupun luar negeri.",
+    "translation": "Pekerjaan ini terbuka untuk pelamar tanpa memandang usia maupun pengalaman.",
     "examples": [
       {
         "ja": "この仕事は、年齢や経験を問わず応募できます。",
         "furigana": "この{仕事|しごと}は、{年齢|ねんれい}や{経験|けいけん}を{問|と}わず{応募|おうぼ}できます。",
-        "en": "Lagu ini dicintai banyak orang, baik di dalam maupun luar negeri."
+        "en": "Pekerjaan ini terbuka untuk pelamar tanpa memandang usia maupun pengalaman."
       },
       {
         "ja": "この曲は国内外を問わず、多くの人々に愛されている。",
         "furigana": "この{曲|きょく}は{国内外|こくないがい}を{問|と}わず、{多|おお}くの{人々|ひとびと}に{愛|あい}されている。",
-        "en": "Petugas ambulans selalu siap berangkat kapan saja, baik siang maupun malam."
+        "en": "Lagu ini dicintai banyak orang, baik di dalam maupun luar negeri."
       },
       {
         "ja": "救急隊員は、昼夜を問わず出動に備えている。",
         "furigana": "{救急|きゅうきゅう}{隊員|たいいん}は、{昼夜|ちゅうや}を{問|と}わず{出動|しゅつどう}に{備|そな}えている。",
-        "en": "Petugas pemadam dan penyelamat selalu siap bertugas siang maupun malam."
+        "en": "Petugas ambulans selalu bersiap untuk bertugas siang maupun malam."
       }
     ],
     "tags": [
@@ -13162,17 +13162,17 @@
     "usage": "Bentuk kasual dan tegas untuk menyatakan bahwa sesuatu sama sekali tidak mungkin terjadi atau dilakukan. Umumnya digunakan dalam percakapan akrab.",
     "example": "こんな量の仕事、一日で終わりっこないよ。",
     "exampleReading": "こんな{量|りょう}の{仕事|しごと}、{一|いち}{日|にち}で{終|お}わりっこないよ。",
-    "translation": "Sambil berpikir bahwa tidak mungkin menang lotre, setiap tahun dia tetap membelinya.",
+    "translation": "Pekerjaan sebanyak ini tidak mungkin selesai dalam satu hari.",
     "examples": [
       {
         "ja": "こんな量の仕事、一日で終わりっこないよ。",
         "furigana": "こんな{量|りょう}の{仕事|しごと}、{一|いち}{日|にち}で{終|お}わりっこないよ。",
-        "en": "Sambil berpikir bahwa tidak mungkin menang lotre, setiap tahun dia tetap membelinya."
+        "en": "Pekerjaan sebanyak ini tidak mungkin selesai dalam satu hari."
       },
       {
         "ja": "宝くじなんて当たりっこないと思いながら、毎年買っている。",
         "furigana": "{宝|たから}くじなんて{当|あ}たりっこないと{思|おも}いながら、{毎年|まいとし}{買|か}っている。",
-        "en": "Dia tidak mungkin mengingat semua nama itu."
+        "en": "Meskipun berpikir bahwa lotre tidak mungkin menang, dia tetap membelinya setiap tahun."
       }
     ],
     "tags": [
@@ -13258,17 +13258,17 @@
     "usage": "Menyatakan bahwa sesuatu tidak selalu benar meskipun tampak umum atau masuk akal. Menolak generalisasi yang terlalu luas.",
     "example": "値段が高いからといって、品質がいいとは限らない。",
     "exampleReading": "{値段|ねだん}が{高|たか}いからといって、{品質|ひんしつ}がいいとは{限|かぎ}らない。",
-    "translation": "Pendapat para ahli tidak selalu benar.",
+    "translation": "Harga yang mahal tidak selalu berarti kualitasnya bagus.",
     "examples": [
       {
         "ja": "値段が高いからといって、品質がいいとは限らない。",
         "furigana": "{値段|ねだん}が{高|たか}いからといって、{品質|ひんしつ}がいいとは{限|かぎ}らない。",
-        "en": "Pendapat para ahli tidak selalu benar."
+        "en": "Harga yang mahal tidak selalu berarti kualitasnya bagus."
       },
       {
         "ja": "専門家の意見がいつも正しいとは限らない。",
         "furigana": "{専門|せんもん}{家|か}の{意見|いけん}がいつも{正|ただ}しいとは{限|かぎ}らない。",
-        "en": "Tidak semua orang Jepang bisa berbicara bahasa Inggris."
+        "en": "Pendapat para ahli tidak selalu benar."
       }
     ],
     "tags": [
@@ -13479,17 +13479,17 @@
     "usage": "Digunakan untuk mengajak kelompok melakukan sesuatu dengan nada tegas dan menggugah. Umum dalam pidato, tulisan, atau seruan publik; bentuk percakapannya 〜ようじゃないか.",
     "example": "この町の未来のために、皆で力を合わせようではないか。",
     "exampleReading": "この{町|まち}の{未来|みらい}のために、{皆|みな}で{力|ちから}を{合|あ}わせようではないか。",
-    "translation": "Jangan takut gagal; mari kita coba hal-hal baru bersama.",
+    "translation": "Demi masa depan kota ini, mari kita satukan kekuatan.",
     "examples": [
       {
         "ja": "この町の未来のために、皆で力を合わせようではないか。",
         "furigana": "この{町|まち}の{未来|みらい}のために、{皆|みな}で{力|ちから}を{合|あ}わせようではないか。",
-        "en": "Jangan takut gagal; mari kita coba hal-hal baru bersama."
+        "en": "Demi masa depan kota ini, mari kita satukan kekuatan."
       },
       {
         "ja": "失敗を恐れず、新しいことに挑戦してみようではありませんか。",
         "furigana": "{失敗|しっぱい}を{恐|おそ}れず、{新|あたら}しいことに{挑戦|ちょうせん}してみようではありませんか。",
-        "en": "Sekaranglah saatnya kita bertindak."
+        "en": "Jangan takut gagal; bagaimana kalau kita mencoba hal-hal baru?"
       }
     ],
     "tags": [
@@ -13549,12 +13549,12 @@
       {
         "ja": "安全上の理由から、この先には立ち入らないでください。",
         "furigana": "{安全|あんぜん}{上|じょう}の{理由|りゆう}から、この{先|さき}には{立|た}ち{入|い}らないでください。",
-        "en": "Meskipun tidak bermasalah secara hukum, ada juga hal-hal yang tidak dapat dibenarkan secara moral."
+        "en": "Demi alasan keselamatan, jangan masuk ke area di depan ini."
       },
       {
         "ja": "法律上は問題がなくても、道徳的に許されないこともある。",
         "furigana": "{法律|ほうりつ}{上|じょう}は{問題|もんだい}がなくても、{道徳|どうとく}{的|てき}に{許|ゆる}されないこともある。",
-        "en": "Dari segi biaya, pilihan ini lebih efisien."
+        "en": "Meskipun tidak bermasalah secara hukum, ada juga hal-hal yang tidak dapat dibenarkan secara moral."
       }
     ],
     "tags": [
@@ -13710,22 +13710,22 @@
     "usage": "Menekankan bahwa hasil atau keputusan tidak berubah meskipun kondisi tertentu terjadi. Sering digunakan bersama 〜ても dan menunjukkan tekad yang kuat.",
     "example": "たとえ反対されても、自分の夢を諦めるつもりはない。",
     "exampleReading": "たとえ{反対|はんたい}されても、{自分|じぶん}の{夢|ゆめ}を{諦|あきら}めるつもりはない。",
-    "translation": "Sekalipun gajinya rendah, saya bisa terus bekerja jika pekerjaan itu saya sukai.",
+    "translation": "Sekalipun ditentang, saya tidak berniat menyerah pada impian saya.",
     "examples": [
       {
         "ja": "たとえ反対されても、自分の夢を諦めるつもりはない。",
         "furigana": "たとえ{反対|はんたい}されても、{自分|じぶん}の{夢|ゆめ}を{諦|あきら}めるつもりはない。",
-        "en": "Sekalipun gajinya rendah, saya bisa terus bekerja jika pekerjaan itu saya sukai."
+        "en": "Sekalipun ditentang, saya tidak berniat menyerah pada impian saya."
       },
       {
         "ja": "たとえ小さな会社でも、やりがいのある仕事がしたい。",
         "furigana": "たとえ{小|ちい}さな{会社|かいしゃ}でも、やりがいのある{仕事|しごと}がしたい。",
-        "en": "Meskipun hujan, pertandingan akan tetap dilaksanakan."
+        "en": "Meskipun hanya perusahaan kecil, saya ingin melakukan pekerjaan yang memberi kepuasan."
       },
       {
         "ja": "たとえ給料が安くても、好きな仕事なら続けられる。",
         "furigana": "たとえ{給料|きゅうりょう}が{安|やす}くても、{好|す}きな{仕事|しごと}なら{続|つづ}けられる。",
-        "en": "Tidak peduli seberapa sibuk, saya akan meluangkan waktu untuk keluarga."
+        "en": "Sekalipun gajinya rendah, saya bisa terus bekerja jika pekerjaan itu saya sukai."
       }
     ],
     "tags": [
@@ -14818,22 +14818,22 @@
     "usage": "Bentuk formal dan agak klasik untuk menjelaskan alasan atau meminta pengertian. Sering digunakan dalam surat atau permintaan maaf yang sopan.",
     "example": "何分にも不慣れなこととて、至らぬ点があればご容赦ください。",
     "exampleReading": "{何分|なにぶん}にも{不慣|ふな}れなこととて、{至|いた}らぬ{点|てん}があればご{容赦|ようしゃ}ください。",
-    "translation": "Karena itu adalah perbuatan seorang anak, mohon kali ini saja maklumi dia.",
+    "translation": "Karena saya masih belum terbiasa, mohon maafkan kekurangan yang mungkin ada.",
     "examples": [
       {
         "ja": "何分にも不慣れなこととて、至らぬ点があればご容赦ください。",
         "furigana": "{何分|なにぶん}にも{不慣|ふな}れなこととて、{至|いた}らぬ{点|てん}があればご{容赦|ようしゃ}ください。",
-        "en": "Karena itu adalah perbuatan seorang anak, mohon kali ini saja maklumi dia."
+        "en": "Karena saya masih belum terbiasa, mohon maafkan kekurangan yang mungkin ada."
       },
       {
         "ja": "子どものしたこととて、今回ばかりは大目に見てやってください。",
         "furigana": "{子|こ}どものしたこととて、{今回|こんかい}ばかりは{大目|おおめ}に{見|み}てやってください。",
-        "en": "Karena semuanya terjadi begitu mendadak, saya mohon maaf karena tidak dapat menyambut Anda dengan baik."
+        "en": "Karena itu adalah perbuatan anak-anak, mohon kali ini saja maklumi dia."
       },
       {
         "ja": "急なこととて、十分なおもてなしもできず失礼いたしました。",
         "furigana": "{急|きゅう}なこととて、{十分|じゅうぶん}なおもてなしもできず{失礼|しつれい}いたしました。",
-        "en": "Karena baru pertama kali berkunjung, saya belum memahami aturan setempat."
+        "en": "Karena semuanya terjadi begitu mendadak, saya mohon maaf karena tidak dapat menyambut Anda dengan baik."
       }
     ],
     "tags": [
@@ -14854,22 +14854,22 @@
     "usage": "Bentuk formal untuk menyatakan sesuatu dilakukan tanpa tindakan atau syarat tertentu. Mirip dengan 〜ことなく.",
     "example": "基礎を固めることなしに、応用力は身につかない。",
     "exampleReading": "{基礎|きそ}を{固|かた}めることなしに、{応用|おうよう}{力|りょく}は{身|み}につかない。",
-    "translation": "Dia berhenti dari perusahaan tanpa berkonsultasi dengan siapa pun.",
+    "translation": "Tanpa memperkuat dasar, kemampuan untuk menerapkan pengetahuan tidak akan terbentuk.",
     "examples": [
       {
         "ja": "基礎を固めることなしに、応用力は身につかない。",
         "furigana": "{基礎|きそ}を{固|かた}めることなしに、{応用|おうよう}{力|りょく}は{身|み}につかない。",
-        "en": "Dia berhenti dari perusahaan tanpa berkonsultasi dengan siapa pun."
+        "en": "Tanpa memperkuat dasar, kemampuan untuk menerapkan pengetahuan tidak akan terbentuk."
       },
       {
         "ja": "彼は誰にも相談することなしに、会社を辞めてしまった。",
         "furigana": "{彼|かれ}は{誰|だれ}にも{相談|そうだん}することなしに、{会社|かいしゃ}を{辞|や}めてしまった。",
-        "en": "Reformasi ini tidak mungkin diselesaikan tanpa disertai rasa sakit atau pengorbanan."
+        "en": "Dia berhenti dari perusahaan tanpa berkonsultasi dengan siapa pun."
       },
       {
         "ja": "痛みを伴うことなしに、この改革を成し遂げることはできない。",
         "furigana": "{痛|いた}みを{伴|ともな}うことなしに、この{改革|かいかく}を{成|な}し{遂|と}げることはできない。",
-        "en": "Kita tidak dapat membuat keputusan tanpa memeriksa faktanya."
+        "en": "Reformasi ini tidak mungkin diselesaikan tanpa disertai rasa sakit atau pengorbanan."
       }
     ],
     "tags": [
@@ -14997,22 +14997,22 @@
     "usage": "Menyatakan bahwa secara moral, sosial, atau berdasarkan keadaan, seseorang harus melakukan sesuatu. Jika tidak, masalah atau tanggung jawab tidak akan terselesaikan. Bentuk khusus する menjadi せずにはすまない.",
     "example": "大切な花瓶を割ってしまったのだから、弁償せずにはすまないだろう。",
     "exampleReading": "{大切|たいせつ}な{花瓶|かびん}を{割|わ}ってしまったのだから、{弁償|べんしょう}せずにはすまないだろう。",
-    "translation": "Jika sampai skandal sebesar ini terjadi, direktur perusahaan mau tidak mau harus bertanggung jawab.",
+    "translation": "Karena telah memecahkan vas yang berharga, dia mau tidak mau harus menggantinya.",
     "examples": [
       {
         "ja": "大切な花瓶を割ってしまったのだから、弁償せずにはすまないだろう。",
         "furigana": "{大切|たいせつ}な{花瓶|かびん}を{割|わ}ってしまったのだから、{弁償|べんしょう}せずにはすまないだろう。",
-        "en": "Jika sampai skandal sebesar ini terjadi, direktur perusahaan mau tidak mau harus bertanggung jawab."
+        "en": "Karena telah memecahkan vas yang berharga, dia mau tidak mau harus menggantinya."
       },
       {
         "ja": "これほどの不祥事となれば、社長が責任を取らずにはすまない。",
         "furigana": "これほどの{不祥事|ふしょうじ}となれば、{社長|しゃちょう}が{責任|せきにん}を{取|と}らずにはすまない。",
-        "en": "Karena sudah merepotkan mitra bisnis, kita harus datang langsung untuk meminta maaf."
+        "en": "Karena skandal sebesar ini terjadi, direktur perusahaan mau tidak mau harus bertanggung jawab."
       },
       {
         "ja": "取引先に迷惑をかけた以上、直接謝りに行かないではすまない。",
         "furigana": "{取引|とりひき}{先|さき}に{迷惑|めいわく}をかけた{以上|いじょう}、{直接|ちょくせつ}{謝|あやま}りに{行|い}かないではすまない。",
-        "en": "Setelah menerima bantuan sebesar itu, saya tidak bisa pergi tanpa mengucapkan terima kasih."
+        "en": "Karena telah merepotkan mitra bisnis, kita harus datang langsung untuk meminta maaf."
       }
     ],
     "tags": [
@@ -15032,22 +15032,22 @@
     "usage": "Menunjukkan bahwa sesuatu berulang segera setelah tindakan dilakukan, sehingga hasilnya cepat hilang atau harus dilakukan lagi. Sering mengandung rasa frustrasi.",
     "example": "片付けるそばから、子どもたちがおもちゃを散らかしていく。",
     "exampleReading": "{片付|かたづ}けるそばから、{子|こ}どもたちがおもちゃを{散|ち}らかしていく。",
-    "translation": "Kosakata baru langsung terlupakan begitu saja setelah saya menghafalnya.",
+    "translation": "Begitu selesai dirapikan, anak-anak langsung mengacak-acak mainan lagi.",
     "examples": [
       {
         "ja": "片付けるそばから、子どもたちがおもちゃを散らかしていく。",
         "furigana": "{片付|かたづ}けるそばから、{子|こ}どもたちがおもちゃを{散|ち}らかしていく。",
-        "en": "Kosakata baru langsung terlupakan begitu saja setelah saya menghafalnya."
+        "en": "Begitu selesai dirapikan, anak-anak langsung mengacak-acak mainan lagi."
       },
       {
         "ja": "新しい単語は、覚えたそばから忘れてしまう。",
         "furigana": "{新|あたら}しい{単語|たんご}は、{覚|おぼ}えたそばから{忘|わす}れてしまう。",
-        "en": "Begitu ibu selesai memanggang kue kering, adik laki-laki saya langsung mencicipinya diam-diam."
+        "en": "Kosakata baru langsung terlupakan begitu saja setelah saya menghafalnya."
       },
       {
         "ja": "母がクッキーを焼くそばから、弟がつまみ食いしてしまう。",
         "furigana": "{母|はは}がクッキーを{焼|や}くそばから、{弟|おとうと}がつまみ{食|ぐ}いしてしまう。",
-        "en": "Begitu diberi tahu, dia langsung lupa lagi."
+        "en": "Begitu ibu selesai memanggang kue kering, adik laki-laki saya langsung mencicipinya diam-diam."
       }
     ],
     "tags": [
@@ -15077,7 +15077,7 @@
       {
         "ja": "手術中は、一瞬たりとも気を抜くことができない。",
         "furigana": "{手術|しゅじゅつ}{中|ちゅう}は、{一瞬|いっしゅん}たりとも{気|き}を{抜|ぬ}くことができない。",
-        "en": "Tidak boleh ada seorang pun yang memasuki ruangan ini."
+        "en": "Selama operasi, kita tidak boleh lengah bahkan untuk sesaat pun."
       },
       {
         "ja": "故郷で待つ家族のことを、一日たりとも忘れたことはない。",
@@ -15138,17 +15138,17 @@
     "usage": "Bentuk formal yang menyatakan standar atau kualitas yang harus dimiliki seseorang dalam kedudukan tertentu. Sering muncul dalam ungkapan seperti 指導者たる者 (seseorang yang menjadi pemimpin).",
     "example": "教師たる者、生徒の前で模範を示さなければならない。",
     "exampleReading": "{教師|きょうし}たる{者|もの}、{生徒|せいと}の{前|まえ}で{模範|もはん}を{示|しめ}さなければならない。",
-    "translation": "Seseorang yang menjabat sebagai perdana menteri suatu negara sungguh menyedihkan jika mengeluarkan pernyataan ceroboh seperti ini.",
+    "translation": "Sebagai seorang guru, kita harus menjadi teladan di hadapan para murid.",
     "examples": [
       {
         "ja": "教師たる者、生徒の前で模範を示さなければならない。",
         "furigana": "{教師|きょうし}たる{者|もの}、{生徒|せいと}の{前|まえ}で{模範|もはん}を{示|しめ}さなければならない。",
-        "en": "Seseorang yang menjabat sebagai perdana menteri suatu negara sungguh menyedihkan jika mengeluarkan pernyataan ceroboh seperti ini."
+        "en": "Sebagai seorang guru, kita harus menjadi teladan di hadapan para murid."
       },
       {
         "ja": "一国の首相たる人物が、このような軽率な発言をするとは嘆かわしい。",
         "furigana": "{一国|いっこく}の{首相|しゅしょう}たる{人物|じんぶつ}が、このような{軽率|けいそつ}な{発言|はつげん}をするとは{嘆|なげ}かわしい。",
-        "en": "Sebagai seorang profesional, seseorang harus bertanggung jawab atas pekerjaannya."
+        "en": "Sungguh menyedihkan jika seseorang yang menjabat sebagai perdana menteri suatu negara mengeluarkan pernyataan ceroboh seperti ini."
       },
       {
         "ja": "王者たる風格が、彼の立ち姿から漂っていた。",
@@ -15209,22 +15209,22 @@
     "usage": "Menunjukkan bahwa suatu aturan atau kesimpulan berlaku tanpa memandang pilihan atau kategori. Bentuk formal dan tegas, umum dalam tulisan atau pidato.",
     "example": "理由が何であれ、暴力は決して許されない。",
     "exampleReading": "{理由|りゆう}が{何|なん}であれ、{暴力|ぼうりょく}は{決|けっ}して{許|ゆる}されない。",
-    "translation": "Siapa pun lawannya, kita harus memperlakukannya dengan sopan.",
+    "translation": "Apa pun alasannya, kekerasan tidak dapat dibenarkan.",
     "examples": [
       {
         "ja": "理由が何であれ、暴力は決して許されない。",
         "furigana": "{理由|りゆう}が{何|なん}であれ、{暴力|ぼうりょく}は{決|けっ}して{許|ゆる}されない。",
-        "en": "Siapa pun lawannya, kita harus memperlakukannya dengan sopan."
+        "en": "Apa pun alasannya, kekerasan tidak dapat dibenarkan."
       },
       {
         "ja": "相手が誰であれ、礼儀をわきまえて接するべきだ。",
         "furigana": "{相手|あいて}が{誰|だれ}であれ、{礼儀|れいぎ}をわきまえて{接|せっ}するべきだ。",
-        "en": "Baik karyawan tetap maupun paruh waktu, semua wajib mengikuti pelatihan keselamatan."
+        "en": "Siapa pun lawannya, kita harus memperlakukannya dengan sopan."
       },
       {
         "ja": "正社員であれアルバイトであれ、安全研修は全員が受けなければならない。",
         "furigana": "{正社員|せいしゃいん}であれアルバイトであれ、{安全|あんぜん}{研修|けんしゅう}は{全員|ぜんいん}が{受|う}けなければならない。",
-        "en": "Apa pun alasannya, kekerasan tidak dapat dibenarkan."
+        "en": "Baik karyawan tetap maupun paruh waktu, semua wajib mengikuti pelatihan keselamatan."
       }
     ],
     "tags": [
@@ -15280,22 +15280,22 @@
     "usage": "Menyatakan bahwa seseorang atau sesuatu bukanlah hal tertentu, sehingga tidak seharusnya bertindak berlebihan. Sering digunakan untuk menegur atau mengingatkan.",
     "example": "子どもではあるまいし、自分のことくらい自分で決めなさい。",
     "exampleReading": "{子|こ}どもではあるまいし、{自分|じぶん}のことくらい{自分|じぶん}で{決|き}めなさい。",
-    "translation": "Bukan berarti kita tidak akan bertemu lagi seumur hidup, jadi jangan menangis seperti itu.",
+    "translation": "Kita bukan anak kecil lagi, jadi putuskan sendiri setidaknya urusanmu.",
     "examples": [
       {
         "ja": "子どもではあるまいし、自分のことくらい自分で決めなさい。",
         "furigana": "{子|こ}どもではあるまいし、{自分|じぶん}のことくらい{自分|じぶん}で{決|き}めなさい。",
-        "en": "Bukan berarti kita tidak akan bertemu lagi seumur hidup, jadi jangan menangis seperti itu."
+        "en": "Kita bukan anak kecil lagi, jadi putuskan sendiri setidaknya urusanmu."
       },
       {
         "ja": "一生会えなくなるわけではあるまいし、そんなに泣かないで。",
         "furigana": "{一生|いっしょう}{会|あ}えなくなるわけではあるまいし、そんなに{泣|な}かないで。",
-        "en": "Kita bukan Tuhan, jadi tidak mungkin mengetahui masa depan."
+        "en": "Bukan berarti kita tidak akan bertemu lagi seumur hidup, jadi jangan menangis seperti itu."
       },
       {
         "ja": "神様じゃあるまいし、未来のことなんか分かるわけがないよ。",
         "furigana": "{神様|かみさま}じゃあるまいし、{未来|みらい}のことなんか{分|わ}かるわけがないよ。",
-        "en": "Kita bukan orang asing, jadi bicarakan saja secara terbuka."
+        "en": "Kita bukan Tuhan, jadi tidak mungkin mengetahui masa depan."
       }
     ],
     "tags": [
@@ -15643,12 +15643,12 @@
       {
         "ja": "部長にしたところで、この問題の解決策を持っているわけではない。",
         "furigana": "{部長|ぶちょう}にしたところで、この{問題|もんだい}の{解決|かいけつ}{策|さく}を{持|も}っているわけではない。",
-        "en": "Sekalipun anggarannya menjadi dua kali lipat, rencana itu tidak akan berjalan jika kekurangan tenaga kerja."
+        "en": "Bahkan bagi kepala bagian, bukan berarti dia memiliki solusi untuk masalah ini."
       },
       {
         "ja": "仮に予算が倍になったとしたところで、人手が足りなければ計画は進まない。",
         "furigana": "{仮|かり}に{予算|よさん}が{倍|ばい}になったとしたところで、{人手|ひとで}が{足|た}りなければ{計画|けいかく}は{進|すす}まない。",
-        "en": "Bahkan bagi ahli sekalipun, soal ini tidak mudah."
+        "en": "Sekalipun anggarannya menjadi dua kali lipat, rencana itu tidak akan berjalan jika kekurangan tenaga kerja."
       }
     ],
     "tags": [
@@ -15859,7 +15859,7 @@
       {
         "ja": "彼女は生まれながらに優れた音感を持っていた。",
         "furigana": "{彼女|かのじょ}は{生|う}まれながらに{優|すぐ}れた{音感|おんかん}を{持|も}っていた。",
-        "en": "Dia menerima kenyataan itu dengan tenang sebagaimana adanya."
+        "en": "Dia memiliki bakat musik yang luar biasa sejak lahir."
       }
     ],
     "tags": [
@@ -15950,22 +15950,22 @@
     "usage": "Menyatakan bahwa suatu keadaan mungkin dapat dimaklumi untuk kasus tertentu, tetapi tidak dapat diterima untuk kasus yang sedang dibicarakan. Sering digunakan untuk kritik atau perbandingan.",
     "example": "子どもならいざしらず、大人がこんな簡単な漢字も読めないとは情けない。",
     "exampleReading": "{子|こ}どもならいざしらず、{大人|おとな}がこんな{簡単|かんたん}な{漢字|かんじ}も{読|よ}めないとは{情|なさ}けない。",
-    "translation": "Dahulu mungkin berbeda, tetapi di zaman sekarang tidak perlu bersikeras menggunakan CV tulisan tangan.",
+    "translation": "Kalau anak kecil mungkin bisa dimaklumi, tetapi sungguh memalukan jika orang dewasa tidak bisa membaca kanji semudah ini.",
     "examples": [
       {
         "ja": "子どもならいざしらず、大人がこんな簡単な漢字も読めないとは情けない。",
         "furigana": "{子|こ}どもならいざしらず、{大人|おとな}がこんな{簡単|かんたん}な{漢字|かんじ}も{読|よ}めないとは{情|なさ}けない。",
-        "en": "Dahulu mungkin berbeda, tetapi di zaman sekarang tidak perlu bersikeras menggunakan CV tulisan tangan."
+        "en": "Kalau anak kecil mungkin bisa dimaklumi, tetapi sungguh memalukan jika orang dewasa tidak bisa membaca kanji semudah ini."
       },
       {
         "ja": "昔はいざしらず、今の時代に手書きの履歴書にこだわる必要はないだろう。",
         "furigana": "{昔|むかし}はいざしらず、{今|いま}の{時代|じだい}に{手書|てが}きの{履歴|りれき}{書|しょ}にこだわる{必要|ひつよう}はないだろう。",
-        "en": "Kalau orang awam mungkin bisa dimaklumi, tetapi sungguh tidak masuk akal jika koki profesional salah membedakan garam dan gula."
+        "en": "Dahulu mungkin berbeda, tetapi di zaman sekarang tidak perlu bersikeras menggunakan CV tulisan tangan."
       },
       {
         "ja": "素人ならいざしらず、プロの料理人が塩と砂糖を間違えるなんて。",
         "furigana": "{素人|しろうと}ならいざしらず、プロの{料理|りょうり}{人|にん}が{塩|しお}と{砂糖|さとう}を{間違|まちが}えるなんて。",
-        "en": "Untuk pemula mungkin wajar, tetapi bagi ahli kesalahan seperti itu tidak dapat diterima."
+        "en": "Kalau orang awam mungkin bisa dimaklumi, tetapi sungguh tidak masuk akal jika koki profesional salah membedakan garam dan gula."
       }
     ],
     "tags": [
@@ -15985,22 +15985,22 @@
     "usage": "Membandingkan keadaan yang mungkin masih dapat dimaklumi dengan keadaan lain yang lebih sulit diterima. Sering digunakan untuk kritik atau ketidakpuasan.",
     "example": "一度ならまだしも、同じミスを三度も繰り返すのは問題だ。",
     "exampleReading": "{一|いち}{度|ど}ならまだしも、{同|おな}じミスを{三|さん}{度|ど}も{繰|く}り{返|かえ}すのは{問題|もんだい}だ。",
-    "translation": "Jika hanya terlambat, mungkin masih bisa dimaklumi, tetapi tidak memberi kabar dan tidak masuk kerja sama sekali tidak pantas bagi seorang pekerja.",
+    "translation": "Jika hanya terjadi sekali mungkin masih bisa dimaklumi, tetapi mengulangi kesalahan yang sama sampai tiga kali adalah masalah.",
     "examples": [
       {
         "ja": "一度ならまだしも、同じミスを三度も繰り返すのは問題だ。",
         "furigana": "{一|いち}{度|ど}ならまだしも、{同|おな}じミスを{三|さん}{度|ど}も{繰|く}り{返|かえ}すのは{問題|もんだい}だ。",
-        "en": "Jika hanya terlambat, mungkin masih bisa dimaklumi, tetapi tidak memberi kabar dan tidak masuk kerja sama sekali tidak pantas bagi seorang pekerja."
+        "en": "Jika hanya terjadi sekali mungkin masih bisa dimaklumi, tetapi mengulangi kesalahan yang sama sampai tiga kali adalah masalah."
       },
       {
         "ja": "遅刻するならまだしも、連絡もせずに休むのは社会人として失格だ。",
         "furigana": "{遅刻|ちこく}するならまだしも、{連絡|れんらく}もせずに{休|やす}むのは{社会|しゃかい}{人|じん}として{失格|しっかく}だ。",
-        "en": "Kalau hanya bercanda mungkin tidak masalah, tetapi jika benar-benar berpikir seperti itu, itu menjadi masalah."
+        "en": "Kalau hanya terlambat mungkin masih bisa dimaklumi, tetapi tidak memberi kabar dan tidak masuk kerja sama sekali tidak pantas bagi seorang pekerja."
       },
       {
         "ja": "冗談で言うならまだしも、本気でそう思っているのなら問題だ。",
         "furigana": "{冗談|じょうだん}で{言|い}うならまだしも、{本気|ほんき}でそう{思|おも}っているのなら{問題|もんだい}だ。",
-        "en": "Kalau hanya satu kesalahan mungkin tidak masalah, tetapi kesalahan sebanyak ini terlalu banyak."
+        "en": "Kalau hanya bercanda mungkin tidak masalah, tetapi jika benar-benar berpikir seperti itu, itu menjadi masalah."
       }
     ],
     "tags": [
@@ -16036,7 +16036,7 @@
       {
         "ja": "父は一口食べるなり、「懐かしい味だ」とつぶやいた。",
         "furigana": "{父|ちち}は{一口|ひとくち}{食|た}べるなり、「{懐|なつ}かしい{味|あじ}だ」とつぶやいた。",
-        "en": "Begitu masuk ruangan, dia langsung membuka jendela."
+        "en": "Begitu ayah mencicipi satu suap, dia bergumam, 'Rasanya mengingatkanku pada masa lalu.'"
       }
     ],
     "tags": [
@@ -16056,22 +16056,22 @@
     "usage": "Menyebutkan beberapa pilihan sebagai contoh dan menyarankan agar salah satunya dilakukan. Sering digunakan dalam nasihat atau permintaan.",
     "example": "分からないことがあれば、先生に聞くなり辞書で調べるなりしなさい。",
     "exampleReading": "{分|わ}からないことがあれば、{先生|せんせい}に{聞|き}くなり{辞書|じしょ}で{調|しら}べるなりしなさい。",
-    "translation": "Pada akhir pekan, sebaiknya lakukan hal yang disukai, seperti menonton film atau berbelanja.",
+    "translation": "Jika ada hal yang tidak dimengerti, tanyakan kepada guru atau cari di kamus.",
     "examples": [
       {
         "ja": "分からないことがあれば、先生に聞くなり辞書で調べるなりしなさい。",
         "furigana": "{分|わ}からないことがあれば、{先生|せんせい}に{聞|き}くなり{辞書|じしょ}で{調|しら}べるなりしなさい。",
-        "en": "Pada akhir pekan, sebaiknya lakukan hal yang disukai, seperti menonton film atau berbelanja."
+        "en": "Jika ada hal yang tidak dimengerti, tanyakan kepada guru atau cari di kamus."
       },
       {
         "ja": "週末は、映画なり買い物なり、好きなことをして過ごすといい。",
         "furigana": "{週末|しゅうまつ}は、{映画|えいが}なり{買|か}い{物|もの}なり、{好|す}きなことをして{過|す}ごすといい。",
-        "en": "Setelah hasilnya keluar, beri tahu saya melalui telepon atau email."
+        "en": "Pada akhir pekan, sebaiknya lakukan hal yang disukai, seperti menonton film atau berbelanja."
       },
       {
         "ja": "結果が出たら、電話なりメールなりで知らせてください。",
         "furigana": "{結果|けっか}が{出|で}たら、{電話|でんわ}なりメールなりで{知|し}らせてください。",
-        "en": "Jika lapar, makanlah roti atau buah."
+        "en": "Setelah hasilnya keluar, beri tahu saya melalui telepon atau email."
       }
     ],
     "tags": [
@@ -16127,22 +16127,22 @@
     "usage": "Menyatakan bahwa sesuatu tidak perlu dilakukan atau tidak pantas dianggap sebagai hal yang luar biasa. Sering digunakan untuk menenangkan atau merendahkan pujian.",
     "example": "彼の実力を考えれば、今回の優勝は驚くには当たらない。",
     "exampleReading": "{彼|かれ}の{実力|じつりょく}を{考|かんが}えれば、{今回|こんかい}の{優勝|ゆうしょう}は{驚|おどろ}くには{当|あ}たらない。",
-    "translation": "Karena masih baru, semua orang pernah melakukan kesalahan; jadi tidak perlu menyalahkannya terlalu keras.",
+    "translation": "Jika melihat kemampuannya, kemenangan kali ini bukanlah sesuatu yang mengejutkan.",
     "examples": [
       {
         "ja": "彼の実力を考えれば、今回の優勝は驚くには当たらない。",
         "furigana": "{彼|かれ}の{実力|じつりょく}を{考|かんが}えれば、{今回|こんかい}の{優勝|ゆうしょう}は{驚|おどろ}くには{当|あ}たらない。",
-        "en": "Karena masih baru, semua orang pernah melakukan kesalahan; jadi tidak perlu menyalahkannya terlalu keras."
+        "en": "Jika melihat kemampuannya, kemenangan kali ini bukanlah sesuatu yang mengejutkan."
       },
       {
         "ja": "新人のうちは誰でも失敗するものだから、それほど責めるには当たらない。",
         "furigana": "{新人|しんじん}のうちは{誰|だれ}でも{失敗|しっぱい}するものだから、それほど{責|せ}めるには{当|あ}たらない。",
-        "en": "Sedikit keterlambatan masih dalam batas perkiraan, jadi tidak perlu dikhawatirkan."
+        "en": "Orang baru memang bisa melakukan kesalahan; tidak perlu menyalahkannya terlalu keras."
       },
       {
         "ja": "多少の遅れは想定内であり、心配するには当たらない。",
         "furigana": "{多少|たしょう}の{遅|おく}れは{想定|そうてい}{内|ない}であり、{心配|しんぱい}するには{当|あ}たらない。",
-        "en": "Tidak perlu terkejut; hasil ini memang sudah diperkirakan."
+        "en": "Sedikit keterlambatan masih dalam batas perkiraan, jadi tidak perlu dikhawatirkan."
       }
     ],
     "tags": [
@@ -16269,22 +16269,22 @@
     "usage": "Menunjukkan bahwa tindakan, penilaian, atau kebijakan dibuat sesuai fakta, keadaan nyata, atau aturan yang berlaku. Lebih formal daripada に基づいて.",
     "example": "規則を機械的に当てはめるのではなく、実情に即して判断すべきだ。",
     "exampleReading": "{規則|きそく}を{機械|きかい}{的|てき}に{当|あ}てはめるのではなく、{実情|じつじょう}に{即|そく}して{判断|はんだん}すべきだ。",
-    "translation": "Buku ini memuat banyak contoh percakapan yang sesuai dengan situasi nyata di tempat kerja.",
+    "translation": "Kita seharusnya mengambil keputusan sesuai dengan keadaan yang sebenarnya, bukan menerapkan aturan secara mekanis.",
     "examples": [
       {
         "ja": "規則を機械的に当てはめるのではなく、実情に即して判断すべきだ。",
         "furigana": "{規則|きそく}を{機械|きかい}{的|てき}に{当|あ}てはめるのではなく、{実情|じつじょう}に{即|そく}して{判断|はんだん}すべきだ。",
-        "en": "Buku ini memuat banyak contoh percakapan yang sesuai dengan situasi nyata di tempat kerja."
+        "en": "Kita seharusnya mengambil keputusan sesuai dengan keadaan yang sebenarnya, bukan menerapkan aturan secara mekanis."
       },
       {
         "ja": "本書は、実際の職場の場面に即した会話例を数多く取り上げている。",
         "furigana": "{本書|ほんしょ}は、{実際|じっさい}の{職場|しょくば}の{場面|ばめん}に{即|そく}した{会話|かいわ}{例|れい}を{数多|かずおお}く{取|と}り{上|あ}げている。",
-        "en": "Memberitakan sesuai fakta merupakan tanggung jawab minimum seorang wartawan."
+        "en": "Buku ini memuat banyak contoh percakapan yang sesuai dengan situasi nyata di tempat kerja."
       },
       {
         "ja": "事実に即して報道することが、記者の最低限の責任である。",
         "furigana": "{事実|じじつ}に{即|そく}して{報道|ほうどう}することが、{記者|きしゃ}の{最低限|さいていげん}の{責任|せきにん}である。",
-        "en": "Pendidikan harus disesuaikan dengan kebutuhan masyarakat."
+        "en": "Memberitakan sesuai fakta merupakan tanggung jawab minimum seorang wartawan."
       }
     ],
     "tags": [
@@ -16341,22 +16341,22 @@
     "usage": "Menunjukkan bahwa seseorang atau sesuatu memiliki nilai atau kualitas yang cukup untuk memenuhi penilaian tertentu. Sering digunakan dalam tulisan formal.",
     "example": "彼は、部下からも取引先からも信頼に足る人物だと評価されている。",
     "exampleReading": "{彼|かれ}は、{部下|ぶか}からも{取引|とりひき}{先|さき}からも{信頼|しんらい}に{足|た}る{人物|じんぶつ}だと{評価|ひょうか}されている。",
-    "translation": "Sayangnya, belum ditemukan bukti yang cukup untuk mendukung klaim tersebut.",
+    "translation": "Dia dinilai sebagai orang yang layak dipercaya, baik oleh bawahannya maupun mitra bisnis.",
     "examples": [
       {
         "ja": "彼は、部下からも取引先からも信頼に足る人物だと評価されている。",
         "furigana": "{彼|かれ}は、{部下|ぶか}からも{取引|とりひき}{先|さき}からも{信頼|しんらい}に{足|た}る{人物|じんぶつ}だと{評価|ひょうか}されている。",
-        "en": "Sayangnya, belum ditemukan bukti yang cukup untuk mendukung klaim tersebut."
+        "en": "Dia dinilai sebagai orang yang layak dipercaya, baik oleh bawahannya maupun mitra bisnis."
       },
       {
         "ja": "残念ながら、その主張を裏付けるに足る証拠は見つかっていない。",
         "furigana": "{残念|ざんねん}ながら、その{主張|しゅちょう}を{裏付|うらづ}けるに{足|た}る{証拠|しょうこ}は{見|み}つかっていない。",
-        "en": "Rumor yang tidak berarti seperti itu tidak perlu dipedulikan."
+        "en": "Sayangnya, belum ditemukan bukti yang cukup untuk mendukung klaim tersebut."
       },
       {
         "ja": "取るに足らないうわさなど、気にする必要はない。",
         "furigana": "{取|と}るに{足|た}らないうわさなど、{気|き}にする{必要|ひつよう}はない。",
-        "en": "Tidak ada alasan yang cukup kuat untuk meragukan kesaksiannya."
+        "en": "Rumor yang tidak berarti seperti itu tidak perlu dipedulikan."
       }
     ],
     "tags": [
@@ -16625,12 +16625,12 @@
     "usage": "Menyatakan bahwa jika kondisi tertentu terjadi, usaha atau kemungkinan lain menjadi sia-sia. Sering digunakan untuk menekankan pentingnya suatu syarat atau tindakan.",
     "example": "どんなに高価な機械でも、壊れてしまえばそれまでだ。",
     "exampleReading": "どんなに{高価|こうか}な{機械|きかい}でも、{壊|こわ}れてしまえばそれまでだ。",
-    "translation": "Jika kita tidak menyerah sekarang, semua usaha selama ini akan sia-sia.",
+    "translation": "Betapapun mahalnya sebuah mesin, jika sudah rusak, ya sampai di situ saja.",
     "examples": [
       {
         "ja": "どんなに高価な機械でも、壊れてしまえばそれまでだ。",
         "furigana": "どんなに{高価|こうか}な{機械|きかい}でも、{壊|こわ}れてしまえばそれまでだ。",
-        "en": "Jika kita tidak menyerah sekarang, semua usaha selama ini akan sia-sia."
+        "en": "Betapapun mahalnya sebuah mesin, jika sudah rusak, ya sampai di situ saja."
       },
       {
         "ja": "いくら準備をしても、本番で緊張して何も言えなければそれまでだ。",
@@ -16731,17 +16731,17 @@
     "usage": "Menyatakan tindakan yang tidak pantas dilakukan oleh seseorang berdasarkan kedudukan atau tanggung jawabnya. Bentuk formal dan sering digunakan untuk kritik keras.",
     "example": "生徒に暴言を吐くなど、教育者にあるまじき行為だ。",
     "exampleReading": "{生徒|せいと}に{暴言|ぼうげん}を{吐|は}くなど、{教育|きょういく}{者|しゃ}にあるまじき{行為|こうい}だ。",
-    "translation": "Perilaku seperti itu tidak pantas dilakukan oleh seorang pemimpin.",
+    "translation": "Mengucapkan kata-kata kasar kepada murid adalah tindakan yang tidak pantas bagi seorang pendidik.",
     "examples": [
       {
         "ja": "生徒に暴言を吐くなど、教育者にあるまじき行為だ。",
         "furigana": "{生徒|せいと}に{暴言|ぼうげん}を{吐|は}くなど、{教育|きょういく}{者|しゃ}にあるまじき{行為|こうい}だ。",
-        "en": "Perilaku seperti itu tidak pantas dilakukan oleh seorang pemimpin."
+        "en": "Mengucapkan kata-kata kasar kepada murid adalah tindakan yang tidak pantas bagi seorang pendidik."
       },
       {
         "ja": "賄賂を受け取るとは、政治家としてあるまじきことである。",
         "furigana": "{賄賂|わいろ}を{受|う}け{取|と}るとは、{政治|せいじ}{家|か}としてあるまじきことである。",
-        "en": "Kecurangan adalah tindakan yang tidak seharusnya dilakukan oleh seorang profesional."
+        "en": "Menerima suap adalah hal yang tidak pantas bagi seorang politikus."
       }
     ],
     "tags": [
@@ -16832,22 +16832,22 @@
     "usage": "Menunjukkan sesuatu tertutup oleh bahan yang menempel, biasanya kotor atau tidak menyenangkan seperti lumpur, debu, atau darah. Berbeda dari だらけ yang berarti penuh dengan kesalahan atau hal-hal buruk.",
     "example": "子どもたちは泥まみれになって、日が暮れるまで遊んでいた。",
     "exampleReading": "{子|こ}どもたちは{泥|どろ}まみれになって、{日|ひ}が{暮|く}れるまで{遊|あそ}んでいた。",
-    "translation": "Petugas penyelamat terus mencari di antara reruntuhan sambil berlumuran keringat.",
+    "translation": "Anak-anak bermain hingga matahari terbenam dengan tubuh berlumuran lumpur.",
     "examples": [
       {
         "ja": "子どもたちは泥まみれになって、日が暮れるまで遊んでいた。",
         "furigana": "{子|こ}どもたちは{泥|どろ}まみれになって、{日|ひ}が{暮|く}れるまで{遊|あそ}んでいた。",
-        "en": "Petugas penyelamat terus mencari di antara reruntuhan sambil berlumuran keringat."
+        "en": "Anak-anak bermain hingga matahari terbenam dengan tubuh berlumuran lumpur."
       },
       {
         "ja": "救助隊員は汗まみれになりながら、がれきの中を捜索し続けた。",
         "furigana": "{救助|きゅうじょ}{隊員|たいいん}は{汗|あせ}まみれになりながら、がれきの{中|なか}を{捜索|そうさく}し{続|つづ}けた。",
-        "en": "Sejak gagal dalam bisnis, dia menjalani kehidupan yang penuh utang."
+        "en": "Petugas penyelamat terus mencari di antara reruntuhan dengan tubuh berlumuran keringat."
       },
       {
         "ja": "彼は事業に失敗して以来、借金まみれの生活を送っている。",
         "furigana": "{彼|かれ}は{事業|じぎょう}に{失敗|しっぱい}して{以来|いらい}、{借金|しゃっきん}まみれの{生活|せいかつ}を{送|おく}っている。",
-        "en": "Dia pulang dengan tangan berlumuran darah."
+        "en": "Sejak gagal dalam bisnis, dia menjalani kehidupan yang penuh utang."
       }
     ],
     "tags": [
@@ -16867,22 +16867,22 @@
     "usage": "Membentuk kata kerja yang menunjukkan sesuatu mulai memiliki ciri atau nuansa tertentu. Sering digunakan dalam tulisan, seperti 春めく (mulai terasa seperti musim semi) dan 謎めく (misterius).",
     "example": "三月に入り、日差しもだいぶ春めいてきた。",
     "exampleReading": "{三月|さんがつ}に{入|はい}り、{日差|ひざ}しもだいぶ{春|はる}めいてきた。",
-    "translation": "Dia mengembangkan senyum misterius dan tidak menjawab apa pun.",
+    "translation": "Memasuki bulan Maret, sinar matahari mulai terasa seperti musim semi.",
     "examples": [
       {
         "ja": "三月に入り、日差しもだいぶ春めいてきた。",
         "furigana": "{三月|さんがつ}に{入|はい}り、{日差|ひざ}しもだいぶ{春|はる}めいてきた。",
-        "en": "Dia mengembangkan senyum misterius dan tidak menjawab apa pun."
+        "en": "Memasuki bulan Maret, sinar matahari mulai terasa seperti musim semi."
       },
       {
         "ja": "彼女は謎めいた微笑みを浮かべて、何も答えなかった。",
         "furigana": "{彼女|かのじょ}は{謎|なぞ}めいた{微笑|ほほえ}みを{浮|う}かべて、{何|なに}も{答|こた}えなかった。",
-        "en": "Cara senior itu berbicara dengan nada menyindir terus mengusik pikiran saya."
+        "en": "Dia mengembangkan senyum misterius dan tidak menjawab apa pun."
       },
       {
         "ja": "先輩の皮肉めいた言い方が、どうも気になった。",
         "furigana": "{先輩|せんぱい}の{皮肉|ひにく}めいた{言|い}い{方|かた}が、どうも{気|き}になった。",
-        "en": "Pembicaraan itu mulai bernuansa ancaman."
+        "en": "Cara senior itu berbicara dengan nada menyindir terus mengusik pikiran saya."
       }
     ],
     "tags": [
@@ -17080,22 +17080,22 @@
     "usage": "Menunjukkan bahwa suatu peristiwa menjadi awal dari serangkaian kegiatan atau perkembangan berikutnya. Umum digunakan dalam berita atau tulisan formal.",
     "example": "バンドは来月の東京公演を皮切りに、全国二十か所を回るツアーを行う。",
     "exampleReading": "バンドは{来月|らいげつ}の{東京|とうきょう}{公演|こうえん}を{皮切|かわき}りに、{全国|ぜんこく}{二十|にじゅっ}か{所|しょ}を{回|まわ}るツアーを{行|おこな}う。",
-    "translation": "Dimulai dari pernyataannya, berbagai keluhan mulai bermunculan dalam rapat.",
+    "translation": "Dimulai dari konser di Tokyo bulan depan, band itu akan mengadakan tur ke 20 lokasi di seluruh negeri.",
     "examples": [
       {
         "ja": "バンドは来月の東京公演を皮切りに、全国二十か所を回るツアーを行う。",
         "furigana": "バンドは{来月|らいげつ}の{東京|とうきょう}{公演|こうえん}を{皮切|かわき}りに、{全国|ぜんこく}{二十|にじゅっ}か{所|しょ}を{回|まわ}るツアーを{行|おこな}う。",
-        "en": "Dimulai dari pernyataannya, berbagai keluhan mulai bermunculan dalam rapat."
+        "en": "Dimulai dari konser di Tokyo bulan depan, band itu akan mengadakan tur ke 20 lokasi di seluruh negeri."
       },
       {
         "ja": "彼女の発言を皮切りに、会議ではさまざまな不満が噴き出した。",
         "furigana": "{彼女|かのじょ}の{発言|はつげん}を{皮切|かわき}りに、{会議|かいぎ}ではさまざまな{不満|ふまん}が{噴|ふ}き{出|だ}した。",
-        "en": "Toko ini mulai membuka cabang satu demi satu di dalam kota, dimulai dari pembukaan gerai di depan stasiun."
+        "en": "Dimulai dari pernyataannya, berbagai keluhan mulai bermunculan dalam rapat."
       },
       {
         "ja": "この店は、駅前への出店を皮切りに、市内で次々と支店を増やしていった。",
         "furigana": "この{店|みせ}は、{駅前|えきまえ}への{出店|しゅってん}を{皮切|かわき}りに、{市内|しない}で{次々|つぎつぎ}と{支店|してん}を{増|ふ}やしていった。",
-        "en": "Dimulai dengan pidato presiden, acara peringatan tersebut berlangsung meriah."
+        "en": "Toko ini mulai membuka cabang satu demi satu di dalam kota, dimulai dari pembukaan gerai di depan stasiun."
       }
     ],
     "tags": [
