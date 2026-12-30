@@ -1226,22 +1226,22 @@
     "usage": "Dibentuk dengan aturan yang sama seperti bentuk て, tetapi akhiran て diubah menjadi た dan で menjadi だ. Contoh: 書いて menjadi 書いた, 飲んで menjadi 飲んだ, dan 行って menjadi 行った. Bentuk sopannya adalah 〜ました.",
     "example": "週末は家で映画を見た。",
     "exampleReading": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
-    "translation": "Saya bertemu guru di stasiun.",
+    "translation": "Saya menonton film di rumah pada akhir pekan.",
     "examples": [
       {
         "ja": "週末は家で映画を見た。",
         "furigana": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
-        "en": "Saya bertemu guru di stasiun."
+        "en": "Saya menonton film di rumah pada akhir pekan."
       },
       {
         "ja": "駅で先生に会った。",
         "furigana": "{駅|えき}で{先生|せんせい}に{会|あ}った。",
-        "en": "Saya tidak sengaja bertemu guru di stasiun."
+        "en": "Saya bertemu guru di stasiun."
       },
       {
         "ja": "「昼ご飯、食べた？」「うん、もう食べた。」",
         "furigana": "「{昼|ひる}ご{飯|はん}、{食|た}べた？」「うん、もう{食|た}べた。」",
-        "en": "'Kamu sudah makan siang?' 'Ya, sudah.'"
+        "en": "“Kamu sudah makan siang?” “Ya, sudah.”"
       }
     ],
     "tags": [
