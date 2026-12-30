@@ -10,12 +10,12 @@ function showTab(t){document.querySelectorAll("main>section").forEach(s=>s.hidde
 $("tabs").onclick=e=>{const b=e.target.closest("[data-tab]");if(!b)return;if(b.dataset.tab==="quiz"){openQuiz("vocab");return}showTab(b.dataset.tab)};
 document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>showTab(b.dataset.go));
 async function load(){
- const fetchJson=async path=>{const r=await fetch(path);if(!r.ok)throw new Error(path+" ("+r.status+")");return r.json()};
+ const fetchJson=async path=>{const url=new URL(path,document.baseURI);url.searchParams.set("dataVersion","48");const r=await fetch(url.toString(),{cache:"no-store"});if(!r.ok)throw new Error(path+" ("+r.status+")");return r.json()};
  const results=await Promise.allSettled([fetchJson("kanji.json"),fetchJson("grammar.json"),fetchJson("onomatope.json"),...["n5","n4","n3","n2","n1"].map(l=>fetchJson(l+".json"))]);
  const names=["kanji.json","grammar.json","onomatope.json","n5.json","n4.json","n3.json","n2.json","n1.json"],errors=[];
  results.forEach((r,i)=>{if(r.status==="rejected"){errors.push(names[i]);return}const d=r.value;if(i===0)KANJI=Array.isArray(d)?d:[];else if(i===1)GRAMMAR=Array.isArray(d)?d:[];else if(i===2)ONOMATOPE=Array.isArray(d)?d:[];else if(Array.isArray(d))words.push(...d)});
  window.NIHONGO_GRAMMAR=GRAMMAR;window.NIHONGO_WORDS=words;window.dispatchEvent(new Event("nihongo-data-ready"));
- try{const tr=await fetch("translations-id.json");if(tr.ok)translations=await tr.json()}catch(_){}
+ try{const trUrl=new URL("translations-id.json",document.baseURI);trUrl.searchParams.set("dataVersion","48");const tr=await fetch(trUrl.toString(),{cache:"no-store"});if(tr.ok)translations=await tr.json()}catch(_){}
  $("totalWords").textContent=words.length.toLocaleString("id-ID");$("learnedWords").textContent=learned.size;$("learnedKanji").textContent=kanjiLearned.size;$("learnedGrammar").textContent=grammarLearned.size;
  render();renderKanji();renderGrammar();renderOno();
  $("status").textContent=errors.length?"Sebagian database gagal dimuat: "+errors.join(", "):"Database berhasil dimuat.";
