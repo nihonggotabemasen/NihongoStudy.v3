@@ -15328,28 +15328,28 @@
     "reading": "〜てもさしつかえない",
     "romaji": "te mo sashitsukae nai",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: it's all right to; there's no problem if",
+    "meaning": "tidak masalah jika; boleh saja untuk ...",
     "meaningEn": "it's all right to; there's no problem if",
-    "form": "Verb-te + もさしつかえない / i-Adj-ku + て + もさしつかえない / na-Adj + でもさしつかえない / Noun + でもさしつかえない",
-    "usage": "A more formal 〜てもいい / 〜ても構わない, common in business, notices and official instructions. Often written 差し支えない.",
+    "form": "Kata kerja bentuk て / kata sifat-i + くて / kata sifat-na + で + も差し支えない",
+    "usage": "Ungkapan formal untuk menyatakan bahwa suatu tindakan diperbolehkan atau tidak menimbulkan masalah. Sering digunakan dalam komunikasi sopan atau bisnis.",
     "example": "書類は鉛筆で記入してもさしつかえありません。",
     "exampleReading": "{書類|しょるい}は{鉛筆|えんぴつ}で{記入|きにゅう}してもさしつかえありません。",
-    "translation": "You may fill in the form in pencil.",
+    "translation": "Apakah tidak masalah jika saya menghubungi Anda besok?",
     "examples": [
       {
         "ja": "書類は鉛筆で記入してもさしつかえありません。",
         "furigana": "{書類|しょるい}は{鉛筆|えんぴつ}で{記入|きにゅう}してもさしつかえありません。",
-        "en": "You may fill in the form in pencil."
+        "en": "Apakah tidak masalah jika saya menghubungi Anda besok?"
       },
       {
         "ja": "急ぎの件でなければ、お返事は来週になってもさしつかえない。",
         "furigana": "{急|いそ}ぎの{件|けん}でなければ、お{返事|へんじ}は{来週|らいしゅう}になってもさしつかえない。",
-        "en": "If it isn't urgent, it's fine if the reply comes next week."
+        "en": "Anda boleh meninggalkan barang bawaan di sini."
       },
       {
         "ja": "応募資格は特にありませんので、未経験の方でもさしつかえありません。",
         "furigana": "{応募|おうぼ}{資格|しかく}は{特|とく}にありませんので、{未|み}{経験|けいけん}の{方|かた}でもさしつかえありません。",
-        "en": "There are no particular requirements, so applicants with no experience are welcome."
+        "en": "Tidak masalah jika jawaban diberikan minggu depan."
       }
     ],
     "tags": [
@@ -15363,28 +15363,28 @@
     "reading": "〜とあって",
     "romaji": "to atte",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: because (of a special situation); as it is",
+    "meaning": "karena; mengingat keadaan khusus ...",
     "meaningEn": "because (of a special situation); as it is",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + とあって",
-    "usage": "The cause is a special, noteworthy situation, and the main clause reports its natural, observed result. Common in news; not used for the speaker's own wishes or requests.",
+    "form": "Kalimat bentuk biasa + とあって",
+    "usage": "Menyatakan alasan yang berasal dari keadaan khusus atau situasi yang tidak biasa, sehingga menghasilkan reaksi atau keadaan tertentu. Sering digunakan dalam berita atau tulisan.",
     "example": "三連休の初日とあって、高速道路はどこも大渋滞だった。",
     "exampleReading": "{三|さん}{連休|れんきゅう}の{初日|しょにち}とあって、{高速|こうそく}{道路|どうろ}はどこも{大|だい}{渋滞|じゅうたい}だった。",
-    "translation": "It being the first day of a three-day weekend, the expressways were jammed everywhere.",
+    "translation": "Karena hari ini hari libur nasional, tempat wisata dipenuhi pengunjung.",
     "examples": [
       {
         "ja": "三連休の初日とあって、高速道路はどこも大渋滞だった。",
         "furigana": "{三|さん}{連休|れんきゅう}の{初日|しょにち}とあって、{高速|こうそく}{道路|どうろ}はどこも{大|だい}{渋滞|じゅうたい}だった。",
-        "en": "It being the first day of a three-day weekend, the expressways were jammed everywhere."
+        "en": "Karena hari ini hari libur nasional, tempat wisata dipenuhi pengunjung."
       },
       {
         "ja": "人気俳優が来店するとあって、店の前には早朝から長い行列ができた。",
         "furigana": "{人気|にんき}{俳優|はいゆう}が{来店|らいてん}するとあって、{店|みせ}の{前|まえ}には{早朝|そうちょう}から{長|なが}い{行列|ぎょうれつ}ができた。",
-        "en": "With a popular actor coming to the store, a long line formed out front from early morning."
+        "en": "Karena diskon besar sedang berlangsung, toko itu sangat ramai."
       },
       {
         "ja": "十年ぶりの再会とあって、二人は夜遅くまで語り合った。",
         "furigana": "{十|じゅう}{年|ねん}ぶりの{再会|さいかい}とあって、{二人|ふたり}は{夜|よる}{遅|おそ}くまで{語|かた}り{合|あ}った。",
-        "en": "As it was their first reunion in ten years, the two talked late into the night."
+        "en": "Karena dia adalah seorang ahli terkenal, banyak orang datang untuk mendengarkan ceramahnya."
       }
     ],
     "tags": [
@@ -15398,28 +15398,28 @@
     "reading": "〜とあれば",
     "romaji": "to areba",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: if it's (for); if (such a special case) is so",
+    "meaning": "jika memang; jika sampai; apabila ... (keadaan khusus)",
     "meaningEn": "if it's (for); if (such a special case) is so",
-    "form": "Verb-plain / Noun + とあれば",
-    "usage": "A special condition under which one would make an exception or do something difficult. Frequently 〜のためとあれば.",
+    "form": "Nomina + とあれば / kalimat biasa + とあれば",
+    "usage": "Menunjukkan bahwa jika kondisi atau situasi tertentu terjadi, tindakan khusus atau keputusan tertentu akan diambil. Sering mengandung tekad atau kesediaan melakukan sesuatu.",
     "example": "子どもの命を救うためとあれば、どんな犠牲も惜しまない。",
     "exampleReading": "{子|こ}どもの{命|いのち}を{救|すく}うためとあれば、どんな{犠牲|ぎせい}も{惜|お}しまない。",
-    "translation": "If it's to save my child's life, I'll spare no sacrifice.",
+    "translation": "Jika demi keluarga, saya bersedia melakukan apa pun.",
     "examples": [
       {
         "ja": "子どもの命を救うためとあれば、どんな犠牲も惜しまない。",
         "furigana": "{子|こ}どもの{命|いのち}を{救|すく}うためとあれば、どんな{犠牲|ぎせい}も{惜|お}しまない。",
-        "en": "If it's to save my child's life, I'll spare no sacrifice."
+        "en": "Jika demi keluarga, saya bersedia melakukan apa pun."
       },
       {
         "ja": "社長直々の頼みとあれば、断るわけにはいかない。",
         "furigana": "{社長|しゃちょう}{直々|じきじき}の{頼|たの}みとあれば、{断|ことわ}るわけにはいかない。",
-        "en": "If it's a request from the president himself, I can't refuse."
+        "en": "Jika memang diperlukan, kami akan mengirim staf tambahan."
       },
       {
         "ja": "好きな作家のサイン会とあれば、多少遠くても行かずにはいられない。",
         "furigana": "{好|す}きな{作家|さっか}のサイン{会|かい}とあれば、{多少|たしょう}{遠|とお}くても{行|い}かずにはいられない。",
-        "en": "If it's a book signing by my favorite author, I can't not go, even if it's a bit far."
+        "en": "Jika itu permintaan pelanggan, kami akan mempertimbangkannya dengan serius."
       }
     ],
     "tags": [
@@ -15433,28 +15433,28 @@
     "reading": "〜といい〜といい",
     "romaji": "to ii ... to ii",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: both A and B; in terms of A as well as B",
+    "meaning": "baik ... maupun ...; dari segi ... dan ...",
     "meaningEn": "both A and B; in terms of A as well as B",
-    "form": "Noun + といい + Noun + といい",
-    "usage": "Picks out two aspects as evidence for an overall evaluation, positive or negative. Unlike plain 〜も〜も, it carries the speaker's judgment.",
+    "form": "Nomina 1 + といい + nomina 2 + といい",
+    "usage": "Menyebutkan dua contoh untuk menilai keseluruhan hal. Sering digunakan untuk pujian atau kritik, dengan makna bahwa kedua aspek sama-sama mendukung penilaian.",
     "example": "この旅館は、料理といい接客といい、申し分ない。",
     "exampleReading": "この{旅館|りょかん}は、{料理|りょうり}といい{接客|せっきゃく}といい、{申|もう}し{分|ぶん}ない。",
-    "translation": "This inn is flawless, both in its food and its service.",
+    "translation": "Baik desain maupun kualitas produk ini sangat bagus.",
     "examples": [
       {
         "ja": "この旅館は、料理といい接客といい、申し分ない。",
         "furigana": "この{旅館|りょかん}は、{料理|りょうり}といい{接客|せっきゃく}といい、{申|もう}し{分|ぶん}ない。",
-        "en": "This inn is flawless, both in its food and its service."
+        "en": "Baik desain maupun kualitas produk ini sangat bagus."
       },
       {
         "ja": "色といい形といい、この器は私の好みにぴったりだ。",
         "furigana": "{色|いろ}といい{形|かたち}といい、この{器|うつわ}は{私|わたし}の{好|この}みにぴったりだ。",
-        "en": "In color and shape alike, this bowl is exactly to my taste."
+        "en": "Baik sikap maupun kemampuan kerjanya sangat mengesankan."
       },
       {
         "ja": "兄といい弟といい、あの家の息子たちはどうしてこうも時間にルーズなのだろう。",
         "furigana": "{兄|あに}といい{弟|おとうと}といい、あの{家|いえ}の{息子|むすこ}たちはどうしてこうも{時間|じかん}にルーズなのだろう。",
-        "en": "The older brother and the younger one both — why are that family's sons so careless about time?"
+        "en": "Baik cuaca maupun pemandangannya sempurna untuk berkemah."
       }
     ],
     "tags": [
@@ -15539,28 +15539,28 @@
     "reading": "〜といったらない",
     "romaji": "to ittara nai",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: indescribably; extremely; beyond words",
+    "meaning": "luar biasa; tidak terlukiskan; sangat ...",
     "meaningEn": "indescribably; extremely; beyond words",
-    "form": "i-Adj / na-Adj / Noun + といったらない",
-    "usage": "Works for both positive and negative feelings. Casual forms: 〜ったらない, and 〜といったらありゃしない (negative only).",
+    "form": "Nomina / kata sifat-i + といったらない",
+    "usage": "Mengungkapkan tingkat perasaan atau keadaan yang sangat ekstrem dan sulit dijelaskan dengan kata-kata. Umumnya digunakan dalam percakapan atau tulisan ekspresif.",
     "example": "決勝戦で一点差で負けたときの悔しさといったらなかった。",
     "exampleReading": "{決勝|けっしょう}{戦|せん}で{一点|いってん}{差|さ}で{負|ま}けたときの{悔|くや}しさといったらなかった。",
-    "translation": "The frustration of losing the final by a single point was beyond words.",
+    "translation": "Rasa senangnya saat lulus ujian tidak terlukiskan.",
     "examples": [
       {
         "ja": "決勝戦で一点差で負けたときの悔しさといったらなかった。",
         "furigana": "{決勝|けっしょう}{戦|せん}で{一点|いってん}{差|さ}で{負|ま}けたときの{悔|くや}しさといったらなかった。",
-        "en": "The frustration of losing the final by a single point was beyond words."
+        "en": "Rasa senangnya saat lulus ujian tidak terlukiskan."
       },
       {
         "ja": "新しい部屋から見る夜景の美しさといったらない。",
         "furigana": "{新|あたら}しい{部屋|へや}から{見|み}る{夜景|やけい}の{美|うつく}しさといったらない。",
-        "en": "The night view from my new apartment is indescribably beautiful."
+        "en": "Pemandangan dari puncak gunung itu luar biasa indah."
       },
       {
         "ja": "あの人の話は同じことの繰り返しで、退屈といったらない。",
         "furigana": "あの{人|ひと}の{話|はなし}は{同|おな}じことの{繰|く}り{返|かえ}しで、{退屈|たいくつ}といったらない。",
-        "en": "His talks just repeat the same thing over and over — they're unbelievably boring."
+        "en": "Saya sangat kecewa sampai tidak bisa berkata-kata."
       }
     ],
     "tags": [
@@ -15575,28 +15575,28 @@
     "reading": "〜ときたら",
     "romaji": "to kitara",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: when it comes to; as for (complaint)",
+    "meaning": "kalau soal ...; berbicara tentang ... (sering bernada keluhan)",
     "meaningEn": "when it comes to; as for (complaint)",
-    "form": "Noun + ときたら",
-    "usage": "Introduces a familiar person or thing the speaker is fed up with; what follows is a complaint. Conversational.",
+    "form": "Nomina + ときたら",
+    "usage": "Mengangkat topik seseorang atau sesuatu untuk menyampaikan penilaian, sering kali kritik atau keluhan. Nuansanya kasual dan ekspresif.",
     "example": "うちの夫ときたら、休みの日は一日中ソファでごろごろしている。",
     "exampleReading": "うちの{夫|おっと}ときたら、{休|やす}みの{日|ひ}は{一日中|いちにちじゅう}ソファでごろごろしている。",
-    "translation": "As for my husband, he lazes around on the sofa all day on his days off.",
+    "translation": "Kalau soal adik laki-laki saya, dia selalu saja terlambat.",
     "examples": [
       {
         "ja": "うちの夫ときたら、休みの日は一日中ソファでごろごろしている。",
         "furigana": "うちの{夫|おっと}ときたら、{休|やす}みの{日|ひ}は{一日中|いちにちじゅう}ソファでごろごろしている。",
-        "en": "As for my husband, he lazes around on the sofa all day on his days off."
+        "en": "Kalau soal adik laki-laki saya, dia selalu saja terlambat."
       },
       {
         "ja": "最近のテレビ番組ときたら、どの局も似たような内容ばかりだ。",
         "furigana": "{最近|さいきん}のテレビ{番組|ばんぐみ}ときたら、どの{局|きょく}も{似|に}たような{内容|ないよう}ばかりだ。",
-        "en": "TV programs these days — every channel shows the same kind of thing."
+        "en": "Berbicara tentang cuaca akhir-akhir ini, hujannya tidak berhenti-berhenti."
       },
       {
         "ja": "このパソコンときたら、肝心なときに限って固まってしまう。",
         "furigana": "このパソコンときたら、{肝心|かんじん}なときに{限|かぎ}って{固|かた}まってしまう。",
-        "en": "This computer always freezes right when I need it most."
+        "en": "Kalau soal manajer itu, dia selalu mengubah keputusan di menit terakhir."
       }
     ],
     "tags": [
@@ -15611,28 +15611,28 @@
     "reading": "〜としたところで / 〜にしたところで",
     "romaji": "to shita tokoro de / ni shita tokoro de",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: even if; even supposing; even for (someone)",
+    "meaning": "meskipun; sekalipun; andaikan ...",
     "meaningEn": "even if; even supposing; even for (someone)",
-    "form": "Verb-plain / Noun + としたところで / Noun + にしたところで",
-    "usage": "Like 〜としても / 〜にしても, but stresses that the outcome won't change. Casual: 〜としたって / 〜にしたって.",
+    "form": "Kata kerja bentuk biasa + としたところで / nomina + にしたところで",
+    "usage": "Menyatakan bahwa sekalipun suatu tindakan atau keadaan diasumsikan terjadi, hasil atau penilaian tidak akan banyak berubah. Dapat digunakan untuk menyatakan keterbatasan atau kritik.",
     "example": "今から急いだとしたところで、最終電車には間に合わないだろう。",
     "exampleReading": "{今|いま}から{急|いそ}いだとしたところで、{最終|さいしゅう}{電車|でんしゃ}には{間|ま}に{合|あ}わないだろう。",
-    "translation": "Even if we hurried now, we probably wouldn't make the last train.",
+    "translation": "Sekalipun kita mulai sekarang, pekerjaan itu tidak akan selesai hari ini.",
     "examples": [
       {
         "ja": "今から急いだとしたところで、最終電車には間に合わないだろう。",
         "furigana": "{今|いま}から{急|いそ}いだとしたところで、{最終|さいしゅう}{電車|でんしゃ}には{間|ま}に{合|あ}わないだろう。",
-        "en": "Even if we hurried now, we probably wouldn't make the last train."
+        "en": "Sekalipun kita mulai sekarang, pekerjaan itu tidak akan selesai hari ini."
       },
       {
         "ja": "部長にしたところで、この問題の解決策を持っているわけではない。",
         "furigana": "{部長|ぶちょう}にしたところで、この{問題|もんだい}の{解決|かいけつ}{策|さく}を{持|も}っているわけではない。",
-        "en": "Even the department manager doesn't have a solution to this problem."
+        "en": "Meskipun dia meminta maaf, masalahnya tidak akan langsung selesai."
       },
       {
         "ja": "仮に予算が倍になったとしたところで、人手が足りなければ計画は進まない。",
         "furigana": "{仮|かり}に{予算|よさん}が{倍|ばい}になったとしたところで、{人手|ひとで}が{足|た}りなければ{計画|けいかく}は{進|すす}まない。",
-        "en": "Even supposing the budget were doubled, the plan wouldn't move forward without enough staff."
+        "en": "Bahkan bagi ahli sekalipun, soal ini tidak mudah."
       }
     ],
     "tags": [
@@ -15646,28 +15646,28 @@
     "reading": "〜とは",
     "romaji": "to wa",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: (to think) that ...!; I'm surprised that",
+    "meaning": "sungguh ...; sampai-sampai ... (ungkapan terkejut)",
     "meaningEn": "(to think) that ...!; I'm surprised that",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + とは",
-    "usage": "Can end the sentence, leaving the reaction unsaid, or be followed by 思わなかった, 驚いた, etc. Different from definitional 〜とは ('X means ...').",
+    "form": "Kata kerja bentuk biasa / kata sifat / nomina + とは",
+    "usage": "Digunakan untuk mengungkapkan keterkejutan atau rasa tidak percaya terhadap fakta yang baru diketahui. Sering diikuti ungkapan seperti 思わなかった atau 驚いた.",
     "example": "あの真面目な彼が、会社の金に手をつけていたとは。",
     "exampleReading": "あの{真面目|まじめ}な{彼|かれ}が、{会社|かいしゃ}の{金|かね}に{手|て}をつけていたとは。",
-    "translation": "To think that someone as serious as him had been dipping into company money!",
+    "translation": "Saya tidak menyangka dia akan datang sejauh ini.",
     "examples": [
       {
         "ja": "あの真面目な彼が、会社の金に手をつけていたとは。",
         "furigana": "あの{真面目|まじめ}な{彼|かれ}が、{会社|かいしゃ}の{金|かね}に{手|て}をつけていたとは。",
-        "en": "To think that someone as serious as him had been dipping into company money!"
+        "en": "Saya tidak menyangka dia akan datang sejauh ini."
       },
       {
         "ja": "十年ぶりに訪れた故郷が、これほど様変わりしているとは思いもしなかった。",
         "furigana": "{十|じゅう}{年|ねん}ぶりに{訪|おとず}れた{故郷|こきょう}が、これほど{様変|さまが}わりしているとは{思|おも}いもしなかった。",
-        "en": "I never imagined my hometown would have changed so much when I visited after ten years."
+        "en": "Sungguh mengejutkan bahwa dia mengundurkan diri."
       },
       {
         "ja": "初めて出場した大会でいきなり優勝するとは、本人も驚いているに違いない。",
         "furigana": "{初|はじ}めて{出場|しゅつじょう}した{大会|たいかい}でいきなり{優勝|ゆうしょう}するとは、{本人|ほんにん}も{驚|おどろ}いているに{違|ちが}いない。",
-        "en": "Winning the very first tournament she entered — she must be surprised herself."
+        "en": "Saya tidak pernah membayangkan akan bertemu Anda di tempat seperti ini."
       }
     ],
     "tags": [
@@ -15681,28 +15681,28 @@
     "reading": "〜とばかりに",
     "romaji": "to bakari ni",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: as if to say",
+    "meaning": "seolah-olah mengatakan; seakan ingin menyampaikan ...",
     "meaningEn": "as if to say",
-    "form": "Sentence + とばかりに",
-    "usage": "Describes someone else's attitude or gesture that seems to say something without words; not used about oneself. Compare 〜んばかり (a nearly-reached extreme state).",
+    "form": "Kalimat / kata kerja bentuk biasa + とばかりに",
+    "usage": "Menggambarkan sikap atau ekspresi seseorang seolah-olah sedang mengatakan sesuatu tanpa benar-benar mengucapkannya. Sering dipakai dalam narasi.",
     "example": "店員は「早く帰れ」とばかりに、私たちのテーブルを片付け始めた。",
     "exampleReading": "{店員|てんいん}は「{早|はや}く{帰|かえ}れ」とばかりに、{私|わたし}たちのテーブルを{片付|かたづ}け{始|はじ}めた。",
-    "translation": "The waiter began clearing our table as if to say, 'Hurry up and leave.'",
+    "translation": "Dia tersenyum seolah berkata, 'Saya sudah tahu sejak awal.'",
     "examples": [
       {
         "ja": "店員は「早く帰れ」とばかりに、私たちのテーブルを片付け始めた。",
         "furigana": "{店員|てんいん}は「{早|はや}く{帰|かえ}れ」とばかりに、{私|わたし}たちのテーブルを{片付|かたづ}け{始|はじ}めた。",
-        "en": "The waiter began clearing our table as if to say, 'Hurry up and leave.'"
+        "en": "Dia tersenyum seolah berkata, 'Saya sudah tahu sejak awal.'"
       },
       {
         "ja": "相手のミスを見て、彼はここぞとばかりに攻め込んだ。",
         "furigana": "{相手|あいて}のミスを{見|み}て、{彼|かれ}はここぞとばかりに{攻|せ}め{込|こ}んだ。",
-        "en": "Seeing his opponent's mistake, he went on the attack as if to say, 'Now's my chance.'"
+        "en": "Anak itu mengangguk seakan mengatakan bahwa dia mengerti."
       },
       {
         "ja": "息子は待ってましたとばかりに、誕生日プレゼントの包みを開けた。",
         "furigana": "{息子|むすこ}は{待|ま}ってましたとばかりに、{誕生|たんじょう}{日|び}プレゼントの{包|つつ}みを{開|あ}けた。",
-        "en": "My son tore open his birthday present as if he'd been waiting for this very moment."
+        "en": "Dia mengangkat bahu seolah berkata, 'Terserah.'"
       }
     ],
     "tags": [
@@ -15717,28 +15717,28 @@
     "reading": "〜ともなく / 〜ともなしに",
     "romaji": "to mo naku / to mo nashi ni",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: without meaning to; idly; (with question words) no particular",
+    "meaning": "tanpa sengaja; sambil lalu; tanpa tujuan khusus",
     "meaningEn": "without meaning to; idly; (with question words) no particular",
-    "form": "Verb-dict + ともなく / Verb-dict + ともなしに / Question word + (particle) + ともなく",
-    "usage": "The same verb is usually repeated (見るともなく見る). With question words: どこからともなく 'from nowhere in particular', 誰からともなく 'someone or other'.",
+    "form": "Kata kerja bentuk kamus + ともなく / ともなしに",
+    "usage": "Menunjukkan tindakan yang dilakukan tanpa niat atau tujuan yang jelas. Dengan kata tanya, berarti tidak tahu siapa, kapan, atau di mana secara khusus.",
     "example": "電車の中で、隣の二人の会話を聞くともなく聞いていた。",
     "exampleReading": "{電車|でんしゃ}の{中|なか}で、{隣|となり}の{二人|ふたり}の{会話|かいわ}を{聞|き}くともなく{聞|き}いていた。",
-    "translation": "On the train, I was half-listening to the conversation of the two people next to me.",
+    "translation": "Tanpa tujuan khusus, saya berjalan menyusuri jalan itu.",
     "examples": [
       {
         "ja": "電車の中で、隣の二人の会話を聞くともなく聞いていた。",
         "furigana": "{電車|でんしゃ}の{中|なか}で、{隣|となり}の{二人|ふたり}の{会話|かいわ}を{聞|き}くともなく{聞|き}いていた。",
-        "en": "On the train, I was half-listening to the conversation of the two people next to me."
+        "en": "Tanpa tujuan khusus, saya berjalan menyusuri jalan itu."
       },
       {
         "ja": "窓の外を見るともなしに眺めていると、雪がちらつき始めた。",
         "furigana": "{窓|まど}の{外|そと}を{見|み}るともなしに{眺|なが}めていると、{雪|ゆき}がちらつき{始|はじ}めた。",
-        "en": "As I gazed idly out of the window, snow began to fall."
+        "en": "Saya mendengar percakapan itu tanpa sengaja."
       },
       {
         "ja": "どこからともなく、焼き魚のいい匂いが漂ってきた。",
         "furigana": "どこからともなく、{焼|や}き{魚|ざかな}のいい{匂|にお}いが{漂|ただよ}ってきた。",
-        "en": "From somewhere or other came the pleasant smell of grilled fish."
+        "en": "Tanpa sadar, saya melihat jam dan ternyata sudah tengah malam."
       }
     ],
     "tags": [
@@ -15752,28 +15752,28 @@
     "reading": "〜ないまでも",
     "romaji": "nai made mo",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: even if not (to that extent), at least",
+    "meaning": "meskipun tidak sampai ...; setidaknya ...",
     "meaningEn": "even if not (to that extent), at least",
-    "form": "Verb-nai + までも",
-    "usage": "The first part names a high level not reached; the second a lower, acceptable level, often with せめて, 少なくとも or advice.",
+    "form": "Kata kerja bentuk ない + までも",
+    "usage": "Menyatakan bahwa sesuatu tidak harus mencapai tingkat tertentu, tetapi setidaknya tingkat yang lebih rendah tetap diperlukan. Sering digunakan dalam tulisan formal.",
     "example": "毎日とは言わないまでも、週に一度くらいは実家に電話しなさい。",
     "exampleReading": "{毎日|まいにち}とは{言|い}わないまでも、{週|しゅう}に{一|いち}{度|ど}くらいは{実家|じっか}に{電話|でんわ}しなさい。",
-    "translation": "I won't say every day, but at least call home once a week.",
+    "translation": "Kita tidak perlu mengubah semuanya, tetapi setidaknya harus memperbaiki bagian yang paling penting.",
     "examples": [
       {
         "ja": "毎日とは言わないまでも、週に一度くらいは実家に電話しなさい。",
         "furigana": "{毎日|まいにち}とは{言|い}わないまでも、{週|しゅう}に{一|いち}{度|ど}くらいは{実家|じっか}に{電話|でんわ}しなさい。",
-        "en": "I won't say every day, but at least call home once a week."
+        "en": "Kita tidak perlu mengubah semuanya, tetapi setidaknya harus memperbaiki bagian yang paling penting."
       },
       {
         "ja": "優勝はできないまでも、せめて決勝までは勝ち進みたい。",
         "furigana": "{優勝|ゆうしょう}はできないまでも、せめて{決勝|けっしょう}までは{勝|か}ち{進|すす}みたい。",
-        "en": "Even if we can't win the championship, I'd at least like to make it to the final."
+        "en": "Saya tidak sampai mengatakan bahwa dia salah, tetapi penjelasannya kurang jelas."
       },
       {
         "ja": "完璧には理解できないまでも、大まかな流れはつかんでおくべきだ。",
         "furigana": "{完璧|かんぺき}には{理解|りかい}できないまでも、{大|おお}まかな{流|なが}れはつかんでおくべきだ。",
-        "en": "Even if you can't understand it perfectly, you should at least grasp the general flow."
+        "en": "Tidak perlu sempurna, tetapi setidaknya lakukan dengan sungguh-sungguh."
       }
     ],
     "tags": [
@@ -15787,28 +15787,28 @@
     "reading": "〜ないものでもない",
     "romaji": "nai mono de mo nai",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: it's not impossible that; might (under some conditions)",
+    "meaning": "bukan berarti mustahil; bukan tidak mungkin; masih ada kemungkinan ...",
     "meaningEn": "it's not impossible that; might (under some conditions)",
-    "form": "Verb-nai + ものでもない",
-    "usage": "A roundabout, somewhat reluctant way to admit a possibility. Similar to 〜ないことはない (N3) but stiffer.",
+    "form": "Kata kerja bentuk ない + ものでもない",
+    "usage": "Menyatakan bahwa sesuatu tidak sepenuhnya mustahil, meskipun mungkin sulit atau memerlukan kondisi tertentu. Nuansanya berhati-hati dan tidak memberikan kepastian.",
     "example": "条件次第では、その仕事を引き受けないものでもない。",
     "exampleReading": "{条件|じょうけん}{次第|しだい}では、その{仕事|しごと}を{引|ひ}き{受|う}けないものでもない。",
-    "translation": "Depending on the terms, I might be willing to take on the job.",
+    "translation": "Jika kondisinya tepat, bukan tidak mungkin kita bisa menyelesaikannya hari ini.",
     "examples": [
       {
         "ja": "条件次第では、その仕事を引き受けないものでもない。",
         "furigana": "{条件|じょうけん}{次第|しだい}では、その{仕事|しごと}を{引|ひ}き{受|う}けないものでもない。",
-        "en": "Depending on the terms, I might be willing to take on the job."
+        "en": "Jika kondisinya tepat, bukan tidak mungkin kita bisa menyelesaikannya hari ini."
       },
       {
         "ja": "今から全力で走れば、終電に間に合わないものでもない。",
         "furigana": "{今|いま}から{全力|ぜんりょく}で{走|はし}れば、{終電|しゅうでん}に{間|ま}に{合|あ}わないものでもない。",
-        "en": "If we run flat out now, it's not impossible we'll catch the last train."
+        "en": "Saya tidak menolak kemungkinan untuk bekerja di luar negeri."
       },
       {
         "ja": "彼の言い分も分からないものでもないが、やはり規則は規則だ。",
         "furigana": "{彼|かれ}の{言|い}い{分|ぶん}も{分|わ}からないものでもないが、やはり{規則|きそく}は{規則|きそく}だ。",
-        "en": "I can see his point to some extent, but rules are rules."
+        "en": "Dengan bantuan yang cukup, masalah ini bukan tidak mungkin diselesaikan."
       }
     ],
     "tags": [
@@ -15822,28 +15822,28 @@
     "reading": "〜ながらに / 〜ながらの",
     "romaji": "nagara ni / nagara no",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: as (it was); while remaining; since (birth)",
+    "meaning": "sejak lahir; sambil tetap dalam keadaan; sebagaimana adanya",
     "meaningEn": "as (it was); while remaining; since (birth)",
-    "form": "Noun + ながらに / Noun + ながらの + Noun / Verb-stem + ながらに",
-    "usage": "Limited to set expressions: 昔ながら, 涙ながら, 生まれながら, いつもながら, いながらにして ('without leaving one's place').",
+    "form": "Nomina + ながらに / ながらの",
+    "usage": "Digunakan untuk keadaan yang tetap melekat sejak awal atau sejak lahir, seperti 生まれながらに (sejak lahir). Dapat pula menyatakan sesuatu dilakukan tanpa mengubah keadaan aslinya.",
     "example": "この町には、昔ながらの手作りの和菓子屋が今も残っている。",
     "exampleReading": "この{町|まち}には、{昔|むかし}ながらの{手作|てづく}りの{和菓子|わがし}{屋|や}が{今|いま}も{残|のこ}っている。",
-    "translation": "This town still has an old-fashioned shop that makes Japanese sweets by hand.",
+    "translation": "Dia memiliki bakat musik sejak lahir.",
     "examples": [
       {
         "ja": "この町には、昔ながらの手作りの和菓子屋が今も残っている。",
         "furigana": "この{町|まち}には、{昔|むかし}ながらの{手作|てづく}りの{和菓子|わがし}{屋|や}が{今|いま}も{残|のこ}っている。",
-        "en": "This town still has an old-fashioned shop that makes Japanese sweets by hand."
+        "en": "Dia memiliki bakat musik sejak lahir."
       },
       {
         "ja": "被害者の母親は、涙ながらに事件当日の様子を語った。",
         "furigana": "{被害|ひがい}{者|しゃ}の{母親|ははおや}は、{涙|なみだ}ながらに{事件|じけん}{当日|とうじつ}の{様子|ようす}を{語|かた}った。",
-        "en": "The victim's mother tearfully described what happened on the day of the incident."
+        "en": "Anak itu sejak lahir sudah memiliki kemampuan mendengar yang sangat baik."
       },
       {
         "ja": "彼女は生まれながらに優れた音感を持っていた。",
         "furigana": "{彼女|かのじょ}は{生|う}まれながらに{優|すぐ}れた{音感|おんかん}を{持|も}っていた。",
-        "en": "She had an excellent ear for pitch from birth."
+        "en": "Dia menerima kenyataan itu dengan tenang sebagaimana adanya."
       }
     ],
     "tags": [
@@ -15857,28 +15857,28 @@
     "reading": "〜なくして(は)",
     "romaji": "nakushite wa",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: without (something essential), (cannot)",
+    "meaning": "tanpa ...; jika tidak ada ..., maka tidak mungkin ...",
     "meaningEn": "without (something essential), (cannot)",
-    "form": "Noun + なくして(は)",
-    "usage": "Followed by a negative or impossibility; stresses that the noun is indispensable. More emphatic and literary than 〜なしに(は).",
+    "form": "Nomina + なくして（は）",
+    "usage": "Menekankan bahwa sesuatu tidak dapat terwujud tanpa unsur yang sangat penting. Sering digunakan dalam pernyataan formal atau argumentatif.",
     "example": "地域住民の理解なくして、この計画の成功はあり得ない。",
     "exampleReading": "{地域|ちいき}{住民|じゅうみん}の{理解|りかい}なくして、この{計画|けいかく}の{成功|せいこう}はあり{得|え}ない。",
-    "translation": "Without the understanding of local residents, this project cannot succeed.",
+    "translation": "Keberhasilan tidak mungkin tercapai tanpa usaha.",
     "examples": [
       {
         "ja": "地域住民の理解なくして、この計画の成功はあり得ない。",
         "furigana": "{地域|ちいき}{住民|じゅうみん}の{理解|りかい}なくして、この{計画|けいかく}の{成功|せいこう}はあり{得|え}ない。",
-        "en": "Without the understanding of local residents, this project cannot succeed."
+        "en": "Keberhasilan tidak mungkin tercapai tanpa usaha."
       },
       {
         "ja": "失敗なくしては、本当の成長は得られない。",
         "furigana": "{失敗|しっぱい}なくしては、{本当|ほんとう}の{成長|せいちょう}は{得|え}られない。",
-        "en": "Without failure, there can be no real growth."
+        "en": "Tanpa kepercayaan, kerja sama tidak akan berjalan."
       },
       {
         "ja": "多くの支援者の協力なくしては、この映画は完成しなかっただろう。",
         "furigana": "{多|おお}くの{支援|しえん}{者|しゃ}の{協力|きょうりょく}なくしては、この{映画|えいが}は{完成|かんせい}しなかっただろう。",
-        "en": "Without the cooperation of many supporters, this film would never have been finished."
+        "en": "Tidak mungkin mencapai tujuan tanpa dukungan semua anggota."
       }
     ],
     "tags": [
@@ -15893,28 +15893,28 @@
     "reading": "〜なしに(は)",
     "romaji": "nashi ni wa",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: without",
+    "meaning": "tanpa; jika tidak ada ...",
     "meaningEn": "without",
-    "form": "Noun + なしに(は)",
-    "usage": "なしに simply means 'without'; なしには is followed by a negative ('can't ... without'). Conversation often uses 〜なしで.",
+    "form": "Nomina + なしに（は）",
+    "usage": "Menyatakan bahwa suatu tindakan atau keadaan tidak terjadi tanpa unsur tertentu. Mirip dengan なくして, tetapi dapat digunakan lebih luas dalam tulisan dan ungkapan formal.",
     "example": "彼は何の連絡もなしに、三日間会社を休んだ。",
     "exampleReading": "{彼|かれ}は{何|なん}の{連絡|れんらく}もなしに、{三日間|みっかかん}{会社|かいしゃ}を{休|やす}んだ。",
-    "translation": "He stayed away from work for three days without any notice.",
+    "translation": "Kita tidak bisa mengambil keputusan tanpa informasi yang cukup.",
     "examples": [
       {
         "ja": "彼は何の連絡もなしに、三日間会社を休んだ。",
         "furigana": "{彼|かれ}は{何|なん}の{連絡|れんらく}もなしに、{三日間|みっかかん}{会社|かいしゃ}を{休|やす}んだ。",
-        "en": "He stayed away from work for three days without any notice."
+        "en": "Kita tidak bisa mengambil keputusan tanpa informasi yang cukup."
       },
       {
         "ja": "事前の許可なしには、この区域に立ち入ることはできません。",
         "furigana": "{事前|じぜん}の{許可|きょか}なしには、この{区域|くいき}に{立|た}ち{入|い}ることはできません。",
-        "en": "You may not enter this area without prior permission."
+        "en": "Dia pergi tanpa mengucapkan sepatah kata pun."
       },
       {
         "ja": "この話は、涙なしには聞けない。",
         "furigana": "この{話|はなし}は、{涙|なみだ}なしには{聞|き}けない。",
-        "en": "You can't listen to this story without shedding tears."
+        "en": "Tidak ada kemajuan tanpa usaha."
       }
     ],
     "tags": [
@@ -15928,28 +15928,28 @@
     "reading": "〜ならいざしらず / 〜はいざしらず",
     "romaji": "nara iza shirazu / wa iza shirazu",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: it may be different for ..., but; I don't know about ..., but",
+    "meaning": "kalau untuk ... mungkin lain cerita, tetapi ...; saya tidak tahu tentang ..., namun ...",
     "meaningEn": "it may be different for ..., but; I don't know about ..., but",
-    "form": "Noun + ならいざしらず / Noun + はいざしらず / Verb-plain + (の) + ならいざしらず",
-    "usage": "The first case could be excused or is unknown; the actual case is judged more strictly. Close to 〜ならまだしも, but more literary.",
+    "form": "Nomina + ならいざしらず / nomina + はいざしらず",
+    "usage": "Menyatakan bahwa suatu keadaan mungkin dapat dimaklumi untuk kasus tertentu, tetapi tidak dapat diterima untuk kasus yang sedang dibicarakan. Sering digunakan untuk kritik atau perbandingan.",
     "example": "子どもならいざしらず、大人がこんな簡単な漢字も読めないとは情けない。",
     "exampleReading": "{子|こ}どもならいざしらず、{大人|おとな}がこんな{簡単|かんたん}な{漢字|かんじ}も{読|よ}めないとは{情|なさ}けない。",
-    "translation": "It would be one thing for a child, but it's shameful that an adult can't read such simple kanji.",
+    "translation": "Kalau anak kecil mungkin bisa dimaklumi, tetapi orang dewasa seharusnya tahu.",
     "examples": [
       {
         "ja": "子どもならいざしらず、大人がこんな簡単な漢字も読めないとは情けない。",
         "furigana": "{子|こ}どもならいざしらず、{大人|おとな}がこんな{簡単|かんたん}な{漢字|かんじ}も{読|よ}めないとは{情|なさ}けない。",
-        "en": "It would be one thing for a child, but it's shameful that an adult can't read such simple kanji."
+        "en": "Kalau anak kecil mungkin bisa dimaklumi, tetapi orang dewasa seharusnya tahu."
       },
       {
         "ja": "昔はいざしらず、今の時代に手書きの履歴書にこだわる必要はないだろう。",
         "furigana": "{昔|むかし}はいざしらず、{今|いま}の{時代|じだい}に{手書|てが}きの{履歴|りれき}{書|しょ}にこだわる{必要|ひつよう}はないだろう。",
-        "en": "Things may have been different in the past, but nowadays there's no need to insist on handwritten résumés."
+        "en": "Saya tidak tahu bagaimana di luar negeri, tetapi di sini aturan itu wajib dipatuhi."
       },
       {
         "ja": "素人ならいざしらず、プロの料理人が塩と砂糖を間違えるなんて。",
         "furigana": "{素人|しろうと}ならいざしらず、プロの{料理|りょうり}{人|にん}が{塩|しお}と{砂糖|さとう}を{間違|まちが}えるなんて。",
-        "en": "Maybe for an amateur, but a professional chef mixing up salt and sugar?"
+        "en": "Untuk pemula mungkin wajar, tetapi bagi ahli kesalahan seperti itu tidak dapat diterima."
       }
     ],
     "tags": [
@@ -15963,28 +15963,28 @@
     "reading": "〜ならまだしも",
     "romaji": "nara mada shimo",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: if it were ..., it would be one thing (but)",
+    "meaning": "kalau hanya ... mungkin masih bisa diterima, tetapi ...",
     "meaningEn": "if it were ..., it would be one thing (but)",
-    "form": "Noun + ならまだしも / Verb-plain + (の) + ならまだしも",
-    "usage": "The first case is just about tolerable; the real situation is worse. More conversational than 〜ならいざしらず. Variant: 〜はまだしも.",
+    "form": "Nomina / kata kerja bentuk biasa + ならまだしも",
+    "usage": "Membandingkan keadaan yang mungkin masih dapat dimaklumi dengan keadaan lain yang lebih sulit diterima. Sering digunakan untuk kritik atau ketidakpuasan.",
     "example": "一度ならまだしも、同じミスを三度も繰り返すのは問題だ。",
     "exampleReading": "{一|いち}{度|ど}ならまだしも、{同|おな}じミスを{三|さん}{度|ど}も{繰|く}り{返|かえ}すのは{問題|もんだい}だ。",
-    "translation": "Once would be one thing, but repeating the same mistake three times is a problem.",
+    "translation": "Kalau terlambat lima menit mungkin masih bisa dimaklumi, tetapi terlambat satu jam tidak bisa diterima.",
     "examples": [
       {
         "ja": "一度ならまだしも、同じミスを三度も繰り返すのは問題だ。",
         "furigana": "{一|いち}{度|ど}ならまだしも、{同|おな}じミスを{三|さん}{度|ど}も{繰|く}り{返|かえ}すのは{問題|もんだい}だ。",
-        "en": "Once would be one thing, but repeating the same mistake three times is a problem."
+        "en": "Kalau terlambat lima menit mungkin masih bisa dimaklumi, tetapi terlambat satu jam tidak bisa diterima."
       },
       {
         "ja": "遅刻するならまだしも、連絡もせずに休むのは社会人として失格だ。",
         "furigana": "{遅刻|ちこく}するならまだしも、{連絡|れんらく}もせずに{休|やす}むのは{社会|しゃかい}{人|じん}として{失格|しっかく}だ。",
-        "en": "Being late is one thing, but skipping work without even calling is unacceptable for a working adult."
+        "en": "Kalau masih anak-anak mungkin wajar, tetapi dia sudah dewasa."
       },
       {
         "ja": "冗談で言うならまだしも、本気でそう思っているのなら問題だ。",
         "furigana": "{冗談|じょうだん}で{言|い}うならまだしも、{本気|ほんき}でそう{思|おも}っているのなら{問題|もんだい}だ。",
-        "en": "If you were joking, that'd be one thing, but if you really think that, it's a problem."
+        "en": "Kalau hanya satu kesalahan mungkin tidak masalah, tetapi kesalahan sebanyak ini terlalu banyak."
       }
     ],
     "tags": [
@@ -15999,28 +15999,28 @@
     "reading": "〜なり",
     "romaji": "nari",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: as soon as; the moment",
+    "meaning": "begitu ... langsung; segera setelah ...",
     "meaningEn": "as soon as; the moment",
-    "form": "Verb-dict + なり",
-    "usage": "Both actions are by the same (usually third-person) subject, and the second is often unexpected. Not for the speaker's own actions or future plans. Differs from 〜なり〜なり and 〜なりに.",
+    "form": "Kata kerja bentuk kamus + なり",
+    "usage": "Menunjukkan bahwa tindakan kedua terjadi segera setelah tindakan pertama. Umumnya subjek kedua tindakan sama dan sering digunakan dalam narasi atau tulisan formal.",
     "example": "娘は学校から帰ってくるなり、自分の部屋に閉じこもってしまった。",
     "exampleReading": "{娘|むすめ}は{学校|がっこう}から{帰|かえ}ってくるなり、{自分|じぶん}の{部屋|へや}に{閉|と}じこもってしまった。",
-    "translation": "The moment my daughter got home from school, she shut herself up in her room.",
+    "translation": "Begitu sampai di rumah, dia langsung tidur.",
     "examples": [
       {
         "ja": "娘は学校から帰ってくるなり、自分の部屋に閉じこもってしまった。",
         "furigana": "{娘|むすめ}は{学校|がっこう}から{帰|かえ}ってくるなり、{自分|じぶん}の{部屋|へや}に{閉|と}じこもってしまった。",
-        "en": "The moment my daughter got home from school, she shut herself up in her room."
+        "en": "Begitu sampai di rumah, dia langsung tidur."
       },
       {
         "ja": "彼は受話器を取るなり、大声で怒鳴り始めた。",
         "furigana": "{彼|かれ}は{受話器|じゅわき}を{取|と}るなり、{大声|おおごえ}で{怒鳴|どな}り{始|はじ}めた。",
-        "en": "As soon as he picked up the phone, he started shouting."
+        "en": "Begitu mendengar berita itu, dia segera menelepon keluarganya."
       },
       {
         "ja": "父は一口食べるなり、「懐かしい味だ」とつぶやいた。",
         "furigana": "{父|ちち}は{一口|ひとくち}{食|た}べるなり、「{懐|なつ}かしい{味|あじ}だ」とつぶやいた。",
-        "en": "My father took one bite and immediately murmured, 'This tastes like the old days.'"
+        "en": "Begitu masuk ruangan, dia langsung membuka jendela."
       }
     ],
     "tags": [
@@ -16034,28 +16034,28 @@
     "reading": "〜なり〜なり",
     "romaji": "nari ... nari",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: either A or B; A or B or whatever",
+    "meaning": "entah ... atau ...; misalnya A atau B",
     "meaningEn": "either A or B; A or B or whatever",
-    "form": "Noun + なり + Noun + なり / Verb-dict + なり + Verb-dict + なり",
-    "usage": "Gives sample options and is usually followed by a suggestion, request or command, not a past event. A single 〜なり can mean 'or something' (お茶なり).",
+    "form": "Nomina + なり + nomina + なり / kata kerja bentuk kamus + なり + kata kerja bentuk kamus + なり",
+    "usage": "Menyebutkan beberapa pilihan sebagai contoh dan menyarankan agar salah satunya dilakukan. Sering digunakan dalam nasihat atau permintaan.",
     "example": "分からないことがあれば、先生に聞くなり辞書で調べるなりしなさい。",
     "exampleReading": "{分|わ}からないことがあれば、{先生|せんせい}に{聞|き}くなり{辞書|じしょ}で{調|しら}べるなりしなさい。",
-    "translation": "If there's something you don't understand, either ask your teacher or look it up in a dictionary.",
+    "translation": "Kalau ada masalah, silakan konsultasikan kepada guru atau teman.",
     "examples": [
       {
         "ja": "分からないことがあれば、先生に聞くなり辞書で調べるなりしなさい。",
         "furigana": "{分|わ}からないことがあれば、{先生|せんせい}に{聞|き}くなり{辞書|じしょ}で{調|しら}べるなりしなさい。",
-        "en": "If there's something you don't understand, either ask your teacher or look it up in a dictionary."
+        "en": "Kalau ada masalah, silakan konsultasikan kepada guru atau teman."
       },
       {
         "ja": "週末は、映画なり買い物なり、好きなことをして過ごすといい。",
         "furigana": "{週末|しゅうまつ}は、{映画|えいが}なり{買|か}い{物|もの}なり、{好|す}きなことをして{過|す}ごすといい。",
-        "en": "On the weekend, spend your time doing whatever you like — a movie, shopping, anything."
+        "en": "Gunakan kamus atau internet untuk mencari artinya."
       },
       {
         "ja": "結果が出たら、電話なりメールなりで知らせてください。",
         "furigana": "{結果|けっか}が{出|で}たら、{電話|でんわ}なりメールなりで{知|し}らせてください。",
-        "en": "When the results come out, please let me know by phone, email or whatever."
+        "en": "Jika lapar, makanlah roti atau buah."
       }
     ],
     "tags": [
@@ -16069,28 +16069,28 @@
     "reading": "〜なりに / 〜なりの",
     "romaji": "nari ni / nari no",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: in one's own way; as far as (one's limits) allow",
+    "meaning": "dengan caranya sendiri; sesuai kemampuan atau batas masing-masing",
     "meaningEn": "in one's own way; as far as (one's limits) allow",
-    "form": "Noun + なりに / Noun + なりの + Noun / i-Adj + なりに / Verb-plain + なりに",
-    "usage": "Accepts a limitation (age, ability, size) and says something is done or valued within it. Can sound condescending if used about a superior.",
+    "form": "Nomina + なりに / なりの + nomina",
+    "usage": "Menyatakan bahwa seseorang melakukan atau memahami sesuatu menurut kemampuan, posisi, atau caranya sendiri. Tidak harus sempurna menurut standar orang lain.",
     "example": "子どもは子どもなりに、親のことを心配しているものだ。",
     "exampleReading": "{子|こ}どもは{子|こ}どもなりに、{親|おや}のことを{心配|しんぱい}しているものだ。",
-    "translation": "Children, in their own way, worry about their parents.",
+    "translation": "Dia berusaha dengan caranya sendiri.",
     "examples": [
       {
         "ja": "子どもは子どもなりに、親のことを心配しているものだ。",
         "furigana": "{子|こ}どもは{子|こ}どもなりに、{親|おや}のことを{心配|しんぱい}しているものだ。",
-        "en": "Children, in their own way, worry about their parents."
+        "en": "Dia berusaha dengan caranya sendiri."
       },
       {
         "ja": "自分なりに努力したつもりだが、結果は思わしくなかった。",
         "furigana": "{自分|じぶん}なりに{努力|どりょく}したつもりだが、{結果|けっか}は{思|おも}わしくなかった。",
-        "en": "I thought I'd tried my best in my own way, but the results were disappointing."
+        "en": "Anak-anak memiliki cara mereka sendiri untuk memahami dunia."
       },
       {
         "ja": "狭い部屋には狭いなりの良さがある。",
         "furigana": "{狭|せま}い{部屋|へや}には{狭|せま}いなりの{良|よ}さがある。",
-        "en": "A small room has its own merits precisely because it's small."
+        "en": "Saya akan melakukan yang terbaik sesuai kemampuan saya."
       }
     ],
     "tags": [
@@ -16105,28 +16105,28 @@
     "reading": "〜にはあたらない",
     "romaji": "ni wa ataranai",
     "level": "N1",
-    "meaning": "Terjemahan ringkas: there's no need to; it's not worth (being surprised, etc.)",
+    "meaning": "tidak perlu; tidak pantas sampai ...; tidak layak untuk ...",
     "meaningEn": "there's no need to; it's not worth (being surprised, etc.)",
-    "form": "Verb-dict + には当たらない / Noun + には当たらない",
-    "usage": "Used with verbs of reaction: 驚く, 責める, 非難する, 心配する, 悲しむ, 賞賛する. The situation doesn't warrant that reaction.",
+    "form": "Kata kerja bentuk kamus / nomina + には当たらない",
+    "usage": "Menyatakan bahwa sesuatu tidak perlu dilakukan atau tidak pantas dianggap sebagai hal yang luar biasa. Sering digunakan untuk menenangkan atau merendahkan pujian.",
     "example": "彼の実力を考えれば、今回の優勝は驚くには当たらない。",
     "exampleReading": "{彼|かれ}の{実力|じつりょく}を{考|かんが}えれば、{今回|こんかい}の{優勝|ゆうしょう}は{驚|おどろ}くには{当|あ}たらない。",
-    "translation": "Considering his ability, his victory this time is nothing to be surprised about.",
+    "translation": "Tidak perlu meminta maaf untuk hal sekecil itu.",
     "examples": [
       {
         "ja": "彼の実力を考えれば、今回の優勝は驚くには当たらない。",
         "furigana": "{彼|かれ}の{実力|じつりょく}を{考|かんが}えれば、{今回|こんかい}の{優勝|ゆうしょう}は{驚|おどろ}くには{当|あ}たらない。",
-        "en": "Considering his ability, his victory this time is nothing to be surprised about."
+        "en": "Tidak perlu meminta maaf untuk hal sekecil itu."
       },
       {
         "ja": "新人のうちは誰でも失敗するものだから、それほど責めるには当たらない。",
         "furigana": "{新人|しんじん}のうちは{誰|だれ}でも{失敗|しっぱい}するものだから、それほど{責|せ}めるには{当|あ}たらない。",
-        "en": "Everyone makes mistakes as a newcomer, so there's no need to blame him that much."
+        "en": "Keberhasilan ini bukan sesuatu yang perlu dibanggakan berlebihan."
       },
       {
         "ja": "多少の遅れは想定内であり、心配するには当たらない。",
         "furigana": "{多少|たしょう}の{遅|おく}れは{想定|そうてい}{内|ない}であり、{心配|しんぱい}するには{当|あ}たらない。",
-        "en": "A slight delay was expected, so there's no cause for concern."
+        "en": "Tidak perlu terkejut; hasil ini memang sudah diperkirakan."
       }
     ],
     "tags": [
