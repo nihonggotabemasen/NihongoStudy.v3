@@ -9759,22 +9759,22 @@
     "usage": "Menyatakan bahwa perubahan atau peristiwa lain terjadi bersamaan sebagai akibat dari perubahan utama. Umum dalam tulisan formal, berita, dan penjelasan perubahan sosial atau teknologi.",
     "example": "高齢化に伴って、医療費は年々増加している。",
     "exampleReading": "{高齢|こうれい}{化|か}に{伴|ともな}って、{医療|いりょう}{費|ひ}は{年々|ねんねん}{増加|ぞうか}している。",
-    "translation": "Seiring dengan perkembangan teknologi, cara kita bekerja juga berubah.",
+    "translation": "Seiring dengan bertambahnya populasi lansia, biaya pengobatan terus meningkat dari tahun ke tahun.",
     "examples": [
       {
         "ja": "高齢化に伴って、医療費は年々増加している。",
         "furigana": "{高齢|こうれい}{化|か}に{伴|ともな}って、{医療|いりょう}{費|ひ}は{年々|ねんねん}{増加|ぞうか}している。",
-        "en": "Seiring dengan perkembangan teknologi, cara kita bekerja juga berubah."
+        "en": "Seiring dengan bertambahnya populasi lansia, biaya pengobatan terus meningkat dari tahun ke tahun."
       },
       {
         "ja": "工場の移転に伴い、約二百人の従業員が転勤することになった。",
         "furigana": "{工場|こうじょう}の{移転|いてん}に{伴|ともな}い、{約|やく}{二|に}{百|ひゃく}{人|にん}の{従業|じゅうぎょう}{員|いん}が{転勤|てんきん}することになった。",
-        "en": "Bersamaan dengan pertumbuhan perusahaan, jumlah karyawan meningkat."
+        "en": "Seiring dengan relokasi pabrik, sekitar 200 karyawan akan dipindah tugaskan."
       },
       {
         "ja": "台風の接近に伴う大雨に注意してください。",
         "furigana": "{台風|たいふう}の{接近|せっきん}に{伴|ともな}う{大雨|おおあめ}に{注意|ちゅうい}してください。",
-        "en": "Perubahan sistem ini disertai dengan revisi peraturan."
+        "en": "Harap waspada terhadap hujan lebat yang menyertai mendekatnya topan."
       }
     ],
     "tags": [
