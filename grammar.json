@@ -2072,28 +2072,28 @@
     "reading": "〜から（reason）",
     "romaji": "kara (reason)",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: because; since; so",
+    "meaning": "karena; sebab; jadi",
     "meaningEn": "because; since; so",
-    "form": "Sentence + から",
-    "usage": "The reason comes first: A から B (A, so B). Answer どうして with 〜からです. Nouns and な-adjectives need だ: 雨だから.",
+    "form": "Kalimat alasan + から",
+    "usage": "Alasan diletakkan terlebih dahulu, lalu diikuti akibat atau keputusan: A から B berarti 'karena A, maka B'. Untuk menjawab どうして (mengapa), gunakan 〜からです. Setelah nomina dan kata sifat-na, tambahkan だ sebelum から, misalnya 雨だから.",
     "example": "今日は寒いから、コートを着ます。",
     "exampleReading": "{今日|きょう}は{寒|さむ}いから、コートを{着|き}ます。",
-    "translation": "It's cold today, so I'll wear a coat.",
+    "translation": "Hari ini dingin, jadi saya akan memakai mantel.",
     "examples": [
       {
         "ja": "今日は寒いから、コートを着ます。",
         "furigana": "{今日|きょう}は{寒|さむ}いから、コートを{着|き}ます。",
-        "en": "It's cold today, so I'll wear a coat."
+        "en": "Hari ini dingin, jadi saya akan memakai mantel."
       },
       {
         "ja": "時間がありませんから、タクシーで行きましょう。",
         "furigana": "{時間|じかん}がありませんから、タクシーで{行|い}きましょう。",
-        "en": "We don't have time, so let's take a taxi."
+        "en": "Kita tidak punya waktu, jadi mari naik taksi."
       },
       {
         "ja": "「どうして休みましたか。」「頭が痛かったからです。」",
         "furigana": "「どうして{休|やす}みましたか。」「{頭|あたま}が{痛|いた}かったからです。」",
-        "en": "\"Why were you absent?\" \"Because I had a headache.\""
+        "en": "'Mengapa kamu tidak masuk?' 'Karena saya sakit kepala.'"
       }
     ],
     "tags": [
@@ -2106,28 +2106,28 @@
     "reading": "〜が（but）",
     "romaji": "ga (but)",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: but; although",
+    "meaning": "tetapi; namun; meskipun",
     "meaningEn": "but; although",
-    "form": "Sentence + が",
-    "usage": "Also used just to soften a request or lead into a topic: すみませんが…. A little more formal than けど (N4).",
+    "form": "Kalimat + が",
+    "usage": "Selain menyatakan pertentangan, が juga dapat digunakan untuk memperhalus permintaan atau mengawali topik, misalnya すみませんが (maaf, tetapi...). Nuansanya sedikit lebih formal daripada けど (materi N4).",
     "example": "この店は安いですが、あまりおいしくないです。",
     "exampleReading": "この{店|みせ}は{安|やす}いですが、あまりおいしくないです。",
-    "translation": "This restaurant is cheap, but the food isn't very good.",
+    "translation": "Restoran ini murah, tetapi makanannya tidak terlalu enak.",
     "examples": [
       {
         "ja": "この店は安いですが、あまりおいしくないです。",
         "furigana": "この{店|みせ}は{安|やす}いですが、あまりおいしくないです。",
-        "en": "This restaurant is cheap, but the food isn't very good."
+        "en": "Restoran ini murah, tetapi makanannya tidak terlalu enak."
       },
       {
         "ja": "日本語は難しいですが、おもしろいです。",
         "furigana": "{日本語|にほんご}は{難|むずか}しいですが、おもしろいです。",
-        "en": "Japanese is difficult, but interesting."
+        "en": "Bahasa Jepang sulit, tetapi menarik."
       },
       {
         "ja": "すみませんが、ちょっと静かにしてください。",
         "furigana": "すみませんが、ちょっと{静|しず}かにしてください。",
-        "en": "Excuse me, but please be a little quieter."
+        "en": "Permisi, tolong sedikit lebih tenang."
       }
     ],
     "tags": [
@@ -2141,27 +2141,27 @@
     "reading": "〜でしょう",
     "romaji": "deshou",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: probably; I think; ..., right?",
+    "meaning": "mungkin; sepertinya; saya rasa; ..., bukan?",
     "meaningEn": "probably; I think; ..., right?",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + でしょう",
-    "usage": "Typical of weather forecasts. Said with rising intonation, it asks the listener to agree. Plain form: だろう (N4).",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + でしょう",
+    "usage": "Sering digunakan dalam prakiraan cuaca atau untuk menyatakan perkiraan. Jika diucapkan dengan intonasi naik, pola ini meminta persetujuan lawan bicara. Bentuk biasanya adalah だろう (materi N4).",
     "example": "明日は雨が降るでしょう。",
     "exampleReading": "{明日|あした}は{雨|あめ}が{降|ふ}るでしょう。",
-    "translation": "It will probably rain tomorrow.",
+    "translation": "Besok mungkin akan hujan.",
     "examples": [
       {
         "ja": "明日は雨が降るでしょう。",
         "furigana": "{明日|あした}は{雨|あめ}が{降|ふ}るでしょう。",
-        "en": "It will probably rain tomorrow."
+        "en": "Besok mungkin akan hujan."
       },
       {
         "ja": "山の上は寒いでしょう。",
         "furigana": "{山|やま}の{上|うえ}は{寒|さむ}いでしょう。",
-        "en": "It's probably cold at the top of the mountain."
+        "en": "Di puncak gunung mungkin dingin."
       },
       {
         "ja": "このかばん、かわいいでしょう？",
-        "en": "This bag is cute, isn't it?"
+        "en": "Tas ini lucu, bukan?"
       }
     ],
     "tags": [
@@ -2174,27 +2174,27 @@
     "reading": "〜くなる / 〜になる",
     "romaji": "ku naru / ni naru",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: become; get; turn",
+    "meaning": "menjadi; berubah menjadi; semakin ...",
     "meaningEn": "become; get; turn",
-    "form": "i-Adj-ku + なる / na-Adj + になる / Noun + になる",
-    "usage": "いい becomes よくなる. Often used in the past to describe a change that has happened: 大きくなりました.",
+    "form": "Kata sifat-i (hilangkan い) + くなる / kata sifat-na + になる / nomina + になる",
+    "usage": "いい berubah menjadi よくなる. Pola ini sering digunakan dalam bentuk lampau untuk menggambarkan perubahan yang sudah terjadi, misalnya 大きくなりました (sudah menjadi besar).",
     "example": "あたたかくなりましたね。",
     "exampleReading": "",
-    "translation": "It's gotten warmer, hasn't it?",
+    "translation": "Cuacanya semakin hangat, ya.",
     "examples": [
       {
         "ja": "あたたかくなりましたね。",
-        "en": "It's gotten warmer, hasn't it?"
+        "en": "Cuacanya semakin hangat, ya."
       },
       {
         "ja": "部屋がきれいになりました。",
         "furigana": "{部屋|へや}がきれいになりました。",
-        "en": "The room has become clean."
+        "en": "Ruangan itu sudah menjadi bersih."
       },
       {
         "ja": "兄は来年、医者になります。",
         "furigana": "{兄|あに}は{来年|らいねん}、{医者|いしゃ}になります。",
-        "en": "My older brother will become a doctor next year."
+        "en": "Kakak laki-laki saya akan menjadi dokter tahun depan."
       }
     ],
     "tags": [
@@ -2207,28 +2207,28 @@
     "reading": "〜にする（decide）",
     "romaji": "ni suru",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: decide on; choose; I'll have",
+    "meaning": "memilih; memutuskan; saya pilih ...",
     "meaningEn": "decide on; choose; I'll have",
-    "form": "Noun + にする",
-    "usage": "Common when ordering food or picking from options. Past: 〜にしました (I decided on ...).",
+    "form": "Nomina + にする",
+    "usage": "Sering digunakan ketika memesan makanan atau memilih dari beberapa pilihan. Bentuk lampau 〜にしました berarti 'saya sudah memutuskan/memilih ...'.",
     "example": "私はカレーにします。",
     "exampleReading": "{私|わたし}はカレーにします。",
-    "translation": "I'll have the curry.",
+    "translation": "Saya pilih kari.",
     "examples": [
       {
         "ja": "私はカレーにします。",
         "furigana": "{私|わたし}はカレーにします。",
-        "en": "I'll have the curry."
+        "en": "Saya pilih kari."
       },
       {
         "ja": "飲み物は何にしますか。",
         "furigana": "{飲|の}み{物|もの}は{何|なに}にしますか。",
-        "en": "What would you like to drink?"
+        "en": "Kamu ingin minum apa?"
       },
       {
         "ja": "旅行は来月にしましょう。",
         "furigana": "{旅行|りょこう}は{来月|らいげつ}にしましょう。",
-        "en": "Let's plan the trip for next month."
+        "en": "Mari kita tetapkan perjalanan untuk bulan depan."
       }
     ],
     "tags": [
@@ -2241,28 +2241,28 @@
     "reading": "まだ〜ていない",
     "romaji": "mada ... te inai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: not yet (have done)",
+    "meaning": "belum (melakukan sesuatu)",
     "meaningEn": "not yet (have done)",
-    "form": "まだ + Verb-te + いない / まだ + Verb-te + いません",
-    "usage": "Use ていない, not ませんでした, for something that may still happen. The short answer is いいえ、まだです.",
+    "form": "まだ + kata kerja bentuk て + いない / まだ + kata kerja bentuk て + いません",
+    "usage": "Gunakan ていない, bukan ませんでした, untuk sesuatu yang masih mungkin dilakukan nanti. Jawaban singkatnya adalah いいえ、まだです (belum).",
     "example": "まだ昼ご飯を食べていません。",
     "exampleReading": "まだ{昼|ひる}ご{飯|はん}を{食|た}べていません。",
-    "translation": "I haven't eaten lunch yet.",
+    "translation": "Saya belum makan siang.",
     "examples": [
       {
         "ja": "まだ昼ご飯を食べていません。",
         "furigana": "まだ{昼|ひる}ご{飯|はん}を{食|た}べていません。",
-        "en": "I haven't eaten lunch yet."
+        "en": "Saya belum makan siang."
       },
       {
         "ja": "「宿題はもうしましたか。」「いいえ、まだしていません。」",
         "furigana": "「{宿題|しゅくだい}はもうしましたか。」「いいえ、まだしていません。」",
-        "en": "\"Have you done your homework yet?\" \"No, not yet.\""
+        "en": "'Apakah kamu sudah mengerjakan PR?' 'Belum.'"
       },
       {
         "ja": "電車はまだ来ていません。",
         "furigana": "{電車|でんしゃ}はまだ{来|き}ていません。",
-        "en": "The train hasn't come yet."
+        "en": "Kereta belum datang."
       }
     ],
     "tags": [
@@ -2276,28 +2276,28 @@
     "reading": "もう〜た",
     "romaji": "mou ... ta",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: already (have done); (in questions) yet",
+    "meaning": "sudah; telah (dalam pertanyaan: sudah ... belum?)",
     "meaningEn": "already (have done); (in questions) yet",
-    "form": "もう + Verb-ta / もう + Verb-stem + ました",
-    "usage": "In questions もう means 'yet'. With a negative verb, もう means 'no longer': もう食べません.",
+    "form": "もう + kata kerja bentuk た / もう + kata kerja bentuk ました",
+    "usage": "Dalam kalimat tanya, もう berarti 'sudah ... belum?'. Jika diikuti kata kerja negatif, もう dapat berarti 'tidak lagi', misalnya もう食べません (saya tidak makan lagi).",
     "example": "「もう晩ご飯を食べましたか。」「はい、もう食べました。」",
     "exampleReading": "「もう{晩|ばん}ご{飯|はん}を{食|た}べましたか。」「はい、もう{食|た}べました。」",
-    "translation": "\"Have you eaten dinner yet?\" \"Yes, I already have.\"",
+    "translation": "'Apakah kamu sudah makan malam?' 'Ya, sudah.'",
     "examples": [
       {
         "ja": "「もう晩ご飯を食べましたか。」「はい、もう食べました。」",
         "furigana": "「もう{晩|ばん}ご{飯|はん}を{食|た}べましたか。」「はい、もう{食|た}べました。」",
-        "en": "\"Have you eaten dinner yet?\" \"Yes, I already have.\""
+        "en": "'Apakah kamu sudah makan malam?' 'Ya, sudah.'"
       },
       {
         "ja": "妹はもう寝ました。",
         "furigana": "{妹|いもうと}はもう{寝|ね}ました。",
-        "en": "My younger sister has already gone to bed."
+        "en": "Adik perempuan saya sudah tidur."
       },
       {
         "ja": "映画はもう始まりましたよ。",
         "furigana": "{映画|えいが}はもう{始|はじ}まりましたよ。",
-        "en": "The movie has already started."
+        "en": "Filmnya sudah dimulai."
       }
     ],
     "tags": [
@@ -2311,28 +2311,28 @@
     "reading": "あまり〜ない",
     "romaji": "amari ... nai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: not very; not much; not often",
+    "meaning": "tidak terlalu; tidak begitu; tidak banyak; tidak sering",
     "meaningEn": "not very; not much; not often",
-    "form": "あまり + Verb-nai / あまり + i-Adj-ku + ない / あまり + na-Adj + じゃない",
-    "usage": "Always followed by a negative form. あまり好きじゃない is a softer way to say you dislike something.",
+    "form": "あまり + kata kerja bentuk ない / あまり + kata sifat-i bentuk くない / あまり + kata sifat-na bentuk じゃない",
+    "usage": "Selalu diikuti bentuk negatif. あまり好きじゃない (tidak terlalu suka) merupakan cara yang lebih halus untuk menyatakan ketidaksukaan.",
     "example": "私はあまりテレビを見ません。",
     "exampleReading": "{私|わたし}はあまりテレビを{見|み}ません。",
-    "translation": "I don't watch much TV.",
+    "translation": "Saya tidak terlalu sering menonton televisi.",
     "examples": [
       {
         "ja": "私はあまりテレビを見ません。",
         "furigana": "{私|わたし}はあまりテレビを{見|み}ません。",
-        "en": "I don't watch much TV."
+        "en": "Saya tidak terlalu sering menonton televisi."
       },
       {
         "ja": "このりんごはあまり甘くないです。",
         "furigana": "このりんごはあまり{甘|あま}くないです。",
-        "en": "This apple isn't very sweet."
+        "en": "Apel ini tidak terlalu manis."
       },
       {
         "ja": "今日はあまり忙しくありません。",
         "furigana": "{今日|きょう}はあまり{忙|いそが}しくありません。",
-        "en": "I'm not very busy today."
+        "en": "Hari ini saya tidak terlalu sibuk."
       }
     ],
     "tags": [
@@ -2346,28 +2346,28 @@
     "reading": "ぜんぜん〜ない",
     "romaji": "zenzen ... nai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: not at all; not in the least",
+    "meaning": "sama sekali tidak; tidak sedikit pun",
     "meaningEn": "not at all; not in the least",
-    "form": "全然 + Verb-nai / 全然 + i-Adj-ku + ない / 全然 + na-Adj + じゃない",
-    "usage": "Stronger than あまり〜ない. In casual speech 全然 is sometimes used with positive words (全然大丈夫), but with a negative is the standard use.",
+    "form": "全然 + kata kerja bentuk ない / 全然 + kata sifat-i bentuk くない / 全然 + kata sifat-na bentuk じゃない",
+    "usage": "Nuansanya lebih kuat daripada あまり〜ない. Dalam percakapan santai, 全然 kadang dipakai bersama ungkapan positif seperti 全然大丈夫 (sama sekali tidak masalah), tetapi penggunaan standar pada tingkat ini adalah bersama bentuk negatif.",
     "example": "この問題は全然わかりません。",
     "exampleReading": "この{問題|もんだい}は{全然|ぜんぜん}わかりません。",
-    "translation": "I don't understand this question at all.",
+    "translation": "Saya sama sekali tidak mengerti pertanyaan ini.",
     "examples": [
       {
         "ja": "この問題は全然わかりません。",
         "furigana": "この{問題|もんだい}は{全然|ぜんぜん}わかりません。",
-        "en": "I don't understand this question at all."
+        "en": "Saya sama sekali tidak mengerti pertanyaan ini."
       },
       {
         "ja": "今日は全然寒くないです。",
         "furigana": "{今日|きょう}は{全然|ぜんぜん}{寒|さむ}くないです。",
-        "en": "It's not cold at all today."
+        "en": "Hari ini sama sekali tidak dingin."
       },
       {
         "ja": "弟は全然勉強しません。",
         "furigana": "{弟|おとうと}は{全然|ぜんぜん}{勉強|べんきょう}しません。",
-        "en": "My younger brother doesn't study at all."
+        "en": "Adik laki-laki saya sama sekali tidak belajar."
       }
     ],
     "tags": [
@@ -2381,28 +2381,28 @@
     "reading": "〜だけ",
     "romaji": "dake",
     "level": "N5",
-    "meaning": "hanya; sekadar",
+    "meaning": "hanya; cuma",
     "meaningEn": "only; just",
-    "form": "Noun + だけ / Verb-dict + だけ",
-    "usage": "Neutral in tone. Compare しか〜ない (N4), which stresses that the amount is small.",
+    "form": "Nomina + だけ / kata kerja bentuk kamus + だけ",
+    "usage": "Bernuansa netral. Bandingkan dengan しか〜ない (materi N4), yang lebih menekankan bahwa jumlahnya sedikit atau terbatas.",
     "example": "財布に100円だけあります。",
     "exampleReading": "{財布|さいふ}に100{円|えん}だけあります。",
-    "translation": "I only have 100 yen in my wallet.",
+    "translation": "Uang di dompet saya hanya 100 yen.",
     "examples": [
       {
         "ja": "財布に100円だけあります。",
         "furigana": "{財布|さいふ}に100{円|えん}だけあります。",
-        "en": "I only have 100 yen in my wallet."
+        "en": "Uang di dompet saya hanya 100 yen."
       },
       {
         "ja": "朝はコーヒーだけ飲みます。",
         "furigana": "{朝|あさ}はコーヒーだけ{飲|の}みます。",
-        "en": "In the morning I only have coffee."
+        "en": "Pada pagi hari saya hanya minum kopi."
       },
       {
         "ja": "日曜日だけ休みです。",
         "furigana": "{日曜日|にちようび}だけ{休|やす}みです。",
-        "en": "Sunday is my only day off."
+        "en": "Hari Minggu adalah satu-satunya hari libur saya."
       }
     ],
     "tags": [
@@ -2415,28 +2415,28 @@
     "reading": "〜くらい / 〜ぐらい（approximately）",
     "romaji": "kurai / gurai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: about; approximately (an amount or length of time)",
+    "meaning": "sekitar; kira-kira (jumlah atau durasi)",
     "meaningEn": "about; approximately (an amount or length of time)",
-    "form": "Noun + くらい / Noun + ぐらい",
-    "usage": "Used with amounts and durations. For a point in time (around three o'clock), use ごろ: 3時ごろ.",
+    "form": "Nomina jumlah/durasi + くらい / ぐらい",
+    "usage": "Digunakan untuk menyatakan perkiraan jumlah atau lamanya waktu. Untuk perkiraan titik waktu, seperti sekitar pukul tiga, gunakan ごろ: 3時ごろ.",
     "example": "駅まで歩いて10分ぐらいです。",
     "exampleReading": "{駅|えき}まで{歩|ある}いて10{分|ぷん}ぐらいです。",
-    "translation": "It's about a ten-minute walk to the station.",
+    "translation": "Jarak ke stasiun sekitar sepuluh menit berjalan kaki.",
     "examples": [
       {
         "ja": "駅まで歩いて10分ぐらいです。",
         "furigana": "{駅|えき}まで{歩|ある}いて10{分|ぷん}ぐらいです。",
-        "en": "It's about a ten-minute walk to the station."
+        "en": "Jarak ke stasiun sekitar sepuluh menit berjalan kaki."
       },
       {
         "ja": "毎日2時間くらい勉強します。",
         "furigana": "{毎日|まいにち}2{時間|じかん}くらい{勉強|べんきょう}します。",
-        "en": "I study for about two hours every day."
+        "en": "Saya belajar sekitar dua jam setiap hari."
       },
       {
         "ja": "このかばんは5000円ぐらいでした。",
         "furigana": "このかばんは5000{円|えん}ぐらいでした。",
-        "en": "This bag was about 5,000 yen."
+        "en": "Harga tas ini sekitar 5.000 yen."
       }
     ],
     "tags": [
@@ -2450,28 +2450,28 @@
     "reading": "〜ごろ",
     "romaji": "goro",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: around; about (a point in time)",
+    "meaning": "sekitar; kira-kira (titik waktu)",
     "meaningEn": "around; about (a point in time)",
-    "form": "Noun + ごろ",
-    "usage": "Attaches to clock times, dates and months. に after ごろ is optional: 7時ごろ(に)起きます.",
+    "form": "Nomina waktu + ごろ",
+    "usage": "Ditempelkan pada jam, tanggal, atau bulan. Partikel に setelah ごろ boleh digunakan atau dihilangkan, misalnya 7時ごろ(に)起きます (bangun sekitar pukul tujuh).",
     "example": "毎晩11時ごろ寝ます。",
     "exampleReading": "{毎晩|まいばん}11{時|じ}ごろ{寝|ね}ます。",
-    "translation": "I go to bed around eleven every night.",
+    "translation": "Saya tidur sekitar pukul sebelas setiap malam.",
     "examples": [
       {
         "ja": "毎晩11時ごろ寝ます。",
         "furigana": "{毎晩|まいばん}11{時|じ}ごろ{寝|ね}ます。",
-        "en": "I go to bed around eleven every night."
+        "en": "Saya tidur sekitar pukul sebelas setiap malam."
       },
       {
         "ja": "4月ごろ、桜が咲きます。",
         "furigana": "4{月|がつ}ごろ、{桜|さくら}が{咲|さ}きます。",
-        "en": "The cherry blossoms bloom around April."
+        "en": "Bunga sakura mekar sekitar bulan April."
       },
       {
         "ja": "夕方6時ごろに家に帰ります。",
         "furigana": "{夕方|ゆうがた}6{時|じ}ごろに{家|いえ}に{帰|かえ}ります。",
-        "en": "I get home around six in the evening."
+        "en": "Saya sampai di rumah sekitar pukul enam sore."
       }
     ],
     "tags": [
@@ -2484,28 +2484,28 @@
     "reading": "なにも〜ない / だれも〜ない",
     "romaji": "nani mo ... nai / dare mo ... nai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: nothing; nobody; not anything; not anyone",
+    "meaning": "tidak ada apa pun; tidak seorang pun; bukan apa-apa; bukan siapa-siapa",
     "meaningEn": "nothing; nobody; not anything; not anyone",
-    "form": "何も + Verb-nai / 誰も + Verb-nai",
-    "usage": "With places, a particle comes before も: どこにも / どこへも行きません (go nowhere). 誰 is often written in hiragana: だれ.",
+    "form": "何も + kata kerja bentuk negatif / 誰も + kata kerja bentuk negatif",
+    "usage": "Jika digunakan dengan kata tempat, partikel tempat diletakkan sebelum も, misalnya どこにも atau どこへも行きません (tidak pergi ke mana pun). 誰 sering juga ditulis dengan hiragana: だれ.",
     "example": "けさは何も食べませんでした。",
     "exampleReading": "けさは{何|なに}も{食|た}べませんでした。",
-    "translation": "I didn't eat anything this morning.",
+    "translation": "Pagi ini saya tidak makan apa pun.",
     "examples": [
       {
         "ja": "けさは何も食べませんでした。",
         "furigana": "けさは{何|なに}も{食|た}べませんでした。",
-        "en": "I didn't eat anything this morning."
+        "en": "Pagi ini saya tidak makan apa pun."
       },
       {
         "ja": "教室にはだれもいません。",
         "furigana": "{教室|きょうしつ}にはだれもいません。",
-        "en": "There's nobody in the classroom."
+        "en": "Tidak ada seorang pun di ruang kelas."
       },
       {
         "ja": "冷蔵庫の中には何もありません。",
         "furigana": "{冷蔵庫|れいぞうこ}の{中|なか}には{何|なに}もありません。",
-        "en": "There's nothing in the fridge."
+        "en": "Tidak ada apa pun di dalam kulkas."
       }
     ],
     "tags": [
@@ -2518,28 +2518,28 @@
     "reading": "なにか / だれか / どこか",
     "romaji": "nani ka / dare ka / doko ka",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: something; someone; somewhere",
+    "meaning": "sesuatu; seseorang; suatu tempat",
     "meaningEn": "something; someone; somewhere",
-    "form": "Question word + か",
-    "usage": "Question word + か gives 'some-' words; question word + も + negative gives 'no-' words. が and を after 何か / だれか are often dropped.",
+    "form": "Kata tanya + か",
+    "usage": "Kata tanya yang diikuti か membentuk arti 'suatu-/seseorang'. Sementara itu, kata tanya + も + bentuk negatif menyatakan 'tidak satu pun'. Partikel が dan を setelah 何か atau だれか sering dihilangkan.",
     "example": "何か飲みますか。",
     "exampleReading": "{何|なに}か{飲|の}みますか。",
-    "translation": "Would you like something to drink?",
+    "translation": "Apakah kamu mau minum sesuatu?",
     "examples": [
       {
         "ja": "何か飲みますか。",
         "furigana": "{何|なに}か{飲|の}みますか。",
-        "en": "Would you like something to drink?"
+        "en": "Apakah kamu mau minum sesuatu?"
       },
       {
         "ja": "だれか来ましたよ。",
         "furigana": "だれか{来|き}ましたよ。",
-        "en": "Someone's here."
+        "en": "Ada seseorang di sini."
       },
       {
         "ja": "夏休みにどこかへ行きましたか。",
         "furigana": "{夏休|なつやす}みにどこかへ{行|い}きましたか。",
-        "en": "Did you go anywhere during summer vacation?"
+        "en": "Apakah kamu pergi ke suatu tempat saat liburan musim panas?"
       }
     ],
     "tags": [
@@ -2552,27 +2552,27 @@
     "reading": "これ / それ / あれ / どれ",
     "romaji": "kore / sore / are / dore",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: this one; that one (near you); that one (over there); which one",
+    "meaning": "ini; itu (dekat lawan bicara); itu (jauh dari keduanya); yang mana",
     "meaningEn": "this one; that one (near you); that one (over there); which one",
     "form": "これ / それ / あれ / どれ",
-    "usage": "こ = near the speaker, そ = near the listener, あ = away from both, ど = question. They stand alone; as a subject どれ takes が, not は.",
+    "usage": "こ menunjukkan benda dekat pembicara, そ dekat lawan bicara, あ jauh dari keduanya, dan ど digunakan untuk pertanyaan. Bentuk-bentuk ini berdiri sendiri tanpa nomina setelahnya. Sebagai subjek, どれ menggunakan が, bukan は.",
     "example": "これは私の辞書です。",
     "exampleReading": "これは{私|わたし}の{辞書|じしょ}です。",
-    "translation": "This is my dictionary.",
+    "translation": "Ini kamus saya.",
     "examples": [
       {
         "ja": "これは私の辞書です。",
         "furigana": "これは{私|わたし}の{辞書|じしょ}です。",
-        "en": "This is my dictionary."
+        "en": "Ini kamus saya."
       },
       {
         "ja": "それは何ですか。",
         "furigana": "それは{何|なに}ですか。",
-        "en": "What is that?"
+        "en": "Apa itu?"
       },
       {
         "ja": "「あなたのかさはどれですか。」「あれです。」",
-        "en": "\"Which one is your umbrella?\" \"That one over there.\""
+        "en": "'Yang mana payungmu?' 'Yang di sana.'"
       }
     ],
     "tags": [
@@ -2585,27 +2585,27 @@
     "reading": "この / その / あの / どの",
     "romaji": "kono / sono / ano / dono",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: this; that (near you); that ... over there; which (before a noun)",
+    "meaning": "ini; itu (dekat lawan bicara); itu di sana; yang mana (diikuti nomina)",
     "meaningEn": "this; that (near you); that ... over there; which (before a noun)",
-    "form": "この / その / あの / どの + Noun",
-    "usage": "Always followed by a noun: この本, never この alone. これ / それ / あれ / どれ are used when there is no noun.",
+    "form": "この / その / あの / どの + nomina",
+    "usage": "Bentuk ini harus diikuti nomina, misalnya この本 (buku ini); tidak dapat berdiri sendiri sebagai この. Jika tidak ada nomina setelahnya, gunakan これ, それ, あれ, atau どれ.",
     "example": "このケーキはおいしいです。",
     "exampleReading": "",
-    "translation": "This cake is delicious.",
+    "translation": "Kue ini enak.",
     "examples": [
       {
         "ja": "このケーキはおいしいです。",
-        "en": "This cake is delicious."
+        "en": "Kue ini enak."
       },
       {
         "ja": "その本はだれのですか。",
         "furigana": "その{本|ほん}はだれのですか。",
-        "en": "Whose book is that?"
+        "en": "Buku siapa itu?"
       },
       {
         "ja": "「どの人が先生ですか。」「あの人です。」",
         "furigana": "「どの{人|ひと}が{先生|せんせい}ですか。」「あの{人|ひと}です。」",
-        "en": "\"Which person is the teacher?\" \"That person over there.\""
+        "en": "'Orang yang mana gurunya?' 'Orang yang di sana.'"
       }
     ],
     "tags": [
@@ -2618,27 +2618,27 @@
     "reading": "ここ / そこ / あそこ / どこ",
     "romaji": "koko / soko / asoko / doko",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: here; there (near you); over there; where",
+    "meaning": "di sini; di situ (dekat lawan bicara); di sana; di mana",
     "meaningEn": "here; there (near you); over there; where",
     "form": "ここ / そこ / あそこ / どこ",
-    "usage": "こちら / そちら / あちら / どちら are politer versions: お国はどちらですか (Where are you from?).",
+    "usage": "Bentuk yang lebih sopan adalah こちら / そちら / あちら / どちら. Contoh: お国はどちらですか (Anda berasal dari negara mana?).",
     "example": "ここは私の学校です。",
     "exampleReading": "ここは{私|わたし}の{学校|がっこう}です。",
-    "translation": "This is my school.",
+    "translation": "Ini sekolah saya.",
     "examples": [
       {
         "ja": "ここは私の学校です。",
         "furigana": "ここは{私|わたし}の{学校|がっこう}です。",
-        "en": "This is my school."
+        "en": "Ini sekolah saya."
       },
       {
         "ja": "トイレはあそこです。",
-        "en": "The restroom is over there."
+        "en": "Toilet ada di sana."
       },
       {
         "ja": "すみません、駅はどこですか。",
         "furigana": "すみません、{駅|えき}はどこですか。",
-        "en": "Excuse me, where is the station?"
+        "en": "Permisi, stasiun ada di mana?"
       }
     ],
     "tags": [
@@ -2651,28 +2651,28 @@
     "reading": "〜くない / 〜かった / 〜くなかった",
     "romaji": "ku nai / katta / ku nakatta",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: negative and past forms of i-adjectives (is not; was; was not)",
+    "meaning": "bentuk negatif dan lampau kata sifat-i: tidak ...; dulu ...; dulu tidak ...",
     "meaningEn": "negative and past forms of i-adjectives (is not; was; was not)",
-    "form": "i-Adj stem + くない / i-Adj stem + かった / i-Adj stem + くなかった",
-    "usage": "高い→高くない, 高かった, 高くなかった. Add です to be polite. いい is irregular: よくない, よかった, よくなかった.",
+    "form": "Akar kata sifat-i + くない / かった / くなかった",
+    "usage": "Contoh perubahan 高い: 高くない (tidak mahal/tinggi), 高かった (dulu mahal/tinggi), dan 高くなかった (dulu tidak mahal/tinggi). Tambahkan です untuk bentuk sopan. いい merupakan bentuk khusus: よくない, よかった, よくなかった.",
     "example": "この部屋はあまり広くないです。",
     "exampleReading": "この{部屋|へや}はあまり{広|ひろ}くないです。",
-    "translation": "This room isn't very big.",
+    "translation": "Ruangan ini tidak terlalu besar.",
     "examples": [
       {
         "ja": "この部屋はあまり広くないです。",
         "furigana": "この{部屋|へや}はあまり{広|ひろ}くないです。",
-        "en": "This room isn't very big."
+        "en": "Ruangan ini tidak terlalu besar."
       },
       {
         "ja": "きのうのテストは難しかったです。",
         "furigana": "きのうのテストは{難|むずか}しかったです。",
-        "en": "Yesterday's test was difficult."
+        "en": "Ujian kemarin sulit."
       },
       {
         "ja": "先週見た映画はおもしろくなかったです。",
         "furigana": "{先週|せんしゅう}{見|み}た{映画|えいが}はおもしろくなかったです。",
-        "en": "The movie I saw last week wasn't interesting."
+        "en": "Film yang saya tonton minggu lalu tidak menarik."
       }
     ],
     "tags": [
@@ -2687,28 +2687,28 @@
     "reading": "〜な（na-adjective）",
     "romaji": "na (na-adjective)",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: na-adjectives: take な before a noun and です or だ at the end of a sentence",
+    "meaning": "kata sifat-na: memakai な sebelum nomina, serta です atau だ di akhir kalimat",
     "meaningEn": "na-adjectives: take な before a noun and です or だ at the end of a sentence",
-    "form": "na-Adj + な + Noun / na-Adj + です / na-Adj + ではありません / na-Adj + でした",
-    "usage": "Before a noun, add な: 静かな部屋. At the end of a sentence they change like nouns. きれい and きらい end in い but are な-adjectives.",
+    "form": "Kata sifat-na + な + nomina / kata sifat-na + です / ではありません / でした",
+    "usage": "Sebelum nomina, tambahkan な, misalnya 静かな部屋 (ruangan yang tenang). Di akhir kalimat, perubahan bentuknya mengikuti pola nomina. きれい dan きらい berakhiran い, tetapi termasuk kata sifat-na.",
     "example": "京都は有名な町です。",
     "exampleReading": "{京都|きょうと}は{有名|ゆうめい}な{町|まち}です。",
-    "translation": "Kyoto is a famous city.",
+    "translation": "Kyoto adalah kota yang terkenal.",
     "examples": [
       {
         "ja": "京都は有名な町です。",
         "furigana": "{京都|きょうと}は{有名|ゆうめい}な{町|まち}です。",
-        "en": "Kyoto is a famous city."
+        "en": "Kyoto adalah kota yang terkenal."
       },
       {
         "ja": "きのうは暇でした。",
         "furigana": "きのうは{暇|ひま}でした。",
-        "en": "I was free yesterday."
+        "en": "Kemarin saya sedang senggang."
       },
       {
         "ja": "この部屋はあまり静かではありません。",
         "furigana": "この{部屋|へや}はあまり{静|しず}かではありません。",
-        "en": "This room isn't very quiet."
+        "en": "Ruangan ini tidak terlalu tenang."
       }
     ],
     "tags": [
@@ -2721,28 +2721,28 @@
     "reading": "〜くて / 〜で",
     "romaji": "kute / de",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: and (linking adjectives or nouns)",
+    "meaning": "dan (menghubungkan kata sifat atau nomina)",
     "meaningEn": "and (linking adjectives or nouns)",
-    "form": "i-Adj-ku + て / na-Adj + で / Noun + で",
-    "usage": "いい becomes よくて. Join qualities that point the same way (both good or both bad); for a contrast, use が instead.",
+    "form": "Kata sifat-i (hilangkan い) + くて / kata sifat-na + で / nomina + で",
+    "usage": "いい berubah menjadi よくて. Gunakan untuk menghubungkan sifat-sifat yang searah, misalnya sama-sama positif atau sama-sama negatif. Untuk menyatakan pertentangan, gunakan が.",
     "example": "この店は安くておいしいです。",
     "exampleReading": "この{店|みせ}は{安|やす}くておいしいです。",
-    "translation": "This restaurant is cheap and good.",
+    "translation": "Restoran ini murah dan enak.",
     "examples": [
       {
         "ja": "この店は安くておいしいです。",
         "furigana": "この{店|みせ}は{安|やす}くておいしいです。",
-        "en": "This restaurant is cheap and good."
+        "en": "Restoran ini murah dan enak."
       },
       {
         "ja": "私の町は静かできれいです。",
         "furigana": "{私|わたし}の{町|まち}は{静|しず}かできれいです。",
-        "en": "My town is quiet and clean."
+        "en": "Kota saya tenang dan bersih."
       },
       {
         "ja": "兄は大学生で、妹は高校生です。",
         "furigana": "{兄|あに}は{大学生|だいがくせい}で、{妹|いもうと}は{高校生|こうこうせい}です。",
-        "en": "My older brother is a university student, and my younger sister is a high school student."
+        "en": "Kakak laki-laki saya mahasiswa, sedangkan adik perempuan saya siswa SMA."
       }
     ],
     "tags": [
@@ -2756,28 +2756,28 @@
     "reading": "〜という（named）",
     "romaji": "to iu (named)",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: called; named",
+    "meaning": "yang bernama; yang disebut",
     "meaningEn": "called; named",
-    "form": "Noun + という + Noun",
-    "usage": "Introduces a name the listener may not know.",
+    "form": "Nomina + という + nomina",
+    "usage": "Digunakan untuk memperkenalkan nama orang, tempat, benda, atau hal yang mungkin belum dikenal lawan bicara.",
     "example": "これは「すきやき」という料理です。",
     "exampleReading": "これは「すきやき」という{料理|りょうり}です。",
-    "translation": "This is a dish called sukiyaki.",
+    "translation": "Ini adalah makanan yang disebut sukiyaki.",
     "examples": [
       {
         "ja": "これは「すきやき」という料理です。",
         "furigana": "これは「すきやき」という{料理|りょうり}です。",
-        "en": "This is a dish called sukiyaki."
+        "en": "Ini adalah makanan yang disebut sukiyaki."
       },
       {
         "ja": "「さくら」という店でアルバイトをしています。",
         "furigana": "「さくら」という{店|みせ}でアルバイトをしています。",
-        "en": "I work part-time at a shop called Sakura."
+        "en": "Saya bekerja paruh waktu di toko bernama Sakura."
       },
       {
         "ja": "山田さんという人から電話がありました。",
         "furigana": "{山田|やまだ}さんという{人|ひと}から{電話|でんわ}がありました。",
-        "en": "There was a call from someone named Yamada."
+        "en": "Ada telepon dari seseorang bernama Yamada."
       }
     ],
     "tags": [
