@@ -8018,22 +8018,22 @@
     "usage": "Menyatakan bahwa ketika satu keadaan berubah, keadaan lain ikut berubah. Umumnya digunakan untuk perubahan bertahap dan tidak digunakan untuk perintah atau permintaan.",
     "example": "年をとるにつれて、朝早く目が覚めるようになった。",
     "exampleReading": "{年|とし}をとるにつれて、{朝|あさ}{早|はや}く{目|め}が{覚|さ}めるようになった。",
-    "translation": "Seiring semakin terbiasanya saya dengan kehidupan di Jepang, jumlah teman saya pun bertambah.",
+    "translation": "Seiring bertambahnya usia, saya mulai terbangun lebih awal pada pagi hari.",
     "examples": [
       {
         "ja": "年をとるにつれて、朝早く目が覚めるようになった。",
         "furigana": "{年|とし}をとるにつれて、{朝|あさ}{早|はや}く{目|め}が{覚|さ}めるようになった。",
-        "en": "Seiring semakin terbiasanya saya dengan kehidupan di Jepang, jumlah teman saya pun bertambah."
+        "en": "Seiring bertambahnya usia, saya mulai terbangun lebih awal pada pagi hari."
       },
       {
         "ja": "日本での生活に慣れるにつれて、友達も増えていった。",
         "furigana": "{日本|にほん}での{生活|せいかつ}に{慣|な}れるにつれて、{友達|ともだち}も{増|ふ}えていった。",
-        "en": "Semakin mendekati musim panas, cuaca semakin panas."
+        "en": "Seiring semakin terbiasa dengan kehidupan di Jepang, jumlah teman saya juga bertambah."
       },
       {
         "ja": "時間がたつにつれて、その事故のことは忘れられていった。",
         "furigana": "{時間|じかん}がたつにつれて、その{事故|じこ}のことは{忘|わす}れられていった。",
-        "en": "Seiring pertumbuhan kota, jumlah penduduk juga meningkat."
+        "en": "Seiring berjalannya waktu, kejadian kecelakaan itu perlahan terlupakan."
       }
     ],
     "tags": [
