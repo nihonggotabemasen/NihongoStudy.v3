@@ -2790,28 +2790,28 @@
     "reading": "あげる / くれる / もらう",
     "romaji": "ageru / kureru / morau",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: give (to someone else); give (to me or my group); receive",
+    "meaning": "memberi (kepada orang lain); memberi (kepada saya/kelompok saya); menerima",
     "meaningEn": "give (to someone else); give (to me or my group); receive",
-    "form": "Noun (receiver) + に + Noun + を + あげる / Noun (giver) + が + Noun + を + くれる / Noun (giver) + に + Noun + を + もらう",
-    "usage": "くれる is used only when the receiver is the speaker or someone in the speaker's group. With もらう the giver can be marked with に or から.",
+    "form": "Penerima + に + benda + を + あげる / Pemberi + が + benda + を + くれる / Pemberi + に + benda + を + もらう",
+    "usage": "あげる digunakan saat memberi kepada orang lain, くれる saat orang lain memberi kepada pembicara atau kelompoknya, dan もらう saat menerima. Dengan もらう, pemberi dapat ditandai menggunakan に atau から.",
     "example": "私は弟に古いゲームをあげた。",
     "exampleReading": "{私|わたし}は{弟|おとうと}に{古|ふる}いゲームをあげた。",
-    "translation": "I gave my old game to my little brother.",
+    "translation": "Saya memberikan gim lama saya kepada adik laki-laki.",
     "examples": [
       {
         "ja": "私は弟に古いゲームをあげた。",
         "furigana": "{私|わたし}は{弟|おとうと}に{古|ふる}いゲームをあげた。",
-        "en": "I gave my old game to my little brother."
+        "en": "Saya memberikan gim lama saya kepada adik laki-laki."
       },
       {
         "ja": "姉が誕生日にかわいいかばんをくれました。",
         "furigana": "{姉|あね}が{誕生|たんじょう}{日|び}にかわいいかばんをくれました。",
-        "en": "My older sister gave me a cute bag for my birthday."
+        "en": "Kakak perempuan saya memberi saya tas lucu untuk ulang tahun saya."
       },
       {
         "ja": "友達から旅行のおみやげをもらった。",
         "furigana": "{友達|ともだち}から{旅行|りょこう}のおみやげをもらった。",
-        "en": "I got a souvenir from my friend's trip."
+        "en": "Saya menerima oleh-oleh dari perjalanan teman saya."
       }
     ],
     "tags": [
@@ -2824,28 +2824,28 @@
     "reading": "〜てあげる",
     "romaji": "te ageru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: do something for someone (as a favor)",
+    "meaning": "melakukan sesuatu untuk orang lain sebagai bantuan",
     "meaningEn": "do something for someone (as a favor)",
-    "form": "Verb-te + あげる",
-    "usage": "Said directly to a superior it can sound condescending; use the humble お〜しましょうか (お持ちしましょうか) instead.",
+    "form": "Kata kerja bentuk て + あげる",
+    "usage": "Jika diucapkan langsung kepada atasan atau orang yang dihormati, pola ini dapat terdengar merendahkan. Sebagai gantinya, gunakan ungkapan rendah hati お〜しましょうか, misalnya お持ちしましょうか (perlu saya bawakan?).",
     "example": "妹の宿題を手伝ってあげました。",
     "exampleReading": "{妹|いもうと}の{宿題|しゅくだい}を{手伝|てつだ}ってあげました。",
-    "translation": "I helped my little sister with her homework.",
+    "translation": "Saya membantu adik perempuan mengerjakan PR.",
     "examples": [
       {
         "ja": "妹の宿題を手伝ってあげました。",
         "furigana": "{妹|いもうと}の{宿題|しゅくだい}を{手伝|てつだ}ってあげました。",
-        "en": "I helped my little sister with her homework."
+        "en": "Saya membantu adik perempuan mengerjakan PR."
       },
       {
         "ja": "道に迷っている人に、駅までの行き方を教えてあげた。",
         "furigana": "{道|みち}に{迷|まよ}っている{人|ひと}に、{駅|えき}までの{行|い}き{方|かた}を{教|おし}えてあげた。",
-        "en": "I showed someone who was lost how to get to the station."
+        "en": "Saya menunjukkan jalan ke stasiun kepada seseorang yang tersesat."
       },
       {
         "ja": "重そうだね。持ってあげようか。",
         "furigana": "{重|おも}そうだね。{持|も}ってあげようか。",
-        "en": "That looks heavy. Want me to carry it for you?"
+        "en": "Kelihatannya berat. Mau saya bawakan?"
       }
     ],
     "tags": [
@@ -2858,28 +2858,28 @@
     "reading": "〜てくれる",
     "romaji": "te kureru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: someone does something for me (or my group)",
+    "meaning": "seseorang melakukan sesuatu untuk saya atau kelompok saya",
     "meaningEn": "someone does something for me (or my group)",
-    "form": "Verb-te + くれる",
-    "usage": "The subject is the person doing the favor; the one who benefits is the speaker or someone close to them.",
+    "form": "Kata kerja bentuk て + くれる",
+    "usage": "Subjeknya adalah orang yang melakukan kebaikan tersebut. Pihak yang menerima manfaat adalah pembicara atau orang yang dekat dengannya.",
     "example": "友達が引っ越しを手伝ってくれた。",
     "exampleReading": "{友達|ともだち}が{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれた。",
-    "translation": "A friend helped me move.",
+    "translation": "Seorang teman membantu saya pindahan.",
     "examples": [
       {
         "ja": "友達が引っ越しを手伝ってくれた。",
         "furigana": "{友達|ともだち}が{引|ひ}っ{越|こ}しを{手伝|てつだ}ってくれた。",
-        "en": "A friend helped me move."
+        "en": "Seorang teman membantu saya pindahan."
       },
       {
         "ja": "父が駅まで車で送ってくれました。",
         "furigana": "{父|ちち}が{駅|えき}まで{車|くるま}で{送|おく}ってくれました。",
-        "en": "My father drove me to the station."
+        "en": "Ayah mengantar saya ke stasiun dengan mobil."
       },
       {
         "ja": "母が毎朝お弁当を作ってくれます。",
         "furigana": "{母|はは}が{毎朝|まいあさ}お{弁当|べんとう}を{作|つく}ってくれます。",
-        "en": "My mother makes me a boxed lunch every morning."
+        "en": "Ibu menyiapkan bekal untuk saya setiap pagi."
       }
     ],
     "tags": [
@@ -2892,28 +2892,28 @@
     "reading": "〜てもらう",
     "romaji": "te morau",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: have someone do something (for me); get someone to do",
+    "meaning": "mendapat bantuan seseorang untuk melakukan sesuatu; meminta seseorang melakukan sesuatu untuk saya",
     "meaningEn": "have someone do something (for me); get someone to do",
-    "form": "Verb-te + もらう",
-    "usage": "The receiver of the favor is the subject, and the person who does the action is marked with に.",
+    "form": "Kata kerja bentuk て + もらう",
+    "usage": "Penerima bantuan menjadi subjek kalimat, sedangkan orang yang melakukan tindakan ditandai dengan に.",
     "example": "先輩にレポートを見てもらった。",
     "exampleReading": "{先輩|せんぱい}にレポートを{見|み}てもらった。",
-    "translation": "I had a senior student look over my report.",
+    "translation": "Saya meminta kakak tingkat memeriksa laporan saya.",
     "examples": [
       {
         "ja": "先輩にレポートを見てもらった。",
         "furigana": "{先輩|せんぱい}にレポートを{見|み}てもらった。",
-        "en": "I had a senior student look over my report."
+        "en": "Saya meminta kakak tingkat memeriksa laporan saya."
       },
       {
         "ja": "友達に写真を撮ってもらった。",
         "furigana": "{友達|ともだち}に{写真|しゃしん}を{撮|と}ってもらった。",
-        "en": "I had a friend take my picture."
+        "en": "Saya meminta teman mengambil foto saya."
       },
       {
         "ja": "分からないところを先生に説明してもらいました。",
         "furigana": "{分|わ}からないところを{先生|せんせい}に{説明|せつめい}してもらいました。",
-        "en": "I had the teacher explain the parts I didn't understand."
+        "en": "Saya meminta guru menjelaskan bagian yang tidak saya pahami."
       }
     ],
     "tags": [
@@ -2926,28 +2926,28 @@
     "reading": "〜てくださる / 〜ていただく",
     "romaji": "te kudasaru / te itadaku",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: (honorific) someone kindly does for me; (humble) I receive the favor of someone doing",
+    "meaning": "(hormat) seseorang berkenan melakukan sesuatu untuk saya; (rendah hati) menerima bantuan seseorang",
     "meaningEn": "(honorific) someone kindly does for me; (humble) I receive the favor of someone doing",
-    "form": "Verb-te + くださる / Verb-te + いただく",
-    "usage": "くださる is the honorific version of くれる (ます-form: くださいます); いただく is the humble version of もらう.",
+    "form": "Kata kerja bentuk て + くださる / Kata kerja bentuk て + いただく",
+    "usage": "くださる adalah bentuk hormat dari くれる (bentuk ます: くださいます), sedangkan いただく adalah bentuk rendah hati dari もらう.",
     "example": "先生が私の作文を直してくださいました。",
     "exampleReading": "{先生|せんせい}が{私|わたし}の{作文|さくぶん}を{直|なお}してくださいました。",
-    "translation": "My teacher kindly corrected my essay.",
+    "translation": "Guru saya berkenan mengoreksi esai saya.",
     "examples": [
       {
         "ja": "先生が私の作文を直してくださいました。",
         "furigana": "{先生|せんせい}が{私|わたし}の{作文|さくぶん}を{直|なお}してくださいました。",
-        "en": "My teacher kindly corrected my essay."
+        "en": "Guru saya berkenan mengoreksi esai saya."
       },
       {
         "ja": "ホテルの方に、おいしい店を教えていただきました。",
         "furigana": "ホテルの{方|かた}に、おいしい{店|みせ}を{教|おし}えていただきました。",
-        "en": "The hotel staff kindly told me about a good restaurant."
+        "en": "Staf hotel berbaik hati memberi tahu saya tentang restoran yang bagus."
       },
       {
         "ja": "今日は来ていただいて、ありがとうございました。",
         "furigana": "{今日|きょう}は{来|き}ていただいて、ありがとうございました。",
-        "en": "Thank you very much for coming today."
+        "en": "Terima kasih banyak sudah datang hari ini."
       }
     ],
     "tags": [
@@ -2962,28 +2962,28 @@
     "reading": "〜ていく",
     "romaji": "te iku",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: do something and go; go on doing (from now into the future)",
+    "meaning": "melakukan sesuatu lalu pergi; terus berlangsung atau berkembang ke depan",
     "meaningEn": "do something and go; go on doing (from now into the future)",
-    "form": "Verb-te + いく",
-    "usage": "Movement or change away from the speaker, or from now toward the future. Compare 〜てくる.",
+    "form": "Kata kerja bentuk て + いく",
+    "usage": "Menunjukkan gerakan atau perubahan menjauh dari pembicara, atau perubahan yang berlanjut dari sekarang menuju masa depan. Bandingkan dengan 〜てくる.",
     "example": "雨が降りそうだから、傘を持っていきます。",
     "exampleReading": "{雨|あめ}が{降|ふ}りそうだから、{傘|かさ}を{持|も}っていきます。",
-    "translation": "It looks like rain, so I'll take an umbrella.",
+    "translation": "Sepertinya akan hujan, jadi saya akan membawa payung.",
     "examples": [
       {
         "ja": "雨が降りそうだから、傘を持っていきます。",
         "furigana": "{雨|あめ}が{降|ふ}りそうだから、{傘|かさ}を{持|も}っていきます。",
-        "en": "It looks like rain, so I'll take an umbrella."
+        "en": "Sepertinya akan hujan, jadi saya akan membawa payung."
       },
       {
         "ja": "これからもっと寒くなっていくでしょう。",
         "furigana": "これからもっと{寒|さむ}くなっていくでしょう。",
-        "en": "It will probably keep getting colder from now on."
+        "en": "Sepertinya cuaca akan terus semakin dingin mulai sekarang."
       },
       {
         "ja": "時間があるなら、お茶を飲んでいきませんか。",
         "furigana": "{時間|じかん}があるなら、お{茶|ちゃ}を{飲|の}んでいきませんか。",
-        "en": "If you have time, won't you have some tea before you go?"
+        "en": "Kalau masih ada waktu, mau minum teh sebelum pergi?"
       }
     ],
     "tags": [
@@ -2997,27 +2997,27 @@
     "reading": "〜てくる",
     "romaji": "te kuru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: do something and come back; come doing; (change) up to now; start to",
+    "meaning": "melakukan sesuatu lalu kembali; datang sambil melakukan; perubahan hingga sekarang; mulai menjadi",
     "meaningEn": "do something and come back; come doing; (change) up to now; start to",
-    "form": "Verb-te + くる",
-    "usage": "Movement or change toward the speaker, or from the past up to now. 行ってきます literally means 'I'll go and come back.'",
+    "form": "Kata kerja bentuk て + くる",
+    "usage": "Menunjukkan gerakan atau perubahan menuju pembicara, atau proses dari masa lalu hingga sekarang. 行ってきます secara harfiah berarti 'saya pergi dan akan kembali'.",
     "example": "ちょっとコンビニに行ってきます。",
     "exampleReading": "ちょっとコンビニに{行|い}ってきます。",
-    "translation": "I'm just popping out to the convenience store.",
+    "translation": "Saya keluar sebentar ke minimarket.",
     "examples": [
       {
         "ja": "ちょっとコンビニに行ってきます。",
         "furigana": "ちょっとコンビニに{行|い}ってきます。",
-        "en": "I'm just popping out to the convenience store."
+        "en": "Saya keluar sebentar ke minimarket."
       },
       {
         "ja": "日本語が少しずつ分かってきた。",
         "furigana": "{日本語|にほんご}が{少|すこ}しずつ{分|わ}かってきた。",
-        "en": "I've gradually started to understand Japanese."
+        "en": "Perlahan-lahan saya mulai memahami bahasa Jepang."
       },
       {
         "ja": "おなかがすいてきた。",
-        "en": "I'm starting to get hungry."
+        "en": "Saya mulai merasa lapar."
       }
     ],
     "tags": [
@@ -3031,28 +3031,28 @@
     "reading": "〜てしまう / 〜ちゃう",
     "romaji": "te shimau / chau",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: finish completely; do by accident; end up doing (with regret)",
+    "meaning": "menyelesaikan sepenuhnya; terlanjur melakukan; tidak sengaja melakukan (sering disertai penyesalan)",
     "meaningEn": "finish completely; do by accident; end up doing (with regret)",
-    "form": "Verb-te + しまう",
-    "usage": "In speech 〜てしまう contracts to 〜ちゃう, and 〜でしまう to 〜じゃう (飲んじゃう).",
+    "form": "Kata kerja bentuk て + しまう",
+    "usage": "Dalam percakapan, 〜てしまう sering disingkat menjadi 〜ちゃう, sedangkan 〜でしまう menjadi 〜じゃう, misalnya 飲んじゃう.",
     "example": "電車に傘を忘れてしまいました。",
     "exampleReading": "{電車|でんしゃ}に{傘|かさ}を{忘|わす}れてしまいました。",
-    "translation": "I left my umbrella on the train.",
+    "translation": "Saya meninggalkan payung di kereta.",
     "examples": [
       {
         "ja": "電車に傘を忘れてしまいました。",
         "furigana": "{電車|でんしゃ}に{傘|かさ}を{忘|わす}れてしまいました。",
-        "en": "I left my umbrella on the train."
+        "en": "Saya meninggalkan payung di kereta."
       },
       {
         "ja": "この本はおもしろくて、一晩で読んでしまった。",
         "furigana": "この{本|ほん}はおもしろくて、{一晩|ひとばん}で{読|よ}んでしまった。",
-        "en": "This book was so interesting that I read the whole thing in one night."
+        "en": "Buku ini sangat menarik sampai saya membacanya habis dalam satu malam."
       },
       {
         "ja": "あ、ケーキを全部食べちゃった。",
         "furigana": "あ、ケーキを{全部|ぜんぶ}{食|た}べちゃった。",
-        "en": "Oops, I ate all the cake."
+        "en": "Waduh, saya menghabiskan seluruh kuenya."
       }
     ],
     "tags": [
@@ -3067,27 +3067,27 @@
     "reading": "〜ておく",
     "romaji": "te oku",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: do in advance (to prepare); do and leave as is",
+    "meaning": "melakukan terlebih dahulu sebagai persiapan; melakukan lalu membiarkannya dalam keadaan tersebut",
     "meaningEn": "do in advance (to prepare); do and leave as is",
-    "form": "Verb-te + おく",
-    "usage": "In casual speech 〜ておく often becomes 〜とく (買っとく), and 〜でおく becomes 〜どく (読んどく).",
+    "form": "Kata kerja bentuk て + おく",
+    "usage": "Dalam percakapan santai, 〜ておく sering disingkat menjadi 〜とく (買っとく), sedangkan 〜でおく menjadi 〜どく (読んどく).",
     "example": "旅行の前に、ホテルを予約しておきます。",
     "exampleReading": "{旅行|りょこう}の{前|まえ}に、ホテルを{予約|よやく}しておきます。",
-    "translation": "I'll book the hotel before the trip.",
+    "translation": "Saya akan memesan hotel sebelum perjalanan.",
     "examples": [
       {
         "ja": "旅行の前に、ホテルを予約しておきます。",
         "furigana": "{旅行|りょこう}の{前|まえ}に、ホテルを{予約|よやく}しておきます。",
-        "en": "I'll book the hotel before the trip."
+        "en": "Saya akan memesan hotel sebelum perjalanan."
       },
       {
         "ja": "パーティーのために、飲み物を冷やしておいた。",
         "furigana": "パーティーのために、{飲|の}み{物|もの}を{冷|ひ}やしておいた。",
-        "en": "I chilled the drinks for the party."
+        "en": "Saya sudah mendinginkan minuman untuk pesta."
       },
       {
         "ja": "エアコンはつけておいてください。",
-        "en": "Please leave the air conditioner on."
+        "en": "Tolong biarkan AC tetap menyala."
       }
     ],
     "tags": [
@@ -3101,28 +3101,28 @@
     "reading": "〜てみる",
     "romaji": "te miru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: try doing (to see what it is like)",
+    "meaning": "mencoba melakukan sesuatu untuk melihat hasil atau rasanya",
     "meaningEn": "try doing (to see what it is like)",
-    "form": "Verb-te + みる",
-    "usage": "Means trying something out to see the result, not making an effort to do something difficult.",
+    "form": "Kata kerja bentuk て + みる",
+    "usage": "Digunakan untuk mencoba sesuatu dan melihat bagaimana hasilnya, bukan untuk menyatakan usaha keras dalam melakukan hal yang sulit.",
     "example": "このシャツ、着てみてもいいですか。",
     "exampleReading": "このシャツ、{着|き}てみてもいいですか。",
-    "translation": "May I try this shirt on?",
+    "translation": "Bolehkah saya mencoba kemeja ini?",
     "examples": [
       {
         "ja": "このシャツ、着てみてもいいですか。",
         "furigana": "このシャツ、{着|き}てみてもいいですか。",
-        "en": "May I try this shirt on?"
+        "en": "Bolehkah saya mencoba kemeja ini?"
       },
       {
         "ja": "新しくできたラーメン屋に行ってみた。",
         "furigana": "{新|あたら}しくできたラーメン{屋|や}に{行|い}ってみた。",
-        "en": "I went to check out the new ramen shop."
+        "en": "Saya pergi mencoba restoran ramen yang baru."
       },
       {
         "ja": "日本の料理を自分で作ってみたいです。",
         "furigana": "{日本|にほん}の{料理|りょうり}を{自分|じぶん}で{作|つく}ってみたいです。",
-        "en": "I want to try making Japanese food myself."
+        "en": "Saya ingin mencoba memasak makanan Jepang sendiri."
       }
     ],
     "tags": [
@@ -3135,28 +3135,28 @@
     "reading": "〜てある",
     "romaji": "te aru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: has been done (and stays that way); resulting state of a deliberate action",
+    "meaning": "telah dilakukan dan hasilnya masih dalam keadaan tersebut",
     "meaningEn": "has been done (and stays that way); resulting state of a deliberate action",
-    "form": "Verb-te + ある",
-    "usage": "Used with transitive verbs, and the object usually takes が. It implies someone did it on purpose, unlike 〜ている with intransitive verbs (窓が開いている).",
+    "form": "Kata kerja transitif bentuk て + ある",
+    "usage": "Digunakan dengan kata kerja transitif; objek biasanya ditandai dengan が. Pola ini menyiratkan bahwa seseorang sengaja melakukan tindakan tersebut. Berbeda dari 〜ている dengan kata kerja intransitif, misalnya 窓が開いている (jendela dalam keadaan terbuka).",
     "example": "入り口に地図がはってあります。",
     "exampleReading": "{入|い}り{口|ぐち}に{地図|ちず}がはってあります。",
-    "translation": "There's a map put up at the entrance.",
+    "translation": "Ada peta yang dipasang di pintu masuk.",
     "examples": [
       {
         "ja": "入り口に地図がはってあります。",
         "furigana": "{入|い}り{口|ぐち}に{地図|ちず}がはってあります。",
-        "en": "There's a map put up at the entrance."
+        "en": "Ada peta yang dipasang di pintu masuk."
       },
       {
         "ja": "テーブルの上にお皿が並べてあった。",
         "furigana": "テーブルの{上|うえ}にお{皿|さら}が{並|なら}べてあった。",
-        "en": "Plates had been set out on the table."
+        "en": "Piring-piring sudah disiapkan di atas meja."
       },
       {
         "ja": "ビールなら冷蔵庫に入れてあるよ。",
         "furigana": "ビールなら{冷蔵庫|れいぞうこ}に{入|い}れてあるよ。",
-        "en": "If you want beer, I've put some in the fridge."
+        "en": "Kalau mau bir, saya sudah menaruhnya di kulkas."
       }
     ],
     "tags": [
@@ -3170,28 +3170,28 @@
     "reading": "〜とき",
     "romaji": "toki",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: when; at the time when",
+    "meaning": "ketika; pada saat",
     "meaningEn": "when; at the time when",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + の + とき",
-    "usage": "The verb's tense shows the order: 行くとき means before or on the way (the going isn't finished yet); 行ったとき means after arriving. Often written 時 in kanji.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / Nomina + の + とき",
+    "usage": "Bentuk waktu kata kerja menunjukkan urutan kejadian. 行くとき berarti sebelum atau dalam perjalanan pergi (belum sampai), sedangkan 行ったとき berarti ketika sudah tiba. Sering ditulis dengan kanji 時.",
     "example": "子どものとき、よく川で泳ぎました。",
     "exampleReading": "{子|こ}どものとき、よく{川|かわ}で{泳|およ}ぎました。",
-    "translation": "When I was a child, I often swam in the river.",
+    "translation": "Ketika masih kecil, saya sering berenang di sungai.",
     "examples": [
       {
         "ja": "子どものとき、よく川で泳ぎました。",
         "furigana": "{子|こ}どものとき、よく{川|かわ}で{泳|およ}ぎました。",
-        "en": "When I was a child, I often swam in the river."
+        "en": "Ketika masih kecil, saya sering berenang di sungai."
       },
       {
         "ja": "日本へ行くとき、新しいかばんを買いました。",
         "furigana": "{日本|にほん}へ{行|い}くとき、{新|あたら}しいかばんを{買|か}いました。",
-        "en": "I bought a new bag before my trip to Japan."
+        "en": "Saya membeli tas baru sebelum perjalanan ke Jepang."
       },
       {
         "ja": "日本へ行ったとき、友達にお土産を買いました。",
         "furigana": "{日本|にほん}へ{行|い}ったとき、{友達|ともだち}にお{土産|みやげ}を{買|か}いました。",
-        "en": "When I went to Japan, I bought souvenirs for my friends there."
+        "en": "Ketika pergi ke Jepang, saya membeli oleh-oleh untuk teman-teman di sana."
       }
     ],
     "tags": [
@@ -3205,28 +3205,28 @@
     "reading": "〜あいだ / 〜あいだに",
     "romaji": "aida / aida ni",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: while; during (the whole time); at some point during",
+    "meaning": "selama (seluruh rentang waktu); ketika/di suatu waktu selama",
     "meaningEn": "while; during (the whole time); at some point during",
-    "form": "Verb-te + いる / Verb-dict / Noun + の + 間（に）",
-    "usage": "間 means the action continues through the whole period; 間に means it happens at some point within the period.",
+    "form": "Kata kerja bentuk ている / kata kerja bentuk kamus / Nomina + の + 間（に）",
+    "usage": "間 menunjukkan bahwa suatu tindakan berlangsung sepanjang periode tersebut. 間に menunjukkan bahwa tindakan terjadi pada suatu waktu di dalam periode itu.",
     "example": "夏休みの間、祖父の家にいました。",
     "exampleReading": "{夏休|なつやす}みの{間|あいだ}、{祖父|そふ}の{家|いえ}にいました。",
-    "translation": "I stayed at my grandfather's house during the summer vacation.",
+    "translation": "Saya menginap di rumah kakek selama liburan musim panas.",
     "examples": [
       {
         "ja": "夏休みの間、祖父の家にいました。",
         "furigana": "{夏休|なつやす}みの{間|あいだ}、{祖父|そふ}の{家|いえ}にいました。",
-        "en": "I stayed at my grandfather's house during the summer vacation."
+        "en": "Saya menginap di rumah kakek selama liburan musim panas."
       },
       {
         "ja": "母が寝ている間に、部屋を掃除した。",
         "furigana": "{母|はは}が{寝|ね}ている{間|あいだ}に、{部屋|へや}を{掃除|そうじ}した。",
-        "en": "I cleaned my room while my mother was asleep."
+        "en": "Saya membersihkan kamar ketika ibu sedang tidur."
       },
       {
         "ja": "電車を待っている間、ずっと本を読んでいた。",
         "furigana": "{電車|でんしゃ}を{待|ま}っている{間|あいだ}、ずっと{本|ほん}を{読|よ}んでいた。",
-        "en": "I read a book the whole time I was waiting for the train."
+        "en": "Saya membaca buku sepanjang waktu menunggu kereta."
       }
     ],
     "tags": [
@@ -3240,28 +3240,28 @@
     "reading": "〜そうだ（appearance）",
     "romaji": "sou da (appearance)",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: looks like; seems; looks about to",
+    "meaning": "kelihatannya; tampaknya; sepertinya akan segera ...",
     "meaningEn": "looks like; seems; looks about to",
-    "form": "Verb-stem / i-Adj stem / na-Adj + そうだ",
-    "usage": "A judgment from what you see. いい → よさそう, ない → なさそう. Not used with adjectives for plainly visible traits (赤い, かわいい); かわいそう means 'pitiful'.",
+    "form": "Bentuk dasar kata kerja / akar kata sifat-i / kata sifat-na + そうだ",
+    "usage": "Digunakan untuk menyimpulkan sesuatu berdasarkan apa yang terlihat. いい berubah menjadi よさそう, dan ない menjadi なさそう. Tidak digunakan dengan kata sifat yang ciri fisiknya sudah jelas terlihat seperti 赤い atau かわいい. かわいそう berarti 'kasihan'.",
     "example": "そのカレー、辛そうだね。",
     "exampleReading": "そのカレー、{辛|から}そうだね。",
-    "translation": "That curry looks spicy.",
+    "translation": "Kari itu kelihatannya pedas.",
     "examples": [
       {
         "ja": "そのカレー、辛そうだね。",
         "furigana": "そのカレー、{辛|から}そうだね。",
-        "en": "That curry looks spicy."
+        "en": "Kari itu kelihatannya pedas."
       },
       {
         "ja": "空が暗いですね。雨が降りそうです。",
         "furigana": "{空|そら}が{暗|くら}いですね。{雨|あめ}が{降|ふ}りそうです。",
-        "en": "The sky is dark. It looks like it's going to rain."
+        "en": "Langitnya gelap. Sepertinya akan hujan."
       },
       {
         "ja": "久しぶりに会った祖父は元気そうだった。",
         "furigana": "{久|ひさ}しぶりに{会|あ}った{祖父|そふ}は{元気|げんき}そうだった。",
-        "en": "My grandfather, whom I hadn't seen in a while, looked well."
+        "en": "Kakek yang sudah lama tidak saya temui terlihat sehat."
       }
     ],
     "tags": [
@@ -3275,28 +3275,28 @@
     "reading": "〜そうだ（hearsay）",
     "romaji": "sou da (hearsay)",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: I heard that; they say that",
+    "meaning": "katanya; saya dengar bahwa ...",
     "meaningEn": "I heard that; they say that",
-    "form": "Verb-plain / i-Adj + そうだ / na-Adj + だ + そうだ / Noun + だ + そうだ",
-    "usage": "Attaches to full plain forms, unlike the 'looks like' そうだ, which attaches to stems. It has no past or negative form.",
+    "form": "Kalimat bentuk biasa + そうだ; kata sifat-na + だ + そうだ; nomina + だ + そうだ",
+    "usage": "Berbeda dari そうだ yang berarti 'kelihatannya', pola kabar ini melekat pada bentuk kalimat lengkap, bukan akar kata. Pola ini tidak memiliki bentuk lampau atau negatif tersendiri.",
     "example": "天気予報では、明日は雪が降るそうです。",
     "exampleReading": "{天気|てんき}{予報|よほう}では、{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
-    "translation": "The weather forecast says it will snow tomorrow.",
+    "translation": "Menurut prakiraan cuaca, besok akan turun salju.",
     "examples": [
       {
         "ja": "天気予報では、明日は雪が降るそうです。",
         "furigana": "{天気|てんき}{予報|よほう}では、{明日|あした}は{雪|ゆき}が{降|ふ}るそうです。",
-        "en": "The weather forecast says it will snow tomorrow."
+        "en": "Menurut prakiraan cuaca, besok akan turun salju."
       },
       {
         "ja": "駅前の本屋は来月なくなるそうだ。",
         "furigana": "{駅前|えきまえ}の{本屋|ほんや}は{来月|らいげつ}なくなるそうだ。",
-        "en": "I heard the bookstore in front of the station is closing down next month."
+        "en": "Saya dengar toko buku di depan stasiun akan tutup bulan depan."
       },
       {
         "ja": "リンさんのお兄さんは医者だそうです。",
         "furigana": "リンさんのお{兄|にい}さんは{医者|いしゃ}だそうです。",
-        "en": "I hear Lin's older brother is a doctor."
+        "en": "Katanya kakak laki-laki Lin adalah seorang dokter."
       }
     ],
     "tags": [
@@ -3309,28 +3309,28 @@
     "reading": "〜らしい（hearsay/conjecture）",
     "romaji": "rashii",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: apparently; it seems; I hear",
+    "meaning": "katanya; tampaknya; rupanya (berdasarkan kabar atau dugaan)",
     "meaningEn": "apparently; it seems; I hear",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + らしい",
-    "usage": "Based on something heard or read, so the speaker sounds a little detached. The 'typical of' らしい (男らしい) is a separate N3 point.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + らしい",
+    "usage": "Digunakan berdasarkan informasi yang didengar atau dibaca, sehingga pembicara terdengar agak menjaga jarak dari informasi tersebut. Penggunaan らしい yang berarti 'khas seperti ...' (男らしい) merupakan materi N3 yang berbeda.",
     "example": "駅の近くに新しいカフェができたらしい。",
     "exampleReading": "{駅|えき}の{近|ちか}くに{新|あたら}しいカフェができたらしい。",
-    "translation": "Apparently a new café has opened near the station.",
+    "translation": "Rupanya sebuah kafe baru telah dibuka dekat stasiun.",
     "examples": [
       {
         "ja": "駅の近くに新しいカフェができたらしい。",
         "furigana": "{駅|えき}の{近|ちか}くに{新|あたら}しいカフェができたらしい。",
-        "en": "Apparently a new café has opened near the station."
+        "en": "Rupanya sebuah kafe baru telah dibuka dekat stasiun."
       },
       {
         "ja": "部屋の電気が消えている。もう寝たらしい。",
         "furigana": "{部屋|へや}の{電気|でんき}が{消|き}えている。もう{寝|ね}たらしい。",
-        "en": "The light in the room is off. Looks like they've already gone to bed."
+        "en": "Lampu kamar itu mati. Sepertinya mereka sudah tidur."
       },
       {
         "ja": "あの店のラーメンはとても有名らしいです。",
         "furigana": "あの{店|みせ}のラーメンはとても{有名|ゆうめい}らしいです。",
-        "en": "Apparently that shop's ramen is really famous."
+        "en": "Katanya ramen di toko itu sangat terkenal."
       }
     ],
     "tags": [
@@ -3344,28 +3344,28 @@
     "reading": "〜ようだ",
     "romaji": "you da",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: it seems; it appears (judging from evidence)",
+    "meaning": "tampaknya; sepertinya (berdasarkan bukti atau pengamatan)",
     "meaningEn": "it seems; it appears (judging from evidence)",
-    "form": "Verb-plain / i-Adj + ようだ / na-Adj + な + ようだ / Noun + の + ようだ",
-    "usage": "A somewhat formal way to state a judgment from what you observe or feel; みたいだ is the casual equivalent. The 'like, as if' use is covered at N3.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i + ようだ / kata sifat-na + な + ようだ / nomina + の + ようだ",
+    "usage": "Cara yang agak formal untuk menyatakan kesimpulan berdasarkan hal yang diamati atau dirasakan. Bentuk percakapannya adalah みたいだ. Penggunaan yang berarti 'seperti/seolah-olah' dipelajari pada N3.",
     "example": "誰もいないようですね。",
     "exampleReading": "{誰|だれ}もいないようですね。",
-    "translation": "It seems nobody's here.",
+    "translation": "Sepertinya tidak ada siapa pun di sini.",
     "examples": [
       {
         "ja": "誰もいないようですね。",
         "furigana": "{誰|だれ}もいないようですね。",
-        "en": "It seems nobody's here."
+        "en": "Sepertinya tidak ada siapa pun di sini."
       },
       {
         "ja": "かぜをひいたようで、朝からのどが痛い。",
         "furigana": "かぜをひいたようで、{朝|あさ}からのどが{痛|いた}い。",
-        "en": "I seem to have caught a cold; my throat has hurt since this morning."
+        "en": "Sepertinya saya masuk angin; tenggorokan saya sakit sejak pagi."
       },
       {
         "ja": "外は寒いようだ。みんなコートを着ている。",
         "furigana": "{外|そと}は{寒|さむ}いようだ。みんなコートを{着|き}ている。",
-        "en": "It seems cold outside. Everyone is wearing a coat."
+        "en": "Sepertinya di luar dingin. Semua orang memakai mantel."
       }
     ],
     "tags": [
@@ -3379,28 +3379,28 @@
     "reading": "〜みたい",
     "romaji": "mitai",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: seems like; looks like; like (casual)",
+    "meaning": "sepertinya; kelihatannya; seperti (bentuk percakapan)",
     "meaningEn": "seems like; looks like; like (casual)",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + みたい",
-    "usage": "Casual equivalent of ようだ. It attaches directly to nouns and na-adjectives (静かみたい) without な or の. Before a noun it becomes みたいな.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + みたい",
+    "usage": "Merupakan padanan percakapan dari ようだ. Dapat langsung mengikuti nomina dan kata sifat-na tanpa な atau の, misalnya 静かみたい. Sebelum nomina, bentuknya menjadi みたいな.",
     "example": "隣の部屋に誰か来たみたい。",
     "exampleReading": "{隣|となり}の{部屋|へや}に{誰|だれ}か{来|き}たみたい。",
-    "translation": "Sounds like someone has come to the room next door.",
+    "translation": "Sepertinya ada seseorang yang datang ke kamar sebelah.",
     "examples": [
       {
         "ja": "隣の部屋に誰か来たみたい。",
         "furigana": "{隣|となり}の{部屋|へや}に{誰|だれ}か{来|き}たみたい。",
-        "en": "Sounds like someone has come to the room next door."
+        "en": "Sepertinya ada seseorang yang datang ke kamar sebelah."
       },
       {
         "ja": "今日の彼女は元気がないみたいだね。",
         "furigana": "{今日|きょう}の{彼女|かのじょ}は{元気|げんき}がないみたいだね。",
-        "en": "She doesn't seem very cheerful today, does she?"
+        "en": "Dia kelihatannya tidak terlalu ceria hari ini, ya?"
       },
       {
         "ja": "このケーキ、お店のケーキみたい！",
         "furigana": "このケーキ、お{店|みせ}のケーキみたい！",
-        "en": "This cake is just like a store-bought one!"
+        "en": "Kue ini persis seperti kue yang dijual di toko!"
       }
     ],
     "tags": [
@@ -3415,28 +3415,28 @@
     "reading": "〜すぎる",
     "romaji": "sugiru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: too; too much; excessively",
+    "meaning": "terlalu; berlebihan",
     "meaningEn": "too; too much; excessively",
-    "form": "Verb-stem / i-Adj stem / na-Adj + すぎる",
-    "usage": "Conjugates like a Group 2 verb (すぎた, すぎて). いい → よすぎる, and the adjective ない → なさすぎる.",
+    "form": "Bentuk dasar kata kerja / akar kata sifat-i / kata sifat-na + すぎる",
+    "usage": "Berubah bentuk seperti kata kerja golongan 2, misalnya すぎた dan すぎて. いい menjadi よすぎる, sedangkan kata sifat ない menjadi なさすぎる.",
     "example": "ゆうべ飲みすぎて、頭が痛い。",
     "exampleReading": "ゆうべ{飲|の}みすぎて、{頭|あたま}が{痛|いた}い。",
-    "translation": "I drank too much last night, and now I have a headache.",
+    "translation": "Tadi malam saya minum terlalu banyak, sekarang kepala saya sakit.",
     "examples": [
       {
         "ja": "ゆうべ飲みすぎて、頭が痛い。",
         "furigana": "ゆうべ{飲|の}みすぎて、{頭|あたま}が{痛|いた}い。",
-        "en": "I drank too much last night, and now I have a headache."
+        "en": "Tadi malam saya minum terlalu banyak, sekarang kepala saya sakit."
       },
       {
         "ja": "この靴は私には大きすぎます。",
         "furigana": "この{靴|くつ}は{私|わたし}には{大|おお}きすぎます。",
-        "en": "These shoes are too big for me."
+        "en": "Sepatu ini terlalu besar untuk saya."
       },
       {
         "ja": "この問題は簡単すぎて、つまらない。",
         "furigana": "この{問題|もんだい}は{簡単|かんたん}すぎて、つまらない。",
-        "en": "This question is too easy, so it's boring."
+        "en": "Pertanyaan ini terlalu mudah sehingga membosankan."
       }
     ],
     "tags": [
@@ -3449,28 +3449,28 @@
     "reading": "〜かた",
     "romaji": "kata",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: how to; way of doing",
+    "meaning": "cara; metode melakukan sesuatu",
     "meaningEn": "how to; way of doing",
-    "form": "Verb-stem + 方",
-    "usage": "The result is a noun, so the object takes の instead of を (日本語の話し方). With する-verbs: 勉強のしかた.",
+    "form": "Bentuk dasar kata kerja (stem) + 方",
+    "usage": "Hasilnya menjadi nomina, sehingga objek menggunakan の, bukan を, misalnya 日本語の話し方 (cara berbicara bahasa Jepang). Untuk kata kerja する, bentuknya 勉強のしかた (cara belajar).",
     "example": "この機械の使い方を教えてください。",
     "exampleReading": "この{機械|きかい}の{使|つか}い{方|かた}を{教|おし}えてください。",
-    "translation": "Please show me how to use this machine.",
+    "translation": "Tolong tunjukkan cara menggunakan mesin ini.",
     "examples": [
       {
         "ja": "この機械の使い方を教えてください。",
         "furigana": "この{機械|きかい}の{使|つか}い{方|かた}を{教|おし}えてください。",
-        "en": "Please show me how to use this machine."
+        "en": "Tolong tunjukkan cara menggunakan mesin ini."
       },
       {
         "ja": "この漢字の読み方が分かりません。",
         "furigana": "この{漢字|かんじ}の{読|よ}み{方|かた}が{分|わ}かりません。",
-        "en": "I don't know how to read this kanji."
+        "en": "Saya tidak tahu cara membaca kanji ini."
       },
       {
         "ja": "祖母においしいみそ汁の作り方を習った。",
         "furigana": "{祖母|そぼ}においしいみそ{汁|しる}の{作|つく}り{方|かた}を{習|なら}った。",
-        "en": "I learned how to make tasty miso soup from my grandmother."
+        "en": "Saya belajar cara membuat sup miso yang enak dari nenek."
       }
     ],
     "tags": [
