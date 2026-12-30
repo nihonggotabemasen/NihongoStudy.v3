@@ -11203,28 +11203,28 @@
     "reading": "〜すえ（に）",
     "romaji": "sue ni",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: after (a long process of); finally, at the end of",
+    "meaning": "setelah melalui; pada akhir ...; akhirnya setelah proses panjang",
     "meaningEn": "after (a long process of); finally, at the end of",
-    "form": "Verb-ta + 末（に） / Noun + の + 末（に）",
-    "usage": "Neutral: the outcome may be good or bad and is often a decision or conclusion. Use 〜あげく when the result is negative or frustrating.",
+    "form": "Nomina + の + 末（に） / kata kerja bentuk た + 末（に）",
+    "usage": "Menunjukkan hasil akhir setelah proses panjang, pertimbangan, atau usaha. Biasanya digunakan untuk keputusan atau hasil yang membutuhkan waktu.",
     "example": "半年にわたる交渉の末、両社はようやく合意に達した。",
     "exampleReading": "{半年|はんとし}にわたる{交渉|こうしょう}の{末|すえ}、{両社|りょうしゃ}はようやく{合意|ごうい}に{達|たっ}した。",
-    "translation": "After six months of negotiations, the two companies finally reached an agreement.",
+    "translation": "Setelah melalui diskusi panjang, akhirnya mereka mencapai kesepakatan.",
     "examples": [
       {
         "ja": "半年にわたる交渉の末、両社はようやく合意に達した。",
         "furigana": "{半年|はんとし}にわたる{交渉|こうしょう}の{末|すえ}、{両社|りょうしゃ}はようやく{合意|ごうい}に{達|たっ}した。",
-        "en": "After six months of negotiations, the two companies finally reached an agreement."
+        "en": "Setelah melalui diskusi panjang, akhirnya mereka mencapai kesepakatan."
       },
       {
         "ja": "散々悩んだ末に、彼は留学をあきらめることにした。",
         "furigana": "{散々|さんざん}{悩|なや}んだ{末|すえ}に、{彼|かれ}は{留学|りゅうがく}をあきらめることにした。",
-        "en": "After much agonizing, he decided to give up studying abroad."
+        "en": "Setelah mempertimbangkan banyak hal, saya memutuskan untuk pindah pekerjaan."
       },
       {
         "ja": "試行錯誤の末に完成したのが、この新しいエンジンだ。",
         "furigana": "{試行錯誤|しこうさくご}の{末|すえ}に{完成|かんせい}したのが、この{新|あたら}しいエンジンだ。",
-        "en": "What we finally completed after much trial and error is this new engine."
+        "en": "Setelah berjuang selama bertahun-tahun, dia akhirnya berhasil membuka tokonya sendiri."
       }
     ],
     "tags": [
@@ -11239,28 +11239,28 @@
     "reading": "〜たところで",
     "romaji": "ta tokoro de",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: even if (it would be no use); no matter how much",
+    "meaning": "meskipun; sekalipun (tetap tidak ada gunanya)",
     "meaningEn": "even if (it would be no use); no matter how much",
-    "form": "Verb-ta + ところで",
-    "usage": "The main clause says the effort is useless or the result wouldn't matter much. Often with いくら, どんなに, 今さら. Different from 〜たところ (when I did, I found).",
+    "form": "Kata kerja bentuk た + ところで",
+    "usage": "Menunjukkan bahwa sekalipun tindakan dilakukan, hasil yang diharapkan tidak akan tercapai atau tidak akan mengubah keadaan. Sering digunakan bersama いくら atau どんなに.",
     "example": "今から急いだところで、終電には間に合わないだろう。",
     "exampleReading": "{今|いま}から{急|いそ}いだところで、{終電|しゅうでん}には{間|ま}に{合|あ}わないだろう。",
-    "translation": "Even if we hurry now, we probably won't make the last train.",
+    "translation": "Sekalipun kamu meminta maaf sekarang, dia mungkin tidak akan memaafkanmu.",
     "examples": [
       {
         "ja": "今から急いだところで、終電には間に合わないだろう。",
         "furigana": "{今|いま}から{急|いそ}いだところで、{終電|しゅうでん}には{間|ま}に{合|あ}わないだろう。",
-        "en": "Even if we hurry now, we probably won't make the last train."
+        "en": "Sekalipun kamu meminta maaf sekarang, dia mungkin tidak akan memaafkanmu."
       },
       {
         "ja": "いくら説明したところで、あの人は聞く耳を持たない。",
         "furigana": "いくら{説明|せつめい}したところで、あの{人|ひと}は{聞|き}く{耳|みみ}を{持|も}たない。",
-        "en": "No matter how much you explain, he just won't listen."
+        "en": "Seberapa banyak pun belajar dalam satu malam, tidak mungkin menghafal semuanya."
       },
       {
         "ja": "失敗したところで、失うものは何もない。",
         "furigana": "{失敗|しっぱい}したところで、{失|うしな}うものは{何|なに}もない。",
-        "en": "Even if we fail, we have nothing to lose."
+        "en": "Meskipun terburu-buru, kita tetap tidak akan tiba tepat waktu."
       }
     ],
     "tags": [
@@ -11274,23 +11274,23 @@
     "reading": "〜たところ",
     "romaji": "ta tokoro",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: when (I) did ..., (I found that); upon doing",
+    "meaning": "ketika melakukan ... ternyata; setelah ... saya mendapati bahwa",
     "meaningEn": "when (I) did ..., (I found that); upon doing",
-    "form": "Verb-ta + ところ",
-    "usage": "Reports what turned out after an action, often a discovery. The result is a past fact beyond the speaker's control. More formal than 〜たら.",
+    "form": "Kata kerja bentuk た + ところ",
+    "usage": "Digunakan untuk menyatakan hasil atau fakta yang ditemukan setelah melakukan tindakan. Sering menggambarkan penemuan yang tidak diketahui sebelumnya.",
     "example": "駅の窓口で問い合わせたところ、その電車は運休しているとのことだった。",
     "exampleReading": "{駅|えき}の{窓口|まどぐち}で{問|と}い{合|あ}わせたところ、その{電車|でんしゃ}は{運休|うんきゅう}しているとのことだった。",
-    "translation": "When I asked at the station window, I was told that the train wasn't running.",
+    "translation": "Ketika saya menelepon, ternyata dia sedang tidak di rumah.",
     "examples": [
       {
         "ja": "駅の窓口で問い合わせたところ、その電車は運休しているとのことだった。",
         "furigana": "{駅|えき}の{窓口|まどぐち}で{問|と}い{合|あ}わせたところ、その{電車|でんしゃ}は{運休|うんきゅう}しているとのことだった。",
-        "en": "When I asked at the station window, I was told that the train wasn't running."
+        "en": "Ketika saya menelepon, ternyata dia sedang tidak di rumah."
       },
       {
         "ja": "試しに新しい肥料を使ってみたところ、トマトがよく育った。",
         "furigana": "{試|ため}しに{新|あたら}しい{肥料|ひりょう}を{使|つか}ってみたところ、トマトがよく{育|そだ}った。",
-        "en": "When I tried using a new fertilizer, the tomatoes grew very well."
+        "en": "Setelah memeriksa dokumen, saya menemukan beberapa kesalahan."
       }
     ],
     "tags": [
@@ -11304,28 +11304,28 @@
     "reading": "〜ばかりか",
     "romaji": "bakari ka",
     "level": "N2",
-    "meaning": "tidak hanya ... tetapi juga",
+    "meaning": "tidak hanya ... tetapi bahkan ...",
     "meaningEn": "not only ... but also",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + ばかりか",
-    "usage": "Stronger than 〜だけでなく; the second item is often more surprising and marked by も, まで or さえ. Unlike 〜だけでなく, it isn't followed by commands or requests.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + ばかりか",
+    "usage": "Menambahkan informasi yang lebih kuat atau mengejutkan daripada hal yang disebutkan sebelumnya. Bagian kedua sering memakai だけでなく atau まで.",
     "example": "彼は約束の時間に遅れたばかりか、謝りもしなかった。",
     "exampleReading": "{彼|かれ}は{約束|やくそく}の{時間|じかん}に{遅|おく}れたばかりか、{謝|あやま}りもしなかった。",
-    "translation": "Not only was he late, he didn't even apologize.",
+    "translation": "Dia tidak hanya terlambat, tetapi bahkan tidak meminta maaf.",
     "examples": [
       {
         "ja": "彼は約束の時間に遅れたばかりか、謝りもしなかった。",
         "furigana": "{彼|かれ}は{約束|やくそく}の{時間|じかん}に{遅|おく}れたばかりか、{謝|あやま}りもしなかった。",
-        "en": "Not only was he late, he didn't even apologize."
+        "en": "Dia tidak hanya terlambat, tetapi bahkan tidak meminta maaf."
       },
       {
         "ja": "この薬は効果がないばかりか、副作用まであるそうだ。",
         "furigana": "この{薬|くすり}は{効果|こうか}がないばかりか、{副作用|ふくさよう}まであるそうだ。",
-        "en": "I hear this medicine not only doesn't work but even has side effects."
+        "en": "Bukan hanya bahasa Jepang, dia juga fasih berbahasa Korea."
       },
       {
         "ja": "その歌手は国内ばかりか、アジア各国でも人気がある。",
         "furigana": "その{歌手|かしゅ}は{国内|こくない}ばかりか、アジア{各国|かっこく}でも{人気|にんき}がある。",
-        "en": "That singer is popular not only in Japan but all over Asia."
+        "en": "Bencana itu tidak hanya merusak rumah, tetapi juga merenggut banyak nyawa."
       }
     ],
     "tags": [
@@ -11339,28 +11339,28 @@
     "reading": "〜ばかりに",
     "romaji": "bakari ni",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: simply because; just because (with a bad result)",
+    "meaning": "hanya karena; semata-mata akibat (dengan hasil buruk)",
     "meaningEn": "simply because; just because (with a bad result)",
-    "form": "Verb-plain / i-Adj / na-Adj + な / na-Adj + である / Noun + である + ばかりに",
-    "usage": "The main clause is an unwanted result, often with regret. The set form 〜たいばかりに ('just because one wanted to') explains a strong motive.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + である + ばかりに",
+    "usage": "Menunjukkan bahwa satu alasan tertentu menyebabkan hasil buruk atau penyesalan. Sering mengandung perasaan kecewa karena sesuatu yang tampak kecil menimbulkan akibat besar.",
     "example": "確認を一つ怠ったばかりに、大きな損害を出してしまった。",
     "exampleReading": "{確認|かくにん}を{一|ひと}つ{怠|おこた}ったばかりに、{大|おお}きな{損害|そんがい}を{出|だ}してしまった。",
-    "translation": "Simply because I skipped one check, I ended up causing heavy losses.",
+    "translation": "Hanya karena terlambat lima menit, saya kehilangan kesempatan itu.",
     "examples": [
       {
         "ja": "確認を一つ怠ったばかりに、大きな損害を出してしまった。",
         "furigana": "{確認|かくにん}を{一|ひと}つ{怠|おこた}ったばかりに、{大|おお}きな{損害|そんがい}を{出|だ}してしまった。",
-        "en": "Simply because I skipped one check, I ended up causing heavy losses."
+        "en": "Hanya karena terlambat lima menit, saya kehilangan kesempatan itu."
       },
       {
         "ja": "正直に話したばかりに、かえって彼女を傷つけてしまった。",
         "furigana": "{正直|しょうじき}に{話|はな}したばかりに、かえって{彼女|かのじょ}を{傷|きず}つけてしまった。",
-        "en": "Just because I told the truth, I ended up hurting her instead."
+        "en": "Karena terlalu percaya padanya, saya tertipu."
       },
       {
         "ja": "英語ができないばかりに、せっかくのチャンスを逃した。",
         "furigana": "{英語|えいご}ができないばかりに、せっかくのチャンスを{逃|のが}した。",
-        "en": "Just because I can't speak English, I missed a great opportunity."
+        "en": "Hanya karena tidak memeriksa dokumen, pekerjaan harus diulang."
       }
     ],
     "tags": [
@@ -11375,23 +11375,23 @@
     "reading": "〜ばかりだ",
     "romaji": "bakari da",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: keep (getting worse); only continue to",
+    "meaning": "terus semakin; hanya terus ... (perubahan satu arah)",
     "meaningEn": "keep (getting worse); only continue to",
-    "form": "Verb-dict + ばかりだ",
-    "usage": "Change continuing in one direction, almost always for the worse. 〜一方だ (N3) is similar but can also describe neutral or good trends.",
+    "form": "Kata kerja bentuk kamus + ばかりだ",
+    "usage": "Menunjukkan keadaan yang terus berubah ke satu arah tanpa tanda akan berhenti. Sering digunakan untuk perubahan negatif seperti memburuk atau bertambah.",
     "example": "駅前の商店街は、客が減るばかりだ。",
     "exampleReading": "{駅前|えきまえ}の{商店|しょうてん}{街|がい}は、{客|きゃく}が{減|へ}るばかりだ。",
-    "translation": "The shopping street in front of the station just keeps losing customers.",
+    "translation": "Situasi ekonomi semakin memburuk.",
     "examples": [
       {
         "ja": "駅前の商店街は、客が減るばかりだ。",
         "furigana": "{駅前|えきまえ}の{商店|しょうてん}{街|がい}は、{客|きゃく}が{減|へ}るばかりだ。",
-        "en": "The shopping street in front of the station just keeps losing customers."
+        "en": "Situasi ekonomi semakin memburuk."
       },
       {
         "ja": "薬を飲んでいるのに、症状は悪くなるばかりだ。",
         "furigana": "{薬|くすり}を{飲|の}んでいるのに、{症状|しょうじょう}は{悪|わる}くなるばかりだ。",
-        "en": "Even though I'm taking medicine, my symptoms just keep getting worse."
+        "en": "Harga kebutuhan pokok terus naik."
       }
     ],
     "tags": [
@@ -11405,28 +11405,28 @@
     "reading": "〜はもちろん / 〜はもとより",
     "romaji": "wa mochiron / wa motoyori",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: not to mention; of course ... and also",
+    "meaning": "tentu saja ...; apalagi; belum lagi ...",
     "meaningEn": "not to mention; of course ... and also",
-    "form": "Noun + はもちろん / Noun + はもとより",
-    "usage": "A is the obvious case; B is added with も or まで. 〜はもとより is more formal and written than 〜はもちろん.",
+    "form": "Nomina + はもちろん / はもとより",
+    "usage": "Menunjukkan bahwa hal yang disebutkan pertama sudah sewajarnya, lalu menambahkan hal lain yang juga berlaku. はもとより lebih formal daripada はもちろん.",
     "example": "この公園は、週末はもちろん平日も家族連れでにぎわう。",
     "exampleReading": "この{公園|こうえん}は、{週末|しゅうまつ}はもちろん{平日|へいじつ}も{家族|かぞく}{連|づ}れでにぎわう。",
-    "translation": "This park is busy with families on weekdays, not to mention weekends.",
+    "translation": "Dia mahir bahasa Jepang, tentu saja bahasa Inggrisnya juga bagus.",
     "examples": [
       {
         "ja": "この公園は、週末はもちろん平日も家族連れでにぎわう。",
         "furigana": "この{公園|こうえん}は、{週末|しゅうまつ}はもちろん{平日|へいじつ}も{家族|かぞく}{連|づ}れでにぎわう。",
-        "en": "This park is busy with families on weekdays, not to mention weekends."
+        "en": "Dia mahir bahasa Jepang, tentu saja bahasa Inggrisnya juga bagus."
       },
       {
         "ja": "この料理教室では、基本の調理法はもとより、盛り付けのコツまで教えてもらえる。",
         "furigana": "この{料理|りょうり}{教室|きょうしつ}では、{基本|きほん}の{調理|ちょうり}{法|ほう}はもとより、{盛|も}り{付|つ}けのコツまで{教|おし}えてもらえる。",
-        "en": "At this cooking class, they teach you not only basic techniques but even tips on presentation."
+        "en": "Produk ini populer di Jepang, belum lagi di luar negeri."
       },
       {
         "ja": "地震の後、電気はもちろん、水道もガスも止まってしまった。",
         "furigana": "{地震|じしん}の{後|あと}、{電気|でんき}はもちろん、{水道|すいどう}もガスも{止|と}まってしまった。",
-        "en": "After the earthquake, the water and gas were cut off, not to mention the electricity."
+        "en": "Bukan hanya guru, para siswa pun ikut berpartisipasi."
       }
     ],
     "tags": [
@@ -11440,23 +11440,23 @@
     "reading": "〜はともかく",
     "romaji": "wa tomokaku",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: setting aside; regardless of; whatever about",
+    "meaning": "mengesampingkan; terlepas dari; soal ... nanti dulu",
     "meaningEn": "setting aside; regardless of; whatever about",
-    "form": "Noun + はともかく / Noun + はともかくとして",
-    "usage": "Sets A aside to focus on B, which the speaker sees as more important. Compare 〜はさておき, used more to shelve a topic for now and move on.",
+    "form": "Nomina + はともかく / kata kerja bentuk biasa + かどうかはともかく",
+    "usage": "Menyisihkan satu hal dari pembahasan untuk menekankan hal lain. Sering digunakan ketika pembicara belum ingin menilai sesuatu secara langsung.",
     "example": "見た目はともかく、味はなかなかいい。",
     "exampleReading": "{見|み}た{目|め}はともかく、{味|あじ}はなかなかいい。",
-    "translation": "Looks aside, it tastes pretty good.",
+    "translation": "Soal harga, kita bicarakan nanti; yang penting kualitasnya.",
     "examples": [
       {
         "ja": "見た目はともかく、味はなかなかいい。",
         "furigana": "{見|み}た{目|め}はともかく、{味|あじ}はなかなかいい。",
-        "en": "Looks aside, it tastes pretty good."
+        "en": "Soal harga, kita bicarakan nanti; yang penting kualitasnya."
       },
       {
         "ja": "結果はともかくとして、最後まで諦めなかったことは評価したい。",
         "furigana": "{結果|けっか}はともかくとして、{最後|さいご}まで{諦|あきら}めなかったことは{評価|ひょうか}したい。",
-        "en": "Whatever the result, I want to give you credit for not giving up until the end."
+        "en": "Terlepas dari apakah dia benar atau salah, kita harus mendengarkan penjelasannya."
       }
     ],
     "tags": [
@@ -11470,23 +11470,23 @@
     "reading": "〜はさておき",
     "romaji": "wa sateoki",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: leaving aside; putting aside (for now)",
+    "meaning": "mengesampingkan; menunda pembahasan ... untuk sementara",
     "meaningEn": "leaving aside; putting aside (for now)",
-    "form": "Noun + はさておき",
-    "usage": "Often used to switch to the main point, as in 冗談はさておき or それはさておき. Slightly more formal than 〜はともかく.",
+    "form": "Nomina + はさておき",
+    "usage": "Digunakan untuk menunda atau mengesampingkan satu topik agar pembicaraan berfokus pada hal lain. Sering muncul dalam diskusi atau presentasi.",
     "example": "冗談はさておき、そろそろ本題に入りましょう。",
     "exampleReading": "{冗談|じょうだん}はさておき、そろそろ{本題|ほんだい}に{入|はい}りましょう。",
-    "translation": "Joking aside, let's get down to business.",
+    "translation": "Mengesampingkan masalah biaya, mari kita bahas jadwal terlebih dahulu.",
     "examples": [
       {
         "ja": "冗談はさておき、そろそろ本題に入りましょう。",
         "furigana": "{冗談|じょうだん}はさておき、そろそろ{本題|ほんだい}に{入|はい}りましょう。",
-        "en": "Joking aside, let's get down to business."
+        "en": "Mengesampingkan masalah biaya, mari kita bahas jadwal terlebih dahulu."
       },
       {
         "ja": "費用の問題はさておき、まずは実現可能かどうかを検討すべきだ。",
         "furigana": "{費用|ひよう}の{問題|もんだい}はさておき、まずは{実現|じつげん}{可能|かのう}かどうかを{検討|けんとう}すべきだ。",
-        "en": "Setting aside the question of cost, we should first consider whether it's feasible."
+        "en": "Soal siapa yang salah kita kesampingkan dulu; sekarang kita perlu mencari solusi."
       }
     ],
     "tags": [
@@ -11500,28 +11500,28 @@
     "reading": "〜はんめん / 〜はんめん",
     "romaji": "hanmen",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: on the other hand; while (it is ...)",
+    "meaning": "di sisi lain; sementara; meskipun memiliki sisi ...",
     "meaningEn": "on the other hand; while (it is ...)",
-    "form": "Verb-plain / i-Adj / na-Adj + な / na-Adj + である / Noun + である + 反面",
-    "usage": "Presents two opposite sides of the same thing. 〜一方で (N3) is broader and can also contrast two different things.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + である + 反面",
+    "usage": "Menunjukkan dua sisi atau sifat yang berlawanan dari satu hal. Sering digunakan untuk menyajikan kelebihan dan kekurangan secara seimbang.",
     "example": "都会の暮らしは便利な反面、ストレスも多い。",
     "exampleReading": "{都会|とかい}の{暮|く}らしは{便利|べんり}な{反面|はんめん}、ストレスも{多|おお}い。",
-    "translation": "City life is convenient, but on the other hand it's also stressful.",
+    "translation": "Pekerjaan ini menarik, tetapi di sisi lain cukup melelahkan.",
     "examples": [
       {
         "ja": "都会の暮らしは便利な反面、ストレスも多い。",
         "furigana": "{都会|とかい}の{暮|く}らしは{便利|べんり}な{反面|はんめん}、ストレスも{多|おお}い。",
-        "en": "City life is convenient, but on the other hand it's also stressful."
+        "en": "Pekerjaan ini menarik, tetapi di sisi lain cukup melelahkan."
       },
       {
         "ja": "インターネットは情報を手軽に得られる反面、誤った情報も広まりやすい。",
         "furigana": "インターネットは{情報|じょうほう}を{手軽|てがる}に{得|え}られる{反面|はんめん}、{誤|あやま}った{情報|じょうほう}も{広|ひろ}まりやすい。",
-        "en": "While the internet lets you get information easily, false information also spreads easily."
+        "en": "Dia ramah, tetapi di sisi lain sangat tegas saat bekerja."
       },
       {
         "ja": "彼は仕事には厳しい反面、部下思いの一面もある。",
         "furigana": "{彼|かれ}は{仕事|しごと}には{厳|きび}しい{反面|はんめん}、{部下|ぶか}{思|おも}いの{一|いち}{面|めん}もある。",
-        "en": "Though he's strict about work, he also has a side that looks out for his staff."
+        "en": "Kehidupan di kota besar praktis, tetapi di sisi lain biayanya tinggi."
       }
     ],
     "tags": [
@@ -11534,28 +11534,28 @@
     "reading": "〜ながら（も）",
     "romaji": "nagara mo",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: although; despite; while (contrary to expectation)",
+    "meaning": "meskipun; walaupun; sambil (bertentangan dengan harapan)",
     "meaningEn": "although; despite; while (contrary to expectation)",
-    "form": "Verb-stem / Verb-nai / i-Adj / na-Adj / Noun + ながら（も）",
-    "usage": "Not the 'while doing' ながら: the subject is in state A, yet B is true. Set phrases: 残念ながら, 知りながら, 及ばずながら.",
+    "form": "Akar kata kerja (stem) + ながら（も） / nomina + ながら（も）",
+    "usage": "Menyatakan pertentangan antara dua keadaan atau fakta. Berbeda dari ながら N5/N4 yang berarti melakukan dua tindakan bersamaan.",
     "example": "狭いながらも、日当たりのいい快適な部屋だ。",
     "exampleReading": "{狭|せま}いながらも、{日当|ひあ}たりのいい{快適|かいてき}な{部屋|へや}だ。",
-    "translation": "Although it's small, it's a comfortable, sunny room.",
+    "translation": "Meskipun mengetahui risikonya, dia tetap melanjutkan rencana tersebut.",
     "examples": [
       {
         "ja": "狭いながらも、日当たりのいい快適な部屋だ。",
         "furigana": "{狭|せま}いながらも、{日当|ひあ}たりのいい{快適|かいてき}な{部屋|へや}だ。",
-        "en": "Although it's small, it's a comfortable, sunny room."
+        "en": "Meskipun mengetahui risikonya, dia tetap melanjutkan rencana tersebut."
       },
       {
         "ja": "悪いと知りながら、つい嘘をついてしまった。",
         "furigana": "{悪|わる}いと{知|し}りながら、つい{嘘|うそ}をついてしまった。",
-        "en": "Even though I knew it was wrong, I ended up telling a lie."
+        "en": "Walaupun masih muda, dia memiliki pengalaman yang luas."
       },
       {
         "ja": "彼女は若いながらも、しっかりした考えを持っている。",
         "furigana": "{彼女|かのじょ}は{若|わか}いながらも、しっかりした{考|かんが}えを{持|も}っている。",
-        "en": "Young as she is, she has very sound views."
+        "en": "Meskipun meminta maaf, dia tidak mengubah sikapnya."
       }
     ],
     "tags": [
@@ -11569,28 +11569,28 @@
     "reading": "〜つつ / 〜つつも",
     "romaji": "tsutsu / tsutsu mo",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: while (doing); although, even while",
+    "meaning": "sambil; sementara melakukan / meskipun; walaupun",
     "meaningEn": "while (doing); although, even while",
-    "form": "Verb-stem + つつ / Verb-stem + つつも",
-    "usage": "つつ alone is a written 〜ながら (two actions at once). つつも means 'although', typically with verbs of knowing or thinking (思いつつ, 知りつつ).",
+    "form": "Akar kata kerja (stem) + つつ / つつも",
+    "usage": "つつ menyatakan dua tindakan yang berlangsung bersamaan dan lebih formal daripada ながら. つつも menyatakan pertentangan, yaitu melakukan sesuatu meskipun mengetahui keadaan yang berlawanan.",
     "example": "今年の業績を振り返りつつ、来年の目標を考えたい。",
     "exampleReading": "{今年|ことし}の{業績|ぎょうせき}を{振|ふ}り{返|かえ}りつつ、{来年|らいねん}の{目標|もくひょう}を{考|かんが}えたい。",
-    "translation": "While looking back on this year's results, I'd like to think about next year's goals.",
+    "translation": "Dia bekerja sambil memikirkan keluarganya.",
     "examples": [
       {
         "ja": "今年の業績を振り返りつつ、来年の目標を考えたい。",
         "furigana": "{今年|ことし}の{業績|ぎょうせき}を{振|ふ}り{返|かえ}りつつ、{来年|らいねん}の{目標|もくひょう}を{考|かんが}えたい。",
-        "en": "While looking back on this year's results, I'd like to think about next year's goals."
+        "en": "Dia bekerja sambil memikirkan keluarganya."
       },
       {
         "ja": "体に悪いと分かりつつも、夜更かしがやめられない。",
         "furigana": "{体|からだ}に{悪|わる}いと{分|わ}かりつつも、{夜更|よふ}かしがやめられない。",
-        "en": "Even though I know it's bad for me, I can't stop staying up late."
+        "en": "Saya tahu harus belajar, tetapi malah bermain gim."
       },
       {
         "ja": "早く返事をしなければと思いつつ、もう一週間もたってしまった。",
         "furigana": "{早|はや}く{返事|へんじ}をしなければと{思|おも}いつつ、もう{一週間|いっしゅうかん}もたってしまった。",
-        "en": "Even as I kept thinking I had to reply soon, a whole week has gone by."
+        "en": "Meskipun menyadari kesalahannya, dia tidak meminta maaf."
       }
     ],
     "tags": [
@@ -11605,23 +11605,23 @@
     "reading": "〜つつある",
     "romaji": "tsutsu aru",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: be in the process of; be gradually (changing)",
+    "meaning": "sedang dalam proses; secara bertahap sedang ...",
     "meaningEn": "be in the process of; be gradually (changing)",
-    "form": "Verb-stem + つつある",
-    "usage": "Written style for change that is underway toward some result. Used with change verbs (増える, 回復する, 変わる), not with simple ongoing actions like 食べる.",
+    "form": "Akar kata kerja (stem) + つつある",
+    "usage": "Menunjukkan perubahan atau proses yang sedang berlangsung secara bertahap. Cenderung formal dan sering digunakan dalam berita, laporan, atau tulisan akademis.",
     "example": "地球の平均気温は、年々上昇しつつある。",
     "exampleReading": "{地球|ちきゅう}の{平均|へいきん}{気温|きおん}は、{年々|ねんねん}{上昇|じょうしょう}しつつある。",
-    "translation": "The earth's average temperature is steadily rising year by year.",
+    "translation": "Lingkungan alam sedang mengalami perubahan besar.",
     "examples": [
       {
         "ja": "地球の平均気温は、年々上昇しつつある。",
         "furigana": "{地球|ちきゅう}の{平均|へいきん}{気温|きおん}は、{年々|ねんねん}{上昇|じょうしょう}しつつある。",
-        "en": "The earth's average temperature is steadily rising year by year."
+        "en": "Lingkungan alam sedang mengalami perubahan besar."
       },
       {
         "ja": "この地域の伝統的な祭りは、若者の減少とともに失われつつある。",
         "furigana": "この{地域|ちいき}の{伝統|でんとう}{的|てき}な{祭|まつ}りは、{若者|わかもの}の{減少|げんしょう}とともに{失|うしな}われつつある。",
-        "en": "This area's traditional festivals are gradually being lost as the young population declines."
+        "en": "Jumlah penduduk di daerah itu secara bertahap menurun."
       }
     ],
     "tags": [
@@ -11635,28 +11635,28 @@
     "reading": "〜っぱなし",
     "romaji": "ppanashi",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: leaving (something) as is; keep (doing) without a break",
+    "meaning": "membiarkan tetap; terus melakukan tanpa jeda",
     "meaningEn": "leaving (something) as is; keep (doing) without a break",
-    "form": "Verb-stem + っぱなし",
-    "usage": "Either something left undone that should have been dealt with (often a complaint), or a state that goes on without a break. Conversational.",
+    "form": "Akar kata kerja (stem) + っぱなし",
+    "usage": "Menunjukkan sesuatu dibiarkan dalam keadaan tertentu atau tindakan dilakukan terus-menerus tanpa dihentikan. Sering mengandung kritik karena sesuatu seharusnya dihentikan atau dibereskan.",
     "example": "部屋の電気をつけっぱなしにして出かけてしまった。",
     "exampleReading": "{部屋|へや}の{電気|でんき}をつけっぱなしにして{出|で}かけてしまった。",
-    "translation": "I went out and left the light on in my room.",
+    "translation": "Dia membiarkan keran air terbuka.",
     "examples": [
       {
         "ja": "部屋の電気をつけっぱなしにして出かけてしまった。",
         "furigana": "{部屋|へや}の{電気|でんき}をつけっぱなしにして{出|で}かけてしまった。",
-        "en": "I went out and left the light on in my room."
+        "en": "Dia membiarkan keran air terbuka."
       },
       {
         "ja": "今日は朝から立ちっぱなしで、足が痛い。",
         "furigana": "{今日|きょう}は{朝|あさ}から{立|た}ちっぱなしで、{足|あし}が{痛|いた}い。",
-        "en": "I've been on my feet since this morning, and my legs hurt."
+        "en": "Jangan biarkan lampu menyala sepanjang malam."
       },
       {
         "ja": "窓を開けっぱなしにしないでください。",
         "furigana": "{窓|まど}を{開|あ}けっぱなしにしないでください。",
-        "en": "Please don't leave the window open."
+        "en": "Saya terus berdiri selama dua jam tanpa duduk."
       }
     ],
     "tags": [
@@ -11671,28 +11671,28 @@
     "reading": "〜ぬく",
     "romaji": "nuku",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: do to the very end; see through; do thoroughly",
+    "meaning": "melakukan sampai tuntas; bertahan hingga akhir; menyelesaikan dengan sepenuhnya",
     "meaningEn": "do to the very end; see through; do thoroughly",
-    "form": "Verb-stem + 抜く",
-    "usage": "Stresses finishing something hard despite difficulty, or doing it to the fullest (考え抜く, 生き抜く).",
+    "form": "Akar kata kerja (stem) + 抜く",
+    "usage": "Menekankan bahwa tindakan dilakukan sampai akhir meskipun sulit atau membutuhkan usaha besar. Sering digunakan untuk ketekunan dan penyelesaian yang menyeluruh.",
     "example": "足を痛めていたが、彼は最後まで走り抜いた。",
     "exampleReading": "{足|あし}を{痛|いた}めていたが、{彼|かれ}は{最後|さいご}まで{走|はし}り{抜|ぬ}いた。",
-    "translation": "Although he had hurt his leg, he ran all the way to the finish.",
+    "translation": "Dia berhasil bertahan dan menyelesaikan perlombaan sampai akhir.",
     "examples": [
       {
         "ja": "足を痛めていたが、彼は最後まで走り抜いた。",
         "furigana": "{足|あし}を{痛|いた}めていたが、{彼|かれ}は{最後|さいご}まで{走|はし}り{抜|ぬ}いた。",
-        "en": "Although he had hurt his leg, he ran all the way to the finish."
+        "en": "Dia berhasil bertahan dan menyelesaikan perlombaan sampai akhir."
       },
       {
         "ja": "悩み抜いた末に出した結論なので、後悔はない。",
         "furigana": "{悩|なや}み{抜|ぬ}いた{末|すえ}に{出|だ}した{結論|けつろん}なので、{後悔|こうかい}はない。",
-        "en": "It's a conclusion I reached after thinking it through thoroughly, so I have no regrets."
+        "en": "Saya membaca seluruh buku itu sampai selesai."
       },
       {
         "ja": "チームは苦しい試合で一点のリードを守り抜いた。",
         "furigana": "チームは{苦|くる}しい{試合|しあい}で{一点|いってん}のリードを{守|まも}り{抜|ぬ}いた。",
-        "en": "The team held on to its one-point lead through a tough game."
+        "en": "Meskipun sulit, kita harus berpikir sampai menemukan solusi."
       }
     ],
     "tags": [
@@ -11706,28 +11706,28 @@
     "reading": "〜うる / 〜えない",
     "romaji": "uru / enai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: can; be possible / cannot; be impossible",
+    "meaning": "dapat; mungkin terjadi / tidak mungkin; tidak dapat terjadi",
     "meaningEn": "can; be possible / cannot; be impossible",
-    "form": "Verb-stem + 得る / Verb-stem + 得ない",
-    "usage": "Logical possibility, not personal skill (not ×泳ぎ得る for 'can swim'). The positive is read うる or える; other forms use え- (えない, えた).",
+    "form": "Akar kata kerja (stem) + 得る（うる・える） / 得ない（えない）",
+    "usage": "Menyatakan kemungkinan atau kemustahilan suatu kejadian. 得る dapat dibaca うる atau える; bentuk negatifnya umumnya dibaca えない. Lebih formal daripada できる.",
     "example": "どんなに注意していても、事故は起こり得る。",
     "exampleReading": "どんなに{注意|ちゅうい}していても、{事故|じこ}は{起|お}こり{得|え}る。",
-    "translation": "No matter how careful you are, accidents can happen.",
+    "translation": "Kesalahan seperti itu bisa saja terjadi.",
     "examples": [
       {
         "ja": "どんなに注意していても、事故は起こり得る。",
         "furigana": "どんなに{注意|ちゅうい}していても、{事故|じこ}は{起|お}こり{得|え}る。",
-        "en": "No matter how careful you are, accidents can happen."
+        "en": "Kesalahan seperti itu bisa saja terjadi."
       },
       {
         "ja": "あの真面目な彼が犯人だなんて、あり得ない。",
         "furigana": "あの{真面目|まじめ}な{彼|かれ}が{犯人|はんにん}だなんて、あり{得|え}ない。",
-        "en": "There's no way someone as serious as him could be the culprit."
+        "en": "Tidak mungkin hasil seperti ini terjadi tanpa alasan."
       },
       {
         "ja": "今回の調査で、これまで知り得なかった事実が明らかになった。",
         "furigana": "{今回|こんかい}の{調査|ちょうさ}で、これまで{知|し}り{得|え}なかった{事実|じじつ}が{明|あき}らかになった。",
-        "en": "This investigation brought to light facts we had been unable to learn until now."
+        "en": "Dalam keadaan tertentu, kecelakaan serupa dapat terjadi."
       }
     ],
     "tags": [
@@ -11741,28 +11741,28 @@
     "reading": "〜がたい",
     "romaji": "gatai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: hard to; almost impossible to (emotionally)",
+    "meaning": "sulit untuk; hampir mustahil dilakukan (secara emosional atau penilaian)",
     "meaningEn": "hard to; almost impossible to (emotionally)",
-    "form": "Verb-stem + がたい",
-    "usage": "Used with verbs of thinking and feeling (信じる, 理解する, 許す, 離れる). Unlike 〜にくい, not for physical difficulty (×この肉は食べがたい).",
+    "form": "Akar kata kerja (stem) + がたい",
+    "usage": "Menunjukkan sesuatu yang sulit diterima, dipercaya, dimaafkan, atau dilakukan secara psikologis. Lebih formal daripada 〜づらい dan sering digunakan dalam tulisan.",
     "example": "あの誠実な人が不正をしたとは、信じがたい。",
     "exampleReading": "あの{誠実|せいじつ}な{人|ひと}が{不正|ふせい}をしたとは、{信|しん}じがたい。",
-    "translation": "It's hard to believe that such an honest person committed fraud.",
+    "translation": "Perkataan itu sulit dipercaya.",
     "examples": [
       {
         "ja": "あの誠実な人が不正をしたとは、信じがたい。",
         "furigana": "あの{誠実|せいじつ}な{人|ひと}が{不正|ふせい}をしたとは、{信|しん}じがたい。",
-        "en": "It's hard to believe that such an honest person committed fraud."
+        "en": "Perkataan itu sulit dipercaya."
       },
       {
         "ja": "彼の失礼な態度は、どうにも許しがたい。",
         "furigana": "{彼|かれ}の{失礼|しつれい}な{態度|たいど}は、どうにも{許|ゆる}しがたい。",
-        "en": "His rude attitude is simply unforgivable."
+        "en": "Saya tidak bisa melupakan kebaikan yang telah dia tunjukkan."
       },
       {
         "ja": "生まれ育った町は、やはり離れがたいものだ。",
         "furigana": "{生|う}まれ{育|そだ}った{町|まち}は、やはり{離|はな}れがたいものだ。",
-        "en": "The town you grew up in is, after all, hard to leave."
+        "en": "Tindakan seperti itu tidak dapat dimaafkan."
       }
     ],
     "tags": [
@@ -11777,28 +11777,28 @@
     "reading": "〜ようがない",
     "romaji": "you ga nai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: there's no way to; cannot possibly (no means available)",
+    "meaning": "tidak ada cara untuk; tidak mungkin melakukan ... karena tidak ada sarana",
     "meaningEn": "there's no way to; cannot possibly (no means available)",
-    "form": "Verb-stem + ようがない / Noun + の + しようがない",
-    "usage": "There's no method at all, even if one wanted to. 〜ようもない is more emphatic. With suru-nouns: 説明のしようがない.",
+    "form": "Akar kata kerja (stem) + ようがない / ようもない",
+    "usage": "Menyatakan bahwa tidak ada metode, sarana, atau jalan untuk melakukan sesuatu. Berbeda dari tidak mampu secara fisik; yang ditekankan adalah tidak adanya cara.",
     "example": "連絡先が分からないので、知らせようがない。",
     "exampleReading": "{連絡|れんらく}{先|さき}が{分|わ}からないので、{知|し}らせようがない。",
-    "translation": "I don't have his contact details, so there's no way to let him know.",
+    "translation": "Karena tidak tahu alamatnya, tidak ada cara untuk menghubunginya.",
     "examples": [
       {
         "ja": "連絡先が分からないので、知らせようがない。",
         "furigana": "{連絡|れんらく}{先|さき}が{分|わ}からないので、{知|し}らせようがない。",
-        "en": "I don't have his contact details, so there's no way to let him know."
+        "en": "Karena tidak tahu alamatnya, tidak ada cara untuk menghubunginya."
       },
       {
         "ja": "これだけ証拠がそろっていては、言い訳のしようがない。",
         "furigana": "これだけ{証拠|しょうこ}がそろっていては、{言|い}い{訳|わけ}のしようがない。",
-        "en": "With this much evidence, there's no way to make excuses."
+        "en": "Data sudah hilang, jadi tidak ada cara untuk memulihkannya."
       },
       {
         "ja": "壊れた部品がもう生産されていないので、直しようがない。",
         "furigana": "{壊|こわ}れた{部品|ぶひん}がもう{生産|せいさん}されていないので、{直|なお}しようがない。",
-        "en": "The broken part is no longer made, so there's no way to fix it."
+        "en": "Tanpa informasi tambahan, kita tidak bisa memastikan penyebabnya."
       }
     ],
     "tags": [
@@ -11813,23 +11813,23 @@
     "reading": "〜ようでは",
     "romaji": "you de wa",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: if (you are like this / keep doing this), (it's no good)",
+    "meaning": "jika sampai ...; kalau keadaannya seperti itu ...",
     "meaningEn": "if (you are like this / keep doing this), (it's no good)",
-    "form": "Verb-plain + ようでは",
-    "usage": "Criticizes an undesirable state and predicts a bad outcome; the main clause is negative (〜ない, 困る, だめだ).",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + ようでは",
+    "usage": "Menunjukkan bahwa suatu keadaan atau kebiasaan akan menimbulkan akibat buruk jika terus berlangsung. Biasanya diikuti penilaian negatif atau peringatan.",
     "example": "こんな簡単なミスをするようでは、大きな仕事は任せられない。",
     "exampleReading": "こんな{簡単|かんたん}なミスをするようでは、{大|おお}きな{仕事|しごと}は{任|まか}せられない。",
-    "translation": "If you make simple mistakes like this, we can't trust you with big jobs.",
+    "translation": "Kalau terus bekerja seperti ini, kesehatanmu akan terganggu.",
     "examples": [
       {
         "ja": "こんな簡単なミスをするようでは、大きな仕事は任せられない。",
         "furigana": "こんな{簡単|かんたん}なミスをするようでは、{大|おお}きな{仕事|しごと}は{任|まか}せられない。",
-        "en": "If you make simple mistakes like this, we can't trust you with big jobs."
+        "en": "Kalau terus bekerja seperti ini, kesehatanmu akan terganggu."
       },
       {
         "ja": "毎朝遅刻しているようでは、信頼を得られないよ。",
         "furigana": "{毎朝|まいあさ}{遅刻|ちこく}しているようでは、{信頼|しんらい}を{得|え}られないよ。",
-        "en": "If you're late every morning, you won't earn anyone's trust."
+        "en": "Jika tidak bisa mengatur waktu, pekerjaan tidak akan selesai."
       }
     ],
     "tags": [
@@ -11843,28 +11843,28 @@
     "reading": "〜てならない",
     "romaji": "te naranai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: can't help (feeling); feel terribly; extremely",
+    "meaning": "sangat merasa; tidak bisa menahan perasaan; terasa amat ...",
     "meaningEn": "can't help (feeling); feel terribly; extremely",
-    "form": "Verb-te + ならない / i-Adj-ku + てならない / na-Adj + でならない",
-    "usage": "For feelings or impressions that arise on their own (気がする, 思われる, 心配だ, 残念だ). More formal and written than 〜てたまらない / 〜てしょうがない.",
+    "form": "Kata kerja bentuk て / kata sifat-i + くて / kata sifat-na + で + ならない",
+    "usage": "Menyatakan perasaan yang muncul secara alami dan sulit dikendalikan, seperti rasa khawatir, penasaran, atau rindu. Mirip dengan 〜てしかたがない.",
     "example": "故郷の母のことが心配でならない。",
     "exampleReading": "{故郷|こきょう}の{母|はは}のことが{心配|しんぱい}でならない。",
-    "translation": "I can't stop worrying about my mother back home.",
+    "translation": "Saya sangat khawatir karena belum menerima kabar darinya.",
     "examples": [
       {
         "ja": "故郷の母のことが心配でならない。",
         "furigana": "{故郷|こきょう}の{母|はは}のことが{心配|しんぱい}でならない。",
-        "en": "I can't stop worrying about my mother back home."
+        "en": "Saya sangat khawatir karena belum menerima kabar darinya."
       },
       {
         "ja": "あのとき本当のことを言わなかったのが、悔やまれてならない。",
         "furigana": "あのとき{本当|ほんとう}のことを{言|い}わなかったのが、{悔|く}やまれてならない。",
-        "en": "I bitterly regret not telling the truth back then."
+        "en": "Saya penasaran sekali dengan hasil ujian."
       },
       {
         "ja": "この計画には何か裏があるような気がしてならない。",
         "furigana": "この{計画|けいかく}には{何|なに}か{裏|うら}があるような{気|き}がしてならない。",
-        "en": "I can't shake the feeling that there's something behind this plan."
+        "en": "Saya sangat merindukan kampung halaman."
       }
     ],
     "tags": [
@@ -11878,23 +11878,23 @@
     "reading": "〜てこそ",
     "romaji": "te koso",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: only by (doing); only when",
+    "meaning": "justru dengan melakukan; hanya jika ... maka ...",
     "meaningEn": "only by (doing); only when",
-    "form": "Verb-te + こそ",
-    "usage": "Stresses that A is the essential condition for the real value or result in B. 〜てはじめて (N3) is more neutral, focusing on timing.",
+    "form": "Kata kerja bentuk て + こそ",
+    "usage": "Menekankan bahwa suatu hasil atau makna baru dapat tercapai melalui tindakan atau pengalaman tertentu. Menyatakan syarat yang sangat penting.",
     "example": "自分で経験してこそ、本当の意味で理解できるのだ。",
     "exampleReading": "{自分|じぶん}で{経験|けいけん}してこそ、{本当|ほんとう}の{意味|いみ}で{理解|りかい}できるのだ。",
-    "translation": "Only by experiencing it yourself can you truly understand it.",
+    "translation": "Justru dengan mencoba sendiri, kita baru bisa memahami kesulitannya.",
     "examples": [
       {
         "ja": "自分で経験してこそ、本当の意味で理解できるのだ。",
         "furigana": "{自分|じぶん}で{経験|けいけん}してこそ、{本当|ほんとう}の{意味|いみ}で{理解|りかい}できるのだ。",
-        "en": "Only by experiencing it yourself can you truly understand it."
+        "en": "Justru dengan mencoba sendiri, kita baru bisa memahami kesulitannya."
       },
       {
         "ja": "お互いに協力し合ってこそ、チームは強くなる。",
         "furigana": "お{互|たが}いに{協力|きょうりょく}し{合|あ}ってこそ、チームは{強|つよ}くなる。",
-        "en": "A team only becomes strong when its members work together."
+        "en": "Setelah mengalami kegagalan, barulah kita memahami arti keberhasilan."
       }
     ],
     "tags": [
@@ -11908,23 +11908,23 @@
     "reading": "〜てからでないと",
     "romaji": "te kara de nai to",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: not until (after doing); only after",
+    "meaning": "tidak sampai ... terlebih dahulu; hanya setelah ... baru ...",
     "meaningEn": "not until (after doing); only after",
-    "form": "Verb-te + からでないと / Verb-te + からでなければ",
-    "usage": "The main clause is negative or expresses difficulty: B can't happen unless A is done first.",
+    "form": "Kata kerja bentuk て + からでないと / からでなければ",
+    "usage": "Menunjukkan bahwa suatu tindakan atau kondisi harus diselesaikan lebih dahulu sebelum tindakan berikutnya dapat dilakukan. Sering diikuti bentuk negatif seperti できない atau 分からない.",
     "example": "実物を見てからでないと、買うかどうか決められない。",
     "exampleReading": "{実物|じつぶつ}を{見|み}てからでないと、{買|か}うかどうか{決|き}められない。",
-    "translation": "I can't decide whether to buy it until I've seen the real thing.",
+    "translation": "Kita tidak bisa memutuskan sebelum mendengar pendapat semua orang.",
     "examples": [
       {
         "ja": "実物を見てからでないと、買うかどうか決められない。",
         "furigana": "{実物|じつぶつ}を{見|み}てからでないと、{買|か}うかどうか{決|き}められない。",
-        "en": "I can't decide whether to buy it until I've seen the real thing."
+        "en": "Kita tidak bisa memutuskan sebelum mendengar pendapat semua orang."
       },
       {
         "ja": "この薬は、医師に相談してからでなければ服用しないでください。",
         "furigana": "この{薬|くすり}は、{医師|いし}に{相談|そうだん}してからでなければ{服用|ふくよう}しないでください。",
-        "en": "Please do not take this medicine until you have consulted a doctor."
+        "en": "Kamu tidak akan memahami pekerjaan ini sebelum mencobanya sendiri."
       }
     ],
     "tags": [
@@ -11938,28 +11938,28 @@
     "reading": "〜ていらい",
     "romaji": "te irai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: ever since",
+    "meaning": "sejak; semenjak (suatu peristiwa terjadi)",
     "meaningEn": "ever since",
-    "form": "Verb-te + 以来 / Noun + 以来",
-    "usage": "The main clause is a state or habit continuing from that past point up to now, not a single later event. More formal than 〜てから.",
+    "form": "Kata kerja bentuk て + 以来",
+    "usage": "Menunjukkan keadaan yang terus berlangsung sejak suatu peristiwa di masa lalu hingga sekarang. Umumnya digunakan untuk perubahan atau kebiasaan yang masih berlanjut.",
     "example": "大学を卒業して以来、彼とは一度も会っていない。",
     "exampleReading": "{大学|だいがく}を{卒業|そつぎょう}して{以来|いらい}、{彼|かれ}とは{一|いち}{度|ど}も{会|あ}っていない。",
-    "translation": "I haven't seen him once since we graduated from university.",
+    "translation": "Sejak datang ke Jepang, saya belum pernah bertemu keluarga.",
     "examples": [
       {
         "ja": "大学を卒業して以来、彼とは一度も会っていない。",
         "furigana": "{大学|だいがく}を{卒業|そつぎょう}して{以来|いらい}、{彼|かれ}とは{一|いち}{度|ど}も{会|あ}っていない。",
-        "en": "I haven't seen him once since we graduated from university."
+        "en": "Sejak datang ke Jepang, saya belum pernah bertemu keluarga."
       },
       {
         "ja": "この町に越してきて以来、毎朝川沿いを散歩するのが日課になっている。",
         "furigana": "この{町|まち}に{越|こ}してきて{以来|いらい}、{毎朝|まいあさ}{川|かわ}{沿|ぞ}いを{散歩|さんぽ}するのが{日課|にっか}になっている。",
-        "en": "Ever since I moved to this town, a morning walk along the river has been part of my routine."
+        "en": "Sejak mulai bekerja di sini, kemampuan saya meningkat."
       },
       {
         "ja": "創業以来、この店は同じ味を守り続けている。",
         "furigana": "{創業|そうぎょう}{以来|いらい}、この{店|みせ}は{同|おな}じ{味|あじ}を{守|まも}り{続|つづ}けている。",
-        "en": "Since its founding, this shop has kept the same flavor."
+        "en": "Sejak pindah rumah, saya menjadi lebih dekat dengan kantor."
       }
     ],
     "tags": [
@@ -11972,28 +11972,28 @@
     "reading": "〜にすぎない",
     "romaji": "ni suginai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: merely; nothing more than; only",
+    "meaning": "hanya; tidak lebih dari; semata-mata",
     "meaningEn": "merely; nothing more than; only",
-    "form": "Verb-plain / Noun + に過ぎない",
-    "usage": "Downplays something as small or unimportant. Often with ただ or 単なる.",
+    "form": "Nomina / kata kerja bentuk biasa + に過ぎない",
+    "usage": "Mengecilkan atau membatasi nilai suatu hal dengan menyatakan bahwa itu tidak lebih dari sesuatu. Sering digunakan dalam tulisan formal.",
     "example": "それは単なるうわさに過ぎない。",
     "exampleReading": "それは{単|たん}なるうわさに{過|す}ぎない。",
-    "translation": "That's nothing more than a rumor.",
+    "translation": "Itu hanya pendapat pribadi saya.",
     "examples": [
       {
         "ja": "それは単なるうわさに過ぎない。",
         "furigana": "それは{単|たん}なるうわさに{過|す}ぎない。",
-        "en": "That's nothing more than a rumor."
+        "en": "Itu hanya pendapat pribadi saya."
       },
       {
         "ja": "私は自分の仕事をしたに過ぎません。",
         "furigana": "{私|わたし}は{自分|じぶん}の{仕事|しごと}をしたに{過|す}ぎません。",
-        "en": "I was merely doing my job."
+        "en": "Keberhasilan ini tidak lebih dari hasil kerja sama seluruh tim."
       },
       {
         "ja": "今回明らかになった問題は、氷山の一角に過ぎない。",
         "furigana": "{今回|こんかい}{明|あき}らかになった{問題|もんだい}は、{氷山|ひょうざん}の{一角|いっかく}に{過|す}ぎない。",
-        "en": "The problem that has come to light this time is merely the tip of the iceberg."
+        "en": "Angka tersebut hanya perkiraan awal."
       }
     ],
     "tags": [
@@ -12008,28 +12008,28 @@
     "reading": "〜にかぎる",
     "romaji": "ni kagiru",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: nothing beats; the best thing is",
+    "meaning": "tidak ada yang mengalahkan; yang terbaik adalah; paling baik ...",
     "meaningEn": "nothing beats; the best thing is",
-    "form": "Verb-dict / Verb-nai / Noun + に限る",
-    "usage": "The speaker's personal conviction that something is the best choice; conversational. For a more general 'it's best to', use 〜に越したことはない.",
+    "form": "Nomina + に限る / kata kerja bentuk kamus + に限る",
+    "usage": "Digunakan untuk menyatakan pilihan terbaik menurut pembicara. Sering digunakan untuk makanan, cara mengatasi keadaan, atau kebiasaan yang dianggap paling nyaman.",
     "example": "疲れたときは、早く寝るに限る。",
     "exampleReading": "{疲|つか}れたときは、{早|はや}く{寝|ね}るに{限|かぎ}る。",
-    "translation": "When you're tired, there's nothing better than going to bed early.",
+    "translation": "Pada hari panas, tidak ada yang lebih nikmat daripada minum bir dingin.",
     "examples": [
       {
         "ja": "疲れたときは、早く寝るに限る。",
         "furigana": "{疲|つか}れたときは、{早|はや}く{寝|ね}るに{限|かぎ}る。",
-        "en": "When you're tired, there's nothing better than going to bed early."
+        "en": "Pada hari panas, tidak ada yang lebih nikmat daripada minum bir dingin."
       },
       {
         "ja": "夏の暑い日は、冷たいビールに限る。",
         "furigana": "{夏|なつ}の{暑|あつ}い{日|ひ}は、{冷|つめ}たいビールに{限|かぎ}る。",
-        "en": "On a hot summer day, nothing beats a cold beer."
+        "en": "Kalau sedang lelah, tidur lebih awal adalah yang terbaik."
       },
       {
         "ja": "面倒なことには関わらないに限る。",
         "furigana": "{面倒|めんどう}なことには{関|かか}わらないに{限|かぎ}る。",
-        "en": "It's best to stay out of troublesome matters."
+        "en": "Untuk kesehatan, olahraga teratur adalah yang paling baik."
       }
     ],
     "tags": [
@@ -12043,23 +12043,23 @@
     "reading": "〜にかぎらず",
     "romaji": "ni kagirazu",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: not only; not limited to",
+    "meaning": "tidak terbatas pada; bukan hanya; tidak hanya ...",
     "meaningEn": "not only; not limited to",
-    "form": "Noun + に限らず",
-    "usage": "Widens the scope beyond A; the second part usually has も. Close to 〜だけでなく but a bit more formal.",
+    "form": "Nomina + に限らず",
+    "usage": "Menunjukkan bahwa suatu hal berlaku bukan hanya untuk kelompok atau keadaan yang disebutkan, tetapi juga untuk hal lainnya.",
     "example": "この遊園地は、子どもに限らず大人にも人気がある。",
     "exampleReading": "この{遊園|ゆうえん}{地|ち}は、{子|こ}どもに{限|かぎ}らず{大人|おとな}にも{人気|にんき}がある。",
-    "translation": "This amusement park is popular not only with children but with adults as well.",
+    "translation": "Masalah ini tidak hanya terjadi di Jepang.",
     "examples": [
       {
         "ja": "この遊園地は、子どもに限らず大人にも人気がある。",
         "furigana": "この{遊園|ゆうえん}{地|ち}は、{子|こ}どもに{限|かぎ}らず{大人|おとな}にも{人気|にんき}がある。",
-        "en": "This amusement park is popular not only with children but with adults as well."
+        "en": "Masalah ini tidak hanya terjadi di Jepang."
       },
       {
         "ja": "日本に限らず、多くの先進国が少子化の問題を抱えている。",
         "furigana": "{日本|にほん}に{限|かぎ}らず、{多|おお}くの{先進|せんしん}{国|こく}が{少子化|しょうしか}の{問題|もんだい}を{抱|かか}えている。",
-        "en": "Not just Japan but many developed countries face a falling birthrate."
+        "en": "Acara ini dapat diikuti bukan hanya oleh mahasiswa, tetapi juga masyarakat umum."
       }
     ],
     "tags": [
