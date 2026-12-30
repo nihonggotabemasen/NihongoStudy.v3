@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - 'app.js'
+      - 'study-tools.js'
       - 'index.html'
       - 'styles.css'
       - 'manifest.json'
@@ -38,7 +39,7 @@ jobs:
       - name: Prepare offline web app
         run: |
           mkdir -p www
-          cp index.html app.js styles.css manifest.json sw.js n1.json n2.json n3.json n4.json n5.json translations-id.json kanji.json grammar.json onomatope.json www/
+          cp index.html app.js study-tools.js styles.css manifest.json sw.js n1.json n2.json n3.json n4.json n5.json translations-id.json kanji.json grammar.json onomatope.json www/
       - name: Install Capacitor
         run: npm install
       - name: Generate Android project
