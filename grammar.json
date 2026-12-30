@@ -2238,7 +2238,7 @@
       {
         "ja": "旅行は来月にしましょう。",
         "furigana": "{旅行|りょこう}は{来月|らいげつ}にしましょう。",
-        "en": "Mari kita tetapkan perjalanan untuk bulan depan."
+        "en": "Mari kita jadwalkan perjalanan untuk bulan depan."
       }
     ],
     "tags": [
@@ -2397,12 +2397,12 @@
     "usage": "Bernuansa netral. Bandingkan dengan しか〜ない (materi N4), yang lebih menekankan bahwa jumlahnya sedikit atau terbatas.",
     "example": "財布に100円だけあります。",
     "exampleReading": "{財布|さいふ}に100{円|えん}だけあります。",
-    "translation": "Uang di dompet saya hanya 100 yen.",
+    "translation": "Di dompet saya hanya ada 100 yen.",
     "examples": [
       {
         "ja": "財布に100円だけあります。",
         "furigana": "{財布|さいふ}に100{円|えん}だけあります。",
-        "en": "Uang di dompet saya hanya 100 yen."
+        "en": "Di dompet saya hanya ada 100 yen."
       },
       {
         "ja": "朝はコーヒーだけ飲みます。",
@@ -2544,7 +2544,7 @@
       {
         "ja": "だれか来ましたよ。",
         "furigana": "だれか{来|き}ましたよ。",
-        "en": "Ada seseorang di sini."
+        "en": "Ada seseorang yang datang, lho."
       },
       {
         "ja": "夏休みにどこかへ行きましたか。",
@@ -2824,7 +2824,7 @@
       {
         "ja": "友達から旅行のおみやげをもらった。",
         "furigana": "{友達|ともだち}から{旅行|りょこう}のおみやげをもらった。",
-        "en": "Saya menerima oleh-oleh dari perjalanan teman saya."
+        "en": "Saya menerima oleh-oleh perjalanan dari seorang teman."
       }
     ],
     "tags": [
@@ -3226,12 +3226,12 @@
     "usage": "間 menunjukkan bahwa suatu tindakan berlangsung sepanjang periode tersebut. 間に menunjukkan bahwa tindakan terjadi pada suatu waktu di dalam periode itu.",
     "example": "夏休みの間、祖父の家にいました。",
     "exampleReading": "{夏休|なつやす}みの{間|あいだ}、{祖父|そふ}の{家|いえ}にいました。",
-    "translation": "Saya menginap di rumah kakek selama liburan musim panas.",
+    "translation": "Saya berada di rumah kakek selama liburan musim panas.",
     "examples": [
       {
         "ja": "夏休みの間、祖父の家にいました。",
         "furigana": "{夏休|なつやす}みの{間|あいだ}、{祖父|そふ}の{家|いえ}にいました。",
-        "en": "Saya menginap di rumah kakek selama liburan musim panas."
+        "en": "Saya berada di rumah kakek selama liburan musim panas."
       },
       {
         "ja": "母が寝ている間に、部屋を掃除した。",
@@ -3658,7 +3658,7 @@
       {
         "ja": "友達の結婚式で、私がスピーチをすることになりました。",
         "furigana": "{友達|ともだち}の{結婚式|けっこんしき}で、{私|わたし}がスピーチをすることになりました。",
-        "en": "Ternyata saya akan menyampaikan pidato di pernikahan teman."
+        "en": "Saya mendapat tugas untuk menyampaikan pidato di pernikahan teman."
       }
     ],
     "tags": [
@@ -3899,7 +3899,7 @@
       {
         "ja": "明日は早く起きて、公園を走ろうと思う。",
         "furigana": "{明日|あした}は{早|はや}く{起|お}きて、{公園|こうえん}を{走|はし}ろうと{思|おも}う。",
-        "en": "Sepertinya besok saya akan bangun pagi dan lari di taman."
+        "en": "Besok saya berniat bangun pagi dan berlari di taman."
       },
       {
         "ja": "新しいパソコンを買おうと思ったけど、やめました。",
@@ -4337,12 +4337,12 @@
     "usage": "Digunakan untuk menyebutkan beberapa alasan atau poin. Jika hanya satu し yang disebutkan, biasanya menyiratkan masih ada alasan lain.",
     "example": "この部屋は広いし、駅から近いし、とても気に入っています。",
     "exampleReading": "この{部屋|へや}は{広|ひろ}いし、{駅|えき}から{近|ちか}いし、とても{気|き}に{入|い}っています。",
-    "translation": "Apartemen ini luas dan dekat stasiun, jadi saya sangat menyukainya.",
+    "translation": "Ruangan ini luas dan dekat stasiun, jadi saya sangat menyukainya.",
     "examples": [
       {
         "ja": "この部屋は広いし、駅から近いし、とても気に入っています。",
         "furigana": "この{部屋|へや}は{広|ひろ}いし、{駅|えき}から{近|ちか}いし、とても{気|き}に{入|い}っています。",
-        "en": "Apartemen ini luas dan dekat stasiun, jadi saya sangat menyukainya."
+        "en": "Ruangan ini luas dan dekat stasiun, jadi saya sangat menyukainya."
       },
       {
         "ja": "今日は雨だし、疲れているし、どこにも行きたくない。",
@@ -4625,7 +4625,7 @@
       {
         "ja": "祖母は孫に会えなくて寂しがっている。",
         "furigana": "{祖母|そぼ}は{孫|まご}に{会|あ}えなくて{寂|さび}しがっている。",
-        "en": "Nenek saya kesepian karena tidak bisa bertemu cucu-cucunya."
+        "en": "Nenek merasa kesepian karena tidak bisa bertemu cucunya."
       },
       {
         "ja": "息子は新しい自転車をほしがっている。",
@@ -4700,7 +4700,7 @@
       {
         "ja": "この問題は子どもには難しいだろうと思います。",
         "furigana": "この{問題|もんだい}は{子|こ}どもには{難|むずか}しいだろうと{思|おも}います。",
-        "en": "Saya rasa soal ini terlalu sulit untuk anak-anak."
+        "en": "Saya rasa soal ini mungkin sulit bagi anak-anak."
       }
     ],
     "tags": [
@@ -4838,7 +4838,7 @@
       {
         "ja": "そのレストランがおいしいかどうか、友達に聞いてみよう。",
         "furigana": "そのレストランがおいしいかどうか、{友達|ともだち}に{聞|き}いてみよう。",
-        "en": "Saya akan bertanya kepada teman apakah restoran itu bagus."
+        "en": "Saya akan bertanya kepada teman apakah restoran itu enak atau tidak."
       }
     ],
     "tags": [
@@ -4970,7 +4970,7 @@
       {
         "ja": "このことは、あなたにしか話していません。",
         "furigana": "このことは、あなたにしか{話|はな}していません。",
-        "en": "Saya belum menceritakan hal ini kepada siapa pun selain kamu."
+        "en": "Saya hanya menceritakan hal ini kepadamu."
       },
       {
         "ja": "朝はコーヒーしか飲みません。",
@@ -5408,12 +5408,12 @@
     "usage": "Alternatif sehari-hari dari なければならない. なくちゃ berasal dari なくては; bentuk なきゃ (dari なければ) juga sangat umum dalam percakapan.",
     "example": "明日は早いから、もう寝ないといけない。",
     "exampleReading": "{明日|あした}は{早|はや}いから、もう{寝|ね}ないといけない。",
-    "translation": "Besok saya harus berangkat pagi, jadi sekarang harus tidur.",
+    "translation": "Besok saya harus bangun pagi, jadi sekarang saya harus tidur.",
     "examples": [
       {
         "ja": "明日は早いから、もう寝ないといけない。",
         "furigana": "{明日|あした}は{早|はや}いから、もう{寝|ね}ないといけない。",
-        "en": "Besok saya harus berangkat pagi, jadi sekarang harus tidur."
+        "en": "Besok saya harus bangun pagi, jadi sekarang saya harus tidur."
       },
       {
         "ja": "あ、もうこんな時間！帰らなくちゃ。",
@@ -5478,17 +5478,17 @@
     "usage": "Digunakan untuk meninggikan tindakan orang yang dihormati, seperti pelanggan, guru, dan atasan. Jangan gunakan bentuk hormat untuk tindakan diri sendiri.",
     "example": "社長は何時ごろいらっしゃいますか。",
     "exampleReading": "{社長|しゃちょう}は{何|なん}{時|じ}ごろいらっしゃいますか。",
-    "translation": "Kira-kira pukul berapa presiden direktur akan tiba di perusahaan?",
+    "translation": "Kira-kira pukul berapa direktur perusahaan akan datang?",
     "examples": [
       {
         "ja": "社長は何時ごろいらっしゃいますか。",
         "furigana": "{社長|しゃちょう}は{何|なん}{時|じ}ごろいらっしゃいますか。",
-        "en": "Kira-kira pukul berapa presiden direktur akan tiba di perusahaan?"
+        "en": "Kira-kira pukul berapa direktur perusahaan akan datang?"
       },
       {
         "ja": "先生、どうぞ召し上がってください。",
         "furigana": "{先生|せんせい}、どうぞ{召|め}し{上|あ}がってください。",
-        "en": "Silakan menikmati hidangannya, Sensei."
+        "en": "Silakan makan."
       },
       {
         "ja": "部長は会議でそうおっしゃいました。",
@@ -5631,7 +5631,7 @@
       {
         "ja": "はい、山田商店でございます。",
         "furigana": "はい、{山田|やまだ}{商店|しょうてん}でございます。",
-        "en": "Halo, Anda menghubungi Yamada Shoten."
+        "en": "Halo, ini Yamada Shoten."
       }
     ],
     "tags": [
@@ -5700,7 +5700,7 @@
       {
         "ja": "かぎをかけるのを忘れました。",
         "furigana": "かぎをかけるのを{忘|わす}れました。",
-        "en": "Saya lupa mengunci pintu."
+        "en": "Saya lupa mengunci pintu itu."
       }
     ],
     "tags": [
