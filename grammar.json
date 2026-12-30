@@ -6958,22 +6958,22 @@
     "usage": "Memiliki arti sama dengan 〜だけでなく, tetapi sedikit lebih formal. Bagian kedua biasanya mengandung も atau まで.",
     "example": "この映画は子どもばかりでなく、大人も楽しめる。",
     "exampleReading": "この{映画|えいが}は{子|こ}どもばかりでなく、{大人|おとな}も{楽|たの}しめる。",
-    "translation": "Film ini dapat dinikmati tidak hanya oleh anak-anak, tetapi juga oleh orang dewasa.",
+    "translation": "Film ini tidak hanya dapat dinikmati oleh anak-anak, tetapi juga oleh orang dewasa.",
     "examples": [
       {
         "ja": "この映画は子どもばかりでなく、大人も楽しめる。",
         "furigana": "この{映画|えいが}は{子|こ}どもばかりでなく、{大人|おとな}も{楽|たの}しめる。",
-        "en": "Film ini dapat dinikmati tidak hanya oleh anak-anak, tetapi juga oleh orang dewasa."
+        "en": "Film ini tidak hanya dapat dinikmati oleh anak-anak, tetapi juga oleh orang dewasa."
       },
       {
         "ja": "新しいスマホは画面が大きいばかりでなく、電池も長持ちする。",
         "furigana": "{新|あたら}しいスマホは{画面|がめん}が{大|おお}きいばかりでなく、{電池|でんち}も{長持|ながも}ちする。",
-        "en": "Pascagempa, bukan hanya air tetapi listrik juga terputus."
+        "en": "Smartphone baru ini tidak hanya memiliki layar besar, tetapi baterainya juga tahan lama."
       },
       {
         "ja": "運動は体にいいばかりでなく、ストレスを減らす効果もある。",
         "furigana": "{運動|うんどう}は{体|からだ}にいいばかりでなく、ストレスを{減|へ}らす{効果|こうか}もある。",
-        "en": "Dia tidak hanya bernyanyi dengan baik, tetapi juga menulis lagunya sendiri."
+        "en": "Olahraga tidak hanya baik untuk tubuh, tetapi juga memiliki efek mengurangi stres."
       }
     ],
     "tags": [
@@ -10945,22 +10945,22 @@
     "usage": "Menekankan bahwa alasan yang disebutkan merupakan faktor utama atau alasan khusus terjadinya sesuatu. Lebih kuat daripada から biasa.",
     "example": "君のことを思っているからこそ、厳しいことを言うんだ。",
     "exampleReading": "{君|きみ}のことを{思|おも}っているからこそ、{厳|きび}しいことを{言|い}うんだ。",
-    "translation": "Justru karena sulit, pengalaman ini menjadi berharga.",
+    "translation": "Justru karena saya peduli kepadamu, saya mengatakan hal-hal yang keras.",
     "examples": [
       {
         "ja": "君のことを思っているからこそ、厳しいことを言うんだ。",
         "furigana": "{君|きみ}のことを{思|おも}っているからこそ、{厳|きび}しいことを{言|い}うんだ。",
-        "en": "Justru karena sulit, pengalaman ini menjadi berharga."
+        "en": "Justru karena saya peduli kepadamu, saya mengatakan hal-hal yang keras."
       },
       {
         "ja": "苦しい時期があったからこそ、今の成功があるのだと思う。",
         "furigana": "{苦|くる}しい{時期|じき}があったからこそ、{今|いま}の{成功|せいこう}があるのだと{思|おも}う。",
-        "en": "Saya bisa bertahan karena dukungan keluarga."
+        "en": "Saya rasa justru karena pernah melewati masa sulit, kita bisa meraih kesuksesan sekarang."
       },
       {
         "ja": "小さな会社だからこそできるサービスもある。",
         "furigana": "{小|ちい}さな{会社|かいしゃ}だからこそできるサービスもある。",
-        "en": "Justru karena saling percaya, kita dapat bekerja sama."
+        "en": "Justru karena merupakan perusahaan kecil, ada layanan yang hanya bisa ditawarkannya."
       }
     ],
     "tags": [
@@ -16573,22 +16573,22 @@
     "usage": "Menekankan bahwa alasan yang disebutkan merupakan penyebab utama suatu hasil. Lebih kuat daripada からこそ dan cenderung formal.",
     "example": "君の将来を思えばこそ、厳しいことを言うのだ。",
     "exampleReading": "{君|きみ}の{将来|しょうらい}を{思|おも}えばこそ、{厳|きび}しいことを{言|い}うのだ。",
-    "translation": "Justru karena saling percaya, kita dapat bekerja sama.",
+    "translation": "Justru karena memikirkan masa depanmu, saya mengatakan hal-hal yang keras.",
     "examples": [
       {
         "ja": "君の将来を思えばこそ、厳しいことを言うのだ。",
         "furigana": "{君|きみ}の{将来|しょうらい}を{思|おも}えばこそ、{厳|きび}しいことを{言|い}うのだ。",
-        "en": "Justru karena saling percaya, kita dapat bekerja sama."
+        "en": "Justru karena memikirkan masa depanmu, saya mengatakan hal-hal yang keras."
       },
       {
         "ja": "健康であればこそ、好きな仕事にも打ち込める。",
         "furigana": "{健康|けんこう}であればこそ、{好|す}きな{仕事|しごと}にも{打|う}ち{込|こ}める。",
-        "en": "Karena pernah gagal, saya menjadi lebih kuat."
+        "en": "Justru karena sehat, kita bisa menekuni pekerjaan yang kita sukai."
       },
       {
         "ja": "信頼していればこそ、この大役を彼女に任せたのです。",
         "furigana": "{信頼|しんらい}していればこそ、この{大役|たいやく}を{彼女|かのじょ}に{任|まか}せたのです。",
-        "en": "Justru karena sulit, pengalaman ini sangat berharga."
+        "en": "Justru karena saya mempercayainya, saya mempercayakan tugas besar ini kepadanya."
       }
     ],
     "tags": [
