@@ -1,0 +1,690 @@
+{
+  "schema_version": 1,
+  "target_total": 11000,
+  "categories": [
+    {
+      "id": "office",
+      "name_id": "Kantor dan Lingkungan Kerja",
+      "name_ja": "オフィス・職場",
+      "icon": "briefcase",
+      "target": 1000
+    },
+    {
+      "id": "site",
+      "name_id": "Lapangan dan Pekerjaan Operasional",
+      "name_ja": "現場・作業",
+      "icon": "hard-hat",
+      "target": 1000
+    },
+    {
+      "id": "construction",
+      "name_id": "Konstruksi dan Bangunan",
+      "name_ja": "建設・建築",
+      "icon": "building",
+      "target": 1000
+    },
+    {
+      "id": "electrical",
+      "name_id": "Listrik dan Kelistrikan",
+      "name_ja": "電気・電気設備",
+      "icon": "zap",
+      "target": 1000
+    },
+    {
+      "id": "professional",
+      "name_id": "Pekerjaan dan Aktivitas Profesional",
+      "name_ja": "仕事・業務",
+      "icon": "clipboard",
+      "target": 1000
+    },
+    {
+      "id": "admin",
+      "name_id": "Administrasi dan Dokumen",
+      "name_ja": "事務・書類",
+      "icon": "files",
+      "target": 1000
+    },
+    {
+      "id": "mechanical",
+      "name_id": "Teknik Mesin dan Peralatan",
+      "name_ja": "機械・設備",
+      "icon": "settings",
+      "target": 1000
+    },
+    {
+      "id": "trade",
+      "name_id": "Ekspor-Impor dan Kepabeanan",
+      "name_ja": "貿易・通関",
+      "icon": "ship",
+      "target": 1000
+    },
+    {
+      "id": "meeting",
+      "name_id": "Rapat dan Komunikasi Bisnis",
+      "name_ja": "会議・ビジネス会話",
+      "icon": "users",
+      "target": 1000
+    },
+    {
+      "id": "safety",
+      "name_id": "Keselamatan dan Kesehatan Kerja (K3)",
+      "name_ja": "安全衛生",
+      "icon": "shield-check",
+      "target": 1000
+    },
+    {
+      "id": "logistics",
+      "name_id": "Gudang, Logistik, Produksi dan Keuangan",
+      "name_ja": "倉庫・物流・生産・経理",
+      "icon": "package",
+      "target": 1000
+    }
+  ],
+  "entries": [
+    {
+      "id": "work-0001",
+      "kanji": "職場",
+      "reading": "しょくば",
+      "meaning_id": "tempat kerja",
+      "category_id": "office",
+      "example_jp": "職場のルールを確認してください。",
+      "example_reading": "しょくばのるーるをかくにんしてください。",
+      "example_id": "Harap periksa peraturan tempat kerja.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0002",
+      "kanji": "事務所",
+      "reading": "じむしょ",
+      "meaning_id": "kantor; ruang administrasi",
+      "category_id": "office",
+      "example_jp": "事務所で担当者に会いました。",
+      "example_reading": "じむしょでたんとうしゃにあいました。",
+      "example_id": "Saya bertemu penanggung jawab di kantor.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0003",
+      "kanji": "会議室",
+      "reading": "かいぎしつ",
+      "meaning_id": "ruang rapat",
+      "category_id": "office",
+      "example_jp": "会議室を予約しておきます。",
+      "example_reading": "かいぎしつをよやくしておきます。",
+      "example_id": "Saya akan memesan ruang rapat terlebih dahulu.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0004",
+      "kanji": "社員",
+      "reading": "しゃいん",
+      "meaning_id": "karyawan perusahaan",
+      "category_id": "office",
+      "example_jp": "社員証を毎日携帯してください。",
+      "example_reading": "しゃいんしょうをまいにちけいたいしてください。",
+      "example_id": "Harap selalu membawa kartu identitas karyawan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0005",
+      "kanji": "勤務時間",
+      "reading": "きんむじかん",
+      "meaning_id": "jam kerja",
+      "category_id": "office",
+      "example_jp": "勤務時間を記録します。",
+      "example_reading": "きんむじかんをきろくします。",
+      "example_id": "Saya mencatat jam kerja.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0006",
+      "kanji": "現場",
+      "reading": "げんば",
+      "meaning_id": "lokasi kerja; lokasi proyek",
+      "category_id": "site",
+      "example_jp": "現場に到着したら連絡してください。",
+      "example_reading": "げんばにとうちゃくしたられんらくしてください。",
+      "example_id": "Harap hubungi kami setelah tiba di lokasi kerja.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0007",
+      "kanji": "作業員",
+      "reading": "さぎょういん",
+      "meaning_id": "pekerja operasional; tenaga kerja lapangan",
+      "category_id": "site",
+      "example_jp": "作業員は指示に従って作業します。",
+      "example_reading": "さぎょういんはしじにしたがってさぎょうします。",
+      "example_id": "Pekerja melaksanakan pekerjaan sesuai instruksi.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0008",
+      "kanji": "作業手順",
+      "reading": "さぎょうてじゅん",
+      "meaning_id": "prosedur kerja",
+      "category_id": "site",
+      "example_jp": "作業手順を確認してから始めてください。",
+      "example_reading": "さぎょうてじゅんをかくにんしてからはじめてください。",
+      "example_id": "Periksa prosedur kerja sebelum memulai.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0009",
+      "kanji": "立入禁止",
+      "reading": "たちいりきんし",
+      "meaning_id": "dilarang masuk",
+      "category_id": "site",
+      "example_jp": "この区域は立入禁止です。",
+      "example_reading": "このくいきはたちいりきんしです。",
+      "example_id": "Area ini dilarang dimasuki.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0010",
+      "kanji": "朝礼",
+      "reading": "ちょうれい",
+      "meaning_id": "apel/pengarahan pagi",
+      "category_id": "site",
+      "example_jp": "朝礼で今日の作業内容を説明します。",
+      "example_reading": "ちょうれいできょうのさぎょうないようをせつめいします。",
+      "example_id": "Kami menjelaskan pekerjaan hari ini saat pengarahan pagi.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0011",
+      "kanji": "建設現場",
+      "reading": "けんせつげんば",
+      "meaning_id": "lokasi proyek konstruksi",
+      "category_id": "construction",
+      "example_jp": "建設現場で安全確認を行います。",
+      "example_reading": "けんせつげんばであんぜんかくにんをおこないます。",
+      "example_id": "Kami melakukan pemeriksaan keselamatan di lokasi proyek konstruksi.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0012",
+      "kanji": "基礎工事",
+      "reading": "きそこうじ",
+      "meaning_id": "pekerjaan pondasi",
+      "category_id": "construction",
+      "example_jp": "来週から基礎工事を開始します。",
+      "example_reading": "らいしゅうからきそこうじをかいしします。",
+      "example_id": "Pekerjaan pondasi dimulai minggu depan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0013",
+      "kanji": "鉄筋",
+      "reading": "てっきん",
+      "meaning_id": "tulangan baja; besi beton",
+      "category_id": "construction",
+      "example_jp": "鉄筋の配置を図面と照合します。",
+      "example_reading": "てっきんのはいちをずめんとしょうごうします。",
+      "example_id": "Kami mencocokkan penempatan tulangan dengan gambar.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0014",
+      "kanji": "型枠",
+      "reading": "かたわく",
+      "meaning_id": "bekisting",
+      "category_id": "construction",
+      "example_jp": "コンクリートを打つ前に型枠を点検します。",
+      "example_reading": "こんくりーとをうつまえにかたわくをてんけんします。",
+      "example_id": "Kami memeriksa bekisting sebelum pengecoran beton.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0015",
+      "kanji": "施工管理",
+      "reading": "せこうかんり",
+      "meaning_id": "manajemen/pengendalian pelaksanaan konstruksi",
+      "category_id": "construction",
+      "example_jp": "施工管理の担当者が工程を確認します。",
+      "example_reading": "せこうかんりのたんとうしゃがこうていをかくにんします。",
+      "example_id": "Penanggung jawab pengendalian konstruksi memeriksa tahapan pekerjaan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0016",
+      "kanji": "電源",
+      "reading": "でんげん",
+      "meaning_id": "sumber daya listrik; catu daya",
+      "category_id": "electrical",
+      "example_jp": "点検前に電源を切ってください。",
+      "example_reading": "てんけんまえにでんげんをきってください。",
+      "example_id": "Matikan sumber listrik sebelum pemeriksaan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0017",
+      "kanji": "配線",
+      "reading": "はいせん",
+      "meaning_id": "pengawatan; instalasi kabel",
+      "category_id": "electrical",
+      "example_jp": "配線に поврежれがないか確認します。",
+      "example_reading": "はいせんにそんしょうがないかかくにんします。",
+      "example_id": "Periksa apakah terdapat kerusakan pada pengawatan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0018",
+      "kanji": "分電盤",
+      "reading": "ぶんでんばん",
+      "meaning_id": "panel distribusi listrik",
+      "category_id": "electrical",
+      "example_jp": "分電盤の回路を確認します。",
+      "example_reading": "ぶんでんばんのかいろをかくにんします。",
+      "example_id": "Periksa sirkuit pada panel distribusi listrik.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0019",
+      "kanji": "接地",
+      "reading": "せっち",
+      "meaning_id": "pembumian; grounding",
+      "category_id": "electrical",
+      "example_jp": "機器の接地状態を測定します。",
+      "example_reading": "ききのせっちじょうたいをそくていします。",
+      "example_id": "Ukur kondisi pembumian peralatan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0020",
+      "kanji": "漏電",
+      "reading": "ろうでん",
+      "meaning_id": "kebocoran arus listrik",
+      "category_id": "electrical",
+      "example_jp": "漏電の疑いがあるため、使用を中止します。",
+      "example_reading": "ろうでんのうたがいがあるため、しようをちゅうしします。",
+      "example_id": "Karena diduga terjadi kebocoran arus listrik, penggunaan dihentikan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0021",
+      "kanji": "担当者",
+      "reading": "たんとうしゃ",
+      "meaning_id": "petugas/penanggung jawab",
+      "category_id": "professional",
+      "example_jp": "担当者に進捗を報告しました。",
+      "example_reading": "たんとうしゃにしんちょくをほうこくしました。",
+      "example_id": "Saya melaporkan perkembangan kepada penanggung jawab.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0022",
+      "kanji": "業務",
+      "reading": "ぎょうむ",
+      "meaning_id": "tugas/urusan pekerjaan; kegiatan operasional",
+      "category_id": "professional",
+      "example_jp": "担当業務の内容を確認します。",
+      "example_reading": "たんとうぎょうむのないようをかくにんします。",
+      "example_id": "Saya memeriksa rincian tugas yang menjadi tanggung jawab saya.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0023",
+      "kanji": "納期",
+      "reading": "のうき",
+      "meaning_id": "tenggat penyerahan; tanggal jatuh tempo",
+      "category_id": "professional",
+      "example_jp": "納期に間に合うように作業を進めます。",
+      "example_reading": "のうきにまにあうようにさぎょうをすすめます。",
+      "example_id": "Kami melanjutkan pekerjaan agar selesai sesuai tenggat.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0024",
+      "kanji": "進捗",
+      "reading": "しんちょく",
+      "meaning_id": "kemajuan pekerjaan",
+      "category_id": "professional",
+      "example_jp": "進捗状況を毎週報告してください。",
+      "example_reading": "しんちょくじょうきょうをまいしゅうほうこくしてください。",
+      "example_id": "Harap laporkan status kemajuan setiap minggu.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0025",
+      "kanji": "引き継ぎ",
+      "reading": "ひきつぎ",
+      "meaning_id": "serah terima tugas; alih tugas",
+      "category_id": "professional",
+      "example_jp": "退職前に業務の引き継ぎを行います。",
+      "example_reading": "たいしょくまえにぎょうむのひきつぎをおこないます。",
+      "example_id": "Saya melakukan serah terima pekerjaan sebelum berhenti.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0026",
+      "kanji": "申請書",
+      "reading": "しんせいしょ",
+      "meaning_id": "formulir permohonan",
+      "category_id": "admin",
+      "example_jp": "必要事項を申請書に記入してください。",
+      "example_reading": "ひつようじこうをしんせいしょにきにゅうしてください。",
+      "example_id": "Harap isi hal-hal yang diperlukan pada formulir permohonan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0027",
+      "kanji": "見積書",
+      "reading": "みつもりしょ",
+      "meaning_id": "dokumen penawaran harga; estimasi biaya",
+      "category_id": "admin",
+      "example_jp": "見積書をメールで送付します。",
+      "example_reading": "みつもりしょをめーるでそうふします。",
+      "example_id": "Saya akan mengirimkan dokumen penawaran harga melalui email.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0028",
+      "kanji": "請求書",
+      "reading": "せいきゅうしょ",
+      "meaning_id": "faktur; invoice tagihan",
+      "category_id": "admin",
+      "example_jp": "請求書の金額を確認してください。",
+      "example_reading": "せいきゅうしょのきんがくをかくにんしてください。",
+      "example_id": "Harap periksa jumlah pada faktur.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0029",
+      "kanji": "納品書",
+      "reading": "のうひんしょ",
+      "meaning_id": "surat jalan/dokumen penyerahan barang",
+      "category_id": "admin",
+      "example_jp": "納品書と実際の商品を照合します。",
+      "example_reading": "のうひんしょとじっさいのしょうひんをしょうごうします。",
+      "example_id": "Kami mencocokkan dokumen penyerahan dengan barang yang sebenarnya.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0030",
+      "kanji": "契約書",
+      "reading": "けいやくしょ",
+      "meaning_id": "dokumen kontrak; perjanjian",
+      "category_id": "admin",
+      "example_jp": "契約書の内容を法務部に確認してもらいます。",
+      "example_reading": "けいやくしょのないようをほうむぶにかくにんしてもらいます。",
+      "example_id": "Kami meminta bagian hukum memeriksa isi kontrak.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0031",
+      "kanji": "機械",
+      "reading": "きかい",
+      "meaning_id": "mesin",
+      "category_id": "mechanical",
+      "example_jp": "機械の異常音を確認しました。",
+      "example_reading": "きかいのいじょうおんをかくにんしました。",
+      "example_id": "Saya memeriksa suara tidak normal pada mesin.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0032",
+      "kanji": "設備",
+      "reading": "せつび",
+      "meaning_id": "peralatan/fasilitas; instalasi",
+      "category_id": "mechanical",
+      "example_jp": "設備の定期点検を実施します。",
+      "example_reading": "せつびのていきてんけんをじっしします。",
+      "example_id": "Kami melaksanakan pemeriksaan berkala peralatan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0033",
+      "kanji": "軸受",
+      "reading": "じくうけ",
+      "meaning_id": "bantalan; bearing",
+      "category_id": "mechanical",
+      "example_jp": "軸受の摩耗を測定します。",
+      "example_reading": "じくうけのまもうをそくていします。",
+      "example_id": "Kami mengukur keausan bantalan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0034",
+      "kanji": "潤滑油",
+      "reading": "じゅんかつゆ",
+      "meaning_id": "minyak pelumas",
+      "category_id": "mechanical",
+      "example_jp": "潤滑油の量を点検してください。",
+      "example_reading": "じゅんかつゆのりょうをてんけんしてください。",
+      "example_id": "Harap periksa jumlah minyak pelumas.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0035",
+      "kanji": "保守点検",
+      "reading": "ほしゅてんけん",
+      "meaning_id": "pemeliharaan dan pemeriksaan",
+      "category_id": "mechanical",
+      "example_jp": "月末に保守点検を行います。",
+      "example_reading": "げつまつにほしゅてんけんをおこないます。",
+      "example_id": "Kami melakukan pemeliharaan dan pemeriksaan pada akhir bulan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0036",
+      "kanji": "輸出",
+      "reading": "ゆしゅつ",
+      "meaning_id": "ekspor",
+      "category_id": "trade",
+      "example_jp": "当社は機械をインドネシアへ輸出します。",
+      "example_reading": "とうしゃはきかいをいんどねしあへゆしゅつします。",
+      "example_id": "Perusahaan kami mengekspor mesin ke Indonesia.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0037",
+      "kanji": "輸入",
+      "reading": "ゆにゅう",
+      "meaning_id": "impor",
+      "category_id": "trade",
+      "example_jp": "部品を日本から輸入しました。",
+      "example_reading": "ぶひんをにほんからゆにゅうしました。",
+      "example_id": "Kami mengimpor suku cadang dari Jepang.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0038",
+      "kanji": "通関",
+      "reading": "つうかん",
+      "meaning_id": "proses kepabeanan; customs clearance",
+      "category_id": "trade",
+      "example_jp": "貨物の通関手続きを進めています。",
+      "example_reading": "かもつのつうかんてつづきをすすめています。",
+      "example_id": "Kami sedang memproses prosedur kepabeanan kargo.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0039",
+      "kanji": "船荷証券",
+      "reading": "ふなにしょうけん",
+      "meaning_id": "bill of lading (B/L); konosemen",
+      "category_id": "trade",
+      "example_jp": "船荷証券の記載内容を確認します。",
+      "example_reading": "ふなにしょうけんのきさいないようをかくにんします。",
+      "example_id": "Kami memeriksa informasi yang tercantum pada bill of lading.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0040",
+      "kanji": "関税",
+      "reading": "かんぜい",
+      "meaning_id": "bea masuk; tarif pabean",
+      "category_id": "trade",
+      "example_jp": "輸入品には関税が課される場合があります。",
+      "example_reading": "ゆにゅうひんにはかんぜいがかされるばあいがあります。",
+      "example_id": "Barang impor dapat dikenai bea masuk.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0041",
+      "kanji": "会議",
+      "reading": "かいぎ",
+      "meaning_id": "rapat",
+      "category_id": "meeting",
+      "example_jp": "午後二時から会議があります。",
+      "example_reading": "ごごにじからかいぎがあります。",
+      "example_id": "Ada rapat mulai pukul dua siang.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0042",
+      "kanji": "議事録",
+      "reading": "ぎじろく",
+      "meaning_id": "notulen rapat",
+      "category_id": "meeting",
+      "example_jp": "会議の後で議事録を共有します。",
+      "example_reading": "かいぎのあとでぎじろくをきょうゆうします。",
+      "example_id": "Setelah rapat, kami membagikan notulen.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0043",
+      "kanji": "報告",
+      "reading": "ほうこく",
+      "meaning_id": "laporan; pelaporan",
+      "category_id": "meeting",
+      "example_jp": "問題が発生したらすぐに報告してください。",
+      "example_reading": "もんだいがはっせいしたらすぐにほうこくしてください。",
+      "example_id": "Jika terjadi masalah, segera laporkan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0044",
+      "kanji": "承知しました",
+      "reading": "しょうちしました",
+      "meaning_id": "baik, saya mengerti (ungkapan formal)",
+      "category_id": "meeting",
+      "example_jp": "ご依頼の件、承知しました。",
+      "example_reading": "ごいらいのけん、しょうちしました。",
+      "example_id": "Baik, saya memahami permintaan tersebut.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0045",
+      "kanji": "確認いたします",
+      "reading": "かくにんいたします",
+      "meaning_id": "akan saya periksa/konfirmasi (bahasa sopan)",
+      "category_id": "meeting",
+      "example_jp": "内容を確認いたします。",
+      "example_reading": "ないようをかくにんいたします。",
+      "example_id": "Akan saya periksa isinya.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0046",
+      "kanji": "安全帯",
+      "reading": "あんぜんたい",
+      "meaning_id": "sabuk pengaman kerja (fall-arrest belt/harness, istilah umum)",
+      "category_id": "safety",
+      "example_jp": "高所作業では安全帯を正しく使用してください。",
+      "example_reading": "こうしょさぎょうではあんぜんたいをただしくしようしてください。",
+      "example_id": "Gunakan sabuk pengaman kerja dengan benar saat bekerja di ketinggian.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0047",
+      "kanji": "保護具",
+      "reading": "ほごぐ",
+      "meaning_id": "alat pelindung diri (APD)",
+      "category_id": "safety",
+      "example_jp": "作業に適した保護具を着用します。",
+      "example_reading": "さぎょうにてきしたほごぐをちゃくようします。",
+      "example_id": "Kenakan APD yang sesuai dengan pekerjaan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0048",
+      "kanji": "危険予知",
+      "reading": "きけんよち",
+      "meaning_id": "identifikasi/prediksi potensi bahaya (KY)",
+      "category_id": "safety",
+      "example_jp": "作業前に危険予知活動を行います。",
+      "example_reading": "さぎょうまえにきけんよちかつどうをおこないます。",
+      "example_id": "Lakukan kegiatan identifikasi potensi bahaya sebelum bekerja.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0049",
+      "kanji": "労働災害",
+      "reading": "ろうどうさいがい",
+      "meaning_id": "kecelakaan kerja",
+      "category_id": "safety",
+      "example_jp": "労働災害を防ぐために手順を守ります。",
+      "example_reading": "ろうどうさいがいをふせぐためにてじゅんをまもります。",
+      "example_id": "Patuhi prosedur untuk mencegah kecelakaan kerja.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0050",
+      "kanji": "保護メガネ",
+      "reading": "ほごめがね",
+      "meaning_id": "kacamata pelindung",
+      "category_id": "safety",
+      "example_jp": "研削作業では保護メガネを着用してください。",
+      "example_reading": "けんさくさぎょうではほごめがねをちゃくようしてください。",
+      "example_id": "Kenakan kacamata pelindung saat pekerjaan penggerindaan.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0051",
+      "kanji": "在庫",
+      "reading": "ざいこ",
+      "meaning_id": "stok; persediaan",
+      "category_id": "logistics",
+      "example_jp": "在庫数をシステムに入力します。",
+      "example_reading": "ざいこすうをしすてむににゅうりょくします。",
+      "example_id": "Kami memasukkan jumlah stok ke dalam sistem.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0052",
+      "kanji": "入庫",
+      "reading": "にゅうこ",
+      "meaning_id": "penerimaan barang ke gudang",
+      "category_id": "logistics",
+      "example_jp": "入庫した部品を棚に保管します。",
+      "example_reading": "にゅうこしたぶひんをたなにほかんします。",
+      "example_id": "Kami menyimpan suku cadang yang diterima ke rak.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0053",
+      "kanji": "出荷",
+      "reading": "しゅっか",
+      "meaning_id": "pengiriman barang dari gudang",
+      "category_id": "logistics",
+      "example_jp": "製品を明日の朝に出荷します。",
+      "example_reading": "せいひんをあしたのあさにしゅっかします。",
+      "example_id": "Produk akan dikirim besok pagi.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0054",
+      "kanji": "品質検査",
+      "reading": "ひんしつけんさ",
+      "meaning_id": "inspeksi kualitas",
+      "category_id": "logistics",
+      "example_jp": "出荷前に品質検査を実施します。",
+      "example_reading": "しゅっかまえにひんしつけんさをじっしします。",
+      "example_id": "Kami melakukan inspeksi kualitas sebelum pengiriman.",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0055",
+      "kanji": "購買",
+      "reading": "こうばい",
+      "meaning_id": "pembelian/pengadaan",
+      "category_id": "logistics",
+      "example_jp": "購買部に部品の発注を依頼します。",
+      "example_reading": "こうばいぶにぶひんのはっちゅうをいらいします。",
+      "example_id": "Kami meminta bagian pengadaan memesan suku cadang.",
+      "mastery_status": "unlearned"
+    }
+  ]
+}
