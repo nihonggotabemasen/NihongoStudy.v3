@@ -7432,7 +7432,10 @@
   "e822eb5d76": "menipu; memalsukan; mengelabui",
   "f3bcf28ff0": "lembut; penuh perhatian; hangat",
   "6c9978c0ad": "komunikasi",
-  "d3a2b00ef3": "ramai; padat; berdesakan",
+  "d3a2b00ef3": [
+    "lembut; hangat; penuh perhatian",
+    "teliti; halus; cermat (sikap atau perhatian)"
+  ],
   "d21eb02cf1": "memasukkan; mencurahkan (perasaan/tenaga)",
   "fcaabc719d": "komentar",
   "c9d5fa3c62": "terkurung; menyendiri; pengap",
@@ -9177,7 +9180,10 @@
   "8cfbd85b71": "debat; diskusi; argumentasi",
   "084bab949b": "bulir; malai tanaman",
   "492bf6e2fc": "pengasuhan; perawatan dan pembesaran anak",
-  "affcd995c2": "boikot",
+  "affcd995c2": [
+    "menjadi kacau; berantakan; tidak teratur",
+    "terganggu; berubah atau menyimpang dari keadaan semula"
+  ],
   "5fe2bc62e1": "poin; titik; angka",
   "72f6bc6de3": "rancangan undang-undang",
   "cfaa0c9c42": "pertahanan; perlindungan diri",
