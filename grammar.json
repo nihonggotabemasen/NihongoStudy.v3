@@ -13418,17 +13418,17 @@
     "usage": "Menunjukkan bahwa tidak ada alternatif lain selain tindakan yang disebutkan. Bentuknya lebih formal daripada 〜しかない.",
     "example": "終電を逃してしまったので、タクシーで帰るほかない。",
     "exampleReading": "{終電|しゅうでん}を{逃|のが}してしまったので、タクシーで{帰|かえ}るほかない。",
-    "translation": "Karena sudah memilih jalan ini sendiri, saya tidak punya pilihan selain terus maju.",
+    "translation": "Karena saya sudah kehilangan kereta terakhir, tidak ada pilihan lain selain pulang dengan taksi.",
     "examples": [
       {
         "ja": "終電を逃してしまったので、タクシーで帰るほかない。",
         "furigana": "{終電|しゅうでん}を{逃|のが}してしまったので、タクシーで{帰|かえ}るほかない。",
-        "en": "Karena sudah memilih jalan ini sendiri, saya tidak punya pilihan selain terus maju."
+        "en": "Karena saya sudah kehilangan kereta terakhir, tidak ada pilihan lain selain pulang dengan taksi."
       },
       {
         "ja": "自分で決めた道なのだから、前に進むよりほかない。",
         "furigana": "{自分|じぶん}で{決|き}めた{道|みち}なのだから、{前|まえ}に{進|すす}むよりほかない。",
-        "en": "Jika tidak ada yang membantu, kita harus mengerjakannya sendiri."
+        "en": "Karena ini jalan yang saya pilih sendiri, saya tidak punya pilihan selain terus maju."
       }
     ],
     "tags": [
@@ -14605,22 +14605,22 @@
     "usage": "Menyatakan bahwa suatu tindakan dilakukan sekaligus untuk tujuan lain, biasanya dalam konteks kunjungan, ucapan, atau kegiatan formal. Terdengar sopan dan formal.",
     "example": "先日のお礼かたがた、ご挨拶に伺いたいと存じます。",
     "exampleReading": "{先日|せんじつ}のお{礼|れい}かたがた、ご{挨拶|あいさつ}に{伺|うかが}いたいと{存|ぞん}じます。",
-    "translation": "Saya berkunjung sekaligus untuk menyampaikan ucapan terima kasih.",
+    "translation": "Saya bermaksud berkunjung untuk menyampaikan salam sekaligus mengucapkan terima kasih atas bantuan Anda tempo hari.",
     "examples": [
       {
         "ja": "先日のお礼かたがた、ご挨拶に伺いたいと存じます。",
         "furigana": "{先日|せんじつ}のお{礼|れい}かたがた、ご{挨拶|あいさつ}に{伺|うかが}いたいと{存|ぞん}じます。",
-        "en": "Saya berkunjung sekaligus untuk menyampaikan ucapan terima kasih."
+        "en": "Saya bermaksud berkunjung untuk menyampaikan salam sekaligus mengucapkan terima kasih atas bantuan Anda tempo hari."
       },
       {
         "ja": "退院のご報告かたがた、入院中のお見舞いのお礼を申し上げます。",
         "furigana": "{退院|たいいん}のご{報告|ほうこく}かたがた、{入院|にゅういん}{中|ちゅう}のお{見舞|みま}いのお{礼|れい}を{申|もう}し{上|あ}げます。",
-        "en": "Saya datang untuk melapor sekaligus menyampaikan salam."
+        "en": "Sekaligus melaporkan bahwa saya telah keluar dari rumah sakit, saya ingin menyampaikan terima kasih atas perhatian Anda selama saya dirawat."
       },
       {
         "ja": "出張かたがた、久しぶりに恩師のお宅を訪ねた。",
         "furigana": "{出張|しゅっちょう}かたがた、{久|ひさ}しぶりに{恩師|おんし}のお{宅|たく}を{訪|たず}ねた。",
-        "en": "Dalam perjalanan pulang, saya mampir sekaligus untuk mengucapkan selamat."
+        "en": "Sekalian melakukan perjalanan dinas, saya mengunjungi rumah guru yang pernah membimbing saya setelah sekian lama."
       }
     ],
     "tags": [
