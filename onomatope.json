@@ -1,0 +1,1242 @@
+[
+  {
+    "id": 1,
+    "word": "ぺこぺこ",
+    "reading": "ぺこぺこ",
+    "romaji": "pekopeko",
+    "meaning": "sangat lapar; perut keroncongan",
+    "example": "おなかがぺこぺこです。",
+    "translation": "Perut saya sangat lapar.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 2,
+    "word": "ぐうぐう",
+    "reading": "ぐうぐう",
+    "romaji": "guuguu",
+    "meaning": "bunyi perut keroncongan; tidur mendengkur",
+    "example": "授業中におなかがぐうぐう鳴りました。",
+    "translation": "Perut saya berbunyi saat pelajaran.",
+    "type": "Giongo"
+  },
+  {
+    "id": 3,
+    "word": "ぱくぱく",
+    "reading": "ぱくぱく",
+    "romaji": "pakupaku",
+    "meaning": "makan dengan lahap; mulut membuka-menutup",
+    "example": "子どもはパンをぱくぱく食べています。",
+    "translation": "Anak itu makan roti dengan lahap.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 4,
+    "word": "もぐもぐ",
+    "reading": "もぐもぐ",
+    "romaji": "mogumogu",
+    "meaning": "mengunyah dengan mulut penuh",
+    "example": "彼はご飯をもぐもぐ食べています。",
+    "translation": "Dia sedang mengunyah nasi.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 5,
+    "word": "ごくごく",
+    "reading": "ごくごく",
+    "romaji": "gokugoku",
+    "meaning": "meneguk minuman berulang kali",
+    "example": "暑いので、水をごくごく飲みました。",
+    "translation": "Karena panas, saya meneguk air berkali-kali.",
+    "type": "Giongo"
+  },
+  {
+    "id": 6,
+    "word": "もちもち",
+    "reading": "もちもち",
+    "romaji": "mochimochi",
+    "meaning": "kenyal dan elastis",
+    "example": "このパンはもちもちしています。",
+    "translation": "Roti ini bertekstur kenyal.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 7,
+    "word": "ふわふわ",
+    "reading": "ふわふわ",
+    "romaji": "fuwafuwa",
+    "meaning": "empuk, ringan, mengembang",
+    "example": "このケーキはふわふわです。",
+    "translation": "Kue ini sangat lembut dan mengembang.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 8,
+    "word": "とろとろ",
+    "reading": "とろとろ",
+    "romaji": "torotoro",
+    "meaning": "kental meleleh; sangat lunak",
+    "example": "チーズがとろとろに溶けています。",
+    "translation": "Keju meleleh hingga lembut.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 9,
+    "word": "つるつる",
+    "reading": "つるつる",
+    "romaji": "tsurutsuru",
+    "meaning": "licin, halus; meluncur",
+    "example": "このうどんはつるつるしています。",
+    "translation": "Udon ini licin dan mudah diseruput.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 10,
+    "word": "ひりひり",
+    "reading": "ひりひり",
+    "romaji": "hirihiri",
+    "meaning": "perih; terasa terbakar atau pedas",
+    "example": "辛い物を食べて、舌がひりひりします。",
+    "translation": "Setelah makan pedas, lidah saya terasa perih.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 11,
+    "word": "あつあつ",
+    "reading": "あつあつ",
+    "romaji": "atsuatsu",
+    "meaning": "sangat panas; baru matang",
+    "example": "あつあつのスープを飲みます。",
+    "translation": "Saya minum sup yang masih panas.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 12,
+    "word": "こんがり",
+    "reading": "こんがり",
+    "romaji": "kongari",
+    "meaning": "matang kecokelatan; terpanggang sempurna",
+    "example": "パンをこんがり焼きました。",
+    "translation": "Saya memanggang roti hingga kecokelatan.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 13,
+    "word": "にこにこ",
+    "reading": "にこにこ",
+    "romaji": "nikoniko",
+    "meaning": "tersenyum ceria",
+    "example": "彼女はいつもにこにこしています。",
+    "translation": "Dia selalu tersenyum ceria.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 14,
+    "word": "にやにや",
+    "reading": "にやにや",
+    "romaji": "niyaniya",
+    "meaning": "menyeringai; tersenyum sendiri",
+    "example": "彼は何を考えているのか、にやにやしています。",
+    "translation": "Entah apa yang dipikirkannya, dia menyeringai sendiri.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 15,
+    "word": "くすくす",
+    "reading": "くすくす",
+    "romaji": "kusukusu",
+    "meaning": "tertawa kecil tertahan; cekikikan",
+    "example": "学生たちは後ろでくすくす笑っていました。",
+    "translation": "Para siswa cekikikan di belakang.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 16,
+    "word": "げらげら",
+    "reading": "げらげら",
+    "romaji": "geragera",
+    "meaning": "tertawa terbahak-bahak",
+    "example": "友達の話を聞いて、げらげら笑いました。",
+    "translation": "Saya tertawa terbahak-bahak mendengar cerita teman.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 17,
+    "word": "しくしく",
+    "reading": "しくしく",
+    "romaji": "shikushiku",
+    "meaning": "menangis tersedu pelan",
+    "example": "妹は部屋でしくしく泣いています。",
+    "translation": "Adik perempuan menangis pelan di kamar.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 18,
+    "word": "わんわん",
+    "reading": "わんわん",
+    "romaji": "wanwan",
+    "meaning": "gonggongan anjing",
+    "example": "犬がわんわん吠えています。",
+    "translation": "Anjing menggonggong keras.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 19,
+    "word": "にゃあにゃあ",
+    "reading": "にゃあにゃあ",
+    "romaji": "nyaanyaa",
+    "meaning": "suara kucing mengeong",
+    "example": "猫がにゃあにゃあと鳴いています。",
+    "translation": "Kucing mengeong berulang kali.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 20,
+    "word": "ちゅんちゅん",
+    "reading": "ちゅんちゅん",
+    "romaji": "chunchun",
+    "meaning": "kicauan burung kecil",
+    "example": "朝、鳥がちゅんちゅん鳴いています。",
+    "translation": "Pagi hari burung-burung berkicau.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 21,
+    "word": "けろけろ",
+    "reading": "けろけろ",
+    "romaji": "kerokero",
+    "meaning": "suara katak",
+    "example": "池でカエルがけろけろ鳴いています。",
+    "translation": "Katak berbunyi di kolam.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 22,
+    "word": "ぴよぴよ",
+    "reading": "ぴよぴよ",
+    "romaji": "piyopiyo",
+    "meaning": "suara anak burung/anak ayam",
+    "example": "ひよこがぴよぴよ鳴いています。",
+    "translation": "Anak ayam mencicit.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 23,
+    "word": "ざあざあ",
+    "reading": "ざあざあ",
+    "romaji": "zaazaa",
+    "meaning": "hujan turun sangat deras",
+    "example": "外では雨がざあざあ降っています。",
+    "translation": "Di luar hujan turun sangat deras.",
+    "type": "Giongo"
+  },
+  {
+    "id": 24,
+    "word": "ぽつぽつ",
+    "reading": "ぽつぽつ",
+    "romaji": "potsupotsu",
+    "meaning": "rintik-rintik; mulai turun hujan",
+    "example": "雨がぽつぽつ降り始めました。",
+    "translation": "Hujan mulai turun rintik-rintik.",
+    "type": "Giongo"
+  },
+  {
+    "id": 25,
+    "word": "しとしと",
+    "reading": "しとしと",
+    "romaji": "shitoshito",
+    "meaning": "hujan turun pelan dan terus-menerus",
+    "example": "朝から雨がしとしと降っています。",
+    "translation": "Sejak pagi hujan turun perlahan.",
+    "type": "Giongo"
+  },
+  {
+    "id": 26,
+    "word": "ごろごろ",
+    "reading": "ごろごろ",
+    "romaji": "gorogoro",
+    "meaning": "guntur bergemuruh; berguling; bermalas-malasan",
+    "example": "遠くで雷がごろごろ鳴っています。",
+    "translation": "Guntur bergemuruh dari kejauhan.",
+    "type": "Giongo"
+  },
+  {
+    "id": 27,
+    "word": "ぴかぴか",
+    "reading": "ぴかぴか",
+    "romaji": "pikapika",
+    "meaning": "berkilau; sangat bersih",
+    "example": "靴をぴかぴかに磨きました。",
+    "translation": "Saya memoles sepatu hingga berkilau.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 28,
+    "word": "きらきら",
+    "reading": "きらきら",
+    "romaji": "kirakira",
+    "meaning": "berkelap-kelip; berkilauan",
+    "example": "星が空できらきら光っています。",
+    "translation": "Bintang berkilauan di langit.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 29,
+    "word": "どきどき",
+    "reading": "どきどき",
+    "romaji": "dokidoki",
+    "meaning": "jantung berdebar karena gugup atau gembira",
+    "example": "試験の前は胸がどきどきします。",
+    "translation": "Jantung saya berdebar sebelum ujian.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 30,
+    "word": "わくわく",
+    "reading": "わくわく",
+    "romaji": "wakuwaku",
+    "meaning": "antusias; tidak sabar menantikan sesuatu",
+    "example": "旅行の日をわくわくしながら待っています。",
+    "translation": "Saya menantikan hari perjalanan dengan antusias.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 31,
+    "word": "いらいら",
+    "reading": "いらいら",
+    "romaji": "iraira",
+    "meaning": "kesal; jengkel",
+    "example": "渋滞でいらいらしています。",
+    "translation": "Saya kesal karena macet.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 32,
+    "word": "むかむか",
+    "reading": "むかむか",
+    "romaji": "mukamuka",
+    "meaning": "mual; sangat kesal",
+    "example": "車に酔って、胃がむかむかします。",
+    "translation": "Saya mabuk kendaraan dan merasa mual.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 33,
+    "word": "もやもや",
+    "reading": "もやもや",
+    "romaji": "moyamoya",
+    "meaning": "perasaan tidak tenang; pikiran keruh",
+    "example": "本当の理由が分からず、気持ちがもやもやします。",
+    "translation": "Saya merasa tidak tenang karena tidak tahu alasan sebenarnya.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 34,
+    "word": "びっくり",
+    "reading": "びっくり",
+    "romaji": "bikkuri",
+    "meaning": "terkejut",
+    "example": "大きな音にびっくりしました。",
+    "translation": "Saya terkejut oleh suara keras.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 35,
+    "word": "はらはら",
+    "reading": "はらはら",
+    "romaji": "harahara",
+    "meaning": "cemas menyaksikan sesuatu yang menegangkan",
+    "example": "子どもの試合をはらはらしながら見ました。",
+    "translation": "Saya menonton pertandingan anak dengan cemas.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 36,
+    "word": "ふらふら",
+    "reading": "ふらふら",
+    "romaji": "furafura",
+    "meaning": "sempoyongan; limbung",
+    "example": "疲れて、駅までふらふら歩きました。",
+    "translation": "Karena lelah, saya berjalan sempoyongan ke stasiun.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 37,
+    "word": "うろうろ",
+    "reading": "うろうろ",
+    "romaji": "urouro",
+    "meaning": "mondar-mandir tanpa tujuan",
+    "example": "彼は駅の前をうろうろしています。",
+    "translation": "Dia mondar-mandir di depan stasiun.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 38,
+    "word": "のろのろ",
+    "reading": "のろのろ",
+    "romaji": "noronoro",
+    "meaning": "sangat lambat; tersendat-sendat",
+    "example": "車がのろのろ進んでいます。",
+    "translation": "Mobil bergerak sangat lambat.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 39,
+    "word": "ばたばた",
+    "reading": "ばたばた",
+    "romaji": "batabata",
+    "meaning": "terburu-buru; bergerak gaduh; mengepak",
+    "example": "朝は忙しくて、家の中をばたばた走りました。",
+    "translation": "Pagi tadi saya berlari ke sana kemari karena sibuk.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 40,
+    "word": "ぴょんぴょん",
+    "reading": "ぴょんぴょん",
+    "romaji": "pyonpyon",
+    "meaning": "melompat-lompat",
+    "example": "うさぎが庭でぴょんぴょん跳ねています。",
+    "translation": "Kelinci melompat-lompat di halaman.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 41,
+    "word": "ぶらぶら",
+    "reading": "ぶらぶら",
+    "romaji": "burabura",
+    "meaning": "berjalan-jalan tanpa tujuan; menggantung dan berayun",
+    "example": "日曜日に町をぶらぶらしました。",
+    "translation": "Saya berjalan-jalan santai di kota pada hari Minggu.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 42,
+    "word": "ごろごろ",
+    "reading": "ごろごろ",
+    "romaji": "gorogoro",
+    "meaning": "bermalas-malasan; berbaring santai",
+    "example": "休日は家でごろごろしています。",
+    "translation": "Saat libur saya bermalas-malasan di rumah.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 43,
+    "word": "ぺらぺら",
+    "reading": "ぺらぺら",
+    "romaji": "perapera",
+    "meaning": "fasih berbicara; lancar",
+    "example": "彼女は日本語がぺらぺらです。",
+    "translation": "Dia fasih berbahasa Jepang.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 44,
+    "word": "すらすら",
+    "reading": "すらすら",
+    "romaji": "surasura",
+    "meaning": "lancar tanpa hambatan",
+    "example": "彼は質問にすらすら答えました。",
+    "translation": "Dia menjawab pertanyaan dengan lancar.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 45,
+    "word": "ぺたぺた",
+    "reading": "ぺたぺた",
+    "romaji": "petapeta",
+    "meaning": "menempel; berjalan dengan bunyi telapak",
+    "example": "子どもが裸足でぺたぺた歩いています。",
+    "translation": "Anak itu berjalan dengan telanjang kaki.",
+    "type": "Giongo"
+  },
+  {
+    "id": 46,
+    "word": "がたがた",
+    "reading": "がたがた",
+    "romaji": "gatagata",
+    "meaning": "berderak; berguncang; gemeretak",
+    "example": "窓が風でがたがた鳴っています。",
+    "translation": "Jendela berderak karena angin.",
+    "type": "Giongo"
+  },
+  {
+    "id": 47,
+    "word": "こんこん",
+    "reading": "こんこん",
+    "romaji": "konkon",
+    "meaning": "ketukan berulang; batuk kering",
+    "example": "誰かがドアをこんこんとたたきました。",
+    "translation": "Seseorang mengetuk pintu berulang kali.",
+    "type": "Giongo"
+  },
+  {
+    "id": 48,
+    "word": "ぱちぱち",
+    "reading": "ぱちぱち",
+    "romaji": "pachipachi",
+    "meaning": "bunyi letupan kecil; tepuk tangan",
+    "example": "みんながぱちぱち拍手しました。",
+    "translation": "Semua orang bertepuk tangan.",
+    "type": "Giongo"
+  },
+  {
+    "id": 49,
+    "word": "どんどん",
+    "reading": "どんどん",
+    "romaji": "dondon",
+    "meaning": "bunyi gedoran; semakin cepat/maju",
+    "example": "太鼓をどんどんたたいています。",
+    "translation": "Dia memukul genderang bertalu-talu.",
+    "type": "Giongo"
+  },
+  {
+    "id": 50,
+    "word": "ぴゅうぴゅう",
+    "reading": "ぴゅうぴゅう",
+    "romaji": "pyuupyuu",
+    "meaning": "suara angin bersiul kencang",
+    "example": "風がぴゅうぴゅう吹いています。",
+    "translation": "Angin bertiup kencang dan bersiul.",
+    "type": "Giongo"
+  },
+  {
+    "id": 51,
+    "word": "さらさら",
+    "reading": "さらさら",
+    "romaji": "sarasara",
+    "meaning": "halus; mengalir lancar; gemerisik lembut",
+    "example": "川の水がさらさら流れています。",
+    "translation": "Air sungai mengalir dengan gemericik lembut.",
+    "type": "Giongo"
+  },
+  {
+    "id": 52,
+    "word": "べたべた",
+    "reading": "べたべた",
+    "romaji": "betabeta",
+    "meaning": "lengket; melekat; berminyak",
+    "example": "汗で肌がべたべたします。",
+    "translation": "Kulit terasa lengket karena keringat.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 53,
+    "word": "びしょびしょ",
+    "reading": "びしょびしょ",
+    "romaji": "bishobisho",
+    "meaning": "basah kuyup",
+    "example": "雨で服がびしょびしょになりました。",
+    "translation": "Pakaian saya basah kuyup karena hujan.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 54,
+    "word": "じめじめ",
+    "reading": "じめじめ",
+    "romaji": "jimejime",
+    "meaning": "lembap dan pengap",
+    "example": "梅雨は部屋がじめじめします。",
+    "translation": "Saat musim hujan, ruangan terasa lembap.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 55,
+    "word": "むしむし",
+    "reading": "むしむし",
+    "romaji": "mushimushi",
+    "meaning": "panas dan lembap",
+    "example": "今日は蒸し暑くてむしむしします。",
+    "translation": "Hari ini panas dan lembap.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 56,
+    "word": "ひんやり",
+    "reading": "ひんやり",
+    "romaji": "hinyari",
+    "meaning": "terasa sejuk/dingin menyegarkan",
+    "example": "朝の空気がひんやりしています。",
+    "translation": "Udara pagi terasa sejuk.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 57,
+    "word": "ぽかぽか",
+    "reading": "ぽかぽか",
+    "romaji": "pokapoka",
+    "meaning": "hangat nyaman",
+    "example": "日なたはぽかぽかして気持ちいいです。",
+    "translation": "Tempat yang terkena matahari terasa hangat dan nyaman.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 58,
+    "word": "ふらふら",
+    "reading": "ふらふら",
+    "romaji": "furafura",
+    "meaning": "merasa lemah dan hampir jatuh",
+    "example": "熱があって、頭がふらふらします。",
+    "translation": "Saya demam dan kepala terasa limbung.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 59,
+    "word": "すやすや",
+    "reading": "すやすや",
+    "romaji": "suyasuya",
+    "meaning": "tidur nyenyak dan tenang",
+    "example": "赤ちゃんがすやすや眠っています。",
+    "translation": "Bayi tidur dengan nyenyak.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 60,
+    "word": "ぐっすり",
+    "reading": "ぐっすり",
+    "romaji": "gussuri",
+    "meaning": "tidur pulas",
+    "example": "昨夜はぐっすり眠れました。",
+    "translation": "Tadi malam saya tidur pulas.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 61,
+    "word": "きょろきょろ",
+    "reading": "きょろきょろ",
+    "romaji": "kyorokyoro",
+    "meaning": "melihat ke kanan-kiri dengan gelisah/penasaran",
+    "example": "初めての町で周りをきょろきょろ見ました。",
+    "translation": "Di kota yang baru pertama dikunjungi, saya melihat sekeliling ke sana kemari.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 62,
+    "word": "もじもじ",
+    "reading": "もじもじ",
+    "romaji": "mojimoji",
+    "meaning": "malu-malu; bergerak gelisah karena sungkan",
+    "example": "彼は恥ずかしそうにもじもじしています。",
+    "translation": "Dia tampak malu dan bergerak gelisah.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 63,
+    "word": "ぐずぐず",
+    "reading": "ぐずぐず",
+    "romaji": "guzuguzu",
+    "meaning": "berlambat-lambat; mengulur waktu; merengek",
+    "example": "ぐずぐずしないで、早く準備してください。",
+    "translation": "Jangan berlambat-lambat, cepat bersiap.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 64,
+    "word": "きちんと",
+    "reading": "きちんと",
+    "romaji": "kichinto",
+    "meaning": "rapi; tertib; dengan benar",
+    "example": "書類をきちんと整理してください。",
+    "translation": "Tolong rapikan dokumen dengan benar.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 65,
+    "word": "ちゃんと",
+    "reading": "ちゃんと",
+    "romaji": "chanto",
+    "meaning": "dengan benar; sebagaimana mestinya",
+    "example": "宿題をちゃんとしましたか。",
+    "translation": "Apakah kamu sudah mengerjakan PR dengan benar?",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 66,
+    "word": "ぴったり",
+    "reading": "ぴったり",
+    "romaji": "pittari",
+    "meaning": "pas; cocok tepat",
+    "example": "この靴は足にぴったりです。",
+    "translation": "Sepatu ini pas di kaki.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 67,
+    "word": "ばらばら",
+    "reading": "ばらばら",
+    "romaji": "barabara",
+    "meaning": "terpisah-pisah; berantakan",
+    "example": "部品が床にばらばらに落ちています。",
+    "translation": "Komponen-komponen jatuh berserakan di lantai.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 68,
+    "word": "ぼんやり",
+    "reading": "ぼんやり",
+    "romaji": "bonyari",
+    "meaning": "melamun; samar; tidak fokus",
+    "example": "疲れていて、頭がぼんやりしています。",
+    "translation": "Karena lelah, pikiran saya tidak fokus.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 69,
+    "word": "はっきり",
+    "reading": "はっきり",
+    "romaji": "hakkiri",
+    "meaning": "jelas; tegas",
+    "example": "もっとはっきり話してください。",
+    "translation": "Tolong berbicara lebih jelas.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 70,
+    "word": "ぎりぎり",
+    "reading": "ぎりぎり",
+    "romaji": "girigiri",
+    "meaning": "nyaris; tepat di batas waktu",
+    "example": "電車にぎりぎり間に合いました。",
+    "translation": "Saya nyaris terlambat, tetapi masih sempat naik kereta.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 71,
+    "word": "どきっと",
+    "reading": "どきっと",
+    "romaji": "dokitto",
+    "meaning": "tersentak kaget; jantung seakan berhenti sesaat",
+    "example": "後ろから呼ばれて、どきっとしました。",
+    "translation": "Saya tersentak saat dipanggil dari belakang.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 72,
+    "word": "ぞくぞく",
+    "reading": "ぞくぞく",
+    "romaji": "zokuzoku",
+    "meaning": "merinding karena dingin, takut, atau gembira",
+    "example": "怖い話を聞いて、背中がぞくぞくしました。",
+    "translation": "Punggung saya merinding setelah mendengar cerita seram.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 73,
+    "word": "うきうき",
+    "reading": "うきうき",
+    "romaji": "ukiuki",
+    "meaning": "riang dan bersemangat",
+    "example": "旅行の前は気分がうきうきします。",
+    "translation": "Menjelang perjalanan, hati terasa riang.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 74,
+    "word": "しょんぼり",
+    "reading": "しょんぼり",
+    "romaji": "shonbori",
+    "meaning": "murung; lesu karena kecewa",
+    "example": "試合に負けて、彼はしょんぼりしています。",
+    "translation": "Dia murung karena kalah pertandingan.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 75,
+    "word": "ぷんぷん",
+    "reading": "ぷんぷん",
+    "romaji": "punpun",
+    "meaning": "marah besar; bau menyengat",
+    "example": "母は怒ってぷんぷんしています。",
+    "translation": "Ibu sangat marah.",
+    "type": "Gijougo"
+  },
+  {
+    "id": 76,
+    "word": "むずむず",
+    "reading": "むずむず",
+    "romaji": "muzumuzu",
+    "meaning": "gatal; geli; tidak sabar ingin melakukan sesuatu",
+    "example": "鼻がむずむずして、くしゃみが出そうです。",
+    "translation": "Hidung saya geli dan rasanya ingin bersin.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 77,
+    "word": "ちくちく",
+    "reading": "ちくちく",
+    "romaji": "chikuchiku",
+    "meaning": "menusuk-nusuk; terasa perih seperti ditusuk jarum",
+    "example": "セーターが肌に当たってちくちくします。",
+    "translation": "Sweter itu terasa menusuk kulit.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 78,
+    "word": "ずきずき",
+    "reading": "ずきずき",
+    "romaji": "zukizuki",
+    "meaning": "nyeri berdenyut",
+    "example": "歯がずきずき痛みます。",
+    "translation": "Gigi saya sakit berdenyut.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 79,
+    "word": "がんがん",
+    "reading": "がんがん",
+    "romaji": "gangan",
+    "meaning": "sakit kepala berdenyut keras; suara sangat keras",
+    "example": "頭ががんがんします。",
+    "translation": "Kepala saya terasa berdenyut keras.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 80,
+    "word": "しくしく",
+    "reading": "しくしく",
+    "romaji": "shikushiku",
+    "meaning": "nyeri ringan terus-menerus",
+    "example": "おなかがしくしく痛みます。",
+    "translation": "Perut saya terasa nyeri ringan terus-menerus.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 81,
+    "word": "ごちゃごちゃ",
+    "reading": "ごちゃごちゃ",
+    "romaji": "gochagocha",
+    "meaning": "berantakan; campur aduk; rumit",
+    "example": "机の上がごちゃごちゃしています。",
+    "translation": "Meja berantakan.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 82,
+    "word": "くたくた",
+    "reading": "くたくた",
+    "romaji": "kutakuta",
+    "meaning": "sangat lelah; kehabisan tenaga",
+    "example": "今日は仕事でくたくたです。",
+    "translation": "Hari ini saya sangat lelah karena pekerjaan.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 83,
+    "word": "へとへと",
+    "reading": "へとへと",
+    "romaji": "hetoheto",
+    "meaning": "kelelahan sekali",
+    "example": "長い距離を歩いて、へとへとになりました。",
+    "translation": "Saya sangat kelelahan setelah berjalan jauh.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 84,
+    "word": "ぴんぴん",
+    "reading": "ぴんぴん",
+    "romaji": "pinpin",
+    "meaning": "sehat dan bugar; tetap kuat",
+    "example": "祖父は八十歳ですが、まだぴんぴんしています。",
+    "translation": "Kakek berusia 80 tahun, tetapi masih sehat dan bugar.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 85,
+    "word": "ぐずぐず",
+    "reading": "ぐずぐず",
+    "romaji": "guzuguzu",
+    "meaning": "pilek dan berlendir; suara hidung tersumbat",
+    "example": "風邪で鼻がぐずぐずしています。",
+    "translation": "Hidung saya meler karena flu.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 86,
+    "word": "ごしごし",
+    "reading": "ごしごし",
+    "romaji": "goshigoshi",
+    "meaning": "menggosok dengan kuat",
+    "example": "汚れをブラシでごしごし洗いました。",
+    "translation": "Saya menggosok kotoran dengan sikat kuat-kuat.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 87,
+    "word": "きゅっきゅっ",
+    "reading": "きゅっきゅっ",
+    "romaji": "kyukkyu",
+    "meaning": "bunyi gesekan atau decit saat menggosok",
+    "example": "窓を拭くと、きゅっきゅっと音がします。",
+    "translation": "Saat mengelap jendela terdengar bunyi decit.",
+    "type": "Giongo"
+  },
+  {
+    "id": 88,
+    "word": "とんとん",
+    "reading": "とんとん",
+    "romaji": "tonton",
+    "meaning": "ketukan ringan berulang; kemajuan lancar",
+    "example": "ドアをとんとんとたたきました。",
+    "translation": "Saya mengetuk pintu pelan beberapa kali.",
+    "type": "Giongo"
+  },
+  {
+    "id": 89,
+    "word": "こつこつ",
+    "reading": "こつこつ",
+    "romaji": "kotsukotsu",
+    "meaning": "tekun sedikit demi sedikit; langkah kaki keras",
+    "example": "毎日こつこつ勉強しています。",
+    "translation": "Saya belajar tekun sedikit demi sedikit setiap hari.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 90,
+    "word": "すっきり",
+    "reading": "すっきり",
+    "romaji": "sukkiri",
+    "meaning": "segar; lega; rapi tanpa beban",
+    "example": "部屋を掃除して、気分がすっきりしました。",
+    "translation": "Setelah membersihkan kamar, perasaan saya menjadi lega.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 91,
+    "word": "さっぱり",
+    "reading": "さっぱり",
+    "romaji": "sappari",
+    "meaning": "segar; bersih; sama sekali tidak (dengan negatif)",
+    "example": "シャワーを浴びて、さっぱりしました。",
+    "translation": "Setelah mandi, badan terasa segar.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 92,
+    "word": "のんびり",
+    "reading": "のんびり",
+    "romaji": "nonbiri",
+    "meaning": "santai tanpa terburu-buru",
+    "example": "休日は家でのんびり過ごします。",
+    "translation": "Saya menghabiskan hari libur dengan santai di rumah.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 93,
+    "word": "ゆっくり",
+    "reading": "ゆっくり",
+    "romaji": "yukkuri",
+    "meaning": "pelan-pelan; santai; cukup waktu",
+    "example": "ゆっくり話してください。",
+    "translation": "Tolong berbicara pelan-pelan.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 94,
+    "word": "そろそろ",
+    "reading": "そろそろ",
+    "romaji": "sorosoro",
+    "meaning": "sebentar lagi; sudah waktunya",
+    "example": "そろそろ帰りましょう。",
+    "translation": "Sebentar lagi, mari kita pulang.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 95,
+    "word": "だんだん",
+    "reading": "だんだん",
+    "romaji": "dandan",
+    "meaning": "berangsur-angsur; sedikit demi sedikit",
+    "example": "日本語がだんだん分かるようになりました。",
+    "translation": "Saya mulai memahami bahasa Jepang sedikit demi sedikit.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 96,
+    "word": "ますます",
+    "reading": "ますます",
+    "romaji": "masumasu",
+    "meaning": "semakin; makin bertambah",
+    "example": "日本語の勉強がますます楽しくなりました。",
+    "translation": "Belajar bahasa Jepang menjadi semakin menyenangkan.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 97,
+    "word": "どんどん",
+    "reading": "どんどん",
+    "romaji": "dondon",
+    "meaning": "terus-menerus; semakin cepat/maju",
+    "example": "分からないことはどんどん質問してください。",
+    "translation": "Silakan terus bertanya tentang hal yang belum dipahami.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 98,
+    "word": "たっぷり",
+    "reading": "たっぷり",
+    "romaji": "tappuri",
+    "meaning": "berlimpah; dalam jumlah banyak",
+    "example": "休みの日はたっぷり寝ました。",
+    "translation": "Saya tidur lama pada hari libur.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 99,
+    "word": "ぎゅうぎゅう",
+    "reading": "ぎゅうぎゅう",
+    "romaji": "gyuugyuu",
+    "meaning": "berdesakan; dijejalkan sangat rapat",
+    "example": "朝の電車は人でぎゅうぎゅうです。",
+    "translation": "Kereta pagi penuh sesak oleh penumpang.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 100,
+    "word": "すべすべ",
+    "reading": "すべすべ",
+    "romaji": "subesube",
+    "meaning": "halus dan lembut saat disentuh",
+    "example": "赤ちゃんの肌はすべすべしています。",
+    "translation": "Kulit bayi terasa halus dan lembut.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 101,
+    "word": "ざらざら",
+    "reading": "ざらざら",
+    "romaji": "zarazara",
+    "meaning": "kasar; bertekstur tidak rata",
+    "example": "この紙は表面がざらざらしています。",
+    "translation": "Permukaan kertas ini kasar.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 102,
+    "word": "かちかち",
+    "reading": "かちかち",
+    "romaji": "kachikachi",
+    "meaning": "keras membatu; kaku; bunyi klik",
+    "example": "パンが古くなって、かちかちです。",
+    "translation": "Rotinya sudah lama dan menjadi keras.",
+    "type": "Gitaigo"
+  },
+  {
+    "id": 103,
+    "word": "ぐらぐら",
+    "reading": "ぐらぐら",
+    "romaji": "guragura",
+    "meaning": "bergoyang; goyah; tidak stabil",
+    "example": "地震で建物がぐらぐら揺れました。",
+    "translation": "Bangunan bergoyang akibat gempa.",
+    "type": "Giongo"
+  },
+  {
+    "id": 104,
+    "word": "ゆらゆら",
+    "reading": "ゆらゆら",
+    "romaji": "yurayura",
+    "meaning": "bergoyang perlahan; berayun",
+    "example": "木の枝が風でゆらゆら揺れています。",
+    "translation": "Ranting pohon bergoyang tertiup angin.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 105,
+    "word": "くるくる",
+    "reading": "くるくる",
+    "romaji": "kurukuru",
+    "meaning": "berputar-putar; menggulung",
+    "example": "子どもがその場でくるくる回っています。",
+    "translation": "Anak itu berputar-putar di tempat.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 106,
+    "word": "ころころ",
+    "reading": "ころころ",
+    "romaji": "korokoro",
+    "meaning": "menggelinding; kecil dan bulat",
+    "example": "ボールが坂をころころ転がりました。",
+    "translation": "Bola menggelinding di lereng.",
+    "type": "Giyougo"
+  },
+  {
+    "id": 107,
+    "word": "ぱらぱら",
+    "reading": "ぱらぱら",
+    "romaji": "parapara",
+    "meaning": "tersebar sedikit-sedikit; rintik ringan",
+    "example": "雨がぱらぱら降ってきました。",
+    "translation": "Hujan mulai turun rintik-rintik.",
+    "type": "Giongo"
+  },
+  {
+    "id": 108,
+    "word": "ばらばら",
+    "reading": "ばらばら",
+    "romaji": "barabara",
+    "meaning": "bunyi benda berjatuhan; tercerai-berai",
+    "example": "屋根から小石がばらばら落ちました。",
+    "translation": "Kerikil berjatuhan dari atap.",
+    "type": "Giongo"
+  },
+  {
+    "id": 109,
+    "word": "どさどさ",
+    "reading": "どさどさ",
+    "romaji": "dosadosa",
+    "meaning": "banyak benda jatuh bertumpuk",
+    "example": "荷物が床にどさどさ落ちました。",
+    "translation": "Barang-barang jatuh bertumpuk ke lantai.",
+    "type": "Giongo"
+  },
+  {
+    "id": 110,
+    "word": "ばしゃばしゃ",
+    "reading": "ばしゃばしゃ",
+    "romaji": "bashabasha",
+    "meaning": "bunyi air terciprat atau dikocok",
+    "example": "子どもたちは水の中でばしゃばしゃ遊んでいます。",
+    "translation": "Anak-anak bermain sambil mencipratkan air.",
+    "type": "Giongo"
+  },
+  {
+    "id": 111,
+    "word": "じゃぶじゃぶ",
+    "reading": "じゃぶじゃぶ",
+    "romaji": "jabujabu",
+    "meaning": "bunyi air banyak; mencuci dengan air berlimpah",
+    "example": "服を水でじゃぶじゃぶ洗いました。",
+    "translation": "Saya mencuci pakaian dengan banyak air.",
+    "type": "Giongo"
+  },
+  {
+    "id": 112,
+    "word": "ぽたぽた",
+    "reading": "ぽたぽた",
+    "romaji": "potapota",
+    "meaning": "tetesan air jatuh satu per satu",
+    "example": "蛇口から水がぽたぽた落ちています。",
+    "translation": "Air menetes dari keran.",
+    "type": "Giongo"
+  },
+  {
+    "id": 113,
+    "word": "ちょろちょろ",
+    "reading": "ちょろちょろ",
+    "romaji": "chorochoro",
+    "meaning": "aliran kecil; mengalir sedikit",
+    "example": "水が細くちょろちょろ流れています。",
+    "translation": "Air mengalir kecil dan pelan.",
+    "type": "Giongo"
+  },
+  {
+    "id": 114,
+    "word": "こんこん",
+    "reading": "こんこん",
+    "romaji": "konkon",
+    "meaning": "batuk berulang",
+    "example": "彼は夜中にこんこん咳をしていました。",
+    "translation": "Dia batuk berulang kali tengah malam.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 115,
+    "word": "はくしょん",
+    "reading": "はくしょん",
+    "romaji": "hakushon",
+    "meaning": "tiruan suara bersin",
+    "example": "父が大きなくしゃみをして、はくしょんと言いました。",
+    "translation": "Ayah bersin keras.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 116,
+    "word": "わいわい",
+    "reading": "わいわい",
+    "romaji": "waiwai",
+    "meaning": "ramai bercakap dan bersorak bersama",
+    "example": "学生たちは教室でわいわい話しています。",
+    "translation": "Para siswa ramai mengobrol di kelas.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 117,
+    "word": "がやがや",
+    "reading": "がやがや",
+    "romaji": "gayagaya",
+    "meaning": "suasana ramai dan bising oleh banyak orang",
+    "example": "駅の待合室は人でがやがやしています。",
+    "translation": "Ruang tunggu stasiun ramai dan bising.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 118,
+    "word": "ひそひそ",
+    "reading": "ひそひそ",
+    "romaji": "hisohiso",
+    "meaning": "berbisik-bisik",
+    "example": "二人は小さな声でひそひそ話しています。",
+    "translation": "Keduanya berbicara dengan berbisik.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 119,
+    "word": "ぶつぶつ",
+    "reading": "ぶつぶつ",
+    "romaji": "butsubutsu",
+    "meaning": "bergumam; menggerutu pelan",
+    "example": "彼は文句をぶつぶつ言っています。",
+    "translation": "Dia menggerutu pelan.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 120,
+    "word": "ぺちゃくちゃ",
+    "reading": "ぺちゃくちゃ",
+    "romaji": "pechakucha",
+    "meaning": "bercakap-cakap tanpa henti",
+    "example": "休み時間に友達とぺちゃくちゃ話しました。",
+    "translation": "Saya mengobrol tanpa henti dengan teman saat istirahat.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 121,
+    "word": "ぺらぺら",
+    "reading": "ぺらぺら",
+    "romaji": "perapera",
+    "meaning": "berbicara lancar atau terus-menerus",
+    "example": "彼は英語をぺらぺら話します。",
+    "translation": "Dia berbicara bahasa Inggris dengan lancar.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 122,
+    "word": "わんわん",
+    "reading": "わんわん",
+    "romaji": "wanwan",
+    "meaning": "menangis keras; meraung",
+    "example": "赤ちゃんがわんわん泣いています。",
+    "translation": "Bayi menangis keras.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 123,
+    "word": "おいおい",
+    "reading": "おいおい",
+    "romaji": "oioi",
+    "meaning": "menangis tersedu keras",
+    "example": "男の子はおいおい泣き出しました。",
+    "translation": "Anak laki-laki itu mulai menangis tersedu-sedu.",
+    "type": "Giseigo"
+  },
+  {
+    "id": 124,
+    "word": "えーんえーん",
+    "reading": "えーんえーん",
+    "romaji": "een een",
+    "meaning": "tangisan anak kecil",
+    "example": "子どもがえーんえーん泣いています。",
+    "translation": "Anak kecil menangis keras.",
+    "type": "Giseigo"
+  }
+]
