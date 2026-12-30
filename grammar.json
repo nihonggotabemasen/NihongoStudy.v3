@@ -12073,28 +12073,28 @@
     "reading": "〜にかぎって",
     "romaji": "ni kagitte",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: of all (times/people); precisely when; (someone) of all people wouldn't",
+    "meaning": "justru pada saat; dari sekian banyak orang, ... saja; khusus ...",
     "meaningEn": "of all (times/people); precisely when; (someone) of all people wouldn't",
-    "form": "Noun + に限って",
-    "usage": "Two uses: (1) 'just when', complaining that bad luck strikes at the worst time; (2) with はずがない / ない, firm trust that a particular person wouldn't do something.",
+    "form": "Nomina + に限って",
+    "usage": "Dapat menyatakan bahwa sesuatu yang buruk justru terjadi pada saat yang paling tidak tepat, atau keyakinan bahwa orang tertentu tidak mungkin melakukan hal buruk. Makna ditentukan konteks.",
     "example": "傘を持っていない日に限って、雨が降るんだよね。",
     "exampleReading": "{傘|かさ}を{持|も}っていない{日|ひ}に{限|かぎ}って、{雨|あめ}が{降|ふ}るんだよね。",
-    "translation": "It always rains on exactly the days I don't have an umbrella.",
+    "translation": "Justru hari ini, saat saya terburu-buru, keretanya terlambat.",
     "examples": [
       {
         "ja": "傘を持っていない日に限って、雨が降るんだよね。",
         "furigana": "{傘|かさ}を{持|も}っていない{日|ひ}に{限|かぎ}って、{雨|あめ}が{降|ふ}るんだよね。",
-        "en": "It always rains on exactly the days I don't have an umbrella."
+        "en": "Justru hari ini, saat saya terburu-buru, keretanya terlambat."
       },
       {
         "ja": "急いでいるときに限って、電車が遅れる。",
         "furigana": "{急|いそ}いでいるときに{限|かぎ}って、{電車|でんしゃ}が{遅|おく}れる。",
-        "en": "The train is always late precisely when I'm in a hurry."
+        "en": "Orang seperti dia tidak mungkin berbohong."
       },
       {
         "ja": "うちの子に限って、そんなことをするはずがない。",
         "furigana": "うちの{子|こ}に{限|かぎ}って、そんなことをするはずがない。",
-        "en": "My child, of all people, would never do such a thing."
+        "en": "Setiap kali saya tidak membawa payung, justru hujan turun."
       }
     ],
     "tags": [
@@ -12108,28 +12108,28 @@
     "reading": "〜にかぎり",
     "romaji": "ni kagiri",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: limited to; only (for)",
+    "meaning": "khusus untuk; hanya berlaku bagi; terbatas pada",
     "meaningEn": "limited to; only (for)",
-    "form": "Noun + に限り",
-    "usage": "Formal; typical of notices, ads and rules to state who or what a condition applies to.",
+    "form": "Nomina + に限り",
+    "usage": "Menyatakan pembatasan yang berlaku hanya untuk orang, waktu, atau kondisi tertentu. Umum pada pengumuman, promosi, dan pemberitahuan formal.",
     "example": "本日ご来店のお客様に限り、全商品を二割引きいたします。",
     "exampleReading": "{本日|ほんじつ}ご{来店|らいてん}のお{客様|きゃくさま}に{限|かぎ}り、{全|ぜん}{商品|しょうひん}を{二|に}{割|わり}{引|び}きいたします。",
-    "translation": "For customers visiting today only, all items are 20% off.",
+    "translation": "Diskon khusus berlaku bagi pelanggan yang menunjukkan kartu anggota.",
     "examples": [
       {
         "ja": "本日ご来店のお客様に限り、全商品を二割引きいたします。",
         "furigana": "{本日|ほんじつ}ご{来店|らいてん}のお{客様|きゃくさま}に{限|かぎ}り、{全|ぜん}{商品|しょうひん}を{二|に}{割|わり}{引|び}きいたします。",
-        "en": "For customers visiting today only, all items are 20% off."
+        "en": "Diskon khusus berlaku bagi pelanggan yang menunjukkan kartu anggota."
       },
       {
         "ja": "先着百名様に限り、記念品を差し上げます。",
         "furigana": "{先着|せんちゃく}{百|ひゃく}{名|めい}{様|さま}に{限|かぎ}り、{記念|きねん}{品|ひん}を{差|さ}し{上|あ}げます。",
-        "en": "Commemorative gifts will be given to the first hundred people only."
+        "en": "Hari ini saja, toko buka sampai pukul sembilan malam."
       },
       {
         "ja": "この駐車場は、住民に限り無料で利用できる。",
         "furigana": "この{駐車|ちゅうしゃ}{場|じょう}は、{住民|じゅうみん}に{限|かぎ}り{無料|むりょう}で{利用|りよう}できる。",
-        "en": "Parking here is free for residents only."
+        "en": "Pendaftaran hanya berlaku bagi peserta yang sudah mendaftar sebelumnya."
       }
     ],
     "tags": [
@@ -12143,28 +12143,28 @@
     "reading": "〜かぎり",
     "romaji": "kagiri",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: as long as; as far as (to the limit of)",
+    "meaning": "selama; sepanjang; sejauh ...; sebatas ...",
     "meaningEn": "as long as; as far as (to the limit of)",
-    "form": "Verb-dict / Verb-te + いる / i-Adj / na-Adj + である / Noun + である + かぎり",
-    "usage": "'As long as' a condition holds, or 'as far as' the limit of knowledge or ability (私の知るかぎり, できるかぎり). Also written 限り. Different from 〜に限り (limited to).",
+    "form": "Kata kerja bentuk kamus / bentuk ない + かぎり / nomina + の + かぎり",
+    "usage": "Menyatakan batas atau kondisi yang berlaku selama sesuatu tetap benar. Dapat berarti 'sejauh pengetahuan saya' dalam ungkapan 私の知るかぎり.",
     "example": "私の知るかぎり、彼が約束を破ったことは一度もない。",
     "exampleReading": "{私|わたし}の{知|し}るかぎり、{彼|かれ}が{約束|やくそく}を{破|やぶ}ったことは{一|いち}{度|ど}もない。",
-    "translation": "As far as I know, he has never once broken a promise.",
+    "translation": "Selama kamu tidak menyerah, masih ada kesempatan.",
     "examples": [
       {
         "ja": "私の知るかぎり、彼が約束を破ったことは一度もない。",
         "furigana": "{私|わたし}の{知|し}るかぎり、{彼|かれ}が{約束|やくそく}を{破|やぶ}ったことは{一|いち}{度|ど}もない。",
-        "en": "As far as I know, he has never once broken a promise."
+        "en": "Selama kamu tidak menyerah, masih ada kesempatan."
       },
       {
         "ja": "体が動くかぎり、この仕事を続けたい。",
         "furigana": "{体|からだ}が{動|うご}くかぎり、この{仕事|しごと}を{続|つづ}けたい。",
-        "en": "As long as my body keeps working, I want to continue this job."
+        "en": "Sejauh yang saya tahu, dia belum menikah."
       },
       {
         "ja": "できるかぎりのことはやったので、結果がどうなっても悔いはない。",
         "furigana": "できるかぎりのことはやったので、{結果|けっか}がどうなっても{悔|く}いはない。",
-        "en": "I did everything I could, so whatever the result, I have no regrets."
+        "en": "Selama tidak ada perubahan, jadwal tetap seperti semula."
       }
     ],
     "tags": [
@@ -12179,23 +12179,23 @@
     "reading": "〜ないかぎり",
     "romaji": "nai kagiri",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: unless; as long as ... not",
+    "meaning": "selama tidak; kecuali jika ...",
     "meaningEn": "unless; as long as ... not",
-    "form": "Verb-nai + かぎり",
-    "usage": "B holds as long as A doesn't happen. More emphatic and formal than 〜なければ.",
+    "form": "Kata kerja bentuk ない + かぎり",
+    "usage": "Menyatakan bahwa suatu hasil tidak akan berubah atau terjadi kecuali syarat negatif tersebut berubah. Sering digunakan bersama bentuk negatif atau pernyataan konsekuensi.",
     "example": "よほどのことがないかぎり、明日の会議には出席します。",
     "exampleReading": "よほどのことがないかぎり、{明日|あした}の{会議|かいぎ}には{出席|しゅっせき}します。",
-    "translation": "Unless something serious comes up, I'll attend tomorrow's meeting.",
+    "translation": "Selama tidak berlatih, kemampuan tidak akan meningkat.",
     "examples": [
       {
         "ja": "よほどのことがないかぎり、明日の会議には出席します。",
         "furigana": "よほどのことがないかぎり、{明日|あした}の{会議|かいぎ}には{出席|しゅっせき}します。",
-        "en": "Unless something serious comes up, I'll attend tomorrow's meeting."
+        "en": "Selama tidak berlatih, kemampuan tidak akan meningkat."
       },
       {
         "ja": "本人が反省しないかぎり、同じ問題は何度でも起こるだろう。",
         "furigana": "{本人|ほんにん}が{反省|はんせい}しないかぎり、{同|おな}じ{問題|もんだい}は{何|なん}{度|ど}でも{起|お}こるだろう。",
-        "en": "Unless he genuinely reflects on it, the same problem will keep happening."
+        "en": "Kecuali hujan berhenti, pertandingan tidak bisa dimulai."
       }
     ],
     "tags": [
@@ -12209,23 +12209,23 @@
     "reading": "〜にかけては",
     "romaji": "ni kakete wa",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: when it comes to; in terms of (skill)",
+    "meaning": "dalam hal; kalau soal; jika berbicara mengenai (keahlian)",
     "meaningEn": "when it comes to; in terms of (skill)",
-    "form": "Noun + にかけては / Noun + にかけても",
-    "usage": "Praises someone's ability in a specific field; typically followed by 誰にも負けない, 一番だ, 自信がある.",
+    "form": "Nomina + にかけては",
+    "usage": "Menunjukkan bidang tertentu yang menjadi keunggulan atau keahlian seseorang. Sering diikuti ungkapan evaluasi positif seperti 自信がある atau 誰にも負けない.",
     "example": "料理の腕にかけては、うちの父は誰にも負けない。",
     "exampleReading": "{料理|りょうり}の{腕|うで}にかけては、うちの{父|ちち}は{誰|だれ}にも{負|ま}けない。",
-    "translation": "When it comes to cooking, my father is second to none.",
+    "translation": "Kalau soal memasak, ibu saya tidak ada tandingannya.",
     "examples": [
       {
         "ja": "料理の腕にかけては、うちの父は誰にも負けない。",
         "furigana": "{料理|りょうり}の{腕|うで}にかけては、うちの{父|ちち}は{誰|だれ}にも{負|ま}けない。",
-        "en": "When it comes to cooking, my father is second to none."
+        "en": "Kalau soal memasak, ibu saya tidak ada tandingannya."
       },
       {
         "ja": "彼女は数字の分析にかけては、社内で右に出る者がいない。",
         "furigana": "{彼女|かのじょ}は{数字|すうじ}の{分析|ぶんせき}にかけては、{社内|しゃない}で{右|みぎ}に{出|で}る{者|もの}がいない。",
-        "en": "When it comes to analyzing numbers, no one in the company can match her."
+        "en": "Dalam hal kecepatan, dia lebih unggul daripada siapa pun di tim."
       }
     ],
     "tags": [
@@ -12239,28 +12239,28 @@
     "reading": "〜にこたえて",
     "romaji": "ni kotaete",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: in response to; meeting (expectations, requests)",
+    "meaning": "menanggapi; memenuhi; sebagai jawaban atas (harapan/permintaan)",
     "meaningEn": "in response to; meeting (expectations, requests)",
-    "form": "Noun + にこたえて / Noun + にこたえる + Noun",
-    "usage": "Used with nouns like 期待, 要望, 声援, 要求. Also written 〜に応えて. Compare 〜に応じて, which means adjusting to a condition.",
+    "form": "Nomina + に応えて / に応え",
+    "usage": "Menunjukkan tindakan atau hasil yang dilakukan sebagai respons untuk memenuhi harapan, permintaan, atau dukungan orang lain.",
     "example": "ファンの声援にこたえて、選手たちは手を振った。",
     "exampleReading": "ファンの{声援|せいえん}にこたえて、{選手|せんしゅ}たちは{手|て}を{振|ふ}った。",
-    "translation": "The players waved in response to the fans' cheers.",
+    "translation": "Perusahaan meluncurkan produk baru untuk memenuhi permintaan pelanggan.",
     "examples": [
       {
         "ja": "ファンの声援にこたえて、選手たちは手を振った。",
         "furigana": "ファンの{声援|せいえん}にこたえて、{選手|せんしゅ}たちは{手|て}を{振|ふ}った。",
-        "en": "The players waved in response to the fans' cheers."
+        "en": "Perusahaan meluncurkan produk baru untuk memenuhi permintaan pelanggan."
       },
       {
         "ja": "利用者の要望にこたえて、図書館の開館時間が延長された。",
         "furigana": "{利用|りよう}{者|しゃ}の{要望|ようぼう}にこたえて、{図書館|としょかん}の{開館|かいかん}{時間|じかん}が{延長|えんちょう}された。",
-        "en": "In response to users' requests, the library's opening hours were extended."
+        "en": "Dia bekerja keras untuk menjawab harapan orang tuanya."
       },
       {
         "ja": "彼は周囲の期待にこたえる結果を出した。",
         "furigana": "{彼|かれ}は{周囲|しゅうい}の{期待|きたい}にこたえる{結果|けっか}を{出|だ}した。",
-        "en": "He produced results that lived up to everyone's expectations."
+        "en": "Kami akan berusaha memenuhi kepercayaan masyarakat."
       }
     ],
     "tags": [
@@ -12274,23 +12274,23 @@
     "reading": "〜にさきだって",
     "romaji": "ni sakidatte",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: prior to; before",
+    "meaning": "sebelum; mendahului; menjelang",
     "meaningEn": "prior to; before",
-    "form": "Noun + に先立って / Verb-dict + に先立って / Noun + に先立つ + Noun",
-    "usage": "Formal; for preparations or events that come before an important occasion. 〜に先立ち is the written form.",
+    "form": "Nomina + に先立って / に先立ち / nomina + に先立つ + nomina",
+    "usage": "Digunakan untuk menyatakan bahwa suatu persiapan atau tindakan dilakukan sebelum acara atau kegiatan penting. Cenderung formal dan sering dipakai dalam pengumuman.",
     "example": "新作映画の公開に先立って、完成披露試写会が開かれた。",
     "exampleReading": "{新作|しんさく}{映画|えいが}の{公開|こうかい}に{先立|さきだ}って、{完成|かんせい}{披露|ひろう}{試写|ししゃ}{会|かい}が{開|ひら}かれた。",
-    "translation": "Prior to the release of the new film, a premiere screening was held.",
+    "translation": "Sebelum pembangunan dimulai, survei tanah akan dilakukan.",
     "examples": [
       {
         "ja": "新作映画の公開に先立って、完成披露試写会が開かれた。",
         "furigana": "{新作|しんさく}{映画|えいが}の{公開|こうかい}に{先立|さきだ}って、{完成|かんせい}{披露|ひろう}{試写|ししゃ}{会|かい}が{開|ひら}かれた。",
-        "en": "Prior to the release of the new film, a premiere screening was held."
+        "en": "Sebelum pembangunan dimulai, survei tanah akan dilakukan."
       },
       {
         "ja": "試合開始に先立ち、全員で黙とうをささげた。",
         "furigana": "{試合|しあい}{開始|かいし}に{先立|さきだ}ち、{全員|ぜんいん}で{黙|もく}とうをささげた。",
-        "en": "Before the start of the match, everyone observed a moment of silence."
+        "en": "Menjelang pembukaan toko, seluruh staf mengikuti pelatihan."
       }
     ],
     "tags": [
@@ -12305,28 +12305,28 @@
     "reading": "〜にしろ / 〜にせよ",
     "romaji": "ni shiro / ni seyo",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: even if; whether ... or ...; in any case",
+    "meaning": "baik ... maupun ...; sekalipun; bagaimanapun juga",
     "meaningEn": "even if; whether ... or ...; in any case",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + にしろ・にせよ",
-    "usage": "Same meaning as 〜にしても (N3) but more formal; にせよ is the most written. The paired form AにしろBにしろ means 'whether A or B'.",
+    "form": "Nomina / kata kerja bentuk biasa + にしろ / にせよ; kata tanya + にしろ",
+    "usage": "Dapat menyatakan pilihan apa pun yang diambil, atau menyebutkan dua kemungkinan yang sama-sama berlaku. Sering diikuti kesimpulan atau permintaan.",
     "example": "たとえ冗談にしろ、そんなことを言うべきではない。",
     "exampleReading": "たとえ{冗談|じょうだん}にしろ、そんなことを{言|い}うべきではない。",
-    "translation": "Even if it was a joke, you shouldn't say something like that.",
+    "translation": "Baik setuju maupun tidak, kita harus menghormati keputusan tersebut.",
     "examples": [
       {
         "ja": "たとえ冗談にしろ、そんなことを言うべきではない。",
         "furigana": "たとえ{冗談|じょうだん}にしろ、そんなことを{言|い}うべきではない。",
-        "en": "Even if it was a joke, you shouldn't say something like that."
+        "en": "Baik setuju maupun tidak, kita harus menghormati keputusan tersebut."
       },
       {
         "ja": "参加するにせよしないにせよ、今週中に返事をください。",
         "furigana": "{参加|さんか}するにせよしないにせよ、{今週|こんしゅう}{中|ちゅう}に{返事|へんじ}をください。",
-        "en": "Whether you take part or not, please reply by the end of this week."
+        "en": "Mau mahal atau murah, kualitas harus tetap diperhatikan."
       },
       {
         "ja": "いずれにせよ、もう一度話し合う必要がある。",
         "furigana": "いずれにせよ、もう{一度|いちど}{話|はな}し{合|あ}う{必要|ひつよう}がある。",
-        "en": "In any case, we need to talk it over again."
+        "en": "Siapa pun orangnya, aturan ini harus dipatuhi."
       }
     ],
     "tags": [
@@ -12340,23 +12340,23 @@
     "reading": "〜にすれば / 〜にしたら",
     "romaji": "ni sureba / ni shitara",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: from the standpoint of; for (someone), (it would seem)",
+    "meaning": "bagi; dari sudut pandang; jika dilihat dari pihak ...",
     "meaningEn": "from the standpoint of; for (someone), (it would seem)",
-    "form": "Noun + にすれば / Noun + にしたら",
-    "usage": "Imagines how things feel from another person's position (usually not the speaker's). Unlike 〜にとって, it focuses on that person's feelings or opinion.",
+    "form": "Nomina + にすれば / にしたら",
+    "usage": "Menunjukkan sudut pandang atau perasaan pihak tertentu. Sering digunakan untuk menjelaskan bahwa suatu keadaan mungkin terlihat berbeda bagi orang lain.",
     "example": "子どもにすれば、親の小言はうるさいだけなのだろう。",
     "exampleReading": "{子|こ}どもにすれば、{親|おや}の{小言|こごと}はうるさいだけなのだろう。",
-    "translation": "From a child's point of view, parents' nagging is probably just annoying.",
+    "translation": "Bagi anak-anak, menunggu selama satu jam terasa sangat lama.",
     "examples": [
       {
         "ja": "子どもにすれば、親の小言はうるさいだけなのだろう。",
         "furigana": "{子|こ}どもにすれば、{親|おや}の{小言|こごと}はうるさいだけなのだろう。",
-        "en": "From a child's point of view, parents' nagging is probably just annoying."
+        "en": "Bagi anak-anak, menunggu selama satu jam terasa sangat lama."
       },
       {
         "ja": "毎日遅くまで残業させられる社員にしたら、たまったものではない。",
         "furigana": "{毎日|まいにち}{遅|おそ}くまで{残業|ざんぎょう}させられる{社員|しゃいん}にしたら、たまったものではない。",
-        "en": "For employees made to work late every day, it's unbearable."
+        "en": "Dari sudut pandang pelanggan, harga tersebut cukup mahal."
       }
     ],
     "tags": [
@@ -12369,23 +12369,23 @@
     "reading": "〜にそういない",
     "romaji": "ni soui nai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: without doubt; must be; surely",
+    "meaning": "tidak diragukan lagi; pasti; sudah tentu",
     "meaningEn": "without doubt; must be; surely",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + に相違ない",
-    "usage": "A written, formal equivalent of 〜に違いない (N3). Also seen on forms: 上記の通り相違ありません ('the above is correct').",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + である / nomina + である + に相違ない",
+    "usage": "Menyatakan keyakinan kuat bahwa suatu hal benar. Lebih formal dan bergaya tulisan daripada に違いない.",
     "example": "この筆跡は、父のものに相違ない。",
     "exampleReading": "この{筆跡|ひっせき}は、{父|ちち}のものに{相違|そうい}ない。",
-    "translation": "This handwriting is without doubt my father's.",
+    "translation": "Orang yang berdiri di sana pasti adalah direktur perusahaan.",
     "examples": [
       {
         "ja": "この筆跡は、父のものに相違ない。",
         "furigana": "この{筆跡|ひっせき}は、{父|ちち}のものに{相違|そうい}ない。",
-        "en": "This handwriting is without doubt my father's."
+        "en": "Orang yang berdiri di sana pasti adalah direktur perusahaan."
       },
       {
         "ja": "彼の証言が事実なら、事件の背後には別の人物がいるに相違ない。",
         "furigana": "{彼|かれ}の{証言|しょうげん}が{事実|じじつ}なら、{事件|じけん}の{背後|はいご}には{別|べつ}の{人物|じんぶつ}がいるに{相違|そうい}ない。",
-        "en": "If his testimony is true, there must be someone else behind the incident."
+        "en": "Melihat hasilnya, dia pasti telah berlatih keras."
       }
     ],
     "tags": [
@@ -12400,28 +12400,28 @@
     "reading": "〜にこしたことはない",
     "romaji": "ni koshita koto wa nai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: it's best to; nothing is better than",
+    "meaning": "tidak ada yang lebih baik daripada; paling baik jika ...",
     "meaningEn": "it's best to; nothing is better than",
-    "form": "Verb-dict / Verb-nai / i-Adj / na-Adj / Noun + に越したことはない",
-    "usage": "States a common-sense preference, often followed by が / けれど and a practical reservation. Compare 〜に限る, which is a more personal choice.",
+    "form": "Kata kerja bentuk kamus / nomina + に越したことはない",
+    "usage": "Menyatakan bahwa suatu pilihan atau keadaan merupakan yang terbaik, meskipun mungkin ada alternatif lain. Sering digunakan untuk memberi saran yang aman atau ideal.",
     "example": "どんなに健康でも、定期的に検診を受けるに越したことはない。",
     "exampleReading": "どんなに{健康|けんこう}でも、{定期|ていき}{的|てき}に{検診|けんしん}を{受|う}けるに{越|こ}したことはない。",
-    "translation": "No matter how healthy you are, it's best to get regular checkups.",
+    "translation": "Lebih baik datang lebih awal daripada terlambat.",
     "examples": [
       {
         "ja": "どんなに健康でも、定期的に検診を受けるに越したことはない。",
         "furigana": "どんなに{健康|けんこう}でも、{定期|ていき}{的|てき}に{検診|けんしん}を{受|う}けるに{越|こ}したことはない。",
-        "en": "No matter how healthy you are, it's best to get regular checkups."
+        "en": "Lebih baik datang lebih awal daripada terlambat."
       },
       {
         "ja": "旅行の荷物は、軽いに越したことはない。",
         "furigana": "{旅行|りょこう}の{荷物|にもつ}は、{軽|かる}いに{越|こ}したことはない。",
-        "en": "When you travel, the lighter your luggage, the better."
+        "en": "Untuk berjaga-jaga, tidak ada salahnya membawa payung."
       },
       {
         "ja": "住まいは駅に近いに越したことはないが、その分家賃が高くなる。",
         "furigana": "{住|す}まいは{駅|えき}に{近|ちか}いに{越|こ}したことはないが、その{分|ぶん}{家賃|やちん}が{高|たか}くなる。",
-        "en": "It's best to live near the station, of course, but the rent goes up accordingly."
+        "en": "Kesehatan tentu paling baik jika selalu dijaga."
       }
     ],
     "tags": [
@@ -12435,23 +12435,23 @@
     "reading": "〜にほかならない",
     "romaji": "ni hoka naranai",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: nothing other than; none other than; precisely",
+    "meaning": "tidak lain adalah; tepat merupakan; semata-mata ...",
     "meaningEn": "nothing other than; none other than; precisely",
-    "form": "Noun + にほかならない / Verb-plain + から + にほかならない",
-    "usage": "Strongly asserts that this and nothing else is the case. 〜からにほかならない stresses a reason. Formal/written.",
+    "form": "Nomina + にほかならない / kalimat biasa + からにほかならない",
+    "usage": "Menegaskan identitas atau alasan yang dianggap paling tepat dan tidak ada yang lain. Terdengar formal dan sering digunakan dalam tulisan argumentatif.",
     "example": "今回の成功は、社員一人ひとりの努力の結果にほかならない。",
     "exampleReading": "{今回|こんかい}の{成功|せいこう}は、{社員|しゃいん}{一人|ひとり}ひとりの{努力|どりょく}の{結果|けっか}にほかならない。",
-    "translation": "This success is nothing other than the result of each employee's efforts.",
+    "translation": "Keberhasilan ini tidak lain adalah hasil kerja keras seluruh anggota.",
     "examples": [
       {
         "ja": "今回の成功は、社員一人ひとりの努力の結果にほかならない。",
         "furigana": "{今回|こんかい}の{成功|せいこう}は、{社員|しゃいん}{一人|ひとり}ひとりの{努力|どりょく}の{結果|けっか}にほかならない。",
-        "en": "This success is nothing other than the result of each employee's efforts."
+        "en": "Keberhasilan ini tidak lain adalah hasil kerja keras seluruh anggota."
       },
       {
         "ja": "彼が厳しく指導するのは、選手の才能を信じているからにほかならない。",
         "furigana": "{彼|かれ}が{厳|きび}しく{指導|しどう}するのは、{選手|せんしゅ}の{才能|さいのう}を{信|しん}じているからにほかならない。",
-        "en": "He coaches strictly precisely because he believes in the athletes' talent."
+        "en": "Perubahan itu terjadi semata-mata karena kebutuhan masyarakat."
       }
     ],
     "tags": [
@@ -12465,23 +12465,23 @@
     "reading": "〜にもかかわらず",
     "romaji": "ni mo kakawarazu",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: despite; in spite of; although",
+    "meaning": "meskipun; walaupun; kendati demikian",
     "meaningEn": "despite; in spite of; although",
-    "form": "Verb-plain / i-Adj / na-Adj + である / Noun + にもかかわらず",
-    "usage": "A formal counterpart of 〜のに, common in news and writing; stresses that the result goes against what A would lead one to expect. Don't confuse with 〜にかかわらず (regardless of).",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + にもかかわらず / nomina + にもかかわらず",
+    "usage": "Menyatakan bahwa hasil tetap terjadi meskipun ada keadaan yang seharusnya menghalanginya. Lebih formal daripada のに.",
     "example": "悪天候にもかかわらず、大勢の観客が会場に集まった。",
     "exampleReading": "{悪天候|あくてんこう}にもかかわらず、{大勢|おおぜい}の{観客|かんきゃく}が{会場|かいじょう}に{集|あつ}まった。",
-    "translation": "Despite the bad weather, a large crowd gathered at the venue.",
+    "translation": "Meskipun hujan deras, banyak orang tetap datang ke acara itu.",
     "examples": [
       {
         "ja": "悪天候にもかかわらず、大勢の観客が会場に集まった。",
         "furigana": "{悪天候|あくてんこう}にもかかわらず、{大勢|おおぜい}の{観客|かんきゃく}が{会場|かいじょう}に{集|あつ}まった。",
-        "en": "Despite the bad weather, a large crowd gathered at the venue."
+        "en": "Meskipun hujan deras, banyak orang tetap datang ke acara itu."
       },
       {
         "ja": "何度も注意されたにもかかわらず、彼は同じミスを繰り返した。",
         "furigana": "{何|なん}{度|ど}も{注意|ちゅうい}されたにもかかわらず、{彼|かれ}は{同|おな}じミスを{繰|く}り{返|かえ}した。",
-        "en": "Despite being warned many times, he repeated the same mistake."
+        "en": "Walaupun sudah diperingatkan, dia tetap melakukan kesalahan yang sama."
       }
     ],
     "tags": [
@@ -12495,28 +12495,28 @@
     "reading": "〜にあたって",
     "romaji": "ni atatte",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: when; at the time of; on the occasion of (starting something important)",
+    "meaning": "pada saat; ketika memulai; dalam rangka (tindakan penting)",
     "meaningEn": "when; at the time of; on the occasion of (starting something important)",
-    "form": "Noun + にあたって / Verb-dict + にあたって / Noun + にあたっての + Noun",
-    "usage": "Formal; used when facing an important undertaking, often with a sense of preparation or resolve. 〜に際して is similar but simply marks the occasion. Written form: 〜にあたり.",
+    "form": "Kata kerja bentuk kamus / nomina + にあたって / にあたり",
+    "usage": "Digunakan ketika akan memulai atau menghadapi kegiatan penting. Menyiratkan persiapan dan kesadaran terhadap kesempatan tersebut. Lebih formal daripada 際に.",
     "example": "新生活を始めるにあたって、必要な物をリストにまとめた。",
     "exampleReading": "{新|しん}{生活|せいかつ}を{始|はじ}めるにあたって、{必要|ひつよう}な{物|もの}をリストにまとめた。",
-    "translation": "When starting my new life, I made a list of the things I'd need.",
+    "translation": "Dalam rangka memulai proyek baru, kami mengadakan rapat persiapan.",
     "examples": [
       {
         "ja": "新生活を始めるにあたって、必要な物をリストにまとめた。",
         "furigana": "{新|しん}{生活|せいかつ}を{始|はじ}めるにあたって、{必要|ひつよう}な{物|もの}をリストにまとめた。",
-        "en": "When starting my new life, I made a list of the things I'd need."
+        "en": "Dalam rangka memulai proyek baru, kami mengadakan rapat persiapan."
       },
       {
         "ja": "開会にあたり、主催者を代表して一言ご挨拶申し上げます。",
         "furigana": "{開会|かいかい}にあたり、{主催|しゅさい}{者|しゃ}を{代表|だいひょう}して{一言|ひとこと}ご{挨拶|あいさつ}{申|もう}し{上|あ}げます。",
-        "en": "On the occasion of the opening, allow me to say a few words on behalf of the organizers."
+        "en": "Saat akan pindah ke luar negeri, pastikan semua dokumen sudah siap."
       },
       {
         "ja": "論文を書くにあたっては、引用のルールを守らなければならない。",
         "furigana": "{論文|ろんぶん}を{書|か}くにあたっては、{引用|いんよう}のルールを{守|まも}らなければならない。",
-        "en": "When writing a thesis, you must follow the rules of citation."
+        "en": "Pada kesempatan menerima penghargaan, saya ingin mengucapkan terima kasih."
       }
     ],
     "tags": [
@@ -12530,28 +12530,28 @@
     "reading": "〜において / 〜における",
     "romaji": "ni oite / ni okeru",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: in; at; in the field of (formal)",
+    "meaning": "di; pada; dalam bidang (ungkapan formal)",
     "meaningEn": "in; at; in the field of (formal)",
-    "form": "Noun + において / Noun + における + Noun",
-    "usage": "A formal version of で for places, times, fields or situations. Before a noun, the form is 〜における.",
+    "form": "Nomina + において / nomina + における + nomina",
+    "usage": "Bentuk formal dari で atau に untuk menyatakan tempat, waktu, atau bidang. における digunakan sebelum nomina yang diterangkan.",
     "example": "卒業式は大講堂において行われます。",
     "exampleReading": "{卒業|そつぎょう}{式|しき}は{大|だい}{講堂|こうどう}において{行|おこな}われます。",
-    "translation": "The graduation ceremony will be held in the main auditorium.",
+    "translation": "Upacara akan dilaksanakan di aula utama.",
     "examples": [
       {
         "ja": "卒業式は大講堂において行われます。",
         "furigana": "{卒業|そつぎょう}{式|しき}は{大|だい}{講堂|こうどう}において{行|おこな}われます。",
-        "en": "The graduation ceremony will be held in the main auditorium."
+        "en": "Upacara akan dilaksanakan di aula utama."
       },
       {
         "ja": "現代社会における家族の役割について考えてみたい。",
         "furigana": "{現代|げんだい}{社会|しゃかい}における{家族|かぞく}の{役割|やくわり}について{考|かんが}えてみたい。",
-        "en": "I'd like to consider the role of the family in modern society."
+        "en": "Dalam bidang teknologi, Jepang memiliki banyak inovasi."
       },
       {
         "ja": "彼女はデザインの分野において高く評価されている。",
         "furigana": "{彼女|かのじょ}はデザインの{分野|ぶんや}において{高|たか}く{評価|ひょうか}されている。",
-        "en": "She is highly regarded in the field of design."
+        "en": "Pada abad ke-21, komunikasi digital berkembang pesat."
       }
     ],
     "tags": [
@@ -12566,28 +12566,28 @@
     "reading": "〜にかかわらず",
     "romaji": "ni kakawarazu",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: regardless of; irrespective of",
+    "meaning": "tanpa memandang; terlepas dari; tidak bergantung pada",
     "meaningEn": "regardless of; irrespective of",
-    "form": "Noun + にかかわらず / Verb-dict + Verb-nai + にかかわらず",
-    "usage": "Used with nouns implying a range or an opposite pair (年齢, 天候, 有無, 男女). Very close to 〜を問わず. Don't confuse with 〜にもかかわらず (despite).",
+    "form": "Nomina + にかかわらず / kata kerja bentuk kamus atau bentuk ない + にかかわらず",
+    "usage": "Menyatakan bahwa suatu hasil atau aturan berlaku tanpa dipengaruhi kondisi tertentu. Sering digunakan bersama kata berpasangan seperti 天候にかかわらず (terlepas dari cuaca).",
     "example": "このセミナーは、経験の有無にかかわらず、どなたでも参加できます。",
     "exampleReading": "このセミナーは、{経験|けいけん}の{有無|うむ}にかかわらず、どなたでも{参加|さんか}できます。",
-    "translation": "Anyone can join this seminar, regardless of experience.",
+    "translation": "Acara tetap berlangsung tanpa memandang kondisi cuaca.",
     "examples": [
       {
         "ja": "このセミナーは、経験の有無にかかわらず、どなたでも参加できます。",
         "furigana": "このセミナーは、{経験|けいけん}の{有無|うむ}にかかわらず、どなたでも{参加|さんか}できます。",
-        "en": "Anyone can join this seminar, regardless of experience."
+        "en": "Acara tetap berlangsung tanpa memandang kondisi cuaca."
       },
       {
         "ja": "天候にかかわらず、試合は予定通り行います。",
         "furigana": "{天候|てんこう}にかかわらず、{試合|しあい}は{予定|よてい}{通|どお}り{行|おこな}います。",
-        "en": "The match will go ahead as scheduled regardless of the weather."
+        "en": "Semua orang dapat mendaftar tanpa memandang usia."
       },
       {
         "ja": "出席するしないにかかわらず、必ず返信してください。",
         "furigana": "{出席|しゅっせき}するしないにかかわらず、{必|かなら}ず{返信|へんしん}してください。",
-        "en": "Please be sure to reply whether or not you will attend."
+        "en": "Terlepas dari pengalaman, setiap karyawan harus mengikuti pelatihan."
       }
     ],
     "tags": [
@@ -12602,23 +12602,23 @@
     "reading": "〜にかかわる",
     "romaji": "ni kakawaru",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: affecting; concerning (something important); relating to",
+    "meaning": "berkaitan dengan; menyangkut; memengaruhi (hal penting)",
     "meaningEn": "affecting; concerning (something important); relating to",
-    "form": "Noun + にかかわる",
-    "usage": "Used for things with serious consequences: 命, 名誉, 信用, 将来. Also written 〜に関わる.",
+    "form": "Nomina + にかかわる",
+    "usage": "Digunakan untuk hal yang memiliki dampak atau kepentingan besar, seperti kehidupan, reputasi, keselamatan, atau masa depan.",
     "example": "これは人の命にかかわる問題だから、慎重に判断しなければならない。",
     "exampleReading": "これは{人|ひと}の{命|いのち}にかかわる{問題|もんだい}だから、{慎重|しんちょう}に{判断|はんだん}しなければならない。",
-    "translation": "This is a matter of life and death, so we must judge carefully.",
+    "translation": "Ini adalah masalah yang menyangkut keselamatan semua orang.",
     "examples": [
       {
         "ja": "これは人の命にかかわる問題だから、慎重に判断しなければならない。",
         "furigana": "これは{人|ひと}の{命|いのち}にかかわる{問題|もんだい}だから、{慎重|しんちょう}に{判断|はんだん}しなければならない。",
-        "en": "This is a matter of life and death, so we must judge carefully."
+        "en": "Ini adalah masalah yang menyangkut keselamatan semua orang."
       },
       {
         "ja": "会社の信用にかかわるようなミスは、絶対に避けたい。",
         "furigana": "{会社|かいしゃ}の{信用|しんよう}にかかわるようなミスは、{絶対|ぜったい}に{避|さ}けたい。",
-        "en": "I absolutely want to avoid any mistake that could damage the company's reputation."
+        "en": "Keputusan tersebut berkaitan dengan masa depan perusahaan."
       }
     ],
     "tags": [
@@ -12631,28 +12631,28 @@
     "reading": "〜につき",
     "romaji": "ni tsuki",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: per; for each; due to (in formal notices)",
+    "meaning": "per; untuk setiap; karena (pemberitahuan formal)",
     "meaningEn": "per; for each; due to (in formal notices)",
-    "form": "Noun + につき",
-    "usage": "Two separate uses: 'per' with quantities, and 'because of' on notices and signs (工事中につき). The reason use is very formal.",
+    "form": "Nomina + につき",
+    "usage": "Dapat menyatakan tarif atau jumlah per unit, dan juga alasan dalam pengumuman resmi. Makna ditentukan oleh konteks.",
     "example": "駐車料金は、一時間につき三百円です。",
     "exampleReading": "{駐車|ちゅうしゃ}{料金|りょうきん}は、{一|いち}{時間|じかん}につき{三百|さんびゃく}{円|えん}です。",
-    "translation": "Parking costs 300 yen per hour.",
+    "translation": "Biaya masuk adalah 1.000 yen per orang.",
     "examples": [
       {
         "ja": "駐車料金は、一時間につき三百円です。",
         "furigana": "{駐車|ちゅうしゃ}{料金|りょうきん}は、{一|いち}{時間|じかん}につき{三百|さんびゃく}{円|えん}です。",
-        "en": "Parking costs 300 yen per hour."
+        "en": "Biaya masuk adalah 1.000 yen per orang."
       },
       {
         "ja": "本日は定休日につき、お休みさせていただきます。",
         "furigana": "{本日|ほんじつ}は{定休|ていきゅう}{日|び}につき、お{休|やす}みさせていただきます。",
-        "en": "We are closed today as it is our regular holiday."
+        "en": "Karena sedang direnovasi, toko tutup sementara."
       },
       {
         "ja": "工事中につき、この先は通行止めです。",
         "furigana": "{工事|こうじ}{中|ちゅう}につき、この{先|さき}は{通行止|つうこうど}めです。",
-        "en": "Due to construction, the road ahead is closed."
+        "en": "Satu tiket berlaku untuk satu orang."
       }
     ],
     "tags": [
@@ -12667,28 +12667,28 @@
     "reading": "〜にむけて",
     "romaji": "ni mukete",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: toward; aimed at; in preparation for; addressed to",
+    "meaning": "menuju; diarahkan pada; sebagai persiapan untuk",
     "meaningEn": "toward; aimed at; in preparation for; addressed to",
-    "form": "Noun + に向けて / Noun + に向けた + Noun",
-    "usage": "Marks a goal or event being worked toward, or the audience something is directed at. Different from 〜向け (N3), 'designed for'.",
+    "form": "Nomina + に向けて / に向け",
+    "usage": "Menunjukkan arah tujuan fisik maupun target atau persiapan menuju suatu sasaran. Umum dalam konteks rencana, kampanye, dan target masa depan.",
     "example": "来年の全国大会に向けて、毎日練習に励んでいる。",
     "exampleReading": "{来年|らいねん}の{全国|ぜんこく}{大会|たいかい}に{向|む}けて、{毎日|まいにち}{練習|れんしゅう}に{励|はげ}んでいる。",
-    "translation": "We're practicing hard every day for next year's national tournament.",
+    "translation": "Kami sedang berlatih menuju kompetisi nasional.",
     "examples": [
       {
         "ja": "来年の全国大会に向けて、毎日練習に励んでいる。",
         "furigana": "{来年|らいねん}の{全国|ぜんこく}{大会|たいかい}に{向|む}けて、{毎日|まいにち}{練習|れんしゅう}に{励|はげ}んでいる。",
-        "en": "We're practicing hard every day for next year's national tournament."
+        "en": "Kami sedang berlatih menuju kompetisi nasional."
       },
       {
         "ja": "政府は、温室効果ガス削減に向けた新しい計画を発表した。",
         "furigana": "{政府|せいふ}は、{温室|おんしつ}{効果|こうか}ガス{削減|さくげん}に{向|む}けた{新|あたら}しい{計画|けいかく}を{発表|はっぴょう}した。",
-        "en": "The government announced a new plan aimed at reducing greenhouse gases."
+        "en": "Perusahaan sedang mempersiapkan produk baru untuk pasar luar negeri."
       },
       {
         "ja": "大統領は国民に向けてメッセージを発表した。",
         "furigana": "{大統領|だいとうりょう}は{国民|こくみん}に{向|む}けてメッセージを{発表|はっぴょう}した。",
-        "en": "The president issued a message addressed to the nation."
+        "en": "Menjelang ujian, saya belajar lebih giat."
       }
     ],
     "tags": [
@@ -12702,28 +12702,28 @@
     "reading": "〜のもとで / 〜のもとに",
     "romaji": "no moto de / no moto ni",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: under (guidance, influence, a rule); with",
+    "meaning": "di bawah; dalam naungan; berdasarkan (bimbingan, pengaruh, atau aturan)",
     "meaningEn": "under (guidance, influence, a rule); with",
-    "form": "Noun + のもとで / Noun + のもとに",
-    "usage": "Under someone's guidance, protection or influence, or under a rule or condition. Often written 〜の下で / 〜の下に.",
+    "form": "Nomina + のもとで / のもとに",
+    "usage": "Menunjukkan bahwa suatu tindakan dilakukan di bawah bimbingan, pengawasan, pengaruh, atau aturan tertentu. Sering digunakan dalam konteks organisasi atau hubungan formal.",
     "example": "私は大学院で、有名な教授のもとで研究を続けた。",
     "exampleReading": "{私|わたし}は{大学院|だいがくいん}で、{有名|ゆうめい}な{教授|きょうじゅ}のもとで{研究|けんきゅう}を{続|つづ}けた。",
-    "translation": "In graduate school, I continued my research under a famous professor.",
+    "translation": "Saya bekerja di bawah bimbingan seorang ahli yang berpengalaman.",
     "examples": [
       {
         "ja": "私は大学院で、有名な教授のもとで研究を続けた。",
         "furigana": "{私|わたし}は{大学院|だいがくいん}で、{有名|ゆうめい}な{教授|きょうじゅ}のもとで{研究|けんきゅう}を{続|つづ}けた。",
-        "en": "In graduate school, I continued my research under a famous professor."
+        "en": "Saya bekerja di bawah bimbingan seorang ahli yang berpengalaman."
       },
       {
         "ja": "明るい太陽のもとで、子どもたちが元気に遊んでいる。",
         "furigana": "{明|あか}るい{太陽|たいよう}のもとで、{子|こ}どもたちが{元気|げんき}に{遊|あそ}んでいる。",
-        "en": "Children are playing happily under the bright sun."
+        "en": "Proyek ini dilaksanakan di bawah pengawasan pemerintah."
       },
       {
         "ja": "すべての国民は、法のもとに平等である。",
         "furigana": "すべての{国民|こくみん}は、{法|ほう}のもとに{平等|びょうどう}である。",
-        "en": "All citizens are equal under the law."
+        "en": "Mereka hidup bersama di bawah satu aturan."
       }
     ],
     "tags": [
@@ -12738,28 +12738,28 @@
     "reading": "〜ぬきで / 〜ぬきに",
     "romaji": "nuki de / nuki ni",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: without; leaving out",
+    "meaning": "tanpa; dengan menghilangkan; tidak menyertakan",
     "meaningEn": "without; leaving out",
-    "form": "Noun + 抜きで / Noun + 抜きに / Noun + 抜きの + Noun",
-    "usage": "Leaves out something normally included. 〜抜きには〜ない / 〜を抜きにしては〜ない means 'can't ... without'.",
+    "form": "Nomina + 抜きで / 抜きに / nomina + 抜きの + nomina",
+    "usage": "Menunjukkan bahwa sesuatu sengaja dikecualikan atau tidak disertakan. Sering digunakan untuk makanan, rapat, atau kegiatan yang biasanya melibatkan unsur tertentu.",
     "example": "今日は仕事の話抜きで、ゆっくり楽しみましょう。",
     "exampleReading": "{今日|きょう}は{仕事|しごと}の{話|はなし}{抜|ぬ}きで、ゆっくり{楽|たの}しみましょう。",
-    "translation": "Let's leave work talk out of it today and just relax and enjoy ourselves.",
+    "translation": "Saya ingin kopi tanpa gula.",
     "examples": [
       {
         "ja": "今日は仕事の話抜きで、ゆっくり楽しみましょう。",
         "furigana": "{今日|きょう}は{仕事|しごと}の{話|はなし}{抜|ぬ}きで、ゆっくり{楽|たの}しみましょう。",
-        "en": "Let's leave work talk out of it today and just relax and enjoy ourselves."
+        "en": "Saya ingin kopi tanpa gula."
       },
       {
         "ja": "彼の協力抜きには、このプロジェクトは成功しなかっただろう。",
         "furigana": "{彼|かれ}の{協力|きょうりょく}{抜|ぬ}きには、このプロジェクトは{成功|せいこう}しなかっただろう。",
-        "en": "Without his cooperation, this project probably wouldn't have succeeded."
+        "en": "Rapat dilaksanakan tanpa kehadiran direktur."
       },
       {
         "ja": "朝食抜きで出勤する人が増えている。",
         "furigana": "{朝食|ちょうしょく}{抜|ぬ}きで{出勤|しゅっきん}する{人|ひと}が{増|ふ}えている。",
-        "en": "More and more people are going to work without breakfast."
+        "en": "Kita tidak bisa membicarakan masalah ini tanpa mempertimbangkan biaya."
       }
     ],
     "tags": [
