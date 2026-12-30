@@ -6178,28 +6178,28 @@
     "reading": "〜わけだ",
     "romaji": "wake da",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: no wonder; that's why; it follows that",
+    "meaning": "pantas saja; berarti begitu; tidak heran",
     "meaningEn": "no wonder; that's why; it follows that",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + という + わけだ",
-    "usage": "States a conclusion that follows naturally from known facts, often with a feeling of 'now I understand'. Often preceded by だから, それで or どうりで.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + という + わけだ",
+    "usage": "Menyatakan kesimpulan yang secara alami mengikuti fakta yang diketahui, sering disertai perasaan 'sekarang saya mengerti'. Sering didahului だから, それで, atau どうりで.",
     "example": "三年も中国に住んでいたんですか。だから中国語が上手なわけですね。",
     "exampleReading": "{三|さん}{年|ねん}も{中国|ちゅうごく}に{住|す}んでいたんですか。だから{中国|ちゅうごく}{語|ご}が{上手|じょうず}なわけですね。",
-    "translation": "You lived in China for three years? That's why your Chinese is so good.",
+    "translation": "Kamu tinggal di Tiongkok selama tiga tahun? Pantas saja bahasa Mandarinmu bagus sekali.",
     "examples": [
       {
         "ja": "三年も中国に住んでいたんですか。だから中国語が上手なわけですね。",
         "furigana": "{三|さん}{年|ねん}も{中国|ちゅうごく}に{住|す}んでいたんですか。だから{中国|ちゅうごく}{語|ご}が{上手|じょうず}なわけですね。",
-        "en": "You lived in China for three years? That's why your Chinese is so good."
+        "en": "Kamu tinggal di Tiongkok selama tiga tahun? Pantas saja bahasa Mandarinmu bagus sekali."
       },
       {
         "ja": "窓が全部開いている。どうりで寒いわけだ。",
         "furigana": "{窓|まど}が{全部|ぜんぶ}{開|あ}いている。どうりで{寒|さむ}いわけだ。",
-        "en": "All the windows are open. No wonder it's cold."
+        "en": "Semua jendela terbuka. Pantas saja dingin."
       },
       {
         "ja": "この本は三百ページだから、一日に二十ページ読めば、十五日で読み終わるわけだ。",
         "furigana": "この{本|ほん}は{三百|さんびゃく}ページだから、{一|いち}{日|にち}に{二|に}{十|じゅう}ページ{読|よ}めば、{十|じゅう}{五|ご}{日|にち}で{読|よ}み{終|お}わるわけだ。",
-        "en": "This book has 300 pages, so if I read twenty pages a day, that means I'll finish it in fifteen days."
+        "en": "Buku ini memiliki 300 halaman. Kalau membaca 20 halaman sehari, berarti selesai dalam 15 hari."
       }
     ],
     "tags": [
@@ -6213,28 +6213,28 @@
     "reading": "〜わけではない",
     "romaji": "wake de wa nai",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: it doesn't mean that; it's not that; not necessarily",
+    "meaning": "bukan berarti; tidak selalu; bukan berarti bahwa ...",
     "meaningEn": "it doesn't mean that; it's not that; not necessarily",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + という + わけではない",
-    "usage": "A partial or soft denial of what the listener might assume. Often with いつも, 全部 or 必ずしも. Not the same as 〜わけがない, which flatly rules something out.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + という + わけではない",
+    "usage": "Penyangkalan sebagian atau secara halus terhadap kesimpulan yang mungkin dibuat lawan bicara. Sering dipakai bersama いつも, 全部, atau 必ずしも. Berbeda dari 〜わけがない yang menyatakan kemustahilan secara tegas.",
     "example": "料理が嫌いなわけではないが、毎日作る時間がない。",
     "exampleReading": "{料理|りょうり}が{嫌|きら}いなわけではないが、{毎日|まいにち}{作|つく}る{時間|じかん}がない。",
-    "translation": "It's not that I dislike cooking, but I don't have time to cook every day.",
+    "translation": "Bukan berarti saya tidak suka memasak, tetapi saya tidak punya waktu untuk memasak setiap hari.",
     "examples": [
       {
         "ja": "料理が嫌いなわけではないが、毎日作る時間がない。",
         "furigana": "{料理|りょうり}が{嫌|きら}いなわけではないが、{毎日|まいにち}{作|つく}る{時間|じかん}がない。",
-        "en": "It's not that I dislike cooking, but I don't have time to cook every day."
+        "en": "Bukan berarti saya tidak suka memasak, tetapi saya tidak punya waktu untuk memasak setiap hari."
       },
       {
         "ja": "値段が高ければおいしいというわけではない。",
         "furigana": "{値段|ねだん}が{高|たか}ければおいしいというわけではない。",
-        "en": "Just because something is expensive doesn't mean it tastes good."
+        "en": "Hanya karena sesuatu mahal, bukan berarti rasanya enak."
       },
       {
         "ja": "全然分からないわけではありませんが、もう少しゆっくり話していただけますか。",
         "furigana": "{全然|ぜんぜん}{分|わ}からないわけではありませんが、もう{少|すこ}しゆっくり{話|はな}していただけますか。",
-        "en": "It's not that I don't understand at all, but could you speak a little more slowly?"
+        "en": "Bukan berarti saya sama sekali tidak mengerti, tetapi bisakah Anda berbicara sedikit lebih pelan?"
       }
     ],
     "tags": [
@@ -6248,28 +6248,28 @@
     "reading": "〜わけがない",
     "romaji": "wake ga nai",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: there's no way that; cannot possibly",
+    "meaning": "tidak mungkin; mustahil; tidak mungkin bahwa ...",
     "meaningEn": "there's no way that; cannot possibly",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + の + わけがない",
-    "usage": "The speaker's strong conviction that something is impossible. Casual: 〜わけない. Close to 〜はずがない, but sounds more emotional and less based on reasoning.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + の + わけがない",
+    "usage": "Menyatakan keyakinan kuat pembicara bahwa sesuatu mustahil terjadi. Bentuk kasualnya 〜わけない. Mirip dengan 〜はずがない, tetapi terdengar lebih emosional dan tidak terlalu berdasarkan penalaran.",
     "example": "こんなに練習したんだから、負けるわけがない。",
     "exampleReading": "こんなに{練習|れんしゅう}したんだから、{負|ま}けるわけがない。",
-    "translation": "We've practiced this hard, so there's no way we'll lose.",
+    "translation": "Kita sudah berlatih sekeras ini, jadi tidak mungkin kita kalah.",
     "examples": [
       {
         "ja": "こんなに練習したんだから、負けるわけがない。",
         "furigana": "こんなに{練習|れんしゅう}したんだから、{負|ま}けるわけがない。",
-        "en": "We've practiced this hard, so there's no way we'll lose."
+        "en": "Kita sudah berlatih sekeras ini, jadi tidak mungkin kita kalah."
       },
       {
         "ja": "あんなにまじめな人が、約束を忘れるわけがありません。",
         "furigana": "あんなにまじめな{人|ひと}が、{約束|やくそく}を{忘|わす}れるわけがありません。",
-        "en": "There's no way someone that conscientious would forget a promise."
+        "en": "Tidak mungkin orang yang begitu teliti melupakan janji."
       },
       {
         "ja": "一日で漢字を百個覚えるなんて、できるわけがないよ。",
         "furigana": "{一|いち}{日|にち}で{漢字|かんじ}を{百|ひゃく}{個|こ}{覚|おぼ}えるなんて、できるわけがないよ。",
-        "en": "Learn a hundred kanji in one day? There's no way you can do that."
+        "en": "Menghafal seratus kanji dalam satu hari? Tidak mungkin bisa."
       }
     ],
     "tags": [
@@ -6284,28 +6284,28 @@
     "reading": "〜わけにはいかない",
     "romaji": "wake ni wa ikanai",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: can't afford to; can't very well; must not (for social or moral reasons)",
+    "meaning": "tidak bisa begitu saja; tidak mungkin menghindar; tidak boleh (karena tanggung jawab atau alasan moral)",
     "meaningEn": "can't afford to; can't very well; must not (for social or moral reasons)",
-    "form": "Verb-dict / Verb-nai + わけにはいかない",
-    "usage": "The action is physically possible but ruled out by duty, circumstances or common sense. 〜ないわけにはいかない means 'have to; can't avoid doing'.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + わけにはいかない",
+    "usage": "Tindakan sebenarnya bisa dilakukan secara fisik, tetapi tidak dapat dilakukan karena kewajiban, keadaan, atau akal sehat. 〜ないわけにはいかない berarti 'mau tidak mau harus melakukan'.",
     "example": "明日は大事な会議があるから、休むわけにはいかない。",
     "exampleReading": "{明日|あした}は{大事|だいじ}な{会議|かいぎ}があるから、{休|やす}むわけにはいかない。",
-    "translation": "There's an important meeting tomorrow, so I can't afford to take the day off.",
+    "translation": "Besok ada rapat penting, jadi saya tidak mungkin mengambil cuti.",
     "examples": [
       {
         "ja": "明日は大事な会議があるから、休むわけにはいかない。",
         "furigana": "{明日|あした}は{大事|だいじ}な{会議|かいぎ}があるから、{休|やす}むわけにはいかない。",
-        "en": "There's an important meeting tomorrow, so I can't afford to take the day off."
+        "en": "Besok ada rapat penting, jadi saya tidak mungkin mengambil cuti."
       },
       {
         "ja": "友達に頼まれたことだから、断るわけにはいかなかった。",
         "furigana": "{友達|ともだち}に{頼|たの}まれたことだから、{断|ことわ}るわけにはいかなかった。",
-        "en": "It was a favor my friend had asked, so I couldn't very well say no."
+        "en": "Karena teman saya sudah meminta bantuan, saya tidak tega menolaknya."
       },
       {
         "ja": "招待されたのだから、パーティーに行かないわけにはいかない。",
         "furigana": "{招待|しょうたい}されたのだから、パーティーに{行|い}かないわけにはいかない。",
-        "en": "I was invited, so I can't not go to the party."
+        "en": "Saya sudah diundang, jadi mau tidak mau saya harus pergi ke pesta."
       }
     ],
     "tags": [
@@ -6319,28 +6319,28 @@
     "reading": "〜ものだ",
     "romaji": "mono da",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: it's natural that; one should; used to (nostalgia); how ...! (deep feeling)",
+    "meaning": "memang sudah sewajarnya; seharusnya; dahulu biasa (nostalgia); betapa ... (perasaan mendalam)",
     "meaningEn": "it's natural that; one should; used to (nostalgia); how ...! (deep feeling)",
-    "form": "Verb-dict / Verb-ta / i-Adj / na-Adj + な + ものだ",
-    "usage": "Main uses: general truth or natural tendency, a social norm (should), a nostalgic past habit with 〜たものだ, and deep feeling (時間がたつのは早いものだ). Casual: 〜もんだ.",
+    "form": "Kata kerja bentuk kamus / bentuk た / kata sifat-i / kata sifat-na + な + ものだ",
+    "usage": "Penggunaan utama: kebenaran umum atau kecenderungan alami, norma sosial ('seharusnya'), kebiasaan masa lalu dengan 〜たものだ, dan ungkapan perasaan mendalam. Bentuk kasualnya 〜もんだ.",
     "example": "子どものころは、この川でよく泳いだものだ。",
     "exampleReading": "{子|こ}どものころは、この{川|かわ}でよく{泳|およ}いだものだ。",
-    "translation": "When I was a child, I used to swim in this river a lot.",
+    "translation": "Ketika kecil, saya sering berenang di sungai ini.",
     "examples": [
       {
         "ja": "子どものころは、この川でよく泳いだものだ。",
         "furigana": "{子|こ}どものころは、この{川|かわ}でよく{泳|およ}いだものだ。",
-        "en": "When I was a child, I used to swim in this river a lot."
+        "en": "Ketika kecil, saya sering berenang di sungai ini."
       },
       {
         "ja": "新しい環境に慣れるには、時間がかかるものだ。",
         "furigana": "{新|あたら}しい{環境|かんきょう}に{慣|な}れるには、{時間|じかん}がかかるものだ。",
-        "en": "It naturally takes time to get used to a new environment."
+        "en": "Memang membutuhkan waktu untuk terbiasa dengan lingkungan baru."
       },
       {
         "ja": "目上の人には敬語を使うものだ。",
         "furigana": "{目上|めうえ}の{人|ひと}には{敬語|けいご}を{使|つか}うものだ。",
-        "en": "You're supposed to use honorific language with your superiors."
+        "en": "Kita memang seharusnya menggunakan bahasa hormat kepada atasan."
       }
     ],
     "tags": [
@@ -6355,28 +6355,28 @@
     "reading": "〜ものではない",
     "romaji": "mono de wa nai",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: one shouldn't; it's not right to",
+    "meaning": "tidak seharusnya; tidak pantas untuk ...",
     "meaningEn": "one shouldn't; it's not right to",
-    "form": "Verb-dict + ものではない",
-    "usage": "Advice based on common sense or social norms, often from an older person. Casual: 〜もんじゃない. Sounds more like general wisdom than 〜べきではない.",
+    "form": "Kata kerja bentuk kamus + ものではない",
+    "usage": "Nasihat berdasarkan akal sehat atau norma sosial, sering disampaikan orang yang lebih tua. Bentuk kasualnya 〜もんじゃない. Terdengar seperti petuah umum dan berbeda dari 〜べきではない.",
     "example": "人の失敗を笑うものではない。",
     "exampleReading": "{人|ひと}の{失敗|しっぱい}を{笑|わら}うものではない。",
-    "translation": "You shouldn't laugh at other people's mistakes.",
+    "translation": "Kita tidak seharusnya menertawakan kesalahan orang lain.",
     "examples": [
       {
         "ja": "人の失敗を笑うものではない。",
         "furigana": "{人|ひと}の{失敗|しっぱい}を{笑|わら}うものではない。",
-        "en": "You shouldn't laugh at other people's mistakes."
+        "en": "Kita tidak seharusnya menertawakan kesalahan orang lain."
       },
       {
         "ja": "出された食べ物を残すものじゃないよ。",
         "furigana": "{出|だ}された{食|た}べ{物|もの}を{残|のこ}すものじゃないよ。",
-        "en": "You shouldn't leave food that's been served to you."
+        "en": "Kita tidak seharusnya menyisakan makanan yang sudah disajikan."
       },
       {
         "ja": "夜遅くに人の家に電話をかけるものではありません。",
         "furigana": "{夜|よる}{遅|おそ}くに{人|ひと}の{家|いえ}に{電話|でんわ}をかけるものではありません。",
-        "en": "One shouldn't phone someone's home late at night."
+        "en": "Seseorang tidak seharusnya menelepon rumah orang lain larut malam."
       }
     ],
     "tags": [
@@ -6390,28 +6390,28 @@
     "reading": "〜もの / 〜もん",
     "romaji": "mono / mon",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: because (casual excuse or self-justification)",
+    "meaning": "soalnya; karena (alasan atau pembelaan kasual)",
     "meaningEn": "because (casual excuse or self-justification)",
-    "form": "Sentence + もの / もん",
-    "usage": "Sounds pouty or self-justifying; often begins with だって. もん is more colloquial. Used by children and among close friends; avoid at work.",
+    "form": "Kalimat + もの / もん",
+    "usage": "Terdengar seperti rengekan atau pembelaan diri dan sering diawali だって. もん lebih kasual. Umum digunakan anak-anak atau teman dekat; hindari dalam situasi kerja.",
     "example": "「どうして食べないの？」「だって、ピーマン嫌いなんだもん。」",
     "exampleReading": "「どうして{食|た}べないの？」「だって、ピーマン{嫌|きら}いなんだもん。」",
-    "translation": "'Why aren't you eating?' 'Because I hate green peppers!'",
+    "translation": "'Kenapa kamu tidak makan?' 'Soalnya aku benci paprika hijau!'",
     "examples": [
       {
         "ja": "「どうして食べないの？」「だって、ピーマン嫌いなんだもん。」",
         "furigana": "「どうして{食|た}べないの？」「だって、ピーマン{嫌|きら}いなんだもん。」",
-        "en": "'Why aren't you eating?' 'Because I hate green peppers!'"
+        "en": "'Kenapa kamu tidak makan?' 'Soalnya aku benci paprika hijau!'"
       },
       {
         "ja": "一人で行けるよ。もう子どもじゃないもん。",
         "furigana": "{一人|ひとり}で{行|い}けるよ。もう{子|こ}どもじゃないもん。",
-        "en": "I can go by myself. I'm not a kid anymore!"
+        "en": "Aku bisa pergi sendiri. Aku bukan anak kecil lagi!"
       },
       {
         "ja": "ケーキ、全部食べちゃった。だって、すごくおいしかったんだもん。",
         "furigana": "ケーキ、{全部|ぜんぶ}{食|た}べちゃった。だって、すごくおいしかったんだもん。",
-        "en": "I ate the whole cake. Well, it was just so good!"
+        "en": "Aku menghabiskan seluruh kuenya. Soalnya enak sekali!"
       }
     ],
     "tags": [
@@ -6425,28 +6425,28 @@
     "reading": "〜ものだから / 〜もので",
     "romaji": "mono dakara / mono de",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: because; since (explaining or excusing a situation)",
+    "meaning": "karena; sebab (menjelaskan atau membela suatu keadaan)",
     "meaningEn": "because; since (explaining or excusing a situation)",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + な + ものだから / もので",
-    "usage": "Explains or excuses something that wasn't fully under the speaker's control. The main clause can't be a command or request. もので is common in polite apologies.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + な + ものだから / もので",
+    "usage": "Digunakan untuk menjelaskan atau meminta pengertian atas sesuatu yang tidak sepenuhnya berada dalam kendali pembicara. Klausa utama tidak boleh berupa perintah atau permintaan. もので umum dipakai dalam permintaan maaf yang sopan.",
     "example": "道がすごく混んでいたものだから、約束の時間に間に合わなかった。",
     "exampleReading": "{道|みち}がすごく{混|こ}んでいたものだから、{約束|やくそく}の{時間|じかん}に{間|ま}に{合|あ}わなかった。",
-    "translation": "The roads were really crowded, so I couldn't make it on time.",
+    "translation": "Jalanan sangat macet, jadi saya tidak bisa datang tepat waktu.",
     "examples": [
       {
         "ja": "道がすごく混んでいたものだから、約束の時間に間に合わなかった。",
         "furigana": "{道|みち}がすごく{混|こ}んでいたものだから、{約束|やくそく}の{時間|じかん}に{間|ま}に{合|あ}わなかった。",
-        "en": "The roads were really crowded, so I couldn't make it on time."
+        "en": "Jalanan sangat macet, jadi saya tidak bisa datang tepat waktu."
       },
       {
         "ja": "すみません、急いでいたもので、書類を持ってくるのを忘れてしまいました。",
         "furigana": "すみません、{急|いそ}いでいたもので、{書類|しょるい}を{持|も}ってくるのを{忘|わす}れてしまいました。",
-        "en": "I'm sorry, I was in such a hurry that I forgot to bring the documents."
+        "en": "Maaf, saya terburu-buru sekali sehingga lupa membawa dokumen."
       },
       {
         "ja": "初めての海外旅行だったものだから、見るものすべてが珍しかった。",
         "furigana": "{初|はじ}めての{海外|かいがい}{旅行|りょこう}だったものだから、{見|み}るものすべてが{珍|めずら}しかった。",
-        "en": "It was my first trip abroad, so everything I saw seemed new."
+        "en": "Ini perjalanan pertama saya ke luar negeri, jadi semua yang saya lihat terasa baru."
       }
     ],
     "tags": [
@@ -6459,28 +6459,28 @@
     "reading": "〜ことだ",
     "romaji": "koto da",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: should; the best thing is to (advice)",
+    "meaning": "sebaiknya; hal terbaik yang perlu dilakukan (nasihat)",
     "meaningEn": "should; the best thing is to (advice)",
-    "form": "Verb-dict / Verb-nai + ことだ",
-    "usage": "Personal advice from someone in a position to give it (teacher, parent, senior). Not used toward superiors. Compare 〜ものだ, which appeals to general norms.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + ことだ",
+    "usage": "Nasihat pribadi dari seseorang yang berwenang memberi saran, seperti guru, orang tua, atau senior. Tidak digunakan kepada atasan. Bandingkan dengan 〜ものだ yang mengacu pada norma umum.",
     "example": "日本語が上手になりたいなら、毎日少しずつでも話すことだ。",
     "exampleReading": "{日本語|にほんご}が{上手|じょうず}になりたいなら、{毎日|まいにち}{少|すこ}しずつでも{話|はな}すことだ。",
-    "translation": "If you want to get good at Japanese, you should speak it every day, even just a little.",
+    "translation": "Jika ingin mahir bahasa Jepang, sebaiknya berbicara dalam bahasa Jepang setiap hari, meskipun hanya sedikit.",
     "examples": [
       {
         "ja": "日本語が上手になりたいなら、毎日少しずつでも話すことだ。",
         "furigana": "{日本語|にほんご}が{上手|じょうず}になりたいなら、{毎日|まいにち}{少|すこ}しずつでも{話|はな}すことだ。",
-        "en": "If you want to get good at Japanese, you should speak it every day, even just a little."
+        "en": "Jika ingin mahir bahasa Jepang, sebaiknya berbicara dalam bahasa Jepang setiap hari, meskipun hanya sedikit."
       },
       {
         "ja": "風邪を早く治したければ、無理をしないでゆっくり休むことです。",
         "furigana": "{風邪|かぜ}を{早|はや}く{治|なお}したければ、{無理|むり}をしないでゆっくり{休|やす}むことです。",
-        "en": "If you want to get over your cold quickly, the best thing is not to push yourself and to rest well."
+        "en": "Jika ingin cepat sembuh dari flu, sebaiknya jangan memaksakan diri dan beristirahat dengan baik."
       },
       {
         "ja": "人の話は最後までよく聞くことだ。",
         "furigana": "{人|ひと}の{話|はなし}は{最後|さいご}までよく{聞|き}くことだ。",
-        "en": "You should always listen carefully to what people say, right to the end."
+        "en": "Kita sebaiknya selalu mendengarkan perkataan orang lain dengan saksama sampai selesai."
       }
     ],
     "tags": [
@@ -6493,28 +6493,28 @@
     "reading": "〜ことはない",
     "romaji": "koto wa nai",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: there's no need to; don't have to",
+    "meaning": "tidak perlu; tidak usah melakukan ...",
     "meaningEn": "there's no need to; don't have to",
-    "form": "Verb-dict + ことはない",
-    "usage": "Reassures or advises that something is unnecessary. Don't confuse with 〜たことはない ('have never done').",
+    "form": "Kata kerja bentuk kamus + ことはない",
+    "usage": "Digunakan untuk menenangkan atau menyarankan bahwa sesuatu tidak diperlukan. Jangan tertukar dengan 〜たことはない ('belum pernah melakukan').",
     "example": "簡単な手術ですから、そんなに心配することはありませんよ。",
     "exampleReading": "{簡単|かんたん}な{手術|しゅじゅつ}ですから、そんなに{心配|しんぱい}することはありませんよ。",
-    "translation": "It's a simple operation, so there's no need to worry so much.",
+    "translation": "Operasinya sederhana, jadi tidak perlu terlalu khawatir.",
     "examples": [
       {
         "ja": "簡単な手術ですから、そんなに心配することはありませんよ。",
         "furigana": "{簡単|かんたん}な{手術|しゅじゅつ}ですから、そんなに{心配|しんぱい}することはありませんよ。",
-        "en": "It's a simple operation, so there's no need to worry so much."
+        "en": "Operasinya sederhana, jadi tidak perlu terlalu khawatir."
       },
       {
         "ja": "駅までは歩いて五分だから、タクシーを使うことはない。",
         "furigana": "{駅|えき}までは{歩|ある}いて{五|ご}{分|ふん}だから、タクシーを{使|つか}うことはない。",
-        "en": "The station is a five-minute walk, so there's no need to take a taxi."
+        "en": "Stasiun hanya berjarak lima menit berjalan kaki, jadi tidak perlu naik taksi."
       },
       {
         "ja": "一回失敗したくらいで、あきらめることはないよ。",
         "furigana": "{一回|いっかい}{失敗|しっぱい}したくらいで、あきらめることはないよ。",
-        "en": "There's no need to give up just because you failed once."
+        "en": "Tidak perlu menyerah hanya karena pernah gagal sekali."
       }
     ],
     "tags": [
@@ -6529,28 +6529,28 @@
     "reading": "〜ことにしている",
     "romaji": "koto ni shite iru",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: make it a rule to; make a point of",
+    "meaning": "menjadikan ... sebagai kebiasaan; membiasakan diri untuk",
     "meaningEn": "make it a rule to; make a point of",
-    "form": "Verb-dict / Verb-nai + ことにしている",
-    "usage": "A personal rule the speaker (or subject) decided on and keeps. Compare 〜ことになっている, a rule or plan set by others.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + ことにしている",
+    "usage": "Aturan pribadi yang diputuskan dan terus dijalankan oleh pembicara atau subjek. Bandingkan dengan 〜ことになっている, yaitu aturan atau rencana yang ditetapkan pihak lain.",
     "example": "健康のために、週に三回はジムに通うことにしている。",
     "exampleReading": "{健康|けんこう}のために、{週|しゅう}に{三|さん}{回|かい}はジムに{通|かよ}うことにしている。",
-    "translation": "For my health, I make it a rule to go to the gym at least three times a week.",
+    "translation": "Demi kesehatan, saya membiasakan diri pergi ke pusat kebugaran setidaknya tiga kali seminggu.",
     "examples": [
       {
         "ja": "健康のために、週に三回はジムに通うことにしている。",
         "furigana": "{健康|けんこう}のために、{週|しゅう}に{三|さん}{回|かい}はジムに{通|かよ}うことにしている。",
-        "en": "For my health, I make it a rule to go to the gym at least three times a week."
+        "en": "Demi kesehatan, saya membiasakan diri pergi ke pusat kebugaran setidaknya tiga kali seminggu."
       },
       {
         "ja": "夜十時以降は、スマホを見ないことにしています。",
         "furigana": "{夜|よる}{十|じゅう}{時|じ}{以降|いこう}は、スマホを{見|み}ないことにしています。",
-        "en": "I make a point of not looking at my phone after 10 p.m."
+        "en": "Saya membiasakan diri untuk tidak melihat ponsel setelah pukul sepuluh malam."
       },
       {
         "ja": "父は、給料日には家族を外食に連れていくことにしている。",
         "furigana": "{父|ちち}は、{給料|きゅうりょう}{日|び}には{家族|かぞく}を{外食|がいしょく}に{連|つ}れていくことにしている。",
-        "en": "My dad makes a point of taking the family out to eat on payday."
+        "en": "Ayah saya selalu mengajak keluarga makan di luar pada hari gajian."
       }
     ],
     "tags": [
@@ -6564,28 +6564,28 @@
     "reading": "〜ことになっている",
     "romaji": "koto ni natte iru",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: it has been arranged that; it's the rule that; be supposed to",
+    "meaning": "sudah ditetapkan bahwa; merupakan aturan bahwa; diharuskan untuk",
     "meaningEn": "it has been arranged that; it's the rule that; be supposed to",
-    "form": "Verb-dict / Verb-nai + ことになっている",
-    "usage": "Rules, customs or plans decided by others (a company, school, society), not a personal choice. Compare 〜ことにしている.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + ことになっている",
+    "usage": "Menjelaskan aturan, kebiasaan, atau rencana yang ditetapkan pihak lain seperti perusahaan, sekolah, atau masyarakat, bukan pilihan pribadi. Bandingkan dengan 〜ことにしている.",
     "example": "この寮では、夜十一時までに戻ることになっている。",
     "exampleReading": "この{寮|りょう}では、{夜|よる}{十|じゅう}{一|いち}{時|じ}までに{戻|もど}ることになっている。",
-    "translation": "In this dorm, you're supposed to be back by 11 p.m.",
+    "translation": "Di asrama ini, penghuni diharuskan sudah pulang sebelum pukul sebelas malam.",
     "examples": [
       {
         "ja": "この寮では、夜十一時までに戻ることになっている。",
         "furigana": "この{寮|りょう}では、{夜|よる}{十|じゅう}{一|いち}{時|じ}までに{戻|もど}ることになっている。",
-        "en": "In this dorm, you're supposed to be back by 11 p.m."
+        "en": "Di asrama ini, penghuni diharuskan sudah pulang sebelum pukul sebelas malam."
       },
       {
         "ja": "来月から大阪の支社で働くことになっています。",
         "furigana": "{来月|らいげつ}から{大阪|おおさか}の{支社|ししゃ}で{働|はたら}くことになっています。",
-        "en": "It's been arranged that I'll work at the Osaka branch from next month."
+        "en": "Sudah ditetapkan bahwa mulai bulan depan saya akan bekerja di cabang Osaka."
       },
       {
         "ja": "図書館の中では、飲み物を飲んではいけないことになっている。",
         "furigana": "{図書館|としょかん}の{中|なか}では、{飲|の}み{物|もの}を{飲|の}んではいけないことになっている。",
-        "en": "The rules say you can't have drinks inside the library."
+        "en": "Menurut peraturan, minuman tidak boleh dibawa masuk ke perpustakaan."
       }
     ],
     "tags": [
@@ -6599,28 +6599,28 @@
     "reading": "〜こと（instruction）",
     "romaji": "koto (instruction)",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: must; do (written rule or instruction)",
+    "meaning": "harus; wajib dilakukan (aturan atau instruksi tertulis)",
     "meaningEn": "must; do (written rule or instruction)",
-    "form": "Verb-dict / Verb-nai + こと",
-    "usage": "Ends a sentence with こと to state a rule. Found in notices, regulations and teacher-to-student instructions. Impersonal; not used toward superiors.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + こと",
+    "usage": "Akhiran こと digunakan untuk menyatakan aturan atau instruksi. Umum ditemukan pada pengumuman, peraturan, dan petunjuk guru kepada siswa. Bersifat impersonal dan tidak digunakan kepada atasan.",
     "example": "レポートは、来週の金曜日までに提出すること。",
     "exampleReading": "レポートは、{来週|らいしゅう}の{金曜日|きんようび}までに{提出|ていしゅつ}すること。",
-    "translation": "Reports must be submitted by next Friday.",
+    "translation": "Laporan wajib diserahkan paling lambat Jumat depan.",
     "examples": [
       {
         "ja": "レポートは、来週の金曜日までに提出すること。",
         "furigana": "レポートは、{来週|らいしゅう}の{金曜日|きんようび}までに{提出|ていしゅつ}すること。",
-        "en": "Reports must be submitted by next Friday."
+        "en": "Laporan wajib diserahkan paling lambat Jumat depan."
       },
       {
         "ja": "図書館の本に、線を引かないこと。",
         "furigana": "{図書館|としょかん}の{本|ほん}に、{線|せん}を{引|ひ}かないこと。",
-        "en": "Do not draw lines in library books."
+        "en": "Jangan membuat garis di buku perpustakaan."
       },
       {
         "ja": "試験中は、スマホの電源を切っておくこと。",
         "furigana": "{試験|しけん}{中|ちゅう}は、スマホの{電源|でんげん}を{切|き}っておくこと。",
-        "en": "Keep your phone switched off during the exam."
+        "en": "Matikan ponsel selama ujian."
       }
     ],
     "tags": [
@@ -6635,28 +6635,28 @@
     "reading": "〜ようにいう / 〜ようにたのむ",
     "romaji": "you ni iu / you ni tanomu",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: tell someone to do; ask someone to do (reported command or request)",
+    "meaning": "menyuruh seseorang agar; meminta seseorang untuk (perintah atau permintaan tidak langsung)",
     "meaningEn": "tell someone to do; ask someone to do (reported command or request)",
-    "form": "Verb-dict / Verb-nai + ように言う / ように頼む",
-    "usage": "Reports an instruction or request indirectly. Works with other verbs too: 伝える, 注意する, お願いする. Direct-quote version: 「〜てください」と言う.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + ように言う / ように頼む",
+    "usage": "Melaporkan instruksi atau permintaan secara tidak langsung. Dapat digunakan bersama kata kerja lain seperti 伝える (menyampaikan), 注意する (memperingatkan), dan お願いする (memohon). Bentuk kutipan langsung: 「〜てください」と言う.",
     "example": "医者に、お酒を飲みすぎないように言われた。",
     "exampleReading": "{医者|いしゃ}に、お{酒|さけ}を{飲|の}みすぎないように{言|い}われた。",
-    "translation": "My doctor told me not to drink too much.",
+    "translation": "Dokter saya menyuruh saya untuk tidak minum terlalu banyak.",
     "examples": [
       {
         "ja": "医者に、お酒を飲みすぎないように言われた。",
         "furigana": "{医者|いしゃ}に、お{酒|さけ}を{飲|の}みすぎないように{言|い}われた。",
-        "en": "My doctor told me not to drink too much."
+        "en": "Dokter saya menyuruh saya untuk tidak minum terlalu banyak."
       },
       {
         "ja": "隣の部屋の人に、夜は音楽の音を小さくするように頼んだ。",
         "furigana": "{隣|となり}の{部屋|へや}の{人|ひと}に、{夜|よる}は{音楽|おんがく}の{音|おと}を{小|ちい}さくするように{頼|たの}んだ。",
-        "en": "I asked the person next door to turn their music down at night."
+        "en": "Saya meminta tetangga sebelah untuk mengecilkan volume musik pada malam hari."
       },
       {
         "ja": "山下さんに、明日の会議に遅れないように伝えてください。",
         "furigana": "{山下|やました}さんに、{明日|あした}の{会議|かいぎ}に{遅|おく}れないように{伝|つた}えてください。",
-        "en": "Please tell Ms. Yamashita not to be late for tomorrow's meeting."
+        "en": "Tolong sampaikan kepada Ibu Yamashita agar tidak terlambat untuk rapat besok."
       }
     ],
     "tags": [
@@ -6671,28 +6671,28 @@
     "reading": "〜ようとする",
     "romaji": "you to suru",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: try to; attempt to; be about to",
+    "meaning": "mencoba untuk; berusaha; hampir akan melakukan",
     "meaningEn": "try to; attempt to; be about to",
-    "form": "Verb-volitional + とする",
-    "usage": "Often an attempt that fails or is interrupted. 〜ようとしない = 'won't even try' (unwillingness). Compare 〜てみる, which means actually doing something to see how it goes.",
+    "form": "Kata kerja bentuk kehendak (volitional) + とする",
+    "usage": "Sering menunjukkan upaya yang gagal atau terhenti. 〜ようとしない berarti 'tidak mau berusaha'. Bandingkan dengan 〜てみる yang berarti benar-benar mencoba melakukan sesuatu untuk melihat hasilnya.",
     "example": "ドアを開けようとしたが、鍵がかかっていて開かなかった。",
     "exampleReading": "ドアを{開|あ}けようとしたが、{鍵|かぎ}がかかっていて{開|あ}かなかった。",
-    "translation": "I tried to open the door, but it was locked and wouldn't open.",
+    "translation": "Saya mencoba membuka pintu, tetapi terkunci dan tidak bisa dibuka.",
     "examples": [
       {
         "ja": "ドアを開けようとしたが、鍵がかかっていて開かなかった。",
         "furigana": "ドアを{開|あ}けようとしたが、{鍵|かぎ}がかかっていて{開|あ}かなかった。",
-        "en": "I tried to open the door, but it was locked and wouldn't open."
+        "en": "Saya mencoba membuka pintu, tetapi terkunci dan tidak bisa dibuka."
       },
       {
         "ja": "家を出ようとしたとき、急に雨が降り出した。",
         "furigana": "{家|いえ}を{出|で}ようとしたとき、{急|きゅう}に{雨|あめ}が{降|ふ}り{出|だ}した。",
-        "en": "Just as I was about to leave the house, it suddenly started to rain."
+        "en": "Tepat ketika saya hendak keluar rumah, tiba-tiba hujan turun."
       },
       {
         "ja": "弟は何度注意しても、部屋を片付けようとしない。",
         "furigana": "{弟|おとうと}は{何|なん}{度|ど}{注意|ちゅうい}しても、{部屋|へや}を{片付|かたづ}けようとしない。",
-        "en": "No matter how many times I tell him, my younger brother won't even try to tidy his room."
+        "en": "Sudah berkali-kali saya beri tahu, tetapi adik laki-laki saya tetap tidak mau mencoba merapikan kamarnya."
       }
     ],
     "tags": [
@@ -6706,28 +6706,28 @@
     "reading": "〜そうにない / 〜そうもない",
     "romaji": "sou ni nai / sou mo nai",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: unlikely to; doesn't look like it will",
+    "meaning": "sepertinya tidak akan; tampaknya mustahil terjadi",
     "meaningEn": "unlikely to; doesn't look like it will",
-    "form": "Verb-stem + そうにない / そうもない",
-    "usage": "Negative of the appearance 〜そうだ with verbs, based on what the speaker observes. More emphatic: 〜そうにもない. With adjectives use 〜なさそうだ instead.",
+    "form": "Akar kata kerja (stem) + そうにない / そうもない",
+    "usage": "Bentuk negatif dari 〜そうだ (kelihatannya) untuk kata kerja, berdasarkan pengamatan pembicara. 〜そうにもない lebih tegas. Dengan kata sifat, gunakan 〜なさそうだ.",
     "example": "この雨は、夕方までやみそうにない。",
     "exampleReading": "この{雨|あめ}は、{夕方|ゆうがた}までやみそうにない。",
-    "translation": "This rain doesn't look like it will stop before evening.",
+    "translation": "Sepertinya hujan ini tidak akan berhenti sebelum sore.",
     "examples": [
       {
         "ja": "この雨は、夕方までやみそうにない。",
         "furigana": "この{雨|あめ}は、{夕方|ゆうがた}までやみそうにない。",
-        "en": "This rain doesn't look like it will stop before evening."
+        "en": "Sepertinya hujan ini tidak akan berhenti sebelum sore."
       },
       {
         "ja": "仕事が多すぎて、今日中には終わりそうもない。",
         "furigana": "{仕事|しごと}が{多|おお}すぎて、{今日中|きょうじゅう}には{終|お}わりそうもない。",
-        "en": "I have way too much work; it doesn't look like I'll finish today."
+        "en": "Pekerjaan saya terlalu banyak; sepertinya tidak akan selesai hari ini."
       },
       {
         "ja": "こんなにたくさんの料理、二人では食べきれそうにないね。",
         "furigana": "こんなにたくさんの{料理|りょうり}、{二人|ふたり}では{食|た}べきれそうにないね。",
-        "en": "It doesn't look like the two of us will be able to finish all this food."
+        "en": "Sepertinya kita berdua tidak akan sanggup menghabiskan semua makanan ini."
       }
     ],
     "tags": [
@@ -6742,28 +6742,28 @@
     "reading": "〜いっぽうだ",
     "romaji": "ippou da",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: keep on -ing; more and more (change in one direction)",
+    "meaning": "terus semakin; semakin lama semakin (perubahan satu arah)",
     "meaningEn": "keep on -ing; more and more (change in one direction)",
-    "form": "Verb-dict + 一方だ",
-    "usage": "Steady change in one direction, usually (not always) for the worse. Used with verbs of change such as 増える, 減る, 上がる, 悪くなる.",
+    "form": "Kata kerja bentuk kamus + 一方だ",
+    "usage": "Menunjukkan perubahan stabil ke satu arah, biasanya (meskipun tidak selalu) ke arah yang buruk. Digunakan dengan kata kerja perubahan seperti 増える (bertambah), 減る (berkurang), 上がる (naik), dan 悪くなる (memburuk).",
     "example": "この町の人口は、減る一方だ。",
     "exampleReading": "この{町|まち}の{人口|じんこう}は、{減|へ}る{一方|いっぽう}だ。",
-    "translation": "This town's population just keeps on shrinking.",
+    "translation": "Jumlah penduduk kota ini terus menurun.",
     "examples": [
       {
         "ja": "この町の人口は、減る一方だ。",
         "furigana": "この{町|まち}の{人口|じんこう}は、{減|へ}る{一方|いっぽう}だ。",
-        "en": "This town's population just keeps on shrinking."
+        "en": "Jumlah penduduk kota ini terus menurun."
       },
       {
         "ja": "物価は上がる一方なのに、給料は全然上がらない。",
         "furigana": "{物価|ぶっか}は{上|あ}がる{一方|いっぽう}なのに、{給料|きゅうりょう}は{全然|ぜんぜん}{上|あ}がらない。",
-        "en": "Prices keep going up and up, yet my salary doesn't rise at all."
+        "en": "Harga terus naik, tetapi gaji saya sama sekali tidak meningkat."
       },
       {
         "ja": "勉強をさぼっていたら、成績は下がる一方だった。",
         "furigana": "{勉強|べんきょう}をさぼっていたら、{成績|せいせき}は{下|さ}がる{一方|いっぽう}だった。",
-        "en": "Since I kept skipping my studies, my grades just kept dropping."
+        "en": "Karena terus melewatkan waktu belajar, nilai saya semakin turun."
       }
     ],
     "tags": [
@@ -6777,28 +6777,28 @@
     "reading": "〜いっぽうで",
     "romaji": "ippou de",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: while; on the other hand; at the same time",
+    "meaning": "di sisi lain; sementara itu; sekaligus",
     "meaningEn": "while; on the other hand; at the same time",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + である + 一方で",
-    "usage": "Presents two sides of one thing, or two parallel activities. Compare 〜に対して, which contrasts two different subjects.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + である + 一方で",
+    "usage": "Menyajikan dua sisi dari satu hal atau dua aktivitas yang berlangsung bersamaan. Bandingkan dengan 〜に対して yang membandingkan dua subjek berbeda.",
     "example": "インターネットは便利な一方で、危険な面もある。",
     "exampleReading": "インターネットは{便利|べんり}な{一方|いっぽう}で、{危険|きけん}な{面|めん}もある。",
-    "translation": "The internet is convenient, but on the other hand it has its dangers.",
+    "translation": "Internet memang praktis, tetapi di sisi lain juga memiliki bahaya.",
     "examples": [
       {
         "ja": "インターネットは便利な一方で、危険な面もある。",
         "furigana": "インターネットは{便利|べんり}な{一方|いっぽう}で、{危険|きけん}な{面|めん}もある。",
-        "en": "The internet is convenient, but on the other hand it has its dangers."
+        "en": "Internet memang praktis, tetapi di sisi lain juga memiliki bahaya."
       },
       {
         "ja": "この会社は給料が高い一方で、休みがとても少ない。",
         "furigana": "この{会社|かいしゃ}は{給料|きゅうりょう}が{高|たか}い{一方|いっぽう}で、{休|やす}みがとても{少|すく}ない。",
-        "en": "This company pays well, but on the other hand there are very few days off."
+        "en": "Perusahaan ini membayar gaji tinggi, tetapi di sisi lain hari liburnya sangat sedikit."
       },
       {
         "ja": "彼女は会社で働く一方で、夜は大学院に通っている。",
         "furigana": "{彼女|かのじょ}は{会社|かいしゃ}で{働|はたら}く{一方|いっぽう}で、{夜|よる}は{大学院|だいがくいん}に{通|かよ}っている。",
-        "en": "While working at a company, she also attends graduate school in the evenings."
+        "en": "Sambil bekerja di perusahaan, dia juga kuliah pascasarjana pada malam hari."
       }
     ],
     "tags": [
@@ -6812,28 +6812,28 @@
     "reading": "〜にたいして",
     "romaji": "ni taishite",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: toward; against; in contrast to",
+    "meaning": "terhadap; kepada; berlawanan dengan; sedangkan",
     "meaningEn": "toward; against; in contrast to",
-    "form": "Noun + に対して / Noun + に対する + Noun / Verb-plain / i-Adj / na-Adj + な + のに対して",
-    "usage": "Marks the target of an action, attitude or feeling, or contrasts two things. Compare 〜について, which marks the topic being discussed rather than a target.",
+    "form": "Nomina + に対して / nomina + に対する + nomina / klausa bentuk biasa + のに対して",
+    "usage": "Menandai sasaran tindakan, sikap, atau perasaan; juga digunakan untuk membandingkan dua hal. Bandingkan dengan 〜について yang menandai topik pembicaraan, bukan sasaran tindakan.",
     "example": "お客様に対して、そんな言い方をしてはいけない。",
     "exampleReading": "お{客様|きゃくさま}に{対|たい}して、そんな{言|い}い{方|かた}をしてはいけない。",
-    "translation": "You mustn't speak like that to a customer.",
+    "translation": "Kamu tidak boleh berbicara seperti itu kepada pelanggan.",
     "examples": [
       {
         "ja": "お客様に対して、そんな言い方をしてはいけない。",
         "furigana": "お{客様|きゃくさま}に{対|たい}して、そんな{言|い}い{方|かた}をしてはいけない。",
-        "en": "You mustn't speak like that to a customer."
+        "en": "Kamu tidak boleh berbicara seperti itu kepada pelanggan."
       },
       {
         "ja": "新しい税金に対する反対の声が高まっている。",
         "furigana": "{新|あたら}しい{税金|ぜいきん}に{対|たい}する{反対|はんたい}の{声|こえ}が{高|たか}まっている。",
-        "en": "Opposition to the new tax is growing."
+        "en": "Penolakan terhadap pajak baru semakin meningkat."
       },
       {
         "ja": "東京は晴れているのに対して、大阪は朝から大雨だ。",
         "furigana": "{東京|とうきょう}は{晴|は}れているのに{対|たい}して、{大阪|おおさか}は{朝|あさ}から{大雨|おおあめ}だ。",
-        "en": "Whereas it's sunny in Tokyo, it's been pouring in Osaka since morning."
+        "en": "Sementara Tokyo cerah, Osaka diguyur hujan deras sejak pagi."
       }
     ],
     "tags": [
@@ -6847,28 +6847,28 @@
     "reading": "〜について",
     "romaji": "ni tsuite",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: about; concerning; regarding",
+    "meaning": "tentang; mengenai; berkenaan dengan",
     "meaningEn": "about; concerning; regarding",
-    "form": "Noun + について / Noun + についての + Noun",
-    "usage": "Marks the topic of speaking, thinking or research. More formal: 〜に関して. Compare 〜に対して (the target of an attitude or action).",
+    "form": "Nomina + について / nomina + についての + nomina",
+    "usage": "Menandai topik pembicaraan, pemikiran, atau penelitian. Bentuk yang lebih formal adalah 〜に関して. Bandingkan dengan 〜に対して yang menunjukkan sasaran sikap atau tindakan.",
     "example": "今日の授業では、日本の食文化について話し合いました。",
     "exampleReading": "{今日|きょう}の{授業|じゅぎょう}では、{日本|にほん}の{食|しょく}{文化|ぶんか}について{話|はな}し{合|あ}いました。",
-    "translation": "In today's class, we discussed Japanese food culture.",
+    "translation": "Dalam kelas hari ini, kami membahas budaya makanan Jepang.",
     "examples": [
       {
         "ja": "今日の授業では、日本の食文化について話し合いました。",
         "furigana": "{今日|きょう}の{授業|じゅぎょう}では、{日本|にほん}の{食|しょく}{文化|ぶんか}について{話|はな}し{合|あ}いました。",
-        "en": "In today's class, we discussed Japanese food culture."
+        "en": "Dalam kelas hari ini, kami membahas budaya makanan Jepang."
       },
       {
         "ja": "新しい商品についての質問は、こちらのメールアドレスまでお送りください。",
         "furigana": "{新|あたら}しい{商品|しょうひん}についての{質問|しつもん}は、こちらのメールアドレスまでお{送|おく}りください。",
-        "en": "Please send any questions about the new product to this email address."
+        "en": "Silakan kirim pertanyaan mengenai produk baru ke alamat surel ini."
       },
       {
         "ja": "その事件について、警察はまだ何も発表していない。",
         "furigana": "その{事件|じけん}について、{警察|けいさつ}はまだ{何|なに}も{発表|はっぴょう}していない。",
-        "en": "The police haven't announced anything about the incident yet."
+        "en": "Polisi belum mengumumkan apa pun mengenai kejadian tersebut."
       }
     ],
     "tags": [
@@ -6882,28 +6882,28 @@
     "reading": "〜によって / 〜による",
     "romaji": "ni yotte / ni yoru",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: by (agent); by means of; due to; depending on",
+    "meaning": "oleh; dengan menggunakan; akibat; bergantung pada",
     "meaningEn": "by (agent); by means of; due to; depending on",
-    "form": "Noun + によって / Noun + による + Noun",
-    "usage": "Uses: agent of a passive (formal, for creating or discovering), cause, means, and 'varies by'. 〜によっては = 'in some cases, depending on'.",
+    "form": "Nomina + によって / nomina + による + nomina",
+    "usage": "Penggunaan: pelaku dalam kalimat pasif (formal, terutama untuk karya atau penemuan), penyebab, sarana, dan makna 'berbeda-beda tergantung'. 〜によっては berarti 'dalam beberapa kasus, bergantung pada ...'.",
     "example": "この橋は、有名な建築家によって設計された。",
     "exampleReading": "この{橋|はし}は、{有名|ゆうめい}な{建築|けんちく}{家|か}によって{設計|せっけい}された。",
-    "translation": "This bridge was designed by a famous architect.",
+    "translation": "Jembatan ini dirancang oleh seorang arsitek terkenal.",
     "examples": [
       {
         "ja": "この橋は、有名な建築家によって設計された。",
         "furigana": "この{橋|はし}は、{有名|ゆうめい}な{建築|けんちく}{家|か}によって{設計|せっけい}された。",
-        "en": "This bridge was designed by a famous architect."
+        "en": "Jembatan ini dirancang oleh seorang arsitek terkenal."
       },
       {
         "ja": "台風による被害は、まだ正確には分かっていない。",
         "furigana": "{台風|たいふう}による{被害|ひがい}は、まだ{正確|せいかく}には{分|わ}かっていない。",
-        "en": "The full extent of the damage caused by the typhoon is still unknown."
+        "en": "Keseluruhan kerusakan akibat topan itu masih belum diketahui."
       },
       {
         "ja": "国によって、食事のマナーはずいぶん違う。",
         "furigana": "{国|くに}によって、{食事|しょくじ}のマナーはずいぶん{違|ちが}う。",
-        "en": "Table manners differ quite a lot from country to country."
+        "en": "Tata krama makan sangat berbeda dari satu negara ke negara lain."
       }
     ],
     "tags": [
@@ -6918,28 +6918,28 @@
     "reading": "〜によると / 〜によれば",
     "romaji": "ni yoru to / ni yoreba",
     "level": "N3",
-    "meaning": "menurut; berdasarkan",
+    "meaning": "menurut; berdasarkan informasi dari",
     "meaningEn": "according to",
-    "form": "Noun + によると / Noun + によれば",
-    "usage": "Names the source of information. The sentence usually ends in a hearsay expression such as 〜そうだ, 〜らしい or 〜ということだ.",
+    "form": "Nomina + によると / によれば",
+    "usage": "Menyebutkan sumber informasi. Kalimat biasanya diakhiri ungkapan kabar seperti 〜そうだ, 〜らしい, atau 〜ということだ.",
     "example": "天気予報によると、週末は大雪になるそうだ。",
     "exampleReading": "{天気|てんき}{予報|よほう}によると、{週末|しゅうまつ}は{大雪|おおゆき}になるそうだ。",
-    "translation": "According to the weather forecast, there's going to be heavy snow this weekend.",
+    "translation": "Menurut prakiraan cuaca, akhir pekan ini akan turun salju lebat.",
     "examples": [
       {
         "ja": "天気予報によると、週末は大雪になるそうだ。",
         "furigana": "{天気|てんき}{予報|よほう}によると、{週末|しゅうまつ}は{大雪|おおゆき}になるそうだ。",
-        "en": "According to the weather forecast, there's going to be heavy snow this weekend."
+        "en": "Menurut prakiraan cuaca, akhir pekan ini akan turun salju lebat."
       },
       {
         "ja": "ニュースによれば、事故の原因はまだ分かっていないらしい。",
         "furigana": "ニュースによれば、{事故|じこ}の{原因|げんいん}はまだ{分|わ}かっていないらしい。",
-        "en": "According to the news, the cause of the accident still isn't known."
+        "en": "Menurut berita, penyebab kecelakaan itu masih belum diketahui."
       },
       {
         "ja": "姉の話によると、あのレストランは予約がないと入れないということだ。",
         "furigana": "{姉|あね}の{話|はなし}によると、あのレストランは{予約|よやく}がないと{入|はい}れないということだ。",
-        "en": "According to my sister, you can't get into that restaurant without a reservation."
+        "en": "Menurut kakak perempuan saya, kita tidak bisa masuk ke restoran itu tanpa reservasi."
       }
     ],
     "tags": [
@@ -6954,26 +6954,26 @@
     "level": "N3",
     "meaning": "tidak hanya ... tetapi juga",
     "meaningEn": "not only ... but also",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + ばかりでなく",
-    "usage": "Same meaning as 〜だけでなく but a little more formal. The second part usually contains も or まで.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + ばかりでなく",
+    "usage": "Memiliki arti sama dengan 〜だけでなく, tetapi sedikit lebih formal. Bagian kedua biasanya mengandung も atau まで.",
     "example": "この映画は子どもばかりでなく、大人も楽しめる。",
     "exampleReading": "この{映画|えいが}は{子|こ}どもばかりでなく、{大人|おとな}も{楽|たの}しめる。",
-    "translation": "Not only children but adults too can enjoy this film.",
+    "translation": "Film ini dapat dinikmati tidak hanya oleh anak-anak, tetapi juga oleh orang dewasa.",
     "examples": [
       {
         "ja": "この映画は子どもばかりでなく、大人も楽しめる。",
         "furigana": "この{映画|えいが}は{子|こ}どもばかりでなく、{大人|おとな}も{楽|たの}しめる。",
-        "en": "Not only children but adults too can enjoy this film."
+        "en": "Film ini dapat dinikmati tidak hanya oleh anak-anak, tetapi juga oleh orang dewasa."
       },
       {
         "ja": "新しいスマホは画面が大きいばかりでなく、電池も長持ちする。",
         "furigana": "{新|あたら}しいスマホは{画面|がめん}が{大|おお}きいばかりでなく、{電池|でんち}も{長持|ながも}ちする。",
-        "en": "The new smartphone not only has a big screen, its battery lasts a long time too."
+        "en": "Pascagempa, bukan hanya air tetapi listrik juga terputus."
       },
       {
         "ja": "運動は体にいいばかりでなく、ストレスを減らす効果もある。",
         "furigana": "{運動|うんどう}は{体|からだ}にいいばかりでなく、ストレスを{減|へ}らす{効果|こうか}もある。",
-        "en": "Exercise is not only good for your body, it also helps reduce stress."
+        "en": "Dia tidak hanya bernyanyi dengan baik, tetapi juga menulis lagunya sendiri."
       }
     ],
     "tags": [
@@ -6988,26 +6988,26 @@
     "level": "N3",
     "meaning": "tidak hanya ... tetapi juga",
     "meaningEn": "not only ... but also",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + だけでなく",
-    "usage": "Common in both speech and writing. Casual: 〜だけじゃなくて. Slightly less formal than 〜ばかりでなく.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + だけでなく",
+    "usage": "Umum digunakan dalam percakapan maupun tulisan. Bentuk kasualnya 〜だけじゃなくて. Sedikit kurang formal dibanding 〜ばかりでなく.",
     "example": "この店は料理がおいしいだけでなく、値段も安い。",
     "exampleReading": "この{店|みせ}は{料理|りょうり}がおいしいだけでなく、{値段|ねだん}も{安|やす}い。",
-    "translation": "This restaurant not only has delicious food, it's cheap too.",
+    "translation": "Restoran ini tidak hanya memiliki makanan lezat, tetapi juga murah.",
     "examples": [
       {
         "ja": "この店は料理がおいしいだけでなく、値段も安い。",
         "furigana": "この{店|みせ}は{料理|りょうり}がおいしいだけでなく、{値段|ねだん}も{安|やす}い。",
-        "en": "This restaurant not only has delicious food, it's cheap too."
+        "en": "Restoran ini tidak hanya memiliki makanan lezat, tetapi juga murah."
       },
       {
         "ja": "地震の後、水だけでなく電気も止まってしまった。",
         "furigana": "{地震|じしん}の{後|あと}、{水|みず}だけでなく{電気|でんき}も{止|と}まってしまった。",
-        "en": "After the earthquake, not only the water but also the electricity was cut off."
+        "en": "Setelah gempa, bukan hanya air tetapi listrik juga terputus."
       },
       {
         "ja": "彼女は歌が上手なだけでなく、自分で曲も作っている。",
         "furigana": "{彼女|かのじょ}は{歌|うた}が{上手|じょうず}なだけでなく、{自分|じぶん}で{曲|きょく}も{作|つく}っている。",
-        "en": "She not only sings well but also writes her own songs."
+        "en": "Dia tidak hanya bernyanyi dengan baik, tetapi juga menulis lagunya sendiri."
       }
     ],
     "tags": [
@@ -7020,28 +7020,28 @@
     "reading": "〜も〜ば〜も",
     "romaji": "mo ... ba ... mo",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: both ... and ...; not only ... but also",
+    "meaning": "baik ... maupun ...; tidak hanya ... tetapi juga",
     "meaningEn": "both ... and ...; not only ... but also",
-    "form": "Noun + も + Verb-ba + Noun + も / Noun + も + i-Adj stem + ければ + Noun + も",
-    "usage": "Lists two facts of the same kind for emphasis; contrasting pairs (いいときも悪いときも) are very common. Compare 〜し, which lists reasons.",
+    "form": "Nomina + も + kata kerja bentuk ば + nomina + も / nomina + も + kata sifat-i + ければ + nomina + も",
+    "usage": "Menyebutkan dua fakta sejenis untuk memberi penekanan. Pasangan yang berlawanan seperti いいときも悪いときも (saat baik maupun buruk) juga umum. Bandingkan dengan 〜し yang menyebutkan alasan.",
     "example": "彼女は歌も歌えば、ピアノも弾く。",
     "exampleReading": "{彼女|かのじょ}は{歌|うた}も{歌|うた}えば、ピアノも{弾|ひ}く。",
-    "translation": "She both sings and plays the piano.",
+    "translation": "Dia pandai bernyanyi sekaligus bermain piano.",
     "examples": [
       {
         "ja": "彼女は歌も歌えば、ピアノも弾く。",
         "furigana": "{彼女|かのじょ}は{歌|うた}も{歌|うた}えば、ピアノも{弾|ひ}く。",
-        "en": "She both sings and plays the piano."
+        "en": "Dia pandai bernyanyi sekaligus bermain piano."
       },
       {
         "ja": "この町には、海もあれば山もある。",
         "furigana": "この{町|まち}には、{海|うみ}もあれば{山|やま}もある。",
-        "en": "This town has both the sea and the mountains."
+        "en": "Kota ini memiliki laut dan juga pegunungan."
       },
       {
         "ja": "人生には、いいときもあれば悪いときもある。",
         "furigana": "{人生|じんせい}には、いいときもあれば{悪|わる}いときもある。",
-        "en": "In life there are good times and there are bad times."
+        "en": "Dalam hidup ada masa baik dan ada masa buruk."
       }
     ],
     "tags": [
@@ -7054,28 +7054,28 @@
     "reading": "〜らしい（typical of）",
     "romaji": "rashii (typical of)",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: typical of; befitting; truly like",
+    "meaning": "khas; sesuai dengan sifat; benar-benar seperti ...",
     "meaningEn": "typical of; befitting; truly like",
-    "form": "Noun + らしい",
-    "usage": "Having the qualities you expect of the noun. Negative: 〜らしくない ('not like'). Differs from the hearsay 〜らしい (N4) and from 〜っぽい (looks like X but isn't).",
+    "form": "Nomina + らしい",
+    "usage": "Menunjukkan sifat yang memang diharapkan dari nomina tersebut. Bentuk negatifnya 〜らしくない ('tidak seperti ...'). Berbeda dari らしい untuk menyampaikan kabar (N4) dan 〜っぽい yang berarti tampak seperti sesuatu tetapi bukan.",
     "example": "今日は春らしい暖かい一日だった。",
     "exampleReading": "{今日|きょう}は{春|はる}らしい{暖|あたた}かい{一|いち}{日|にち}だった。",
-    "translation": "Today was a warm, truly spring-like day.",
+    "translation": "Hari ini cuacanya hangat, benar-benar terasa seperti musim semi.",
     "examples": [
       {
         "ja": "今日は春らしい暖かい一日だった。",
         "furigana": "{今日|きょう}は{春|はる}らしい{暖|あたた}かい{一|いち}{日|にち}だった。",
-        "en": "Today was a warm, truly spring-like day."
+        "en": "Hari ini cuacanya hangat, benar-benar terasa seperti musim semi."
       },
       {
         "ja": "文句ばかり言うなんて、君らしくないね。",
         "furigana": "{文句|もんく}ばかり{言|い}うなんて、{君|きみ}らしくないね。",
-        "en": "Complaining all the time isn't like you."
+        "en": "Terus-menerus mengeluh itu tidak seperti dirimu."
       },
       {
         "ja": "もっと学生らしい服装で来てください。",
         "furigana": "もっと{学生|がくせい}らしい{服装|ふくそう}で{来|き}てください。",
-        "en": "Please come dressed in a way more appropriate for a student."
+        "en": "Tolong berpakaian dengan cara yang lebih pantas sebagai seorang pelajar."
       }
     ],
     "tags": [
@@ -7089,28 +7089,28 @@
     "reading": "〜っぽい",
     "romaji": "ppoi",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: -ish; -like; tends to (casual)",
+    "meaning": "-an; mirip; cenderung (kasual)",
     "meaningEn": "-ish; -like; tends to (casual)",
-    "form": "Noun / Verb-stem / i-Adj stem + っぽい",
-    "usage": "Noun + っぽい: seems like X though it isn't (大人っぽい). Verb-stem + っぽい: tends to (怒りっぽい). Compare 〜らしい, which means truly typical of X.",
+    "form": "Nomina / akar kata kerja / akar kata sifat-i + っぽい",
+    "usage": "Nomina + っぽい berarti tampak seperti X meskipun bukan (大人っぽい). Akar kata kerja + っぽい berarti cenderung melakukan sesuatu (怒りっぽい: mudah marah). Bandingkan dengan 〜らしい yang menunjukkan sifat khas.",
     "example": "この服はちょっと子どもっぽいから、別のにしよう。",
     "exampleReading": "この{服|ふく}はちょっと{子|こ}どもっぽいから、{別|べつ}のにしよう。",
-    "translation": "This outfit is a bit childish, so let's go with a different one.",
+    "translation": "Pakaian ini agak kekanak-kanakan, jadi mari pilih yang lain.",
     "examples": [
       {
         "ja": "この服はちょっと子どもっぽいから、別のにしよう。",
         "furigana": "この{服|ふく}はちょっと{子|こ}どもっぽいから、{別|べつ}のにしよう。",
-        "en": "This outfit is a bit childish, so let's go with a different one."
+        "en": "Pakaian ini agak kekanak-kanakan, jadi mari pilih yang lain."
       },
       {
         "ja": "最近忘れっぽくなって、困っている。",
         "furigana": "{最近|さいきん}{忘|わす}れっぽくなって、{困|こま}っている。",
-        "en": "I've become forgetful lately, and it's a problem."
+        "en": "Akhir-akhir ini saya menjadi pelupa, dan itu merepotkan."
       },
       {
         "ja": "あの白っぽいビルが、新しい市役所です。",
         "furigana": "あの{白|しろ}っぽいビルが、{新|あたら}しい{市役所|しやくしょ}です。",
-        "en": "That whitish building is the new city hall."
+        "en": "Gedung yang agak keputihan itu adalah balai kota yang baru."
       }
     ],
     "tags": [
@@ -7125,28 +7125,28 @@
     "reading": "〜てき",
     "romaji": "teki",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: -ic; -al; in terms of",
+    "meaning": "-is; bersifat; secara ...; dari segi ...",
     "meaningEn": "-ic; -al; in terms of",
-    "form": "Noun + 的な + Noun / Noun + 的に",
-    "usage": "Turns a (usually kanji) noun into a na-adjective: 的な before nouns, 的に before verbs and adjectives. Many are best learned as words: 具体的, 基本的, 積極的.",
+    "form": "Nomina + 的な + nomina / nomina + 的に",
+    "usage": "Mengubah nomina (biasanya berkanji) menjadi kata sifat-na. 的な digunakan sebelum nomina, sedangkan 的に sebelum kata kerja atau kata sifat. Banyak bentuk lebih baik dipelajari sebagai kosakata, seperti 具体的, 基本的, dan 積極的.",
     "example": "日本の伝統的な料理を食べてみたい。",
     "exampleReading": "{日本|にほん}の{伝統|でんとう}{的|てき}な{料理|りょうり}を{食|た}べてみたい。",
-    "translation": "I'd like to try traditional Japanese food.",
+    "translation": "Saya ingin mencoba makanan tradisional Jepang.",
     "examples": [
       {
         "ja": "日本の伝統的な料理を食べてみたい。",
         "furigana": "{日本|にほん}の{伝統|でんとう}{的|てき}な{料理|りょうり}を{食|た}べてみたい。",
-        "en": "I'd like to try traditional Japanese food."
+        "en": "Saya ingin mencoba makanan tradisional Jepang."
       },
       {
         "ja": "この問題は、経済的な理由で解決が難しい。",
         "furigana": "この{問題|もんだい}は、{経済|けいざい}{的|てき}な{理由|りゆう}で{解決|かいけつ}が{難|むずか}しい。",
-        "en": "This problem is hard to solve for economic reasons."
+        "en": "Masalah ini sulit diselesaikan karena alasan ekonomi."
       },
       {
         "ja": "個人的には、この案に賛成です。",
         "furigana": "{個人|こじん}{的|てき}には、この{案|あん}に{賛成|さんせい}です。",
-        "en": "Personally, I'm in favor of this plan."
+        "en": "Secara pribadi, saya mendukung rencana ini."
       }
     ],
     "tags": [
@@ -7160,28 +7160,28 @@
     "reading": "〜ような / 〜ように（like）",
     "romaji": "you na / you ni (like)",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: like; as; such as",
+    "meaning": "seperti; sebagaimana; misalnya",
     "meaningEn": "like; as; such as",
-    "form": "Verb-plain / Noun + の + ような / ように",
-    "usage": "ような comes before nouns, ように before verbs and adjectives. AのようなB can also mean 'B such as A'. Casual: 〜みたいな / 〜みたいに.",
+    "form": "Kata kerja bentuk biasa / nomina + の + ような / ように",
+    "usage": "ような diletakkan sebelum nomina, sedangkan ように sebelum kata kerja atau kata sifat. AのようなB juga berarti 'B seperti A'. Bentuk kasualnya 〜みたいな / 〜みたいに.",
     "example": "私も、あなたのような優しい看護師になりたいです。",
     "exampleReading": "{私|わたし}も、あなたのような{優|やさ}しい{看護|かんご}{師|し}になりたいです。",
-    "translation": "I want to become a kind nurse like you, too.",
+    "translation": "Saya juga ingin menjadi perawat yang baik seperti Anda.",
     "examples": [
       {
         "ja": "私も、あなたのような優しい看護師になりたいです。",
         "furigana": "{私|わたし}も、あなたのような{優|やさ}しい{看護|かんご}{師|し}になりたいです。",
-        "en": "I want to become a kind nurse like you, too."
+        "en": "Saya juga ingin menjadi perawat yang baik seperti Anda."
       },
       {
         "ja": "先生が言ったように、この文法はテストによく出る。",
         "furigana": "{先生|せんせい}が{言|い}ったように、この{文法|ぶんぽう}はテストによく{出|で}る。",
-        "en": "As the teacher said, this grammar point often comes up on tests."
+        "en": "Sebagaimana yang dikatakan guru, pola tata bahasa ini sering muncul dalam ujian."
       },
       {
         "ja": "東京のような大きな都市では、家賃がとても高い。",
         "furigana": "{東京|とうきょう}のような{大|おお}きな{都市|とし}では、{家賃|やちん}がとても{高|たか}い。",
-        "en": "In big cities such as Tokyo, rent is very high."
+        "en": "Di kota besar seperti Tokyo, biaya sewa sangat tinggi."
       }
     ],
     "tags": [
@@ -7196,28 +7196,28 @@
     "reading": "まるで〜ようだ",
     "romaji": "marude ... you da",
     "level": "N3",
-    "meaning": "Terjemahan ringkas: just like; as if",
+    "meaning": "persis seperti; seolah-olah; bagaikan",
     "meaningEn": "just like; as if",
-    "form": "まるで + Verb-plain / Noun + の + ようだ",
-    "usage": "まるで signals a figurative comparison: it only seems so. Casual: まるで〜みたいだ. Compare N2 〜かのようだ.",
+    "form": "まるで + kata kerja bentuk biasa / nomina + の + ようだ",
+    "usage": "まるで menandai perbandingan kiasan: sesuatu hanya tampak seperti hal tersebut, bukan benar-benar demikian. Bentuk kasualnya まるで〜みたいだ. Bandingkan dengan pola N2 〜かのようだ.",
     "example": "この部屋は広くて明るくて、まるでホテルのようだ。",
     "exampleReading": "この{部屋|へや}は{広|ひろ}くて{明|あか}るくて、まるでホテルのようだ。",
-    "translation": "This room is so big and bright, it's just like a hotel.",
+    "translation": "Ruangan ini sangat luas dan terang, persis seperti hotel.",
     "examples": [
       {
         "ja": "この部屋は広くて明るくて、まるでホテルのようだ。",
         "furigana": "この{部屋|へや}は{広|ひろ}くて{明|あか}るくて、まるでホテルのようだ。",
-        "en": "This room is so big and bright, it's just like a hotel."
+        "en": "Ruangan ini sangat luas dan terang, persis seperti hotel."
       },
       {
         "ja": "久しぶりに会った友達は、まるで別人のように変わっていた。",
         "furigana": "{久|ひさ}しぶりに{会|あ}った{友達|ともだち}は、まるで{別人|べつじん}のように{変|か}わっていた。",
-        "en": "My friend, whom I hadn't seen in ages, had changed so much she seemed like a different person."
+        "en": "Teman yang sudah lama tidak saya temui berubah begitu banyak hingga tampak seperti orang lain."
       },
       {
         "ja": "三月なのに、今日はまるで真夏のように暑い。",
         "furigana": "{三月|さんがつ}なのに、{今日|きょう}はまるで{真夏|まなつ}のように{暑|あつ}い。",
-        "en": "It's only March, but today it's as hot as midsummer."
+        "en": "Sekarang masih bulan Maret, tetapi hari ini sepanas pertengahan musim panas."
       }
     ],
     "tags": [
