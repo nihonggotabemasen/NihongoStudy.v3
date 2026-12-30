@@ -17612,22 +17612,22 @@
     "usage": "Menyatakan bahwa seseorang terlalu terfokus pada satu urusan sehingga mengabaikan kewajiban atau hal penting lainnya. Sering bernuansa kritik.",
     "example": "仕事にかまけて、家族と過ごす時間をおろそかにしてしまった。",
     "exampleReading": "{仕事|しごと}にかまけて、{家族|かぞく}と{過|す}ごす{時間|じかん}をおろそかにしてしまった。",
-    "translation": "Terlalu asyik dengan gim baru, dia sama sekali tidak mengalami kemajuan dalam belajar untuk ujian.",
+    "translation": "Karena terlalu sibuk dengan pekerjaan, saya jadi mengabaikan waktu bersama keluarga.",
     "examples": [
       {
         "ja": "仕事にかまけて、家族と過ごす時間をおろそかにしてしまった。",
         "furigana": "{仕事|しごと}にかまけて、{家族|かぞく}と{過|す}ごす{時間|じかん}をおろそかにしてしまった。",
-        "en": "Terlalu asyik dengan gim baru, dia sama sekali tidak mengalami kemajuan dalam belajar untuk ujian."
+        "en": "Karena terlalu sibuk dengan pekerjaan, saya jadi mengabaikan waktu bersama keluarga."
       },
       {
         "ja": "新しいゲームにかまけて、試験勉強がまったく進んでいない。",
         "furigana": "{新|あたら}しいゲームにかまけて、{試験|しけん}{勉強|べんきょう}がまったく{進|すす}んでいない。",
-        "en": "Karena terlalu sibuk mengurus anak, dia sampai bertahun-tahun tidak menjalani pemeriksaan kesehatannya sendiri."
+        "en": "Karena terlalu asyik dengan gim baru, belajar untuk ujian sama sekali tidak mengalami kemajuan."
       },
       {
         "ja": "育児にかまけて、自分の健康診断を何年も受けていなかった。",
         "furigana": "{育児|いくじ}にかまけて、{自分|じぶん}の{健康|けんこう}{診断|しんだん}を{何|なん}{年|ねん}も{受|う}けていなかった。",
-        "en": "Karena sibuk dengan urusan pribadi, dia tidak memperhatikan perubahan di kantor."
+        "en": "Karena terlalu sibuk mengurus anak, saya tidak menjalani pemeriksaan kesehatan sendiri selama bertahun-tahun."
       }
     ],
     "tags": [
@@ -18016,9 +18016,9 @@
         "en": "Sedikit atau banyak, setiap orang pasti memiliki masalah yang tidak bisa diceritakan kepada orang lain."
       },
       {
-        "ja": "良かれあしかれ、あの人の一言が会社の方向を決めてきた。",
-        "furigana": "{良|よ}かれあしかれ、あの{人|ひと}の{一言|ひとこと}が{会社|かいしゃ}の{方向|ほうこう}を{決|き}めてきた。",
-        "en": "Baik atau buruk, satu perkataan orang itu telah menentukan arah perusahaan."
+        "ja": "良かれ悪しかれ、あの人の一言が会社の方向を決めてきた。",
+        "furigana": "{良|よ}かれ{悪|あ}しかれ、あの{人|ひと}の{一言|ひとこと}が{会社|かいしゃ}の{方向|ほうこう}を{決|き}めてきた。",
+        "en": "Baik atau buruk, satu ucapan orang itu telah menentukan arah perusahaan."
       }
     ],
     "tags": [
