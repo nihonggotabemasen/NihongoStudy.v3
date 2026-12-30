@@ -7394,17 +7394,17 @@
     "usage": "Menunjukkan keadaan yang seharusnya berubah tetapi tetap dibiarkan. Sering menyiratkan hal yang tidak biasa atau tidak diinginkan, seperti membiarkan lampu menyala atau tetap memakai sepatu di dalam rumah.",
     "example": "エアコンをつけたまま寝てしまい、風邪をひいた。",
     "exampleReading": "エアコンをつけたまま{寝|ね}てしまい、{風邪|かぜ}をひいた。",
-    "translation": "Tolong jangan masuk ke dalam ruangan dengan tetap memakai sepatu.",
+    "translation": "Saya tertidur dengan AC tetap menyala sehingga masuk angin.",
     "examples": [
       {
         "ja": "エアコンをつけたまま寝てしまい、風邪をひいた。",
         "furigana": "エアコンをつけたまま{寝|ね}てしまい、{風邪|かぜ}をひいた。",
-        "en": "Tolong jangan masuk ke dalam ruangan dengan tetap memakai sepatu."
+        "en": "Saya tertidur dengan AC tetap menyala sehingga masuk angin."
       },
       {
         "ja": "この町は、私が子どもだったころのままだ。",
         "furigana": "この{町|まち}は、{私|わたし}が{子|こ}どもだったころのままだ。",
-        "en": "Kota ini masih sama seperti ketika saya kecil."
+        "en": "Kota ini masih sama seperti ketika saya masih kecil."
       },
       {
         "ja": "靴のまま部屋に入らないでください。",
@@ -7429,22 +7429,22 @@
     "usage": "Menunjukkan bahwa suatu tindakan sebaiknya dilakukan sebelum kesempatan atau keadaan berubah. Dapat juga berarti 'tanpa disadari selama suatu proses berlangsung'.",
     "example": "若いうちに、いろいろな国を旅行したほうがいい。",
     "exampleReading": "{若|わか}いうちに、いろいろな{国|くに}を{旅行|りょこう}したほうがいい。",
-    "translation": "Selagi masih muda, sebaiknya bepergian ke berbagai tempat.",
+    "translation": "Selagi masih muda, sebaiknya bepergian ke berbagai negara.",
     "examples": [
       {
         "ja": "若いうちに、いろいろな国を旅行したほうがいい。",
         "furigana": "{若|わか}いうちに、いろいろな{国|くに}を{旅行|りょこう}したほうがいい。",
-        "en": "Selagi masih muda, sebaiknya bepergian ke berbagai tempat."
+        "en": "Selagi masih muda, sebaiknya bepergian ke berbagai negara."
       },
       {
         "ja": "スープが冷めないうちに、どうぞ召し上がってください。",
         "furigana": "スープが{冷|さ}めないうちに、どうぞ{召|め}し{上|あ}がってください。",
-        "en": "Sebelum hujan turun, mari pulang."
+        "en": "Sebelum supnya dingin, silakan dinikmati."
       },
       {
         "ja": "音楽を聞いているうちに、いつの間にか眠ってしまった。",
         "furigana": "{音楽|おんがく}を{聞|き}いているうちに、いつの{間|ま}にか{眠|ねむ}ってしまった。",
-        "en": "Tanpa disadari, hari sudah malam ketika saya sedang membaca."
+        "en": "Saat sedang mendengarkan musik, tanpa sadar saya tertidur."
       }
     ],
     "tags": [
@@ -7464,22 +7464,22 @@
     "usage": "Menunjukkan bahwa peristiwa lain terjadi tepat pada saat suatu tindakan berlangsung atau hampir selesai. ところを sering digunakan ketika seseorang menyela atau memergoki tindakan.",
     "example": "出かけようとしているところに、友達から電話がかかってきた。",
     "exampleReading": "{出|で}かけようとしているところに、{友達|ともだち}から{電話|でんわ}がかかってきた。",
-    "translation": "Tepat ketika saya hendak keluar, seorang teman datang berkunjung.",
+    "translation": "Tepat ketika saya hendak pergi, seorang teman menelepon.",
     "examples": [
       {
         "ja": "出かけようとしているところに、友達から電話がかかってきた。",
         "furigana": "{出|で}かけようとしているところに、{友達|ともだち}から{電話|でんわ}がかかってきた。",
-        "en": "Tepat ketika saya hendak keluar, seorang teman datang berkunjung."
+        "en": "Tepat ketika saya hendak pergi, seorang teman menelepon."
       },
       {
         "ja": "みんなで君の話をしているところへ、ちょうど君が来た。",
         "furigana": "みんなで{君|きみ}の{話|はなし}をしているところへ、ちょうど{君|きみ}が{来|き}た。",
-        "en": "Saat saya sedang makan, telepon berdering."
+        "en": "Ketika semua orang sedang membicarakanmu, kamu kebetulan datang."
       },
       {
         "ja": "授業中にスマホを見ているところを、先生に見られてしまった。",
         "furigana": "{授業|じゅぎょう}{中|ちゅう}にスマホを{見|み}ているところを、{先生|せんせい}に{見|み}られてしまった。",
-        "en": "Maaf mengganggu ketika Anda sedang sibuk."
+        "en": "Saya ketahuan oleh guru sedang melihat ponsel saat pelajaran."
       }
     ],
     "tags": [
@@ -7498,22 +7498,22 @@
     "usage": "Menunjukkan dua perubahan yang meningkat seiring satu sama lain. Bagian pertama menyatakan kondisi, bagian kedua menyatakan perubahan yang mengikutinya.",
     "example": "日本語は、勉強すればするほど面白くなる。",
     "exampleReading": "{日本語|にほんご}は、{勉強|べんきょう}すればするほど{面白|おもしろ}くなる。",
-    "translation": "Semakin banyak belajar, semakin saya memahami bahasa Jepang.",
+    "translation": "Semakin sering belajar bahasa Jepang, semakin menarik rasanya.",
     "examples": [
       {
         "ja": "日本語は、勉強すればするほど面白くなる。",
         "furigana": "{日本語|にほんご}は、{勉強|べんきょう}すればするほど{面白|おもしろ}くなる。",
-        "en": "Semakin banyak belajar, semakin saya memahami bahasa Jepang."
+        "en": "Semakin sering belajar bahasa Jepang, semakin menarik rasanya."
       },
       {
         "ja": "スマホの画面は大きければ大きいほど見やすいが、持ち歩くのは大変だ。",
         "furigana": "スマホの{画面|がめん}は{大|おお}きければ{大|おお}きいほど{見|み}やすいが、{持|も}ち{歩|ある}くのは{大変|たいへん}だ。",
-        "en": "Semakin tinggi gunungnya, semakin dingin udaranya."
+        "en": "Semakin besar layar ponsel, semakin mudah dilihat, tetapi semakin sulit dibawa."
       },
       {
         "ja": "部屋が静かなら静かなほど、よく眠れる。",
         "furigana": "{部屋|へや}が{静|しず}かなら{静|しず}かなほど、よく{眠|ねむ}れる。",
-        "en": "Semakin sering bertemu, semakin akrab hubungan kami."
+        "en": "Semakin tenang ruangan, semakin nyenyak kita bisa tidur."
       }
     ],
     "tags": [
@@ -7534,22 +7534,22 @@
     "usage": "Menunjukkan tingkat atau derajat yang tinggi. Dapat digunakan untuk menyatakan akibat yang sangat kuat, misalnya 立てないほど疲れた (lelah sampai tidak bisa berdiri).",
     "example": "昨日は、立っていられないほど疲れていた。",
     "exampleReading": "{昨日|きのう}は、{立|た}っていられないほど{疲|つか}れていた。",
-    "translation": "Saya tertawa sampai perut terasa sakit.",
+    "translation": "Kemarin saya sangat lelah sampai tidak sanggup berdiri.",
     "examples": [
       {
         "ja": "昨日は、立っていられないほど疲れていた。",
         "furigana": "{昨日|きのう}は、{立|た}っていられないほど{疲|つか}れていた。",
-        "en": "Saya tertawa sampai perut terasa sakit."
+        "en": "Kemarin saya sangat lelah sampai tidak sanggup berdiri."
       },
       {
         "ja": "試験に合格したと聞いて、涙が出るほどうれしかった。",
         "furigana": "{試験|しけん}に{合格|ごうかく}したと{聞|き}いて、{涙|なみだ}が{出|で}るほどうれしかった。",
-        "en": "Saya sangat sibuk sampai tidak sempat makan."
+        "en": "Saat mendengar bahwa saya lulus ujian, saya sangat senang sampai meneteskan air mata."
       },
       {
         "ja": "このあたりは、夜になると怖いほど静かだ。",
         "furigana": "このあたりは、{夜|よる}になると{怖|こわ}いほど{静|しず}かだ。",
-        "en": "Pemandangannya begitu indah sampai saya tidak bisa berkata-kata."
+        "en": "Daerah sekitar sini sangat sunyi sampai terasa menakutkan pada malam hari."
       }
     ],
     "tags": [
@@ -7568,22 +7568,22 @@
     "usage": "Menyatakan tingkat atau derajat, terkadang juga jumlah minimum yang dianggap wajar. Lebih kasual daripada ほど.",
     "example": "おなかが痛くて、歩けないくらいだった。",
     "exampleReading": "おなかが{痛|いた}くて、{歩|ある}けないくらいだった。",
-    "translation": "Setidaknya bersihkan kamar sendiri.",
+    "translation": "Perut saya sangat sakit sampai-sampai tidak bisa berjalan.",
     "examples": [
       {
         "ja": "おなかが痛くて、歩けないくらいだった。",
         "furigana": "おなかが{痛|いた}くて、{歩|ある}けないくらいだった。",
-        "en": "Setidaknya bersihkan kamar sendiri."
+        "en": "Perut saya sangat sakit sampai-sampai tidak bisa berjalan."
       },
       {
         "ja": "隣の部屋の音楽がうるさくて、自分の声も聞こえないぐらいだ。",
         "furigana": "{隣|となり}の{部屋|へや}の{音楽|おんがく}がうるさくて、{自分|じぶん}の{声|こえ}も{聞|き}こえないぐらいだ。",
-        "en": "Setidaknya kamu bisa menelepon kalau terlambat."
+        "en": "Musik dari kamar sebelah sangat berisik sampai suara saya sendiri pun tidak terdengar."
       },
       {
         "ja": "自分の部屋ぐらい、自分で掃除しなさい。",
         "furigana": "{自分|じぶん}の{部屋|へや}ぐらい、{自分|じぶん}で{掃除|そうじ}しなさい。",
-        "en": "Saya ingin punya waktu luang setidaknya satu hari dalam seminggu."
+        "en": "Setidaknya bersihkan kamar sendiri."
       }
     ],
     "tags": [
@@ -7603,22 +7603,22 @@
     "usage": "Menyoroti satu contoh ekstrem untuk menegaskan suatu keadaan. Dengan kata benda, さえ dapat menggantikan が atau を; setelah partikel lain, さえ ditambahkan sesudahnya, misalnya 私にさえ.",
     "example": "忙しくて、昼ご飯を食べる時間さえなかった。",
     "exampleReading": "{忙|いそが}しくて、{昼|ひる}ご{飯|はん}を{食|た}べる{時間|じかん}さえなかった。",
-    "translation": "Bahkan anak kecil pun bisa memahami hal ini.",
+    "translation": "Saya sangat sibuk sampai tidak punya waktu untuk makan siang.",
     "examples": [
       {
         "ja": "忙しくて、昼ご飯を食べる時間さえなかった。",
         "furigana": "{忙|いそが}しくて、{昼|ひる}ご{飯|はん}を{食|た}べる{時間|じかん}さえなかった。",
-        "en": "Bahkan anak kecil pun bisa memahami hal ini."
+        "en": "Saya sangat sibuk sampai tidak punya waktu untuk makan siang."
       },
       {
         "ja": "こんな簡単な問題は、小学生でさえ解ける。",
         "furigana": "こんな{簡単|かんたん}な{問題|もんだい}は、{小学生|しょうがくせい}でさえ{解|と}ける。",
-        "en": "Dia begitu sibuk sampai tidak sempat makan."
+        "en": "Bahkan anak SD pun bisa menyelesaikan soal semudah ini."
       },
       {
         "ja": "彼女は親友にさえ本当のことを話さなかった。",
         "furigana": "{彼女|かのじょ}は{親友|しんゆう}にさえ{本当|ほんとう}のことを{話|はな}さなかった。",
-        "en": "Saya tidak punya waktu bahkan untuk tidur."
+        "en": "Dia bahkan tidak menceritakan hal yang sebenarnya kepada sahabatnya."
       }
     ],
     "tags": [
@@ -7637,22 +7637,22 @@
     "usage": "Menunjukkan bahwa satu syarat saja sudah cukup untuk mencapai hasil. Pola ini sering digunakan untuk menyatakan syarat minimum yang diperlukan.",
     "example": "このアプリさえあれば、どこでも日本語の勉強ができる。",
     "exampleReading": "このアプリさえあれば、どこでも{日本語|にほんご}の{勉強|べんきょう}ができる。",
-    "translation": "Asalkan sehat, saya tidak meminta hal lain.",
+    "translation": "Asalkan ada aplikasi ini, saya bisa belajar bahasa Jepang di mana saja.",
     "examples": [
       {
         "ja": "このアプリさえあれば、どこでも日本語の勉強ができる。",
         "furigana": "このアプリさえあれば、どこでも{日本語|にほんご}の{勉強|べんきょう}ができる。",
-        "en": "Asalkan sehat, saya tidak meminta hal lain."
+        "en": "Asalkan ada aplikasi ini, saya bisa belajar bahasa Jepang di mana saja."
       },
       {
         "ja": "時間さえあれば、もっと旅行に行きたいんですが。",
         "furigana": "{時間|じかん}さえあれば、もっと{旅行|りょこう}に{行|い}きたいんですが。",
-        "en": "Asalkan kamu berusaha, pasti bisa berhasil."
+        "en": "Kalau saja ada waktu, saya ingin lebih sering bepergian."
       },
       {
         "ja": "薬を飲んで寝てさえいれば、すぐに治りますよ。",
         "furigana": "{薬|くすり}を{飲|の}んで{寝|ね}てさえいれば、すぐに{治|なお}りますよ。",
-        "en": "Cukup tekan tombol ini, mesin akan mulai berjalan."
+        "en": "Kalau Anda minum obat dan tetap berbaring, Anda akan segera sembuh."
       }
     ],
     "tags": [
@@ -7706,22 +7706,22 @@
     "usage": "Menunjukkan peran, kedudukan, atau fungsi seseorang maupun sesuatu. Dapat diikuti nomina dengan としての.",
     "example": "兄は、エンジニアとしてアメリカの会社で働いている。",
     "exampleReading": "{兄|あに}は、エンジニアとしてアメリカの{会社|かいしゃ}で{働|はたら}いている。",
-    "translation": "Saya bekerja sebagai penerjemah di perusahaan Jepang.",
+    "translation": "Kakak laki-laki saya bekerja di perusahaan Amerika sebagai insinyur.",
     "examples": [
       {
         "ja": "兄は、エンジニアとしてアメリカの会社で働いている。",
         "furigana": "{兄|あに}は、エンジニアとしてアメリカの{会社|かいしゃ}で{働|はたら}いている。",
-        "en": "Saya bekerja sebagai penerjemah di perusahaan Jepang."
+        "en": "Kakak laki-laki saya bekerja di perusahaan Amerika sebagai insinyur."
       },
       {
         "ja": "この町は、温泉地として有名です。",
         "furigana": "この{町|まち}は、{温泉|おんせん}{地|ち}として{有名|ゆうめい}です。",
-        "en": "Dia dikenal sebagai penulis terkenal."
+        "en": "Kota ini terkenal sebagai kawasan pemandian air panas."
       },
       {
         "ja": "社会人としての責任を持って行動してください。",
         "furigana": "{社会|しゃかい}{人|じん}としての{責任|せきにん}を{持|も}って{行動|こうどう}してください。",
-        "en": "Kita harus mempertimbangkan masalah ini sebagai persoalan masyarakat."
+        "en": "Harap bertindak dengan penuh tanggung jawab sebagai anggota masyarakat."
       }
     ],
     "tags": [
@@ -7741,22 +7741,22 @@
     "usage": "Menunjukkan sudut pandang atau pihak yang menjadi patokan penilaian. Sering diikuti kata sifat atau ungkapan evaluasi seperti 大切, 難しい, dan 重要.",
     "example": "私にとって、家族は何よりも大切なものです。",
     "exampleReading": "{私|わたし}にとって、{家族|かぞく}は{何|なに}よりも{大切|たいせつ}なものです。",
-    "translation": "Jalan menanjak di sekitar sini cukup berat bagi orang lanjut usia.",
+    "translation": "Bagi saya, keluarga adalah hal yang paling berharga.",
     "examples": [
       {
         "ja": "私にとって、家族は何よりも大切なものです。",
         "furigana": "{私|わたし}にとって、{家族|かぞく}は{何|なに}よりも{大切|たいせつ}なものです。",
-        "en": "Jalan menanjak di sekitar sini cukup berat bagi orang lanjut usia."
+        "en": "Bagi saya, keluarga adalah hal yang paling berharga."
       },
       {
         "ja": "このあたりの坂道は、お年寄りにとってはかなり大変だ。",
         "furigana": "このあたりの{坂道|さかみち}は、お{年寄|としよ}りにとってはかなり{大変|たいへん}だ。",
-        "en": "Buku ini sulit bagi pemula."
+        "en": "Jalan menanjak di sekitar sini cukup berat bagi orang lanjut usia."
       },
       {
         "ja": "留学は、彼にとっていい経験になったようだ。",
         "furigana": "{留学|りゅうがく}は、{彼|かれ}にとっていい{経験|けいけん}になったようだ。",
-        "en": "Keputusan itu sangat penting bagi perusahaan."
+        "en": "Sepertinya, pengalaman belajar di luar negeri menjadi pengalaman yang baik baginya."
       }
     ],
     "tags": [
@@ -7785,12 +7785,12 @@
       {
         "ja": "彼は小学生にしては、ずいぶん難しい言葉を知っている。",
         "furigana": "{彼|かれ}は{小学生|しょうがくせい}にしては、ずいぶん{難|むずか}しい{言葉|ことば}を{知|し}っている。",
-        "en": "Untuk anak seusianya, dia sangat tinggi."
+        "en": "Untuk ukuran anak SD, dia mengetahui banyak kosakata yang cukup sulit."
       },
       {
         "ja": "十月にしては、今日はずいぶん暑いね。",
         "furigana": "{十月|じゅうがつ}にしては、{今日|きょう}はずいぶん{暑|あつ}いね。",
-        "en": "Mengingat harganya murah, kualitas hotel ini cukup bagus."
+        "en": "Untuk bulan Oktober, hari ini terasa sangat panas."
       }
     ],
     "tags": [
@@ -7810,22 +7810,22 @@
     "usage": "Mengakui suatu keadaan atau kemungkinan, tetapi tetap menyampaikan pendapat atau kesimpulan. Dapat digunakan untuk mengkritik atau menekankan bahwa sesuatu tetap tidak wajar.",
     "example": "忙しかったにしても、電話一本ぐらいできたでしょう。",
     "exampleReading": "{忙|いそが}しかったにしても、{電話|でんわ}{一本|いっぽん}ぐらいできたでしょう。",
-    "translation": "Meskipun begitu, kamu seharusnya memberi kabar terlebih dahulu.",
+    "translation": "Meskipun sedang sibuk, setidaknya kamu masih bisa menelepon, bukan?",
     "examples": [
       {
         "ja": "忙しかったにしても、電話一本ぐらいできたでしょう。",
         "furigana": "{忙|いそが}しかったにしても、{電話|でんわ}{一本|いっぽん}ぐらいできたでしょう。",
-        "en": "Meskipun begitu, kamu seharusnya memberi kabar terlebih dahulu."
+        "en": "Meskipun sedang sibuk, setidaknya kamu masih bisa menelepon, bukan?"
       },
       {
         "ja": "冗談にしても、そんな言い方はひどいよ。",
         "furigana": "{冗談|じょうだん}にしても、そんな{言|い}い{方|かた}はひどいよ。",
-        "en": "Sekalipun hujan, acara tetap akan dilaksanakan."
+        "en": "Walaupun hanya bercanda, cara bicaramu seperti itu keterlaluan."
       },
       {
         "ja": "引っ越すにしても、来年の春以降になると思います。",
         "furigana": "{引|ひ}っ{越|こ}すにしても、{来年|らいねん}の{春|はる}{以降|いこう}になると{思|おも}います。",
-        "en": "Bagaimanapun juga, harganya terlalu mahal."
+        "en": "Kalaupun pindah rumah, sepertinya baru bisa setelah musim semi tahun depan."
       }
     ],
     "tags": [
@@ -7844,22 +7844,22 @@
     "usage": "Bentuk yang lebih formal daripada 〜について. に関して digunakan untuk menyatakan topik, sedangkan に関する menerangkan nomina setelahnya.",
     "example": "新しいサービスに関してご質問がある方は、受付までどうぞ。",
     "exampleReading": "{新|あたら}しいサービスに{関|かん}してご{質問|しつもん}がある{方|かた}は、{受付|うけつけ}までどうぞ。",
-    "translation": "Saya ingin mengajukan pertanyaan mengenai peraturan baru.",
+    "translation": "Jika ada pertanyaan mengenai layanan baru, silakan datang ke bagian resepsionis.",
     "examples": [
       {
         "ja": "新しいサービスに関してご質問がある方は、受付までどうぞ。",
         "furigana": "{新|あたら}しいサービスに{関|かん}してご{質問|しつもん}がある{方|かた}は、{受付|うけつけ}までどうぞ。",
-        "en": "Saya ingin mengajukan pertanyaan mengenai peraturan baru."
+        "en": "Jika ada pertanyaan mengenai layanan baru, silakan datang ke bagian resepsionis."
       },
       {
         "ja": "彼は日本の歴史に関する本をたくさん持っている。",
         "furigana": "{彼|かれ}は{日本|にほん}の{歴史|れきし}に{関|かん}する{本|ほん}をたくさん{持|も}っている。",
-        "en": "Perusahaan sedang melakukan penelitian terkait energi terbarukan."
+        "en": "Dia memiliki banyak buku mengenai sejarah Jepang."
       },
       {
         "ja": "事故の原因に関しては、現在調査中です。",
         "furigana": "{事故|じこ}の{原因|げんいん}に{関|かん}しては、{現在|げんざい}{調査|ちょうさ}{中|ちゅう}です。",
-        "en": "Informasi mengenai acara tersebut akan diumumkan besok."
+        "en": "Penyebab kecelakaan tersebut saat ini sedang diselidiki."
       }
     ],
     "tags": [
@@ -7879,22 +7879,22 @@
     "usage": "Digunakan untuk membandingkan dua hal. Sering digunakan bersama kata seperti ずっと (jauh lebih) atau 少し (sedikit).",
     "example": "今年の夏は、去年に比べてずいぶん涼しい。",
     "exampleReading": "{今年|ことし}の{夏|なつ}は、{去年|きょねん}に{比|くら}べてずいぶん{涼|すず}しい。",
-    "translation": "Dibandingkan tahun lalu, penjualan tahun ini meningkat.",
+    "translation": "Musim panas tahun ini jauh lebih sejuk dibandingkan tahun lalu.",
     "examples": [
       {
         "ja": "今年の夏は、去年に比べてずいぶん涼しい。",
         "furigana": "{今年|ことし}の{夏|なつ}は、{去年|きょねん}に{比|くら}べてずいぶん{涼|すず}しい。",
-        "en": "Dibandingkan tahun lalu, penjualan tahun ini meningkat."
+        "en": "Musim panas tahun ini jauh lebih sejuk dibandingkan tahun lalu."
       },
       {
         "ja": "都会に比べて、田舎は家賃が安い。",
         "furigana": "{都会|とかい}に{比|くら}べて、{田舎|いなか}は{家賃|やちん}が{安|やす}い。",
-        "en": "Kereta jauh lebih cepat dibandingkan bus."
+        "en": "Dibandingkan dengan kota besar, biaya sewa di pedesaan lebih murah."
       },
       {
         "ja": "電車で行くのに比べて、車で行くと三十分ほど長くかかる。",
         "furigana": "{電車|でんしゃ}で{行|い}くのに{比|くら}べて、{車|くるま}で{行|い}くと{三十分|さんじゅっぷん}ほど{長|なが}くかかる。",
-        "en": "Dibandingkan kakaknya, adik itu lebih pendiam."
+        "en": "Dibandingkan naik kereta, pergi dengan mobil membutuhkan waktu sekitar 30 menit lebih lama."
       }
     ],
     "tags": [
@@ -7913,22 +7913,22 @@
     "usage": "Menunjukkan seseorang atau sesuatu yang bertindak sebagai pengganti pihak lain. Dapat digunakan untuk mewakili orang yang tidak hadir atau menggantikan metode lama.",
     "example": "入院中の社長に代わって、副社長があいさつをした。",
     "exampleReading": "{入院|にゅういん}{中|ちゅう}の{社長|しゃちょう}に{代|か}わって、{副|ふく}{社長|しゃちょう}があいさつをした。",
-    "translation": "Saya menghadiri rapat atas nama manajer.",
+    "translation": "Atas nama presiden direktur yang sedang dirawat di rumah sakit, wakil presiden direktur menyampaikan sambutan.",
     "examples": [
       {
         "ja": "入院中の社長に代わって、副社長があいさつをした。",
         "furigana": "{入院|にゅういん}{中|ちゅう}の{社長|しゃちょう}に{代|か}わって、{副|ふく}{社長|しゃちょう}があいさつをした。",
-        "en": "Saya menghadiri rapat atas nama manajer."
+        "en": "Atas nama presiden direktur yang sedang dirawat di rumah sakit, wakil presiden direktur menyampaikan sambutan."
       },
       {
         "ja": "最近は、紙の新聞に代わって、スマホでニュースを読む人が増えている。",
         "furigana": "{最近|さいきん}は、{紙|かみ}の{新聞|しんぶん}に{代|か}わって、スマホでニュースを{読|よ}む{人|ひと}が{増|ふ}えている。",
-        "en": "Robot mulai menggantikan sebagian pekerjaan manusia."
+        "en": "Akhir-akhir ini, semakin banyak orang membaca berita melalui ponsel sebagai pengganti surat kabar cetak."
       },
       {
         "ja": "父に代わって、私が町内会の会議に出席しました。",
         "furigana": "{父|ちち}に{代|か}わって、{私|わたし}が{町内|ちょうない}{会|かい}の{会議|かいぎ}に{出席|しゅっせき}しました。",
-        "en": "Atas nama seluruh anggota, saya mengucapkan terima kasih."
+        "en": "Saya menghadiri rapat lingkungan sebagai pengganti ayah saya."
       }
     ],
     "tags": [
@@ -7948,22 +7948,22 @@
     "usage": "Menyatakan penggantian atau pertukaran: melakukan satu hal sebagai ganti hal lain. Dapat pula menunjukkan kompensasi, misalnya mahal tetapi kualitasnya bagus.",
     "example": "今日は外で食べる代わりに、家でカレーを作った。",
     "exampleReading": "{今日|きょう}は{外|そと}で{食|た}べる{代|か}わりに、{家|いえ}でカレーを{作|つく}った。",
-    "translation": "Saya naik bus sebagai pengganti kereta.",
+    "translation": "Hari ini, sebagai ganti makan di luar, saya memasak kari di rumah.",
     "examples": [
       {
         "ja": "今日は外で食べる代わりに、家でカレーを作った。",
         "furigana": "{今日|きょう}は{外|そと}で{食|た}べる{代|か}わりに、{家|いえ}でカレーを{作|つく}った。",
-        "en": "Saya naik bus sebagai pengganti kereta."
+        "en": "Hari ini, sebagai ganti makan di luar, saya memasak kari di rumah."
       },
       {
         "ja": "友達に英語を教える代わりに、ギターを教えてもらっている。",
         "furigana": "{友達|ともだち}に{英語|えいご}を{教|おし}える{代|か}わりに、ギターを{教|おし}えてもらっている。",
-        "en": "Sebagai imbalan karena membantu, saya ditraktir makan malam."
+        "en": "Sebagai imbalan mengajari teman saya bahasa Inggris, saya diajari bermain gitar."
       },
       {
         "ja": "このアパートは駅から遠い代わりに、家賃が安い。",
         "furigana": "このアパートは{駅|えき}から{遠|とお}い{代|か}わりに、{家賃|やちん}が{安|やす}い。",
-        "en": "Saya memasak sebagai ganti istri yang sedang sibuk."
+        "en": "Sebagai kompensasi karena jauh dari stasiun, apartemen ini memiliki biaya sewa yang murah."
       }
     ],
     "tags": [
@@ -12825,22 +12825,22 @@
     "usage": "Menunjukkan bahwa suatu kegiatan, kelompok, atau wilayah menjadi pusat utama dari sesuatu. Dapat digunakan untuk topik, lokasi, maupun orang.",
     "example": "今回の地震では、沿岸部を中心に大きな被害が出た。",
     "exampleReading": "{今回|こんかい}の{地震|じしん}では、{沿岸|えんがん}{部|ぶ}を{中心|ちゅうしん}に{大|おお}きな{被害|ひがい}が{出|で}た。",
-    "translation": "Kegiatan ini berpusat pada anak-anak.",
+    "translation": "Gempa kali ini menimbulkan kerusakan besar terutama di wilayah pesisir.",
     "examples": [
       {
         "ja": "今回の地震では、沿岸部を中心に大きな被害が出た。",
         "furigana": "{今回|こんかい}の{地震|じしん}では、{沿岸|えんがん}{部|ぶ}を{中心|ちゅうしん}に{大|おお}きな{被害|ひがい}が{出|で}た。",
-        "en": "Kegiatan ini berpusat pada anak-anak."
+        "en": "Gempa kali ini menimbulkan kerusakan besar terutama di wilayah pesisir."
       },
       {
         "ja": "この講座では、会話を中心に実践的な日本語を学びます。",
         "furigana": "この{講座|こうざ}では、{会話|かいわ}を{中心|ちゅうしん}に{実践|じっせん}{的|てき}な{日本語|にほんご}を{学|まな}びます。",
-        "en": "Pembangunan kota difokuskan pada kawasan stasiun."
+        "en": "Dalam kursus ini, kami belajar bahasa Jepang praktis dengan berfokus pada percakapan."
       },
       {
         "ja": "若者を中心とした新しいファッションが広がっている。",
         "furigana": "{若者|わかもの}を{中心|ちゅうしん}とした{新|あたら}しいファッションが{広|ひろ}がっている。",
-        "en": "Kami terutama membahas masalah lingkungan."
+        "en": "Tren mode baru yang berpusat pada anak muda semakin meluas."
       }
     ],
     "tags": [
@@ -12860,17 +12860,17 @@
     "usage": "Menunjukkan bahwa sesuatu dibuat, dikembangkan, atau diputuskan dengan menggunakan informasi, pengalaman, atau bahan tertentu sebagai dasar.",
     "example": "この小説は、作者自身の体験をもとに書かれている。",
     "exampleReading": "この{小説|しょうせつ}は、{作者|さくしゃ}{自身|じしん}の{体験|たいけん}をもとに{書|か}かれている。",
-    "translation": "Film ini dibuat berdasarkan kisah nyata.",
+    "translation": "Novel ini ditulis berdasarkan pengalaman penulis sendiri.",
     "examples": [
       {
         "ja": "この小説は、作者自身の体験をもとに書かれている。",
         "furigana": "この{小説|しょうせつ}は、{作者|さくしゃ}{自身|じしん}の{体験|たいけん}をもとに{書|か}かれている。",
-        "en": "Film ini dibuat berdasarkan kisah nyata."
+        "en": "Novel ini ditulis berdasarkan pengalaman penulis sendiri."
       },
       {
         "ja": "集めたデータをもとにして、グラフを作成した。",
         "furigana": "{集|あつ}めたデータをもとにして、グラフを{作成|さくせい}した。",
-        "en": "Kami menyusun rencana berdasarkan hasil survei."
+        "en": "Saya membuat grafik berdasarkan data yang telah dikumpulkan."
       }
     ],
     "tags": [
@@ -12890,22 +12890,22 @@
     "usage": "Menyatakan bahwa suatu hal berlaku untuk semua kategori tanpa membedakan kondisi tertentu. Umum pada pengumuman, lowongan, dan informasi resmi.",
     "example": "この仕事は、年齢や経験を問わず応募できます。",
     "exampleReading": "この{仕事|しごと}は、{年齢|ねんれい}や{経験|けいけん}を{問|と}わず{応募|おうぼ}できます。",
-    "translation": "Pendaftaran terbuka tanpa memandang usia atau jenis kelamin.",
+    "translation": "Pekerjaan ini terbuka bagi pelamar tanpa memandang usia maupun pengalaman.",
     "examples": [
       {
         "ja": "この仕事は、年齢や経験を問わず応募できます。",
         "furigana": "この{仕事|しごと}は、{年齢|ねんれい}や{経験|けいけん}を{問|と}わず{応募|おうぼ}できます。",
-        "en": "Pendaftaran terbuka tanpa memandang usia atau jenis kelamin."
+        "en": "Pekerjaan ini terbuka bagi pelamar tanpa memandang usia maupun pengalaman."
       },
       {
         "ja": "この曲は国内外を問わず、多くの人々に愛されている。",
         "furigana": "この{曲|きょく}は{国内外|こくないがい}を{問|と}わず、{多|おお}くの{人々|ひとびと}に{愛|あい}されている。",
-        "en": "Acara ini dapat diikuti tanpa memandang kewarganegaraan."
+        "en": "Lagu ini dicintai banyak orang, baik di dalam maupun luar negeri."
       },
       {
         "ja": "救急隊員は、昼夜を問わず出動に備えている。",
         "furigana": "{救急|きゅうきゅう}{隊員|たいいん}は、{昼夜|ちゅうや}を{問|と}わず{出動|しゅつどう}に{備|そな}えている。",
-        "en": "Kami menerima pelamar tanpa memandang pengalaman kerja."
+        "en": "Petugas pemadam dan penyelamat selalu siap bertugas siang maupun malam."
       }
     ],
     "tags": [
