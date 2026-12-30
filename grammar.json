@@ -3484,28 +3484,28 @@
     "reading": "〜ちゅう / 〜じゅう",
     "romaji": "chuu / juu",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: in the middle of; during (ちゅう); throughout; all over (じゅう)",
+    "meaning": "sedang; di tengah (ちゅう); selama; di seluruh (じゅう)",
     "meaningEn": "in the middle of; during (ちゅう); throughout; all over (じゅう)",
-    "form": "Noun + 中",
-    "usage": "ちゅう marks an ongoing activity or a period (会議中, 午前中, 今週中); じゅう means 'throughout' a time or place (一日中, 世界中).",
+    "form": "Nomina + 中",
+    "usage": "ちゅう digunakan untuk menunjukkan aktivitas yang sedang berlangsung atau suatu periode, misalnya 会議中 (sedang rapat), 午前中 (sepanjang pagi), 今週中 (dalam minggu ini). じゅう berarti 'sepanjang/di seluruh', misalnya 一日中 (sepanjang hari), 世界中 (di seluruh dunia).",
     "example": "父は今、電話中です。",
     "exampleReading": "{父|ちち}は{今|いま}、{電話|でんわ}{中|ちゅう}です。",
-    "translation": "My father is on the phone right now.",
+    "translation": "Ayah saya sedang menelepon sekarang.",
     "examples": [
       {
         "ja": "父は今、電話中です。",
         "furigana": "{父|ちち}は{今|いま}、{電話|でんわ}{中|ちゅう}です。",
-        "en": "My father is on the phone right now."
+        "en": "Ayah saya sedang menelepon sekarang."
       },
       {
         "ja": "昨日は一日中雨が降っていた。",
         "furigana": "{昨日|きのう}は{一日中|いちにちじゅう}{雨|あめ}が{降|ふ}っていた。",
-        "en": "It rained all day yesterday."
+        "en": "Kemarin hujan sepanjang hari."
       },
       {
         "ja": "この歌は世界中で知られている。",
         "furigana": "この{歌|うた}は{世界中|せかいじゅう}で{知|し}られている。",
-        "en": "This song is known all over the world."
+        "en": "Lagu ini dikenal di seluruh dunia."
       }
     ],
     "tags": [
@@ -3519,28 +3519,28 @@
     "reading": "〜つもり",
     "romaji": "tsumori",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: intend to; plan to",
+    "meaning": "berniat; bermaksud; berencana",
     "meaningEn": "intend to; plan to",
-    "form": "Verb-dict / Verb-nai + つもり",
-    "usage": "States a firm personal intention. 〜つもりはない means 'have no intention of'. Asking a superior 〜つもりですか can sound blunt.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + つもり",
+    "usage": "Menyatakan niat pribadi yang cukup kuat. 〜つもりはない berarti 'tidak berniat'. Menanyakan 〜つもりですか kepada atasan dapat terdengar terlalu blak-blakan.",
     "example": "夏休みは北海道を旅行するつもりです。",
     "exampleReading": "{夏休|なつやす}みは{北海道|ほっかいどう}を{旅行|りょこう}するつもりです。",
-    "translation": "I intend to travel around Hokkaido during the summer break.",
+    "translation": "Saya berniat berkeliling Hokkaido saat libur musim panas.",
     "examples": [
       {
         "ja": "夏休みは北海道を旅行するつもりです。",
         "furigana": "{夏休|なつやす}みは{北海道|ほっかいどう}を{旅行|りょこう}するつもりです。",
-        "en": "I intend to travel around Hokkaido during the summer break."
+        "en": "Saya berniat berkeliling Hokkaido saat libur musim panas."
       },
       {
         "ja": "今日はお酒を飲まないつもりです。",
         "furigana": "{今日|きょう}はお{酒|さけ}を{飲|の}まないつもりです。",
-        "en": "I intend not to drink alcohol today."
+        "en": "Hari ini saya berniat tidak minum minuman beralkohol."
       },
       {
         "ja": "大学を出たら、どうするつもりですか。",
         "furigana": "{大学|だいがく}を{出|で}たら、どうするつもりですか。",
-        "en": "What do you plan to do after you graduate from university?"
+        "en": "Apa rencanamu setelah lulus universitas?"
       }
     ],
     "tags": [
@@ -3553,28 +3553,28 @@
     "reading": "〜よてい",
     "romaji": "yotei",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: plan to; be scheduled to",
+    "meaning": "berencana; dijadwalkan; sudah ada rencana",
     "meaningEn": "plan to; be scheduled to",
-    "form": "Verb-dict + 予定 / Noun + の + 予定",
-    "usage": "Refers to a fixed schedule or arrangement, often involving other people; more objective than つもり.",
+    "form": "Kata kerja bentuk kamus + 予定 / Nomina + の + 予定",
+    "usage": "Mengacu pada jadwal atau rencana yang sudah ditetapkan, sering kali melibatkan orang lain. Maknanya lebih objektif daripada つもり.",
     "example": "来月、大阪に引っ越す予定です。",
     "exampleReading": "{来月|らいげつ}、{大阪|おおさか}に{引|ひ}っ{越|こ}す{予定|よてい}です。",
-    "translation": "I'm planning to move to Osaka next month.",
+    "translation": "Saya berencana pindah ke Osaka bulan depan.",
     "examples": [
       {
         "ja": "来月、大阪に引っ越す予定です。",
         "furigana": "{来月|らいげつ}、{大阪|おおさか}に{引|ひ}っ{越|こ}す{予定|よてい}です。",
-        "en": "I'm planning to move to Osaka next month."
+        "en": "Saya berencana pindah ke Osaka bulan depan."
       },
       {
         "ja": "会議は三時に終わる予定です。",
         "furigana": "{会議|かいぎ}は{三|さん}{時|じ}に{終|お}わる{予定|よてい}です。",
-        "en": "The meeting is scheduled to end at three."
+        "en": "Rapat dijadwalkan selesai pukul tiga."
       },
       {
         "ja": "出発は朝八時の予定です。",
         "furigana": "{出発|しゅっぱつ}は{朝|あさ}{八|はち}{時|じ}の{予定|よてい}です。",
-        "en": "Departure is scheduled for eight in the morning."
+        "en": "Keberangkatan dijadwalkan pukul delapan pagi."
       }
     ],
     "tags": [
@@ -3588,28 +3588,28 @@
     "reading": "〜ことにする",
     "romaji": "koto ni suru",
     "level": "N4",
-    "meaning": "memutuskan untuk",
+    "meaning": "memutuskan untuk melakukan ...",
     "meaningEn": "decide to",
-    "form": "Verb-dict / Verb-nai + ことにする",
-    "usage": "A decision made by the speaker; compare 〜ことになる. 〜ことにしている (N3) means 'make it a rule to'.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + ことにする",
+    "usage": "Menyatakan keputusan yang dibuat oleh pembicara. Bandingkan dengan 〜ことになる, yaitu keputusan yang ditetapkan oleh pihak lain atau keadaan. 〜ことにしている (N3) berarti menjadikan sesuatu sebagai kebiasaan atau aturan pribadi.",
     "example": "健康のために、毎朝歩くことにした。",
     "exampleReading": "{健康|けんこう}のために、{毎朝|まいあさ}{歩|ある}くことにした。",
-    "translation": "I decided to walk every morning for my health.",
+    "translation": "Saya memutuskan untuk berjalan kaki setiap pagi demi kesehatan.",
     "examples": [
       {
         "ja": "健康のために、毎朝歩くことにした。",
         "furigana": "{健康|けんこう}のために、{毎朝|まいあさ}{歩|ある}くことにした。",
-        "en": "I decided to walk every morning for my health."
+        "en": "Saya memutuskan untuk berjalan kaki setiap pagi demi kesehatan."
       },
       {
         "ja": "高かったので、買わないことにしました。",
         "furigana": "{高|たか}かったので、{買|か}わないことにしました。",
-        "en": "It was expensive, so I decided not to buy it."
+        "en": "Karena mahal, saya memutuskan untuk tidak membelinya."
       },
       {
         "ja": "もう遅いから、タクシーで帰ることにしよう。",
         "furigana": "もう{遅|おそ}いから、タクシーで{帰|かえ}ることにしよう。",
-        "en": "It's already late, so let's take a taxi home."
+        "en": "Sudah larut, jadi mari pulang naik taksi."
       }
     ],
     "tags": [
@@ -3622,28 +3622,28 @@
     "reading": "〜ことになる",
     "romaji": "koto ni naru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: it has been decided that; it turns out that",
+    "meaning": "telah diputuskan bahwa ...; akhirnya menjadi ...",
     "meaningEn": "it has been decided that; it turns out that",
-    "form": "Verb-dict / Verb-nai + ことになる",
-    "usage": "Presents a decision as made by others or by circumstances. People also use it for their own decisions to sound less assertive.",
+    "form": "Kata kerja bentuk kamus / bentuk ない + ことになる",
+    "usage": "Menyampaikan keputusan seolah-olah ditetapkan oleh orang lain atau oleh keadaan. Pola ini juga dapat digunakan untuk keputusan sendiri agar terdengar tidak terlalu menonjolkan diri.",
     "example": "来年の春から、名古屋の店で働くことになりました。",
     "exampleReading": "{来年|らいねん}の{春|はる}から、{名古屋|なごや}の{店|みせ}で{働|はたら}くことになりました。",
-    "translation": "It's been decided that I'll work at the Nagoya store from next spring.",
+    "translation": "Sudah diputuskan bahwa mulai musim semi mendatang saya akan bekerja di toko Nagoya.",
     "examples": [
       {
         "ja": "来年の春から、名古屋の店で働くことになりました。",
         "furigana": "{来年|らいねん}の{春|はる}から、{名古屋|なごや}の{店|みせ}で{働|はたら}くことになりました。",
-        "en": "It's been decided that I'll work at the Nagoya store from next spring."
+        "en": "Sudah diputuskan bahwa mulai musim semi mendatang saya akan bekerja di toko Nagoya."
       },
       {
         "ja": "今度の日曜日、クラスのみんなでバーベキューをすることになった。",
         "furigana": "{今度|こんど}の{日曜日|にちようび}、クラスのみんなでバーベキューをすることになった。",
-        "en": "It's been settled that the whole class will have a barbecue this Sunday."
+        "en": "Sudah ditetapkan bahwa seluruh kelas akan mengadakan pesta barbeku hari Minggu ini."
       },
       {
         "ja": "友達の結婚式で、私がスピーチをすることになりました。",
         "furigana": "{友達|ともだち}の{結婚式|けっこんしき}で、{私|わたし}がスピーチをすることになりました。",
-        "en": "It turns out I'll be giving a speech at my friend's wedding."
+        "en": "Ternyata saya akan menyampaikan pidato di pernikahan teman."
       }
     ],
     "tags": [
@@ -3657,28 +3657,28 @@
     "reading": "〜ことができる",
     "romaji": "koto ga dekiru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: can; be able to; be possible to",
+    "meaning": "bisa; mampu; dapat dilakukan",
     "meaningEn": "can; be able to; be possible to",
-    "form": "Verb-dict + ことができる",
-    "usage": "A bit more formal than the potential form. Also used for what is possible or allowed (ここでたばこを吸うことはできません).",
+    "form": "Kata kerja bentuk kamus + ことができる",
+    "usage": "Sedikit lebih formal daripada bentuk potensial kata kerja. Juga digunakan untuk menyatakan sesuatu yang memungkinkan atau diizinkan, misalnya ここでたばこを吸うことはできません (tidak boleh merokok di sini).",
     "example": "この図書館では、本を二週間借りることができます。",
     "exampleReading": "この{図書館|としょかん}では、{本|ほん}を{二|に}{週間|しゅうかん}{借|か}りることができます。",
-    "translation": "At this library, you can borrow books for two weeks.",
+    "translation": "Di perpustakaan ini, kamu dapat meminjam buku selama dua minggu.",
     "examples": [
       {
         "ja": "この図書館では、本を二週間借りることができます。",
         "furigana": "この{図書館|としょかん}では、{本|ほん}を{二|に}{週間|しゅうかん}{借|か}りることができます。",
-        "en": "At this library, you can borrow books for two weeks."
+        "en": "Di perpustakaan ini, kamu dapat meminjam buku selama dua minggu."
       },
       {
         "ja": "妹はピアノを弾くことができる。",
         "furigana": "{妹|いもうと}はピアノを{弾|ひ}くことができる。",
-        "en": "My little sister can play the piano."
+        "en": "Adik perempuan saya bisa bermain piano."
       },
       {
         "ja": "ここからは富士山を見ることができません。",
         "furigana": "ここからは{富士山|ふじさん}を{見|み}ることができません。",
-        "en": "You can't see Mt. Fuji from here."
+        "en": "Dari sini kamu tidak bisa melihat Gunung Fuji."
       }
     ],
     "tags": [
@@ -3692,28 +3692,28 @@
     "reading": "〜える / 〜られる（potential）",
     "romaji": "eru / rareru (potential)",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: can; be able to (potential form)",
+    "meaning": "bisa; mampu (bentuk potensial kata kerja)",
     "meaningEn": "can; be able to (potential form)",
-    "form": "Verb-dict (Group 1: final u → e) + る / Verb-nai stem + られる (Group 2)",
-    "usage": "Irregular: する → できる, 来る → 来られる. The object often takes が instead of を. In casual speech Group 2 verbs often drop ら (見れる).",
+    "form": "Golongan 1: bunyi akhir u berubah menjadi e + る / Golongan 2: akar bentuk ない + られる",
+    "usage": "Bentuk khusus: する menjadi できる dan 来る menjadi 来られる. Objek sering ditandai dengan が, bukan を. Dalam percakapan santai, ら pada kata kerja golongan 2 sering dihilangkan, misalnya 見れる.",
     "example": "私は漢字が二百ぐらい読めます。",
     "exampleReading": "{私|わたし}は{漢字|かんじ}が{二|に}{百|ひゃく}ぐらい{読|よ}めます。",
-    "translation": "I can read about two hundred kanji.",
+    "translation": "Saya bisa membaca sekitar dua ratus kanji.",
     "examples": [
       {
         "ja": "私は漢字が二百ぐらい読めます。",
         "furigana": "{私|わたし}は{漢字|かんじ}が{二|に}{百|ひゃく}ぐらい{読|よ}めます。",
-        "en": "I can read about two hundred kanji."
+        "en": "Saya bisa membaca sekitar dua ratus kanji."
       },
       {
         "ja": "兄は辛い料理が食べられない。",
         "furigana": "{兄|あに}は{辛|から}い{料理|りょうり}が{食|た}べられない。",
-        "en": "My older brother can't eat spicy food."
+        "en": "Kakak laki-laki saya tidak bisa makan makanan pedas."
       },
       {
         "ja": "明日のパーティーに来られますか。",
         "furigana": "{明日|あした}のパーティーに{来|こ}られますか。",
-        "en": "Can you come to the party tomorrow?"
+        "en": "Apakah kamu bisa datang ke pesta besok?"
       }
     ],
     "tags": [
@@ -3727,28 +3727,28 @@
     "reading": "〜れる / 〜られる（passive）",
     "romaji": "reru / rareru (passive)",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: be done (by someone); passive voice",
+    "meaning": "di-; dikenai suatu tindakan (kalimat pasif)",
     "meaningEn": "be done (by someone); passive voice",
-    "form": "Verb-nai stem + れる (Group 1) / Verb-nai stem + られる (Group 2)",
-    "usage": "Irregular: する → される, 来る → 来られる. The doer is marked with に. Often shows that the subject was troubled by someone's action (雨に降られた).",
+    "form": "Golongan 1: akar bentuk ない + れる / Golongan 2: akar bentuk ない + られる",
+    "usage": "Bentuk khusus: する menjadi される dan 来る menjadi 来られる. Pelaku tindakan ditandai dengan に. Sering digunakan untuk menyatakan bahwa subjek mengalami dampak yang tidak menyenangkan dari tindakan orang lain, misalnya 雨に降られた (kehujanan).",
     "example": "先生に作文をほめられました。",
     "exampleReading": "{先生|せんせい}に{作文|さくぶん}をほめられました。",
-    "translation": "My essay was praised by my teacher.",
+    "translation": "Esai saya dipuji oleh guru.",
     "examples": [
       {
         "ja": "先生に作文をほめられました。",
         "furigana": "{先生|せんせい}に{作文|さくぶん}をほめられました。",
-        "en": "My essay was praised by my teacher."
+        "en": "Esai saya dipuji oleh guru."
       },
       {
         "ja": "電車の中で足を踏まれた。",
         "furigana": "{電車|でんしゃ}の{中|なか}で{足|あし}を{踏|ふ}まれた。",
-        "en": "Someone stepped on my foot on the train."
+        "en": "Kaki saya terinjak seseorang di kereta."
       },
       {
         "ja": "この寺は六百年前に建てられました。",
         "furigana": "この{寺|てら}は{六百|ろっぴゃく}{年|ねん}{前|まえ}に{建|た}てられました。",
-        "en": "This temple was built six hundred years ago."
+        "en": "Kuil ini dibangun enam ratus tahun yang lalu."
       }
     ],
     "tags": [
@@ -3762,28 +3762,28 @@
     "reading": "〜せる / 〜させる",
     "romaji": "seru / saseru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: make someone do; let someone do (causative)",
+    "meaning": "menyuruh seseorang melakukan; membiarkan seseorang melakukan (kausatif)",
     "meaningEn": "make someone do; let someone do (causative)",
-    "form": "Verb-nai stem + せる (Group 1) / Verb-nai stem + させる (Group 2)",
-    "usage": "Irregular: する → させる, 来る → 来させる. With intransitive verbs the person takes を; with transitive verbs, に. Context decides 'make' or 'let'.",
+    "form": "Golongan 1: akar bentuk ない + せる / Golongan 2: akar bentuk ない + させる",
+    "usage": "Bentuk khusus: する menjadi させる dan 来る menjadi 来させる. Dengan kata kerja intransitif, orang yang disuruh ditandai を; dengan kata kerja transitif, gunakan に. Arti 'menyuruh' atau 'membiarkan' ditentukan oleh konteks.",
     "example": "母は毎日弟に野菜を食べさせる。",
     "exampleReading": "{母|はは}は{毎日|まいにち}{弟|おとうと}に{野菜|やさい}を{食|た}べさせる。",
-    "translation": "My mother makes my little brother eat vegetables every day.",
+    "translation": "Ibu menyuruh adik laki-laki makan sayuran setiap hari.",
     "examples": [
       {
         "ja": "母は毎日弟に野菜を食べさせる。",
         "furigana": "{母|はは}は{毎日|まいにち}{弟|おとうと}に{野菜|やさい}を{食|た}べさせる。",
-        "en": "My mother makes my little brother eat vegetables every day."
+        "en": "Ibu menyuruh adik laki-laki makan sayuran setiap hari."
       },
       {
         "ja": "コーチは毎日、選手たちを走らせた。",
         "furigana": "コーチは{毎日|まいにち}、{選手|せんしゅ}たちを{走|はし}らせた。",
-        "en": "The coach made the players run every day."
+        "en": "Pelatih menyuruh para pemain berlari setiap hari."
       },
       {
         "ja": "息子が行きたいと言ったので、一人で旅行に行かせました。",
         "furigana": "{息子|むすこ}が{行|い}きたいと{言|い}ったので、{一人|ひとり}で{旅行|りょこう}に{行|い}かせました。",
-        "en": "My son said he wanted to go, so I let him travel on his own."
+        "en": "Anak saya ingin pergi, jadi saya mengizinkannya bepergian sendiri."
       }
     ],
     "tags": [
@@ -3797,28 +3797,28 @@
     "reading": "〜せられる / 〜させられる",
     "romaji": "serareru / saserareru",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: be made to do (against one's will)",
+    "meaning": "dipaksa melakukan sesuatu (bertentangan dengan keinginan)",
     "meaningEn": "be made to do (against one's will)",
-    "form": "Verb-nai stem + せられる (Group 1; short form される) / Verb-nai stem + させられる (Group 2)",
-    "usage": "Irregular: する → させられる, 来る → 来させられる. The short Group 1 form (待たされる) is common in speech, but not with verbs ending in す (話させられる).",
+    "form": "Golongan 1: akar bentuk ない + せられる (bentuk singkat される) / Golongan 2: akar bentuk ない + させられる",
+    "usage": "Bentuk khusus: する menjadi させられる dan 来る menjadi 来させられる. Bentuk singkat golongan 1 seperti 待たされる umum dalam percakapan, tetapi tidak digunakan pada kata kerja berakhiran す; untuk 話す tetap 話させられる.",
     "example": "子どものころ、母に毎日ピアノを練習させられた。",
     "exampleReading": "{子|こ}どものころ、{母|はは}に{毎日|まいにち}ピアノを{練習|れんしゅう}させられた。",
-    "translation": "When I was a child, my mother made me practice the piano every day.",
+    "translation": "Ketika kecil, ibu memaksa saya berlatih piano setiap hari.",
     "examples": [
       {
         "ja": "子どものころ、母に毎日ピアノを練習させられた。",
         "furigana": "{子|こ}どものころ、{母|はは}に{毎日|まいにち}ピアノを{練習|れんしゅう}させられた。",
-        "en": "When I was a child, my mother made me practice the piano every day."
+        "en": "Ketika kecil, ibu memaksa saya berlatih piano setiap hari."
       },
       {
         "ja": "駅で三十分も待たされました。",
         "furigana": "{駅|えき}で{三十分|さんじゅっぷん}も{待|ま}たされました。",
-        "en": "I was kept waiting at the station for a whole thirty minutes."
+        "en": "Saya dibuat menunggu selama tiga puluh menit penuh di stasiun."
       },
       {
         "ja": "会社の飲み会で歌を歌わされた。",
         "furigana": "{会社|かいしゃ}の{飲|の}み{会|かい}で{歌|うた}を{歌|うた}わされた。",
-        "en": "I was made to sing at the company drinking party."
+        "en": "Saya dipaksa bernyanyi di acara minum-minum kantor."
       }
     ],
     "tags": [
@@ -3832,28 +3832,28 @@
     "reading": "〜おう / 〜よう",
     "romaji": "ou / you",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: let's (casual); I'll (volitional form)",
+    "meaning": "mari ...; akan ... (bentuk ajakan/kehendak kasual)",
     "meaningEn": "let's (casual); I'll (volitional form)",
-    "form": "Verb-dict (Group 1: final u → o) + う / Verb-stem + よう (Group 2)",
-    "usage": "Irregular: する → しよう, 来る → 来よう. The plain equivalent of 〜ましょう.",
+    "form": "Golongan 1: bunyi akhir u berubah menjadi o + う / Golongan 2: akar kata kerja + よう",
+    "usage": "Bentuk khusus: する menjadi しよう dan 来る menjadi 来よう. Ini merupakan padanan kasual dari 〜ましょう.",
     "example": "疲れたね。少し休もう。",
     "exampleReading": "{疲|つか}れたね。{少|すこ}し{休|やす}もう。",
-    "translation": "That was tiring, huh? Let's take a short break.",
+    "translation": "Capek juga, ya? Mari istirahat sebentar.",
     "examples": [
       {
         "ja": "疲れたね。少し休もう。",
         "furigana": "{疲|つか}れたね。{少|すこ}し{休|やす}もう。",
-        "en": "That was tiring, huh? Let's take a short break."
+        "en": "Capek juga, ya? Mari istirahat sebentar."
       },
       {
         "ja": "週末、一緒に映画を見ようよ。",
         "furigana": "{週末|しゅうまつ}、{一緒|いっしょ}に{映画|えいが}を{見|み}ようよ。",
-        "en": "Let's watch a movie together this weekend."
+        "en": "Akhir pekan ini mari menonton film bersama."
       },
       {
         "ja": "よし、今日から毎日日記を書こう。",
         "furigana": "よし、{今日|きょう}から{毎日|まいにち}{日記|にっき}を{書|か}こう。",
-        "en": "Right, starting today I'll write in my diary every day."
+        "en": "Baiklah, mulai hari ini saya akan menulis buku harian setiap hari."
       }
     ],
     "tags": [
@@ -3868,28 +3868,28 @@
     "reading": "〜(よ)うとおもう",
     "romaji": "you to omou",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: be thinking of doing; plan to",
+    "meaning": "berpikir untuk; berniat; berencana akan melakukan",
     "meaningEn": "be thinking of doing; plan to",
-    "form": "Verb-volitional + と思う",
-    "usage": "〜と思う often reports a decision made just now; 〜と思っている shows a plan held for some time. Softer than つもり.",
+    "form": "Kata kerja bentuk kehendak (volitional) + と思う",
+    "usage": "〜と思う sering menyatakan keputusan yang baru saja dibuat. 〜と思っている menunjukkan rencana yang sudah dipikirkan sejak beberapa waktu. Nuansanya lebih lunak daripada つもり.",
     "example": "今年の夏は海に行こうと思っています。",
     "exampleReading": "{今年|ことし}の{夏|なつ}は{海|うみ}に{行|い}こうと{思|おも}っています。",
-    "translation": "I'm thinking of going to the beach this summer.",
+    "translation": "Saya sedang berpikir untuk pergi ke pantai musim panas ini.",
     "examples": [
       {
         "ja": "今年の夏は海に行こうと思っています。",
         "furigana": "{今年|ことし}の{夏|なつ}は{海|うみ}に{行|い}こうと{思|おも}っています。",
-        "en": "I'm thinking of going to the beach this summer."
+        "en": "Saya sedang berpikir untuk pergi ke pantai musim panas ini."
       },
       {
         "ja": "明日は早く起きて、公園を走ろうと思う。",
         "furigana": "{明日|あした}は{早|はや}く{起|お}きて、{公園|こうえん}を{走|はし}ろうと{思|おも}う。",
-        "en": "I think I'll get up early tomorrow and go for a run in the park."
+        "en": "Sepertinya besok saya akan bangun pagi dan lari di taman."
       },
       {
         "ja": "新しいパソコンを買おうと思ったけど、やめました。",
         "furigana": "{新|あたら}しいパソコンを{買|か}おうと{思|おも}ったけど、やめました。",
-        "en": "I was going to buy a new computer, but I decided against it."
+        "en": "Saya tadinya berniat membeli komputer baru, tetapi akhirnya mengurungkan niat."
       }
     ],
     "tags": [
@@ -3902,28 +3902,28 @@
     "reading": "〜え / 〜ろ",
     "romaji": "e / ro",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: do it! (imperative form; blunt command)",
+    "meaning": "lakukan!; lakukan sekarang! (perintah langsung dan keras)",
     "meaningEn": "do it! (imperative form; blunt command)",
-    "form": "Verb-dict (Group 1: final u → e) / Verb-stem + ろ (Group 2)",
-    "usage": "Irregular: する → しろ, 来る → 来い, くれる → くれ. Very blunt; heard mainly from men, on signs, in emergencies and in cheering (がんばれ).",
+    "form": "Golongan 1: bunyi akhir u berubah menjadi e / Golongan 2: akar kata kerja + ろ",
+    "usage": "Bentuk khusus: する menjadi しろ, 来る menjadi 来い, dan くれる menjadi くれ. Bentuk ini sangat kasar dan langsung; sering terdengar dalam ucapan laki-laki, papan peringatan, keadaan darurat, atau sorakan seperti がんばれ.",
     "example": "早く起きろ！遅刻するぞ。",
     "exampleReading": "{早|はや}く{起|お}きろ！{遅刻|ちこく}するぞ。",
-    "translation": "Get up already! You'll be late.",
+    "translation": "Cepat bangun! Nanti terlambat.",
     "examples": [
       {
         "ja": "早く起きろ！遅刻するぞ。",
         "furigana": "{早|はや}く{起|お}きろ！{遅刻|ちこく}するぞ。",
-        "en": "Get up already! You'll be late."
+        "en": "Cepat bangun! Nanti terlambat."
       },
       {
         "ja": "危ない！止まれ！",
         "furigana": "{危|あぶ}ない！{止|と}まれ！",
-        "en": "Look out! Stop!"
+        "en": "Awas! Berhenti!"
       },
       {
         "ja": "がんばれ！あと少しだ！",
         "furigana": "がんばれ！あと{少|すこ}しだ！",
-        "en": "Go for it! Just a little more!"
+        "en": "Semangat! Sedikit lagi!"
       }
     ],
     "tags": [
@@ -3937,28 +3937,28 @@
     "reading": "〜な（prohibition）",
     "romaji": "na (prohibition)",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: don't! (strong prohibition)",
+    "meaning": "jangan! (larangan keras)",
     "meaningEn": "don't! (strong prohibition)",
-    "form": "Verb-dict + な",
-    "usage": "Very strong and blunt. Do not confuse it with the sentence-ending な that expresses feeling (いいな).",
+    "form": "Kata kerja bentuk kamus + な",
+    "usage": "Merupakan larangan yang sangat tegas dan blak-blakan. Jangan tertukar dengan な di akhir kalimat yang digunakan untuk mengungkapkan perasaan, seperti いいな (wah, bagus ya).",
     "example": "危ないから、この川では泳ぐな。",
     "exampleReading": "{危|あぶ}ないから、この{川|かわ}では{泳|およ}ぐな。",
-    "translation": "It's dangerous, so don't swim in this river.",
+    "translation": "Berbahaya, jadi jangan berenang di sungai ini.",
     "examples": [
       {
         "ja": "危ないから、この川では泳ぐな。",
         "furigana": "{危|あぶ}ないから、この{川|かわ}では{泳|およ}ぐな。",
-        "en": "It's dangerous, so don't swim in this river."
+        "en": "Berbahaya, jadi jangan berenang di sungai ini."
       },
       {
         "ja": "もう泣くな。大丈夫だよ。",
         "furigana": "もう{泣|な}くな。{大丈夫|だいじょうぶ}だよ。",
-        "en": "Don't cry anymore. It's all right."
+        "en": "Jangan menangis lagi. Tidak apa-apa."
       },
       {
         "ja": "壁に「ここにごみを捨てるな」と書いてある。",
         "furigana": "{壁|かべ}に「ここにごみを{捨|す}てるな」と{書|か}いてある。",
-        "en": "It says \"Don't dump garbage here\" on the wall."
+        "en": "Di dinding tertulis 'Dilarang membuang sampah di sini'."
       }
     ],
     "tags": [
@@ -3972,28 +3972,28 @@
     "reading": "〜なさい",
     "romaji": "nasai",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: do (instruction from a parent, teacher, etc.)",
+    "meaning": "lakukanlah (instruksi dari orang tua, guru, dan sebagainya)",
     "meaningEn": "do (instruction from a parent, teacher, etc.)",
-    "form": "Verb-stem + なさい",
-    "usage": "Softer than the imperative form but still a firm instruction; used by parents, teachers and in exam directions, never toward superiors.",
+    "form": "Akar kata kerja (stem) + なさい",
+    "usage": "Lebih halus daripada bentuk perintah langsung, tetapi tetap merupakan instruksi tegas. Umumnya digunakan oleh orang tua, guru, atau dalam petunjuk ujian; jangan digunakan kepada atasan.",
     "example": "もう九時よ。早く寝なさい。",
     "exampleReading": "もう{九|く}{時|じ}よ。{早|はや}く{寝|ね}なさい。",
-    "translation": "It's already nine. Go to bed now.",
+    "translation": "Sudah pukul sembilan. Sekarang tidurlah.",
     "examples": [
       {
         "ja": "もう九時よ。早く寝なさい。",
         "furigana": "もう{九|く}{時|じ}よ。{早|はや}く{寝|ね}なさい。",
-        "en": "It's already nine. Go to bed now."
+        "en": "Sudah pukul sembilan. Sekarang tidurlah."
       },
       {
         "ja": "次の文を読んで、質問に答えなさい。",
         "furigana": "{次|つぎ}の{文|ぶん}を{読|よ}んで、{質問|しつもん}に{答|こた}えなさい。",
-        "en": "Read the following passage and answer the questions."
+        "en": "Bacalah bacaan berikut, lalu jawablah pertanyaannya."
       },
       {
         "ja": "ご飯の前に手を洗いなさい。",
         "furigana": "ご{飯|はん}の{前|まえ}に{手|て}を{洗|あら}いなさい。",
-        "en": "Wash your hands before eating."
+        "en": "Cucilah tangan sebelum makan."
       }
     ],
     "tags": [
@@ -4006,28 +4006,28 @@
     "reading": "〜ば",
     "romaji": "ba",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: if",
+    "meaning": "jika; apabila (syarat)",
     "meaningEn": "if",
-    "form": "Verb-ba / i-Adj stem + ければ / na-Adj + なら / Noun + なら",
-    "usage": "Focuses on the condition needed for a result. When the main clause is a request or invitation, たら is usually more natural unless the ば-clause is a state (ある, いる, adjectives).",
+    "form": "Kata kerja bentuk ば / akar kata sifat-i + ければ / kata sifat-na + なら / nomina + なら",
+    "usage": "Menekankan syarat yang diperlukan agar suatu hasil terjadi. Jika klausa utama berupa permintaan atau ajakan, たら biasanya lebih alami, kecuali klausa ば menyatakan keadaan seperti ある, いる, atau kata sifat.",
     "example": "この道をまっすぐ行けば、駅に着きます。",
     "exampleReading": "この{道|みち}をまっすぐ{行|い}けば、{駅|えき}に{着|つ}きます。",
-    "translation": "If you go straight along this road, you'll reach the station.",
+    "translation": "Jika berjalan lurus di jalan ini, kamu akan sampai di stasiun.",
     "examples": [
       {
         "ja": "この道をまっすぐ行けば、駅に着きます。",
         "furigana": "この{道|みち}をまっすぐ{行|い}けば、{駅|えき}に{着|つ}きます。",
-        "en": "If you go straight along this road, you'll reach the station."
+        "en": "Jika berjalan lurus di jalan ini, kamu akan sampai di stasiun."
       },
       {
         "ja": "安ければ、買いたいです。",
         "furigana": "{安|やす}ければ、{買|か}いたいです。",
-        "en": "If it's cheap, I'd like to buy it."
+        "en": "Jika harganya murah, saya ingin membelinya."
       },
       {
         "ja": "分からないことがあれば、いつでも聞いてください。",
         "furigana": "{分|わ}からないことがあれば、いつでも{聞|き}いてください。",
-        "en": "If there's anything you don't understand, feel free to ask anytime."
+        "en": "Jika ada yang tidak kamu pahami, jangan ragu untuk bertanya kapan saja."
       }
     ],
     "tags": [
@@ -4040,28 +4040,28 @@
     "reading": "〜たら",
     "romaji": "tara",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: if; when; after",
+    "meaning": "jika; ketika; setelah",
     "meaningEn": "if; when; after",
-    "form": "Verb-ta + ら / i-Adj stem + かったら / na-Adj + だったら / Noun + だったら",
-    "usage": "The most versatile conditional and very common in speech. With events certain to happen it means 'when/after'.",
+    "form": "Kata kerja bentuk た + ら / kata sifat-i: かったら / kata sifat-na: だったら / nomina: だったら",
+    "usage": "Merupakan pola pengandaian yang sangat fleksibel dan umum dalam percakapan. Untuk peristiwa yang pasti terjadi, pola ini dapat berarti 'ketika' atau 'setelah'.",
     "example": "駅に着いたら、電話してください。",
     "exampleReading": "{駅|えき}に{着|つ}いたら、{電話|でんわ}してください。",
-    "translation": "Please call me when you get to the station.",
+    "translation": "Tolong telepon saya ketika kamu sampai di stasiun.",
     "examples": [
       {
         "ja": "駅に着いたら、電話してください。",
         "furigana": "{駅|えき}に{着|つ}いたら、{電話|でんわ}してください。",
-        "en": "Please call me when you get to the station."
+        "en": "Tolong telepon saya ketika kamu sampai di stasiun."
       },
       {
         "ja": "もし明日雨だったら、家で映画を見よう。",
         "furigana": "もし{明日|あした}{雨|あめ}だったら、{家|いえ}で{映画|えいが}を{見|み}よう。",
-        "en": "If it rains tomorrow, let's watch a movie at home."
+        "en": "Jika besok hujan, mari menonton film di rumah."
       },
       {
         "ja": "暑かったら、窓を開けてもいいですよ。",
         "furigana": "{暑|あつ}かったら、{窓|まど}を{開|あ}けてもいいですよ。",
-        "en": "If you're hot, feel free to open the window."
+        "en": "Jika kamu kepanasan, silakan buka jendelanya."
       }
     ],
     "tags": [
@@ -4075,28 +4075,28 @@
     "reading": "〜なら",
     "romaji": "nara",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: if (it's the case that); if you're talking about",
+    "meaning": "jika memang ...; kalau membicarakan ...",
     "meaningEn": "if (it's the case that); if you're talking about",
-    "form": "Verb-plain / i-Adj / na-Adj / Noun + なら",
-    "usage": "Takes up what the listener said or a situation assumed to be true, then gives advice or an opinion. Unlike たら, the main action can come before the なら-clause.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na / nomina + なら",
+    "usage": "Menanggapi hal yang dikatakan lawan bicara atau situasi yang dianggap benar, lalu memberikan saran atau pendapat. Berbeda dari たら, tindakan utama dapat disebutkan sebelum klausa なら.",
     "example": "京都へ行くなら、秋がいいですよ。",
     "exampleReading": "{京都|きょうと}へ{行|い}くなら、{秋|あき}がいいですよ。",
-    "translation": "If you're going to Kyoto, autumn is a good time.",
+    "translation": "Kalau kamu akan pergi ke Kyoto, musim gugur adalah waktu yang bagus.",
     "examples": [
       {
         "ja": "京都へ行くなら、秋がいいですよ。",
         "furigana": "{京都|きょうと}へ{行|い}くなら、{秋|あき}がいいですよ。",
-        "en": "If you're going to Kyoto, autumn is a good time."
+        "en": "Kalau kamu akan pergi ke Kyoto, musim gugur adalah waktu yang bagus."
       },
       {
         "ja": "パソコンのことなら、兄に聞くといいよ。",
         "furigana": "パソコンのことなら、{兄|あに}に{聞|き}くといいよ。",
-        "en": "If it's about computers, you should ask my older brother."
+        "en": "Kalau soal komputer, sebaiknya kamu bertanya kepada kakak laki-laki saya."
       },
       {
         "ja": "そんなに眠いなら、今日は早く寝たら？",
         "furigana": "そんなに{眠|ねむ}いなら、{今日|きょう}は{早|はや}く{寝|ね}たら？",
-        "en": "If you're that sleepy, why not go to bed early today?"
+        "en": "Kalau kamu mengantuk begitu, bagaimana kalau tidur lebih awal hari ini?"
       }
     ],
     "tags": [
@@ -4110,28 +4110,28 @@
     "reading": "〜と（conditional）",
     "romaji": "to",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: when; if; whenever (natural or automatic result)",
+    "meaning": "ketika; jika; setiap kali (hasil alami atau otomatis)",
     "meaningEn": "when; if; whenever (natural or automatic result)",
-    "form": "Verb-dict / Verb-nai / i-Adj + と / na-Adj + だ + と / Noun + だ + と",
-    "usage": "For natural results, how machines work, directions and habits. The main clause cannot be a request, wish or invitation.",
+    "form": "Kata kerja bentuk kamus / bentuk ない / kata sifat-i + と; kata sifat-na + だ + と; nomina + だ + と",
+    "usage": "Digunakan untuk hasil alami, cara kerja mesin, petunjuk arah, dan kebiasaan. Klausa utama tidak dapat berupa permintaan, keinginan, atau ajakan.",
     "example": "このボタンを押すと、お茶が出ます。",
     "exampleReading": "このボタンを{押|お}すと、お{茶|ちゃ}が{出|で}ます。",
-    "translation": "When you press this button, tea comes out.",
+    "translation": "Jika tombol ini ditekan, teh akan keluar.",
     "examples": [
       {
         "ja": "このボタンを押すと、お茶が出ます。",
         "furigana": "このボタンを{押|お}すと、お{茶|ちゃ}が{出|で}ます。",
-        "en": "When you press this button, tea comes out."
+        "en": "Jika tombol ini ditekan, teh akan keluar."
       },
       {
         "ja": "春になると、桜が咲きます。",
         "furigana": "{春|はる}になると、{桜|さくら}が{咲|さ}きます。",
-        "en": "When spring comes, the cherry blossoms bloom."
+        "en": "Ketika musim semi tiba, bunga sakura bermekaran."
       },
       {
         "ja": "この道を右に曲がると、左に郵便局があります。",
         "furigana": "この{道|みち}を{右|みぎ}に{曲|ま}がると、{左|ひだり}に{郵便|ゆうびん}{局|きょく}があります。",
-        "en": "If you turn right on this road, there's a post office on the left."
+        "en": "Jika belok kanan di jalan ini, ada kantor pos di sebelah kiri."
       }
     ],
     "tags": [
@@ -4144,28 +4144,28 @@
     "reading": "〜ても / 〜でも",
     "romaji": "te mo / de mo",
     "level": "N4",
-    "meaning": "Terjemahan ringkas: even if; even though",
+    "meaning": "meskipun; sekalipun; bahkan jika",
     "meaningEn": "even if; even though",
-    "form": "Verb-te + も / i-Adj-ku + ても / na-Adj + でも / Noun + でも",
-    "usage": "With question words or いくら it means 'no matter ...' (何を食べても, いくら待っても).",
+    "form": "Kata kerja bentuk て + も / kata sifat-i + くても / kata sifat-na + でも / nomina + でも",
+    "usage": "Jika digunakan bersama kata tanya atau いくら, artinya menjadi 'tidak peduli ...' atau 'seberapa pun ...', misalnya 何を食べても (apa pun yang dimakan) dan いくら待っても (berapa lama pun menunggu).",
     "example": "雨が降っても、試合はあります。",
     "exampleReading": "{雨|あめ}が{降|ふ}っても、{試合|しあい}はあります。",
-    "translation": "Even if it rains, the game will go ahead.",
+    "translation": "Meskipun hujan, pertandingan tetap akan berlangsung.",
     "examples": [
       {
         "ja": "雨が降っても、試合はあります。",
         "furigana": "{雨|あめ}が{降|ふ}っても、{試合|しあい}はあります。",
-        "en": "Even if it rains, the game will go ahead."
+        "en": "Meskipun hujan, pertandingan tetap akan berlangsung."
       },
       {
         "ja": "いくら練習しても、なかなか上手になりません。",
         "furigana": "いくら{練習|れんしゅう}しても、なかなか{上手|じょうず}になりません。",
-        "en": "No matter how much I practice, I just don't get any better."
+        "en": "Seberapa banyak pun saya berlatih, kemampuan saya tetap tidak meningkat."
       },
       {
         "ja": "日曜日でも、この店は開いています。",
         "furigana": "{日曜日|にちようび}でも、この{店|みせ}は{開|あ}いています。",
-        "en": "This shop is open even on Sundays."
+        "en": "Toko ini tetap buka bahkan pada hari Minggu."
       }
     ],
     "tags": [
