@@ -18074,22 +18074,22 @@
     "usage": "Menyatakan kesimpulan berdasarkan bukti atau keadaan yang terlihat. とみえて sering diikuti hasil yang menunjukkan dugaan pembicara.",
     "example": "息子はよほど疲れていたとみえて、夕食も食べずに眠ってしまった。",
     "exampleReading": "{息子|むすこ}はよほど{疲|つか}れていたとみえて、{夕食|ゆうしょく}も{食|た}べずに{眠|ねむ}ってしまった。",
-    "translation": "Rupanya dia sedang tidak enak badan, karena hari ini tidak masuk kerja.",
+    "translation": "Rupanya anak laki-laki saya sangat kelelahan sehingga tertidur tanpa makan malam.",
     "examples": [
       {
         "ja": "息子はよほど疲れていたとみえて、夕食も食べずに眠ってしまった。",
         "furigana": "{息子|むすこ}はよほど{疲|つか}れていたとみえて、{夕食|ゆうしょく}も{食|た}べずに{眠|ねむ}ってしまった。",
-        "en": "Rupanya dia sedang tidak enak badan, karena hari ini tidak masuk kerja."
+        "en": "Rupanya anak laki-laki saya sangat kelelahan sehingga tertidur tanpa makan malam."
       },
       {
         "ja": "隣の家は留守とみえて、何度チャイムを鳴らしても返事がない。",
         "furigana": "{隣|となり}の{家|いえ}は{留守|るす}とみえて、{何|なん}{度|ど}チャイムを{鳴|な}らしても{返事|へんじ}がない。",
-        "en": "Sepertinya hujan akan turun; langit mulai gelap."
+        "en": "Rupanya tidak ada orang di rumah sebelah; meskipun bel dibunyikan berkali-kali, tidak ada jawaban."
       },
       {
         "ja": "彼はこの結果にかなり満足しているとみえる。",
         "furigana": "{彼|かれ}はこの{結果|けっか}にかなり{満足|まんぞく}しているとみえる。",
-        "en": "Dia tampaknya sudah mengetahui kabar tersebut."
+        "en": "Dia tampaknya cukup puas dengan hasil ini."
       }
     ],
     "tags": [
@@ -18109,22 +18109,22 @@
     "usage": "Menunjukkan bahwa keputusan atau tindakan dibuat setelah mempertimbangkan fakta, pengalaman, hasil, atau pendapat tertentu. Umum dalam rapat, laporan, dan bahasa bisnis.",
     "example": "アンケートの結果を踏まえて、来年度のサービス内容を見直すことにした。",
     "exampleReading": "アンケートの{結果|けっか}を{踏|ふ}まえて、{来年度|らいねんど}のサービス{内容|ないよう}を{見直|みなお}すことにした。",
-    "translation": "Kami akan menyusun rencana baru dengan mempertimbangkan hasil evaluasi.",
+    "translation": "Berdasarkan hasil survei, kami memutuskan untuk meninjau ulang isi layanan tahun depan.",
     "examples": [
       {
         "ja": "アンケートの結果を踏まえて、来年度のサービス内容を見直すことにした。",
         "furigana": "アンケートの{結果|けっか}を{踏|ふ}まえて、{来年度|らいねんど}のサービス{内容|ないよう}を{見直|みなお}すことにした。",
-        "en": "Kami akan menyusun rencana baru dengan mempertimbangkan hasil evaluasi."
+        "en": "Berdasarkan hasil survei, kami memutuskan untuk meninjau ulang isi layanan tahun depan."
       },
       {
         "ja": "過去の失敗を踏まえたうえで、新たな計画を立てるべきだ。",
         "furigana": "{過去|かこ}の{失敗|しっぱい}を{踏|ふ}まえたうえで、{新|あら}たな{計画|けいかく}を{立|た}てるべきだ。",
-        "en": "Keputusan dibuat berdasarkan masukan dari seluruh anggota."
+        "en": "Kita sebaiknya menyusun rencana baru dengan mempertimbangkan kegagalan masa lalu."
       },
       {
         "ja": "委員会は現地調査の結果を踏まえ、報告書をまとめた。",
         "furigana": "{委員|いいん}{会|かい}は{現地|げんち}{調査|ちょうさ}の{結果|けっか}を{踏|ふ}まえ、{報告|ほうこく}{書|しょ}をまとめた。",
-        "en": "Dengan mempertimbangkan kondisi saat ini, jadwal perlu diubah."
+        "en": "Komite merangkum laporan berdasarkan hasil penyelidikan di lokasi."
       }
     ],
     "tags": [
@@ -18144,22 +18144,22 @@
     "usage": "Menyatakan bahwa sesuatu yang tampaknya tidak mungkin tetap memiliki kemungkinan untuk terjadi. Digunakan untuk mengingatkan agar tidak membuat kesimpulan terlalu pasti.",
     "example": "途中で渋滞に巻き込まれないとも限らないから、早めに出発しよう。",
     "exampleReading": "{途中|とちゅう}で{渋滞|じゅうたい}に{巻|ま}き{込|こ}まれないとも{限|かぎ}らないから、{早|はや}めに{出発|しゅっぱつ}しよう。",
-    "translation": "Tidak mustahil hujan turun meskipun prakiraan cuaca menyatakan cerah.",
+    "translation": "Bukan tidak mungkin kita terjebak kemacetan di tengah perjalanan, jadi mari berangkat lebih awal.",
     "examples": [
       {
         "ja": "途中で渋滞に巻き込まれないとも限らないから、早めに出発しよう。",
         "furigana": "{途中|とちゅう}で{渋滞|じゅうたい}に{巻|ま}き{込|こ}まれないとも{限|かぎ}らないから、{早|はや}めに{出発|しゅっぱつ}しよう。",
-        "en": "Tidak mustahil hujan turun meskipun prakiraan cuaca menyatakan cerah."
+        "en": "Bukan tidak mungkin kita terjebak kemacetan di tengah perjalanan, jadi mari berangkat lebih awal."
       },
       {
         "ja": "誰が聞いていないとも限らないので、ここで仕事の話はやめておこう。",
         "furigana": "{誰|だれ}が{聞|き}いていないとも{限|かぎ}らないので、ここで{仕事|しごと}の{話|はなし}はやめておこう。",
-        "en": "Bukan tidak mungkin dia akan berubah pikiran."
+        "en": "Bukan tidak mungkin ada orang yang mendengar, jadi sebaiknya kita hentikan pembicaraan tentang pekerjaan di sini."
       },
       {
-        "ja": "大きな地震がいつ起きないとも限らない。日頃から備えておくことが大切だ。",
-        "furigana": "{大|おお}きな{地震|じしん}がいつ{起|お}きないとも{限|かぎ}らない。{日頃|ひごろ}から{備|そな}えておくことが{大切|たいせつ}だ。",
-        "en": "Kecelakaan serupa masih mungkin terjadi jika kita tidak berhati-hati."
+        "ja": "この地域でも大きな地震が起きないとも限らない。",
+        "furigana": "この{地域|ちいき}でも{大|おお}きな{地震|じしん}が{起|お}きないとも{限|かぎ}らない。",
+        "en": "Bukan tidak mungkin gempa besar juga terjadi di wilayah ini."
       }
     ],
     "tags": [
