@@ -13623,28 +13623,28 @@
     "reading": "〜だけあって / 〜だけに",
     "romaji": "dake atte / dake ni",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: as might be expected (since); precisely because; all the more because",
+    "meaning": "sesuai dugaan karena; pantas saja; justru karena ...",
     "meaningEn": "as might be expected (since); precisely because; all the more because",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + だけあって・だけに",
-    "usage": "だけあって praises a result that matches expectations (often with さすが). だけに also means 'all the more because' and can lead to negative outcomes.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + だけあって・だけに",
+    "usage": "Menyatakan bahwa hasil sesuai dengan kualitas, reputasi, pengalaman, atau kondisi yang menjadi dasar. だけに juga dapat menekankan bahwa akibat terasa lebih kuat karena alasan tersebut.",
     "example": "さすが一流ホテルだけあって、サービスが行き届いている。",
     "exampleReading": "さすが{一流|いちりゅう}ホテルだけあって、サービスが{行|い}き{届|とど}いている。",
-    "translation": "As you'd expect from a first-class hotel, the service is impeccable.",
+    "translation": "Pantas saja restoran ini populer; makanannya memang sangat lezat.",
     "examples": [
       {
         "ja": "さすが一流ホテルだけあって、サービスが行き届いている。",
         "furigana": "さすが{一流|いちりゅう}ホテルだけあって、サービスが{行|い}き{届|とど}いている。",
-        "en": "As you'd expect from a first-class hotel, the service is impeccable."
+        "en": "Pantas saja restoran ini populer; makanannya memang sangat lezat."
       },
       {
         "ja": "十年も日本に住んでいただけあって、彼の日本語はとても自然だ。",
         "furigana": "{十|じゅう}{年|ねん}も{日本|にほん}に{住|す}んでいただけあって、{彼|かれ}の{日本語|にほんご}はとても{自然|しぜん}だ。",
-        "en": "As you'd expect from someone who lived in Japan for ten years, his Japanese is very natural."
+        "en": "Karena dia sudah berpengalaman, hasil pekerjaannya sangat rapi."
       },
       {
         "ja": "期待していただけに、落選の知らせはショックだった。",
         "furigana": "{期待|きたい}していただけに、{落選|らくせん}の{知|し}らせはショックだった。",
-        "en": "Because I'd had such high hopes, the news that I wasn't selected hit me all the harder."
+        "en": "Justru karena sudah lama berlatih, dia sangat kecewa ketika kalah."
       }
     ],
     "tags": [
@@ -13658,23 +13658,23 @@
     "reading": "〜だけのことはある",
     "romaji": "dake no koto wa aru",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: it's no wonder; it lives up to; as expected of",
+    "meaning": "pantas saja; memang sesuai dengan reputasinya; tidak sia-sia ...",
     "meaningEn": "it's no wonder; it lives up to; as expected of",
-    "form": "Verb-plain / i-Adj / na-Adj + な / Noun + だけのことはある",
-    "usage": "Judges a result as fully justified by the effort, price or reputation; often with さすが. Like 〜だけあって, but placed at the end of the sentence.",
+    "form": "Kata kerja bentuk biasa / kata sifat-i / kata sifat-na + な / nomina + だけのことはある",
+    "usage": "Memuji hasil yang sesuai dengan usaha, reputasi, atau kemampuan seseorang. Menunjukkan bahwa hasil tersebut memang sepadan dengan harapan.",
     "example": "この料理は本当においしい。人気店だけのことはある。",
     "exampleReading": "この{料理|りょうり}は{本当|ほんとう}においしい。{人気|にんき}{店|てん}だけのことはある。",
-    "translation": "This food is really delicious. No wonder the place is so popular.",
+    "translation": "Tidak sia-sia dia berlatih bertahun-tahun; permainannya sangat bagus.",
     "examples": [
       {
         "ja": "この料理は本当においしい。人気店だけのことはある。",
         "furigana": "この{料理|りょうり}は{本当|ほんとう}においしい。{人気|にんき}{店|てん}だけのことはある。",
-        "en": "This food is really delicious. No wonder the place is so popular."
+        "en": "Tidak sia-sia dia berlatih bertahun-tahun; permainannya sangat bagus."
       },
       {
         "ja": "素晴らしい演奏だった。さすが毎日練習しているだけのことはある。",
         "furigana": "{素晴|すば}らしい{演奏|えんそう}だった。さすが{毎日|まいにち}{練習|れんしゅう}しているだけのことはある。",
-        "en": "It was a wonderful performance. All that daily practice really shows."
+        "en": "Pantas saja hotel ini terkenal; pelayanannya memang luar biasa."
       }
     ],
     "tags": [
@@ -13688,28 +13688,28 @@
     "reading": "たとえ〜ても",
     "romaji": "tatoe ... te mo",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: even if; no matter",
+    "meaning": "meskipun; sekalipun; tidak peduli ...",
     "meaningEn": "even if; no matter",
-    "form": "たとえ + Verb-te + も / たとえ + i-Adj-ku + ても / たとえ + na-Adj + でも / たとえ + Noun + でも",
-    "usage": "たとえ signals a hypothetical 'even if' in advance and strengthens it. A more written variant is たとえ〜としても.",
+    "form": "たとえ + kata kerja bentuk て / kata sifat-i + くても / kata sifat-na + でも / nomina + でも",
+    "usage": "Menekankan bahwa hasil atau keputusan tidak berubah meskipun kondisi tertentu terjadi. Sering digunakan bersama 〜ても dan menunjukkan tekad yang kuat.",
     "example": "たとえ反対されても、自分の夢を諦めるつもりはない。",
     "exampleReading": "たとえ{反対|はんたい}されても、{自分|じぶん}の{夢|ゆめ}を{諦|あきら}めるつもりはない。",
-    "translation": "Even if people oppose me, I have no intention of giving up my dream.",
+    "translation": "Sekalipun sulit, saya tidak akan menyerah.",
     "examples": [
       {
         "ja": "たとえ反対されても、自分の夢を諦めるつもりはない。",
         "furigana": "たとえ{反対|はんたい}されても、{自分|じぶん}の{夢|ゆめ}を{諦|あきら}めるつもりはない。",
-        "en": "Even if people oppose me, I have no intention of giving up my dream."
+        "en": "Sekalipun sulit, saya tidak akan menyerah."
       },
       {
         "ja": "たとえ小さな会社でも、やりがいのある仕事がしたい。",
         "furigana": "たとえ{小|ちい}さな{会社|かいしゃ}でも、やりがいのある{仕事|しごと}がしたい。",
-        "en": "Even if it's a small company, I want to do rewarding work."
+        "en": "Meskipun hujan, pertandingan akan tetap dilaksanakan."
       },
       {
         "ja": "たとえ給料が安くても、好きな仕事なら続けられる。",
         "furigana": "たとえ{給料|きゅうりょう}が{安|やす}くても、{好|す}きな{仕事|しごと}なら{続|つづ}けられる。",
-        "en": "Even if the pay is low, I can keep at it if it's work I love."
+        "en": "Tidak peduli seberapa sibuk, saya akan meluangkan waktu untuk keluarga."
       }
     ],
     "tags": [
@@ -13724,23 +13724,23 @@
     "reading": "〜やら〜やら",
     "romaji": "yara ... yara",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: what with ... and ...; and ... and (among other things)",
+    "meaning": "ini itu; entah ... entah ...; berbagai hal seperti ...",
     "meaningEn": "what with ... and ...; and ... and (among other things)",
-    "form": "Noun + やら + Noun + やら / Verb-dict + やら + Verb-dict + やら / i-Adj + やら + i-Adj + やら",
-    "usage": "Lists a few examples among many, often suggesting chaos or mixed feelings. Frequently followed by で + 大変だ / 忙しい.",
+    "form": "Nomina + やら + nomina + やら / kata kerja bentuk kamus + やら + kata kerja bentuk kamus + やら",
+    "usage": "Menyebutkan beberapa hal atau kejadian yang menumpuk, sering dengan nuansa kerepotan, kebingungan, atau keluhan. Umumnya digunakan dalam percakapan.",
     "example": "引っ越しの前は、荷造りやら手続きやらで目が回るほど忙しかった。",
     "exampleReading": "{引|ひ}っ{越|こ}しの{前|まえ}は、{荷造|にづく}りやら{手続|てつづ}きやらで{目|め}が{回|まわ}るほど{忙|いそが}しかった。",
-    "translation": "Before the move, what with packing and paperwork, I was run off my feet.",
+    "translation": "Akhir-akhir ini saya sibuk dengan pekerjaan, urusan rumah, dan macam-macam.",
     "examples": [
       {
         "ja": "引っ越しの前は、荷造りやら手続きやらで目が回るほど忙しかった。",
         "furigana": "{引|ひ}っ{越|こ}しの{前|まえ}は、{荷造|にづく}りやら{手続|てつづ}きやらで{目|め}が{回|まわ}るほど{忙|いそが}しかった。",
-        "en": "Before the move, what with packing and paperwork, I was run off my feet."
+        "en": "Akhir-akhir ini saya sibuk dengan pekerjaan, urusan rumah, dan macam-macam."
       },
       {
         "ja": "財布をなくして、情けないやら腹が立つやらで、泣きたくなった。",
         "furigana": "{財布|さいふ}をなくして、{情|なさ}けないやら{腹|はら}が{立|た}つやらで、{泣|な}きたくなった。",
-        "en": "I lost my wallet, and between feeling pathetic and angry, I wanted to cry."
+        "en": "Dia sibuk menangis, tertawa, dan melakukan berbagai hal."
       }
     ],
     "tags": [
@@ -13754,23 +13754,23 @@
     "reading": "〜ずにすむ / 〜ないですむ",
     "romaji": "zu ni sumu / naide sumu",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: get by without; not have to; be spared from",
+    "meaning": "bisa tanpa; tidak perlu melakukan; terhindar dari keharusan ...",
     "meaningEn": "get by without; not have to; be spared from",
-    "form": "Verb-nai stem + ずに済む / Verb-nai + で済む",
-    "usage": "Something unpleasant or costly turned out to be unnecessary. する → せずに済む. Compare Noun + で済む, 'be settled with just ...'.",
+    "form": "Akar kata kerja bentuk ない + ずに済む / kata kerja bentuk ない + で済む",
+    "usage": "Menyatakan bahwa suatu tindakan tidak perlu dilakukan atau masalah dapat diselesaikan tanpa melakukan hal tersebut. Sering menunjukkan hasil yang melegakan.",
     "example": "友人が車で送ってくれたので、タクシーを使わずに済んだ。",
     "exampleReading": "{友人|ゆうじん}が{車|くるま}で{送|おく}ってくれたので、タクシーを{使|つか}わずに{済|す}んだ。",
-    "translation": "My friend gave me a ride, so I didn't have to take a taxi.",
+    "translation": "Untungnya, saya bisa menyelesaikan masalah itu tanpa pergi ke kantor.",
     "examples": [
       {
         "ja": "友人が車で送ってくれたので、タクシーを使わずに済んだ。",
         "furigana": "{友人|ゆうじん}が{車|くるま}で{送|おく}ってくれたので、タクシーを{使|つか}わずに{済|す}んだ。",
-        "en": "My friend gave me a ride, so I didn't have to take a taxi."
+        "en": "Untungnya, saya bisa menyelesaikan masalah itu tanpa pergi ke kantor."
       },
       {
         "ja": "早めに治療を始めたおかげで、手術しないで済んだ。",
         "furigana": "{早|はや}めに{治療|ちりょう}を{始|はじ}めたおかげで、{手術|しゅじゅつ}しないで{済|す}んだ。",
-        "en": "Thanks to starting treatment early, I didn't need surgery."
+        "en": "Berkat bantuan teman, saya tidak perlu mengerjakan semuanya sendiri."
       }
     ],
     "tags": [
@@ -13784,23 +13784,23 @@
     "reading": "〜ようによっては",
     "romaji": "you ni yotte wa",
     "level": "N2",
-    "meaning": "Terjemahan ringkas: depending on how (one does it)",
+    "meaning": "tergantung bagaimana; bergantung pada cara ...",
     "meaningEn": "depending on how (one does it)",
-    "form": "Verb-stem + ようによっては",
-    "usage": "Mostly with 考え, 見, 言い, 使い: the result changes with the way A is done. Often offers a positive reinterpretation.",
+    "form": "Kata kerja bentuk ます (hilangkan ます) + ようによっては",
+    "usage": "Menunjukkan bahwa hasil atau penilaian dapat berubah sesuai cara melakukan atau menggunakan sesuatu. Menekankan bahwa metode atau pendekatan memengaruhi hasil.",
     "example": "考えようによっては、今回の失敗はいい教訓になったとも言える。",
     "exampleReading": "{考|かんが}えようによっては、{今回|こんかい}の{失敗|しっぱい}はいい{教訓|きょうくん}になったとも{言|い}える。",
-    "translation": "Depending on how you look at it, you could say this failure taught us a good lesson.",
+    "translation": "Tergantung cara menggunakannya, alat ini bisa menjadi sangat berguna.",
     "examples": [
       {
         "ja": "考えようによっては、今回の失敗はいい教訓になったとも言える。",
         "furigana": "{考|かんが}えようによっては、{今回|こんかい}の{失敗|しっぱい}はいい{教訓|きょうくん}になったとも{言|い}える。",
-        "en": "Depending on how you look at it, you could say this failure taught us a good lesson."
+        "en": "Tergantung cara menggunakannya, alat ini bisa menjadi sangat berguna."
       },
       {
         "ja": "古い家具も、使いようによってはおしゃれなインテリアになる。",
         "furigana": "{古|ふる}い{家具|かぐ}も、{使|つか}いようによってはおしゃれなインテリアになる。",
-        "en": "Depending on how you use it, even old furniture can become stylish decor."
+        "en": "Jika dilihat dari sudut yang berbeda, masalah ini bisa menjadi peluang."
       }
     ],
     "tags": [
