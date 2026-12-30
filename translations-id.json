@@ -4788,7 +4788,11 @@
   "06424536bc": "menyalip; mendahului",
   "6e96d24d68": "oli; minyak mesin",
   "45c88476cd": "dukungan; bantuan",
-  "f4d4c5dfdf": "putri; anak perempuan raja",
+  "f4d4c5dfdf": [
+    "mendukung; memberi semangat",
+    "bantuan; dukungan; pertolongan",
+    "bala bantuan; pasukan pendukung"
+  ],
   "dcd1a67561": "menanggapi; memenuhi; menerima",
   "f70dc7b6aa": "resepsi; penerimaan tamu",
   "91061f3fb6": "melayani; menangani; menghadapi",
@@ -7439,7 +7443,10 @@
   "c0e7e3b80a": "terisolasi; terasing",
   "3a5cd1a9d3": "jera; belajar dari pengalaman",
   "67ac742b83": "jiwa; roh",
-  "a95ab44097": "ketekunan; kesabaran; daya tahan",
+  "a95ab44097": [
+    "jera; kapok; mengambil pelajaran dari pengalaman buruk",
+    "merasa muak atau tidak ingin mengulangi pengalaman"
+  ],
   "2c6219aa10": "dasar; landasan; bukti",
   "62859af8b4": "keturunan campuran; ras campuran",
   "957d019486": "kontak; lensa kontak",
@@ -9223,7 +9230,10 @@
   "a1a3c1e34b": "membanggakan; merasa bangga",
   "7f13f5edd2": "terlepas jahitannya; mulai terbuka; tersenyum lebar",
   "76a17f8fb8": "posisi; jabatan",
-  "7d367ef36a": "pakaian jemuran; cucian kering",
+  "7d367ef36a": [
+    "nama; sebutan; denominasi",
+    "nama resmi suatu benda, organisasi, atau tempat"
+  ],
   "c8935df87f": "konservatisme; pemeliharaan",
   "41432923e5": "penambahan; pengisian ulang",
   "1c86d23476": "bantuan; dukungan; alat bantu",
