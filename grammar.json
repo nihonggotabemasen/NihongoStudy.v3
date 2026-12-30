@@ -1226,12 +1226,12 @@
     "usage": "Dibentuk dengan aturan yang sama seperti bentuk て, tetapi akhiran て diubah menjadi た dan で menjadi だ. Contoh: 書いて menjadi 書いた, 飲んで menjadi 飲んだ, dan 行って menjadi 行った. Bentuk sopannya adalah 〜ました.",
     "example": "週末は家で映画を見た。",
     "exampleReading": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
-    "translation": "Akhir pekan lalu saya menonton film di rumah.",
+    "translation": "Saya bertemu guru di stasiun.",
     "examples": [
       {
         "ja": "週末は家で映画を見た。",
         "furigana": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
-        "en": "Akhir pekan lalu saya menonton film di rumah."
+        "en": "Saya bertemu guru di stasiun."
       },
       {
         "ja": "駅で先生に会った。",
@@ -3201,7 +3201,7 @@
       {
         "ja": "日本へ行くとき、新しいかばんを買いました。",
         "furigana": "{日本|にほん}へ{行|い}くとき、{新|あたら}しいかばんを{買|か}いました。",
-        "en": "Saya membeli tas baru sebelum perjalanan ke Jepang."
+        "en": "Ketika hendak pergi ke Jepang, saya membeli tas baru."
       },
       {
         "ja": "日本へ行ったとき、友達にお土産を買いました。",
@@ -5070,7 +5070,7 @@
       {
         "ja": "今から出かけるところです。",
         "furigana": "{今|いま}から{出|で}かけるところです。",
-        "en": "Saya baru saja akan keluar rumah."
+        "en": "Saya baru akan berangkat sekarang."
       },
       {
         "ja": "今、晩ご飯を作っているところだから、後で電話するね。",
@@ -5518,7 +5518,7 @@
       {
         "ja": "明日の午後、そちらに伺います。",
         "furigana": "{明日|あした}の{午後|ごご}、そちらに{伺|うかが}います。",
-        "en": "Besok sore saya akan datang ke kantor Anda."
+        "en": "Besok sore saya akan berkunjung ke tempat Anda."
       },
       {
         "ja": "初めまして。リンと申します。",
@@ -5936,7 +5936,7 @@
       {
         "ja": "この仕事の大変さは、やってみないと分からない。",
         "furigana": "この{仕事|しごと}の{大変|たいへん}さは、やってみないと{分|わ}からない。",
-        "en": "Kamu tidak akan memahami betapa berat pekerjaan ini sebelum mencobanya."
+        "en": "Kita tidak akan mengetahui betapa beratnya pekerjaan ini sebelum mencobanya."
       }
     ],
     "tags": [
@@ -6661,7 +6661,7 @@
       {
         "ja": "医者に、お酒を飲みすぎないように言われた。",
         "furigana": "{医者|いしゃ}に、お{酒|さけ}を{飲|の}みすぎないように{言|い}われた。",
-        "en": "Dokter saya menyuruh saya untuk tidak minum terlalu banyak."
+        "en": "Dokter meminta saya agar tidak minum terlalu banyak."
       },
       {
         "ja": "隣の部屋の人に、夜は音楽の音を小さくするように頼んだ。",
