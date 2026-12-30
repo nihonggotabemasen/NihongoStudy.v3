@@ -1389,28 +1389,28 @@
     "reading": "〜がほしい",
     "romaji": "ga hoshii",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: want (something)",
+    "meaning": "menginginkan (suatu benda)",
     "meaningEn": "want (something)",
-    "form": "Noun + がほしい",
-    "usage": "For things, not actions (actions use 〜たい). Conjugates like an い-adjective: ほしくない, ほしかった.",
+    "form": "Nomina + がほしい",
+    "usage": "Dipakai untuk menyatakan keinginan terhadap benda, bukan tindakan; untuk tindakan gunakan 〜たい. ほしい berubah seperti kata sifat-i, misalnya ほしくない (tidak ingin) dan ほしかった (dulu ingin).",
     "example": "新しいパソコンがほしいです。",
     "exampleReading": "{新|あたら}しいパソコンがほしいです。",
-    "translation": "I want a new computer.",
+    "translation": "Saya ingin komputer baru.",
     "examples": [
       {
         "ja": "新しいパソコンがほしいです。",
         "furigana": "{新|あたら}しいパソコンがほしいです。",
-        "en": "I want a new computer."
+        "en": "Saya ingin komputer baru."
       },
       {
         "ja": "誕生日に何がほしいですか。",
         "furigana": "{誕生|たんじょう}{日|び}に{何|なに}がほしいですか。",
-        "en": "What do you want for your birthday?"
+        "en": "Apa yang kamu inginkan untuk ulang tahunmu?"
       },
       {
         "ja": "今は何もほしくないです。",
         "furigana": "{今|いま}は{何|なに}もほしくないです。",
-        "en": "I don't want anything right now."
+        "en": "Sekarang saya tidak menginginkan apa pun."
       }
     ],
     "tags": [
@@ -1423,27 +1423,27 @@
     "reading": "〜をください",
     "romaji": "o kudasai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: please give me (something); I'll have",
+    "meaning": "tolong beri saya ...; saya pesan ...",
     "meaningEn": "please give me (something); I'll have",
-    "form": "Noun + をください",
-    "usage": "Used when shopping or ordering. A quantity goes after を with no particle: 切手を二枚ください.",
+    "form": "Nomina + をください",
+    "usage": "Digunakan saat berbelanja atau memesan sesuatu. Jika menyebutkan jumlah, letakkan jumlah setelah を tanpa partikel tambahan, misalnya 切手を二枚ください (tolong beri saya dua lembar perangko).",
     "example": "すみません、水をください。",
     "exampleReading": "すみません、{水|みず}をください。",
-    "translation": "Excuse me, could I have some water?",
+    "translation": "Permisi, boleh minta air?",
     "examples": [
       {
         "ja": "すみません、水をください。",
         "furigana": "すみません、{水|みず}をください。",
-        "en": "Excuse me, could I have some water?"
+        "en": "Permisi, boleh minta air?"
       },
       {
         "ja": "このりんごを三つください。",
         "furigana": "このりんごを{三|みっ}つください。",
-        "en": "I'll take three of these apples, please."
+        "en": "Saya ambil tiga buah apel ini, ya."
       },
       {
         "ja": "メニューをください。",
-        "en": "Could I have the menu, please?"
+        "en": "Boleh minta menunya?"
       }
     ],
     "tags": [
@@ -1456,27 +1456,27 @@
     "reading": "〜てください",
     "romaji": "te kudasai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: please (do)",
+    "meaning": "tolong lakukan ...",
     "meaningEn": "please (do)",
-    "form": "Verb-te + ください",
-    "usage": "Polite, but still an instruction the speaker expects to be followed. Softer requests use 〜てくれませんか (N4).",
+    "form": "Kata kerja bentuk て + ください",
+    "usage": "Merupakan permintaan sopan, tetapi tetap berupa instruksi yang diharapkan untuk dilakukan. Permintaan yang lebih halus dapat menggunakan 〜てくれませんか (materi N4).",
     "example": "もう少しゆっくり話してください。",
     "exampleReading": "もう{少|すこ}しゆっくり{話|はな}してください。",
-    "translation": "Please speak a little more slowly.",
+    "translation": "Tolong bicara sedikit lebih pelan.",
     "examples": [
       {
         "ja": "もう少しゆっくり話してください。",
         "furigana": "もう{少|すこ}しゆっくり{話|はな}してください。",
-        "en": "Please speak a little more slowly."
+        "en": "Tolong bicara sedikit lebih pelan."
       },
       {
         "ja": "ここでくつをぬいでください。",
-        "en": "Please take off your shoes here."
+        "en": "Tolong lepaskan sepatu di sini."
       },
       {
         "ja": "すみません、駅までの道を教えてください。",
         "furigana": "すみません、{駅|えき}までの{道|みち}を{教|おし}えてください。",
-        "en": "Excuse me, could you tell me the way to the station?"
+        "en": "Permisi, tolong beri tahu arah menuju stasiun."
       }
     ],
     "tags": [
@@ -1490,28 +1490,28 @@
     "reading": "〜ないでください",
     "romaji": "naide kudasai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: please don't (do)",
+    "meaning": "tolong jangan ...",
     "meaningEn": "please don't (do)",
-    "form": "Verb-nai + でください",
-    "usage": "Softer than 〜てはいけません. In casual speech ください is dropped: 見ないで.",
+    "form": "Kata kerja bentuk ない + でください",
+    "usage": "Lebih halus daripada larangan 〜てはいけません. Dalam percakapan santai, ください dapat dihilangkan, misalnya 見ないで (jangan lihat).",
     "example": "教室で食べないでください。",
     "exampleReading": "{教室|きょうしつ}で{食|た}べないでください。",
-    "translation": "Please don't eat in the classroom.",
+    "translation": "Tolong jangan makan di ruang kelas.",
     "examples": [
       {
         "ja": "教室で食べないでください。",
         "furigana": "{教室|きょうしつ}で{食|た}べないでください。",
-        "en": "Please don't eat in the classroom."
+        "en": "Tolong jangan makan di ruang kelas."
       },
       {
         "ja": "この部屋に入らないでください。",
         "furigana": "この{部屋|へや}に{入|はい}らないでください。",
-        "en": "Please don't go into this room."
+        "en": "Tolong jangan masuk ke ruangan ini."
       },
       {
         "ja": "心配しないでください。",
         "furigana": "{心配|しんぱい}しないでください。",
-        "en": "Please don't worry."
+        "en": "Tolong jangan khawatir."
       }
     ],
     "tags": [
@@ -1525,27 +1525,27 @@
     "reading": "〜てもいい",
     "romaji": "te mo ii",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: may; it's okay to",
+    "meaning": "boleh; tidak apa-apa jika ...",
     "meaningEn": "may; it's okay to",
-    "form": "Verb-te + もいい",
-    "usage": "Add ですか to ask for permission. A polite refusal is often just すみません、ちょっと….",
+    "form": "Kata kerja bentuk て + もいい",
+    "usage": "Tambahkan ですか untuk meminta izin. Penolakan yang sopan sering disampaikan secara tidak langsung, misalnya すみません、ちょっと… (maaf, sepertinya agak sulit...).",
     "example": "この辞書を使ってもいいですか。",
     "exampleReading": "この{辞書|じしょ}を{使|つか}ってもいいですか。",
-    "translation": "May I use this dictionary?",
+    "translation": "Bolehkah saya menggunakan kamus ini?",
     "examples": [
       {
         "ja": "この辞書を使ってもいいですか。",
         "furigana": "この{辞書|じしょ}を{使|つか}ってもいいですか。",
-        "en": "May I use this dictionary?"
+        "en": "Bolehkah saya menggunakan kamus ini?"
       },
       {
         "ja": "今日は早く帰ってもいいです。",
         "furigana": "{今日|きょう}は{早|はや}く{帰|かえ}ってもいいです。",
-        "en": "You may go home early today."
+        "en": "Hari ini kamu boleh pulang lebih awal."
       },
       {
         "ja": "ここにすわってもいいですか。",
-        "en": "Is it all right if I sit here?"
+        "en": "Apakah tidak apa-apa jika saya duduk di sini?"
       }
     ],
     "tags": [
@@ -1558,28 +1558,28 @@
     "reading": "〜てはいけない",
     "romaji": "te wa ikenai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: must not; may not",
+    "meaning": "tidak boleh; dilarang; tidak diizinkan",
     "meaningEn": "must not; may not",
-    "form": "Verb-te + はいけない",
-    "usage": "A strong prohibition, often for rules. Polite form: 〜てはいけません. Casual contraction: 〜ちゃいけない / 〜じゃいけない.",
+    "form": "Kata kerja bentuk て + はいけない",
+    "usage": "Larangan tegas yang sering digunakan untuk menyatakan aturan. Bentuk sopannya 〜てはいけません. Bentuk percakapan singkatnya 〜ちゃいけない atau 〜じゃいけない.",
     "example": "図書館で大きい声で話してはいけません。",
     "exampleReading": "{図書館|としょかん}で{大|おお}きい{声|こえ}で{話|はな}してはいけません。",
-    "translation": "You must not talk loudly in the library.",
+    "translation": "Kamu tidak boleh berbicara keras di perpustakaan.",
     "examples": [
       {
         "ja": "図書館で大きい声で話してはいけません。",
         "furigana": "{図書館|としょかん}で{大|おお}きい{声|こえ}で{話|はな}してはいけません。",
-        "en": "You must not talk loudly in the library."
+        "en": "Kamu tidak boleh berbicara keras di perpustakaan."
       },
       {
         "ja": "子どもはこの川で泳いではいけません。",
         "furigana": "{子|こ}どもはこの{川|かわ}で{泳|およ}いではいけません。",
-        "en": "Children must not swim in this river."
+        "en": "Anak-anak tidak boleh berenang di sungai ini."
       },
       {
         "ja": "ここでたばこを吸ってはいけません。",
         "furigana": "ここでたばこを{吸|す}ってはいけません。",
-        "en": "You must not smoke here."
+        "en": "Kamu dilarang merokok di sini."
       }
     ],
     "tags": [
@@ -1592,28 +1592,28 @@
     "reading": "〜なければならない / 〜なくてはいけない",
     "romaji": "nakereba naranai / nakute wa ikenai",
     "level": "N5",
-    "meaning": "harus",
+    "meaning": "harus; wajib; perlu melakukan ...",
     "meaningEn": "must; have to",
-    "form": "Verb-nai stem + なければならない / Verb-nai stem + なくてはいけない",
-    "usage": "Polite forms end in なりません / いけません. The two mean the same; なければならない sounds slightly more formal.",
+    "form": "Kata kerja bentuk ない (hilangkan い) + なければならない / なくてはいけない",
+    "usage": "Bentuk sopannya berakhiran なりません atau いけません. Kedua pola memiliki arti yang sama; なければならない terdengar sedikit lebih formal.",
     "example": "明日は6時に起きなければなりません。",
     "exampleReading": "{明日|あした}は6{時|じ}に{起|お}きなければなりません。",
-    "translation": "I have to get up at six tomorrow.",
+    "translation": "Besok saya harus bangun pukul enam.",
     "examples": [
       {
         "ja": "明日は6時に起きなければなりません。",
         "furigana": "{明日|あした}は6{時|じ}に{起|お}きなければなりません。",
-        "en": "I have to get up at six tomorrow."
+        "en": "Besok saya harus bangun pukul enam."
       },
       {
         "ja": "今日は早く家に帰らなくてはいけません。",
         "furigana": "{今日|きょう}は{早|はや}く{家|いえ}に{帰|かえ}らなくてはいけません。",
-        "en": "I have to go home early today."
+        "en": "Hari ini saya harus pulang lebih awal."
       },
       {
         "ja": "日本では、家に入る前にくつをぬがなければなりません。",
         "furigana": "{日本|にほん}では、{家|いえ}に{入|はい}る{前|まえ}にくつをぬがなければなりません。",
-        "en": "In Japan, you have to take off your shoes before going into a house."
+        "en": "Di Jepang, kita harus melepas sepatu sebelum masuk ke rumah."
       }
     ],
     "tags": [
@@ -1626,28 +1626,28 @@
     "reading": "〜なくてもいい",
     "romaji": "nakute mo ii",
     "level": "N5",
-    "meaning": "tidak perlu",
+    "meaning": "tidak perlu; tidak harus ...",
     "meaningEn": "don't have to; need not",
-    "form": "Verb-nai stem + なくてもいい",
-    "usage": "The opposite of 〜なければならない. Ask with 〜なくてもいいですか (Is it all right if I don't ...?).",
+    "form": "Kata kerja bentuk ない (hilangkan い) + なくてもいい",
+    "usage": "Merupakan kebalikan dari 〜なければならない. Untuk bertanya apakah sesuatu tidak perlu dilakukan, gunakan 〜なくてもいいですか.",
     "example": "明日は学校へ来なくてもいいです。",
     "exampleReading": "{明日|あした}は{学校|がっこう}へ{来|こ}なくてもいいです。",
-    "translation": "You don't have to come to school tomorrow.",
+    "translation": "Besok kamu tidak perlu datang ke sekolah.",
     "examples": [
       {
         "ja": "明日は学校へ来なくてもいいです。",
         "furigana": "{明日|あした}は{学校|がっこう}へ{来|こ}なくてもいいです。",
-        "en": "You don't have to come to school tomorrow."
+        "en": "Besok kamu tidak perlu datang ke sekolah."
       },
       {
         "ja": "名前は書かなくてもいいです。",
         "furigana": "{名前|なまえ}は{書|か}かなくてもいいです。",
-        "en": "You don't need to write your name."
+        "en": "Kamu tidak perlu menulis namamu."
       },
       {
         "ja": "今日は料理をしなくてもいいですよ。",
         "furigana": "{今日|きょう}は{料理|りょうり}をしなくてもいいですよ。",
-        "en": "You don't have to cook today."
+        "en": "Hari ini kamu tidak perlu memasak."
       }
     ],
     "tags": [
@@ -1661,28 +1661,28 @@
     "reading": "〜ている",
     "romaji": "te iru",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: be doing (ongoing action); be in a state (result of a change); do regularly",
+    "meaning": "sedang melakukan; berada dalam keadaan hasil perubahan; melakukan secara rutin",
     "meaningEn": "be doing (ongoing action); be in a state (result of a change); do regularly",
-    "form": "Verb-te + いる",
-    "usage": "With action verbs (食べる, 読む) it shows an action in progress; with change verbs (結婚する, 開く, 知る) it shows the resulting state. Polite: 〜ています.",
+    "form": "Kata kerja bentuk て + いる",
+    "usage": "Dengan kata kerja aktivitas seperti 食べる (makan) dan 読む (membaca), pola ini menunjukkan kegiatan yang sedang berlangsung. Dengan kata kerja perubahan seperti 結婚する (menikah), 開く (terbuka), dan 知る (mengetahui), pola ini menunjukkan keadaan sebagai hasil perubahan. Bentuk sopannya 〜ています.",
     "example": "弟は今、部屋でゲームをしています。",
     "exampleReading": "{弟|おとうと}は{今|いま}、{部屋|へや}でゲームをしています。",
-    "translation": "My younger brother is playing a game in his room now.",
+    "translation": "Adik laki-laki saya sedang bermain gim di kamarnya sekarang.",
     "examples": [
       {
         "ja": "弟は今、部屋でゲームをしています。",
         "furigana": "{弟|おとうと}は{今|いま}、{部屋|へや}でゲームをしています。",
-        "en": "My younger brother is playing a game in his room now."
+        "en": "Adik laki-laki saya sedang bermain gim di kamarnya sekarang."
       },
       {
         "ja": "姉は結婚しています。",
         "furigana": "{姉|あね}は{結婚|けっこん}しています。",
-        "en": "My older sister is married."
+        "en": "Kakak perempuan saya sudah menikah."
       },
       {
         "ja": "窓が開いています。",
         "furigana": "{窓|まど}が{開|あ}いています。",
-        "en": "The window is open."
+        "en": "Jendelanya terbuka."
       }
     ],
     "tags": [
@@ -1695,28 +1695,28 @@
     "reading": "〜て",
     "romaji": "te",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: and; and then (linking actions in order)",
+    "meaning": "dan; lalu (menghubungkan beberapa tindakan secara berurutan)",
     "meaningEn": "and; and then (linking actions in order)",
-    "form": "Verb-te + Sentence",
-    "usage": "The final verb sets the tense for the whole sentence. 書く→書いて, 飲む→飲んで, 話す→話して, 買う→買って, 行く→行って (irregular).",
+    "form": "Kata kerja bentuk て + kalimat berikutnya",
+    "usage": "Bentuk waktu seluruh kalimat ditentukan oleh kata kerja terakhir. Contoh perubahan: 書く menjadi 書いて, 飲む menjadi 飲んで, 話す menjadi 話して, 買う menjadi 買って, dan bentuk khusus 行く menjadi 行って.",
     "example": "朝起きて、顔を洗います。",
     "exampleReading": "{朝|あさ}{起|お}きて、{顔|かお}を{洗|あら}います。",
-    "translation": "I get up in the morning and wash my face.",
+    "translation": "Pagi hari saya bangun lalu mencuci muka.",
     "examples": [
       {
         "ja": "朝起きて、顔を洗います。",
         "furigana": "{朝|あさ}{起|お}きて、{顔|かお}を{洗|あら}います。",
-        "en": "I get up in the morning and wash my face."
+        "en": "Pagi hari saya bangun lalu mencuci muka."
       },
       {
         "ja": "デパートへ行って、セーターを買いました。",
         "furigana": "デパートへ{行|い}って、セーターを{買|か}いました。",
-        "en": "I went to the department store and bought a sweater."
+        "en": "Saya pergi ke department store lalu membeli sweter."
       },
       {
         "ja": "家に帰って、晩ご飯を食べて、寝ました。",
         "furigana": "{家|いえ}に{帰|かえ}って、{晩|ばん}ご{飯|はん}を{食|た}べて、{寝|ね}ました。",
-        "en": "I went home, ate dinner and went to bed."
+        "en": "Saya pulang, makan malam, lalu tidur."
       }
     ],
     "tags": [
@@ -1729,28 +1729,28 @@
     "reading": "〜てから",
     "romaji": "te kara",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: after doing; (do A) and then (B); since",
+    "meaning": "setelah melakukan ...; sesudah itu; sejak",
     "meaningEn": "after doing; (do A) and then (B); since",
-    "form": "Verb-te + から",
-    "usage": "Stresses that A is finished before B starts, more clearly than a plain て. With ている in the main clause it often means 'since'.",
+    "form": "Kata kerja bentuk て + から",
+    "usage": "Menegaskan bahwa tindakan A selesai terlebih dahulu sebelum tindakan B dimulai. Makna urutannya lebih jelas daripada hanya menggunakan bentuk て. Jika klausa utama memakai ている, pola ini dapat berarti 'sejak'.",
     "example": "手を洗ってから、ご飯を食べましょう。",
     "exampleReading": "{手|て}を{洗|あら}ってから、ご{飯|はん}を{食|た}べましょう。",
-    "translation": "Let's wash our hands and then eat.",
+    "translation": "Mari cuci tangan dulu, lalu makan.",
     "examples": [
       {
         "ja": "手を洗ってから、ご飯を食べましょう。",
         "furigana": "{手|て}を{洗|あら}ってから、ご{飯|はん}を{食|た}べましょう。",
-        "en": "Let's wash our hands and then eat."
+        "en": "Mari cuci tangan dulu, lalu makan."
       },
       {
         "ja": "宿題をしてから、テレビを見ます。",
         "furigana": "{宿題|しゅくだい}をしてから、テレビを{見|み}ます。",
-        "en": "I'll watch TV after I do my homework."
+        "en": "Saya akan menonton televisi setelah mengerjakan PR."
       },
       {
         "ja": "日本に来てから、毎日日本語を勉強しています。",
         "furigana": "{日本|にほん}に{来|き}てから、{毎日|まいにち}{日本語|にほんご}を{勉強|べんきょう}しています。",
-        "en": "Since coming to Japan, I've been studying Japanese every day."
+        "en": "Sejak datang ke Jepang, saya belajar bahasa Jepang setiap hari."
       }
     ],
     "tags": [
@@ -1764,28 +1764,28 @@
     "reading": "〜たり〜たりする",
     "romaji": "tari ... tari suru",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: do things like A and B; sometimes A, sometimes B",
+    "meaning": "melakukan hal-hal seperti A dan B; kadang A, kadang B",
     "meaningEn": "do things like A and B; sometimes A, sometimes B",
-    "form": "Verb-ta + り + Verb-ta + りする",
-    "usage": "Picks out a few actions from many. Tense and politeness go on the final する: 〜たりしました.",
+    "form": "Kata kerja bentuk た + り + kata kerja bentuk た + り + する",
+    "usage": "Digunakan untuk menyebut beberapa contoh kegiatan dari banyak kemungkinan. Bentuk waktu dan kesopanan ditentukan oleh する di bagian akhir, misalnya 〜たりしました.",
     "example": "日曜日はそうじをしたり、洗濯をしたりします。",
     "exampleReading": "{日曜日|にちようび}はそうじをしたり、{洗濯|せんたく}をしたりします。",
-    "translation": "On Sundays I do things like cleaning and laundry.",
+    "translation": "Pada hari Minggu saya melakukan kegiatan seperti bersih-bersih dan mencuci pakaian.",
     "examples": [
       {
         "ja": "日曜日はそうじをしたり、洗濯をしたりします。",
         "furigana": "{日曜日|にちようび}はそうじをしたり、{洗濯|せんたく}をしたりします。",
-        "en": "On Sundays I do things like cleaning and laundry."
+        "en": "Pada hari Minggu saya melakukan kegiatan seperti bersih-bersih dan mencuci pakaian."
       },
       {
         "ja": "休みの日は本を読んだり、音楽を聞いたりします。",
         "furigana": "{休|やす}みの{日|ひ}は{本|ほん}を{読|よ}んだり、{音楽|おんがく}を{聞|き}いたりします。",
-        "en": "On my days off I read books, listen to music and so on."
+        "en": "Saat libur saya membaca buku, mendengarkan musik, dan sebagainya."
       },
       {
         "ja": "夏休みは海で泳いだり、山に登ったりしました。",
         "furigana": "{夏休|なつやす}みは{海|うみ}で{泳|およ}いだり、{山|やま}に{登|のぼ}ったりしました。",
-        "en": "During summer vacation I swam in the sea, climbed mountains and so on."
+        "en": "Saat liburan musim panas saya berenang di laut, mendaki gunung, dan sebagainya."
       }
     ],
     "tags": [
@@ -1798,28 +1798,28 @@
     "reading": "〜たことがある",
     "romaji": "ta koto ga aru",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: have (ever) done; have the experience of doing",
+    "meaning": "pernah melakukan ...; memiliki pengalaman melakukan ...",
     "meaningEn": "have (ever) done; have the experience of doing",
-    "form": "Verb-ta + ことがある",
-    "usage": "Talks about life experience, not something just done: きのう食べたことがある is wrong. Negative 〜たことがありません means 'have never'.",
+    "form": "Kata kerja bentuk た + ことがある",
+    "usage": "Digunakan untuk menceritakan pengalaman hidup, bukan tindakan yang baru saja dilakukan. Bentuk negatif 〜たことがありません berarti 'belum pernah'.",
     "example": "富士山に登ったことがあります。",
     "exampleReading": "{富士山|ふじさん}に{登|のぼ}ったことがあります。",
-    "translation": "I have climbed Mt. Fuji.",
+    "translation": "Saya pernah mendaki Gunung Fuji.",
     "examples": [
       {
         "ja": "富士山に登ったことがあります。",
         "furigana": "{富士山|ふじさん}に{登|のぼ}ったことがあります。",
-        "en": "I have climbed Mt. Fuji."
+        "en": "Saya pernah mendaki Gunung Fuji."
       },
       {
         "ja": "日本の映画を見たことがありますか。",
         "furigana": "{日本|にほん}の{映画|えいが}を{見|み}たことがありますか。",
-        "en": "Have you ever seen a Japanese movie?"
+        "en": "Apakah kamu pernah menonton film Jepang?"
       },
       {
         "ja": "私は馬に乗ったことがありません。",
         "furigana": "{私|わたし}は{馬|うま}に{乗|の}ったことがありません。",
-        "en": "I have never ridden a horse."
+        "en": "Saya belum pernah naik kuda."
       }
     ],
     "tags": [
@@ -1832,28 +1832,28 @@
     "reading": "〜まえに",
     "romaji": "mae ni",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: before (doing); before (an event); ago",
+    "meaning": "sebelum melakukan ...; sebelum suatu peristiwa; ... yang lalu",
     "meaningEn": "before (doing); before (an event); ago",
-    "form": "Verb-dict + 前に / Noun + の + 前に",
-    "usage": "The verb before 前に is always in dictionary form, even when talking about the past. With a length of time there is no の: 3年前に (three years ago).",
+    "form": "Kata kerja bentuk kamus + 前に / Nomina + の + 前に",
+    "usage": "Kata kerja sebelum 前に selalu menggunakan bentuk kamus, termasuk saat membicarakan masa lalu. Jika didahului durasi waktu, の tidak digunakan, misalnya 3年前に (tiga tahun yang lalu).",
     "example": "寝る前に歯をみがきます。",
     "exampleReading": "{寝|ね}る{前|まえ}に{歯|は}をみがきます。",
-    "translation": "I brush my teeth before going to bed.",
+    "translation": "Saya menyikat gigi sebelum tidur.",
     "examples": [
       {
         "ja": "寝る前に歯をみがきます。",
         "furigana": "{寝|ね}る{前|まえ}に{歯|は}をみがきます。",
-        "en": "I brush my teeth before going to bed."
+        "en": "Saya menyikat gigi sebelum tidur."
       },
       {
         "ja": "授業の前にコーヒーを飲みます。",
         "furigana": "{授業|じゅぎょう}の{前|まえ}にコーヒーを{飲|の}みます。",
-        "en": "I drink coffee before class."
+        "en": "Saya minum kopi sebelum kelas."
       },
       {
         "ja": "3年前に日本へ来ました。",
         "furigana": "3{年|ねん}{前|まえ}に{日本|にほん}へ{来|き}ました。",
-        "en": "I came to Japan three years ago."
+        "en": "Saya datang ke Jepang tiga tahun yang lalu."
       }
     ],
     "tags": [
@@ -1867,28 +1867,28 @@
     "reading": "〜あとで",
     "romaji": "ato de",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: after (doing); after (an event)",
+    "meaning": "setelah melakukan ...; setelah suatu peristiwa",
     "meaningEn": "after (doing); after (an event)",
-    "form": "Verb-ta + 後で / Noun + の + 後で",
-    "usage": "The verb before 後で is always in た-form, even for future plans. On its own, 後で means 'later'.",
+    "form": "Kata kerja bentuk た + 後で / Nomina + の + 後で",
+    "usage": "Kata kerja sebelum 後で selalu menggunakan bentuk た, termasuk untuk rencana masa depan. Jika berdiri sendiri, 後で berarti 'nanti'.",
     "example": "晩ご飯を食べた後で、散歩をします。",
     "exampleReading": "{晩|ばん}ご{飯|はん}を{食|た}べた{後|あと}で、{散歩|さんぽ}をします。",
-    "translation": "I take a walk after eating dinner.",
+    "translation": "Saya berjalan-jalan setelah makan malam.",
     "examples": [
       {
         "ja": "晩ご飯を食べた後で、散歩をします。",
         "furigana": "{晩|ばん}ご{飯|はん}を{食|た}べた{後|あと}で、{散歩|さんぽ}をします。",
-        "en": "I take a walk after eating dinner."
+        "en": "Saya berjalan-jalan setelah makan malam."
       },
       {
         "ja": "仕事の後で、いっしょに飲みに行きませんか。",
         "furigana": "{仕事|しごと}の{後|あと}で、いっしょに{飲|の}みに{行|い}きませんか。",
-        "en": "Would you like to go for a drink after work?"
+        "en": "Maukah kamu pergi minum setelah bekerja?"
       },
       {
         "ja": "テストが終わった後で、友達と遊びました。",
         "furigana": "テストが{終|お}わった{後|あと}で、{友達|ともだち}と{遊|あそ}びました。",
-        "en": "After the test was over, I hung out with friends."
+        "en": "Setelah ujian selesai, saya menghabiskan waktu bersama teman-teman."
       }
     ],
     "tags": [
@@ -1902,28 +1902,28 @@
     "reading": "〜ながら（while）",
     "romaji": "nagara",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: while (doing two actions at the same time)",
+    "meaning": "sambil (melakukan dua tindakan secara bersamaan)",
     "meaningEn": "while (doing two actions at the same time)",
-    "form": "Verb-stem + ながら",
-    "usage": "Both actions are done by the same person. The main action comes last: in A-ながら B, B is the main activity.",
+    "form": "Bentuk dasar kata kerja (stem) + ながら",
+    "usage": "Kedua tindakan dilakukan oleh orang yang sama. Tindakan utama diletakkan di bagian akhir. Dalam pola A-ながら-B, kegiatan B merupakan kegiatan utama.",
     "example": "音楽を聞きながら勉強します。",
     "exampleReading": "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
-    "translation": "I study while listening to music.",
+    "translation": "Saya belajar sambil mendengarkan musik.",
     "examples": [
       {
         "ja": "音楽を聞きながら勉強します。",
         "furigana": "{音楽|おんがく}を{聞|き}きながら{勉強|べんきょう}します。",
-        "en": "I study while listening to music."
+        "en": "Saya belajar sambil mendengarkan musik."
       },
       {
         "ja": "父はいつも新聞を読みながら朝ご飯を食べます。",
         "furigana": "{父|ちち}はいつも{新聞|しんぶん}を{読|よ}みながら{朝|あさ}ご{飯|はん}を{食|た}べます。",
-        "en": "My father always eats breakfast while reading the newspaper."
+        "en": "Ayah saya selalu sarapan sambil membaca koran."
       },
       {
         "ja": "コーヒーを飲みながら話しましょう。",
         "furigana": "コーヒーを{飲|の}みながら{話|はな}しましょう。",
-        "en": "Let's talk over coffee."
+        "en": "Mari mengobrol sambil minum kopi."
       }
     ],
     "tags": [
@@ -1936,28 +1936,28 @@
     "reading": "〜にいく",
     "romaji": "ni iku",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: go (somewhere) to do",
+    "meaning": "pergi ke suatu tempat untuk melakukan ...",
     "meaningEn": "go (somewhere) to do",
-    "form": "Verb-stem + に行く / Noun + に行く",
-    "usage": "来る and 帰る work the same way: 遊びに来る. With する-nouns the noun can come directly: 買い物に行く, 散歩に行く.",
+    "form": "Bentuk dasar kata kerja + に行く / Nomina + に行く",
+    "usage": "来る (datang) dan 帰る (pulang) juga dapat digunakan dengan pola yang sama, misalnya 遊びに来る (datang untuk bermain). Dengan nomina yang berasal dari kata kerja する, nomina dapat langsung diikuti に行く, misalnya 買い物に行く (pergi berbelanja).",
     "example": "デパートへ服を買いに行きます。",
     "exampleReading": "デパートへ{服|ふく}を{買|か}いに{行|い}きます。",
-    "translation": "I'm going to the department store to buy clothes.",
+    "translation": "Saya pergi ke department store untuk membeli pakaian.",
     "examples": [
       {
         "ja": "デパートへ服を買いに行きます。",
         "furigana": "デパートへ{服|ふく}を{買|か}いに{行|い}きます。",
-        "en": "I'm going to the department store to buy clothes."
+        "en": "Saya pergi ke department store untuk membeli pakaian."
       },
       {
         "ja": "週末、海へ泳ぎに行きました。",
         "furigana": "{週末|しゅうまつ}、{海|うみ}へ{泳|およ}ぎに{行|い}きました。",
-        "en": "I went to the beach to swim on the weekend."
+        "en": "Akhir pekan lalu saya pergi ke pantai untuk berenang."
       },
       {
         "ja": "友達がうちへ遊びに来ました。",
         "furigana": "{友達|ともだち}がうちへ{遊|あそ}びに{来|き}ました。",
-        "en": "A friend came over to my place to hang out."
+        "en": "Seorang teman datang ke rumah saya untuk bermain."
       }
     ],
     "tags": [
@@ -1970,28 +1970,28 @@
     "reading": "〜がすき / 〜がきらい",
     "romaji": "ga suki / ga kirai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: like; dislike",
+    "meaning": "suka; tidak suka",
     "meaningEn": "like; dislike",
-    "form": "Noun + が好き / Noun + が嫌い / Verb-dict + の + が好き",
-    "usage": "好き and 嫌い are な-adjectives, so the thing liked takes が, not を. 大好き and 大嫌い are stronger. 嫌い can sound blunt; あまり好きじゃない is softer.",
+    "form": "Nomina + が好き / Nomina + が嫌い / Kata kerja bentuk kamus + の + が好き",
+    "usage": "好き dan 嫌い adalah kata sifat-na, sehingga hal yang disukai atau tidak disukai ditandai dengan が, bukan を. 大好き dan 大嫌い menyatakan tingkat yang lebih kuat. 嫌い dapat terdengar blak-blakan; あまり好きじゃない terdengar lebih halus.",
     "example": "私は甘いものが好きです。",
     "exampleReading": "{私|わたし}は{甘|あま}いものが{好|す}きです。",
-    "translation": "I like sweet things.",
+    "translation": "Saya suka makanan manis.",
     "examples": [
       {
         "ja": "私は甘いものが好きです。",
         "furigana": "{私|わたし}は{甘|あま}いものが{好|す}きです。",
-        "en": "I like sweet things."
+        "en": "Saya suka makanan manis."
       },
       {
         "ja": "弟は野菜が嫌いです。",
         "furigana": "{弟|おとうと}は{野菜|やさい}が{嫌|きら}いです。",
-        "en": "My younger brother doesn't like vegetables."
+        "en": "Adik laki-laki saya tidak suka sayuran."
       },
       {
         "ja": "母は料理をするのが好きです。",
         "furigana": "{母|はは}は{料理|りょうり}をするのが{好|す}きです。",
-        "en": "My mother likes cooking."
+        "en": "Ibu saya suka memasak."
       }
     ],
     "tags": [
@@ -2004,28 +2004,28 @@
     "reading": "〜がじょうず / 〜がへた",
     "romaji": "ga jouzu / ga heta",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: good at; bad at",
+    "meaning": "mahir; pandai; tidak mahir; buruk dalam ...",
     "meaningEn": "good at; bad at",
-    "form": "Noun + が上手 / Noun + が下手",
-    "usage": "Mostly used about other people; calling yourself 上手 can sound like bragging. Both are な-adjectives: 料理が上手な人.",
+    "form": "Nomina + が上手 / Nomina + が下手",
+    "usage": "Umumnya digunakan untuk membicarakan kemampuan orang lain. Memuji kemampuan diri sendiri dengan 上手 dapat terdengar seperti menyombongkan diri. Keduanya merupakan kata sifat-na, misalnya 料理が上手な人 (orang yang pandai memasak).",
     "example": "姉はピアノが上手です。",
     "exampleReading": "{姉|あね}はピアノが{上手|じょうず}です。",
-    "translation": "My older sister is good at the piano.",
+    "translation": "Kakak perempuan saya pandai bermain piano.",
     "examples": [
       {
         "ja": "姉はピアノが上手です。",
         "furigana": "{姉|あね}はピアノが{上手|じょうず}です。",
-        "en": "My older sister is good at the piano."
+        "en": "Kakak perempuan saya pandai bermain piano."
       },
       {
         "ja": "私は歌が下手です。",
         "furigana": "{私|わたし}は{歌|うた}が{下手|へた}です。",
-        "en": "I'm bad at singing."
+        "en": "Saya tidak pandai bernyanyi."
       },
       {
         "ja": "マイクさんは日本語が上手ですね。",
         "furigana": "マイクさんは{日本語|にほんご}が{上手|じょうず}ですね。",
-        "en": "Mike, your Japanese is really good."
+        "en": "Mike, bahasa Jepangmu bagus sekali."
       }
     ],
     "tags": [
@@ -2038,28 +2038,28 @@
     "reading": "〜がある / 〜がいる",
     "romaji": "ga aru / ga iru",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: there is; there are; have (ある for things, いる for people and animals)",
+    "meaning": "ada; terdapat; mempunyai (ある untuk benda, いる untuk manusia dan hewan)",
     "meaningEn": "there is; there are; have (ある for things, いる for people and animals)",
-    "form": "Noun + がある / Noun + がいる",
-    "usage": "ある is for things, plants and events; いる is for people and animals. Negatives: ない / いない (polite: ありません / いません).",
+    "form": "Nomina benda + がある / Nomina manusia atau hewan + がいる",
+    "usage": "ある digunakan untuk benda, tumbuhan, dan peristiwa; いる digunakan untuk manusia dan hewan. Bentuk negatifnya adalah ない dan いない; bentuk sopannya ありません dan いません.",
     "example": "公園に大きい木があります。",
     "exampleReading": "{公園|こうえん}に{大|おお}きい{木|き}があります。",
-    "translation": "There is a big tree in the park.",
+    "translation": "Ada pohon besar di taman.",
     "examples": [
       {
         "ja": "公園に大きい木があります。",
         "furigana": "{公園|こうえん}に{大|おお}きい{木|き}があります。",
-        "en": "There is a big tree in the park."
+        "en": "Ada pohon besar di taman."
       },
       {
         "ja": "私は妹が一人います。",
         "furigana": "{私|わたし}は{妹|いもうと}が{一人|ひとり}います。",
-        "en": "I have one younger sister."
+        "en": "Saya mempunyai seorang adik perempuan."
       },
       {
         "ja": "明日、日本語のテストがあります。",
         "furigana": "{明日|あした}、{日本語|にほんご}のテストがあります。",
-        "en": "There's a Japanese test tomorrow."
+        "en": "Besok ada ujian bahasa Jepang."
       }
     ],
     "tags": [
