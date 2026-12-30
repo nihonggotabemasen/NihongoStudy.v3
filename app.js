@@ -100,4 +100,15 @@ document.querySelectorAll("#levels [data-level]").forEach(b=>b.addEventListener(
 document.querySelectorAll("#kanjiLevels [data-level]").forEach(b=>b.addEventListener("click",()=>{currentPage.kanji=1}));
 document.querySelectorAll("#grammarLevels [data-level]").forEach(b=>b.addEventListener("click",()=>{currentPage.grammar=1}));
 
+
+// Ensure category changes reset their page before rendering.
+$("levels").onclick=e=>{const b=e.target.closest("[data-level]");if(!b)return;level=b.dataset.level;currentPage.vocab=1;document.querySelectorAll("#levels [data-level]").forEach(x=>x.classList.toggle("active",x===b));render();};
+$("kanjiLevels").onclick=e=>{const b=e.target.closest("[data-level]");if(!b)return;kanjiLevel=b.dataset.level;currentPage.kanji=1;levelButtons("kanjiLevels",kanjiLevel);renderKanji();};
+$("grammarLevels").onclick=e=>{const b=e.target.closest("[data-level]");if(!b)return;grammarLevel=b.dataset.level;currentPage.grammar=1;levelButtons("grammarLevels",grammarLevel);renderGrammar();};
+// Detail is a dedicated reading screen: hide dashboard chrome and keep the detail panel scrollable.
+const originalShowTab=showTab;
+showTab=function(t){document.body.classList.remove("detail-mode");originalShowTab(t);};
+const originalOpenDetail=openDetail;
+openDetail=function(type,item){document.body.classList.add("detail-mode");originalOpenDetail(type,item);};
+
 load();
