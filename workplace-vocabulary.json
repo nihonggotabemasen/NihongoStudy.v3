@@ -90,7 +90,8 @@
       "example_jp": "職場のルールを確認してください。",
       "example_reading": "しょくばのるーるをかくにんしてください。",
       "example_id": "Harap periksa peraturan tempat kerja.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Istilah umum untuk lingkungan atau tempat seseorang menjalankan pekerjaannya. Lebih luas daripada 事務所, yang merujuk pada kantor atau ruang administrasi."
     },
     {
       "id": "work-0002",
@@ -101,7 +102,8 @@
       "example_jp": "事務所で担当者に会いました。",
       "example_reading": "じむしょでたんとうしゃにあいました。",
       "example_id": "Saya bertemu penanggung jawab di kantor.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Tempat administrasi atau kantor tempat pekerjaan pengelolaan dan koordinasi dilakukan. Tidak selalu berarti seluruh gedung perusahaan."
     },
     {
       "id": "work-0003",
@@ -112,7 +114,8 @@
       "example_jp": "会議室を予約しておきます。",
       "example_reading": "かいぎしつをよやくしておきます。",
       "example_id": "Saya akan memesan ruang rapat terlebih dahulu.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Ruangan khusus untuk rapat, diskusi, atau koordinasi kerja."
     },
     {
       "id": "work-0004",
@@ -123,7 +126,8 @@
       "example_jp": "社員証を毎日携帯してください。",
       "example_reading": "しゃいんしょうをまいにちけいたいしてください。",
       "example_id": "Harap selalu membawa kartu identitas karyawan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Orang yang bekerja sebagai karyawan suatu perusahaan. Untuk pegawai secara umum, 従業員 juga sering digunakan."
     },
     {
       "id": "work-0005",
@@ -134,7 +138,8 @@
       "example_jp": "勤務時間を記録します。",
       "example_reading": "きんむじかんをきろくします。",
       "example_id": "Saya mencatat jam kerja.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Rentang waktu seseorang bekerja sesuai aturan perusahaan atau jadwal kerja."
     },
     {
       "id": "work-0006",
@@ -145,7 +150,8 @@
       "example_jp": "現場に到着したら連絡してください。",
       "example_reading": "げんばにとうちゃくしたられんらくしてください。",
       "example_id": "Harap hubungi kami setelah tiba di lokasi kerja.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Lokasi aktual tempat pekerjaan dilakukan; dalam konstruksi biasanya berarti lokasi proyek atau site."
     },
     {
       "id": "work-0007",
@@ -156,7 +162,8 @@
       "example_jp": "作業員は指示に従って作業します。",
       "example_reading": "さぎょういんはしじにしたがってさぎょうします。",
       "example_id": "Pekerja melaksanakan pekerjaan sesuai instruksi.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pekerja yang melakukan pekerjaan operasional atau pekerjaan langsung di lapangan."
     },
     {
       "id": "work-0008",
@@ -167,7 +174,8 @@
       "example_jp": "作業手順を確認してから始めてください。",
       "example_reading": "さぎょうてじゅんをかくにんしてからはじめてください。",
       "example_id": "Periksa prosedur kerja sebelum memulai.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Urutan langkah kerja yang harus diikuti agar pekerjaan dilakukan secara benar, konsisten, dan aman."
     },
     {
       "id": "work-0009",
@@ -178,7 +186,8 @@
       "example_jp": "この区域は立入禁止です。",
       "example_reading": "このくいきはたちいりきんしです。",
       "example_id": "Area ini dilarang dimasuki.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Peringatan atau larangan memasuki area tertentu. Umum pada area berbahaya atau area kerja terbatas."
     },
     {
       "id": "work-0010",
@@ -189,7 +198,8 @@
       "example_jp": "朝礼で今日の作業内容を説明します。",
       "example_reading": "ちょうれいできょうのさぎょうないようをせつめいします。",
       "example_id": "Kami menjelaskan pekerjaan hari ini saat pengarahan pagi.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pengarahan singkat sebelum pekerjaan dimulai, biasanya membahas rencana kerja, pembagian tugas, dan keselamatan."
     },
     {
       "id": "work-0011",
@@ -200,7 +210,8 @@
       "example_jp": "建設現場で安全確認を行います。",
       "example_reading": "けんせつげんばであんぜんかくにんをおこないます。",
       "example_id": "Kami melakukan pemeriksaan keselamatan di lokasi proyek konstruksi.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Lokasi tempat pekerjaan pembangunan atau konstruksi berlangsung, termasuk pekerjaan sipil dan struktur."
     },
     {
       "id": "work-0012",
@@ -211,7 +222,8 @@
       "example_jp": "来週から基礎工事を開始します。",
       "example_reading": "らいしゅうからきそこうじをかいしします。",
       "example_id": "Pekerjaan pondasi dimulai minggu depan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pekerjaan membuat fondasi yang menyalurkan beban bangunan ke tanah."
     },
     {
       "id": "work-0013",
@@ -222,7 +234,8 @@
       "example_jp": "鉄筋の配置を図面と照合します。",
       "example_reading": "てっきんのはいちをずめんとしょうごうします。",
       "example_id": "Kami mencocokkan penempatan tulangan dengan gambar.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Batang baja yang dipasang sebagai tulangan untuk membantu beton menahan gaya tarik."
     },
     {
       "id": "work-0014",
@@ -233,7 +246,8 @@
       "example_jp": "コンクリートを打つ前に型枠を点検します。",
       "example_reading": "こんくりーとをうつまえにかたわくをてんけんします。",
       "example_id": "Kami memeriksa bekisting sebelum pengecoran beton.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Cetakan sementara yang menahan beton segar sampai beton cukup kuat mempertahankan bentuknya."
     },
     {
       "id": "work-0015",
@@ -244,7 +258,8 @@
       "example_jp": "施工管理の担当者が工程を確認します。",
       "example_reading": "せこうかんりのたんとうしゃがこうていをかくにんします。",
       "example_id": "Penanggung jawab pengendalian konstruksi memeriksa tahapan pekerjaan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pengelolaan pelaksanaan konstruksi, termasuk mutu, jadwal, biaya, dan keselamatan kerja."
     },
     {
       "id": "work-0016",
@@ -255,7 +270,8 @@
       "example_jp": "点検前に電源を切ってください。",
       "example_reading": "てんけんまえにでんげんをきってください。",
       "example_id": "Matikan sumber listrik sebelum pemeriksaan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Sumber yang menyediakan energi listrik bagi peralatan atau rangkaian."
     },
     {
       "id": "work-0017",
@@ -266,7 +282,8 @@
       "example_jp": "配線に損傷がないか確認します。",
       "example_reading": "はいせんにそんしょうがないかかくにんします。",
       "example_id": "Periksa apakah terdapat kerusakan pada pengawatan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Susunan kabel dan penghantar untuk menyalurkan listrik di dalam instalasi atau mesin."
     },
     {
       "id": "work-0018",
@@ -277,7 +294,8 @@
       "example_jp": "分電盤の回路を確認します。",
       "example_reading": "ぶんでんばんのかいろをかくにんします。",
       "example_id": "Periksa sirkuit pada panel distribusi listrik.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Panel yang membagi suplai listrik ke beberapa sirkuit dan biasanya dilengkapi perangkat proteksi."
     },
     {
       "id": "work-0019",
@@ -288,7 +306,8 @@
       "example_jp": "機器の接地状態を測定します。",
       "example_reading": "ききのせっちじょうたいをそくていします。",
       "example_id": "Ukur kondisi pembumian peralatan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Hubungan listrik ke bumi untuk membantu keselamatan dan fungsi proteksi instalasi."
     },
     {
       "id": "work-0020",
@@ -299,7 +318,8 @@
       "example_jp": "漏電の疑いがあるため、使用を中止します。",
       "example_reading": "ろうでんのうたがいがあるため、しようをちゅうしします。",
       "example_id": "Karena diduga terjadi kebocoran arus listrik, penggunaan dihentikan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Kondisi arus listrik mengalir keluar dari jalur normal, misalnya ke bodi peralatan atau tanah."
     },
     {
       "id": "work-0021",
@@ -310,7 +330,8 @@
       "example_jp": "担当者に進捗を報告しました。",
       "example_reading": "たんとうしゃにしんちょくをほうこくしました。",
       "example_id": "Saya melaporkan perkembangan kepada penanggung jawab.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Orang yang ditunjuk untuk menangani tugas atau urusan tertentu."
     },
     {
       "id": "work-0022",
@@ -321,7 +342,8 @@
       "example_jp": "担当業務の内容を確認します。",
       "example_reading": "たんとうぎょうむのないようをかくにんします。",
       "example_id": "Saya memeriksa rincian tugas yang menjadi tanggung jawab saya.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Tugas atau aktivitas pekerjaan yang menjadi bagian dari kegiatan organisasi atau perusahaan."
     },
     {
       "id": "work-0023",
@@ -332,7 +354,8 @@
       "example_jp": "納期に間に合うように作業を進めます。",
       "example_reading": "のうきにまにあうようにさぎょうをすすめます。",
       "example_id": "Kami melanjutkan pekerjaan agar selesai sesuai tenggat.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Batas waktu barang harus diserahkan atau pekerjaan harus diselesaikan sesuai kesepakatan."
     },
     {
       "id": "work-0024",
@@ -343,7 +366,8 @@
       "example_jp": "進捗状況を毎週報告してください。",
       "example_reading": "しんちょくじょうきょうをまいしゅうほうこくしてください。",
       "example_id": "Harap laporkan status kemajuan setiap minggu.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Tingkat perkembangan pekerjaan dibandingkan rencana atau jadwal."
     },
     {
       "id": "work-0025",
@@ -354,7 +378,8 @@
       "example_jp": "退職前に業務の引き継ぎを行います。",
       "example_reading": "たいしょくまえにぎょうむのひきつぎをおこないます。",
       "example_id": "Saya melakukan serah terima pekerjaan sebelum berhenti.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Proses menyerahkan informasi, tanggung jawab, dan pekerjaan kepada orang yang melanjutkan tugas."
     },
     {
       "id": "work-0026",
@@ -365,7 +390,8 @@
       "example_jp": "必要事項を申請書に記入してください。",
       "example_reading": "ひつようじこうをしんせいしょにきにゅうしてください。",
       "example_id": "Harap isi hal-hal yang diperlukan pada formulir permohonan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Dokumen/formulir resmi untuk mengajukan permohonan atau meminta persetujuan."
     },
     {
       "id": "work-0027",
@@ -376,7 +402,8 @@
       "example_jp": "見積書をメールで送付します。",
       "example_reading": "みつもりしょをめーるでそうふします。",
       "example_id": "Saya akan mengirimkan dokumen penawaran harga melalui email.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Dokumen yang merinci perkiraan harga atau biaya sebelum transaksi atau pekerjaan disepakati."
     },
     {
       "id": "work-0028",
@@ -387,7 +414,8 @@
       "example_jp": "請求書の金額を確認してください。",
       "example_reading": "せいきゅうしょのきんがくをかくにんしてください。",
       "example_id": "Harap periksa jumlah pada faktur.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Dokumen yang meminta pembayaran atas barang atau jasa yang telah disediakan."
     },
     {
       "id": "work-0029",
@@ -398,7 +426,8 @@
       "example_jp": "納品書と実際の商品を照合します。",
       "example_reading": "のうひんしょとじっさいのしょうひんをしょうごうします。",
       "example_id": "Kami mencocokkan dokumen penyerahan dengan barang yang sebenarnya.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Dokumen yang menyertai penyerahan barang dan mencatat rincian barang yang dikirim atau diserahkan."
     },
     {
       "id": "work-0030",
@@ -409,7 +438,8 @@
       "example_jp": "契約書の内容を法務部に確認してもらいます。",
       "example_reading": "けいやくしょのないようをほうむぶにかくにんしてもらいます。",
       "example_id": "Kami meminta bagian hukum memeriksa isi kontrak.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Dokumen yang memuat kesepakatan dan kewajiban para pihak dalam suatu kontrak."
     },
     {
       "id": "work-0031",
@@ -420,7 +450,8 @@
       "example_jp": "機械の異常音を確認しました。",
       "example_reading": "きかいのいじょうおんをかくにんしました。",
       "example_id": "Saya memeriksa suara tidak normal pada mesin.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Mesin atau perangkat mekanis yang melakukan kerja dengan mengubah atau menyalurkan energi."
     },
     {
       "id": "work-0032",
@@ -431,7 +462,8 @@
       "example_jp": "設備の定期点検を実施します。",
       "example_reading": "せつびのていきてんけんをじっしします。",
       "example_id": "Kami melaksanakan pemeriksaan berkala peralatan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Peralatan atau fasilitas yang dipasang untuk mendukung operasi, produksi, atau fungsi bangunan."
     },
     {
       "id": "work-0033",
@@ -442,7 +474,8 @@
       "example_jp": "軸受の摩耗を測定します。",
       "example_reading": "じくうけのまもうをそくていします。",
       "example_id": "Kami mengukur keausan bantalan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Komponen bantalan yang menopang poros dan memungkinkan poros berputar dengan gesekan terkendali."
     },
     {
       "id": "work-0034",
@@ -453,7 +486,8 @@
       "example_jp": "潤滑油の量を点検してください。",
       "example_reading": "じゅんかつゆのりょうをてんけんしてください。",
       "example_id": "Harap periksa jumlah minyak pelumas.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Minyak yang digunakan untuk mengurangi gesekan, keausan, dan panas pada komponen bergerak."
     },
     {
       "id": "work-0035",
@@ -464,7 +498,8 @@
       "example_jp": "月末に保守点検を行います。",
       "example_reading": "げつまつにほしゅてんけんをおこないます。",
       "example_id": "Kami melakukan pemeliharaan dan pemeriksaan pada akhir bulan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Kegiatan pemeliharaan dan pemeriksaan berkala untuk menjaga kondisi serta keandalan peralatan."
     },
     {
       "id": "work-0036",
@@ -475,7 +510,8 @@
       "example_jp": "当社は機械をインドネシアへ輸出します。",
       "example_reading": "とうしゃはきかいをいんどねしあへゆしゅつします。",
       "example_id": "Perusahaan kami mengekspor mesin ke Indonesia.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pengiriman barang dari dalam negeri ke negara lain untuk tujuan perdagangan atau penggunaan."
     },
     {
       "id": "work-0037",
@@ -486,7 +522,8 @@
       "example_jp": "部品を日本から輸入しました。",
       "example_reading": "ぶひんをにほんからゆにゅうしました。",
       "example_id": "Kami mengimpor suku cadang dari Jepang.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pemasukan barang dari luar negeri ke dalam suatu negara."
     },
     {
       "id": "work-0038",
@@ -497,7 +534,8 @@
       "example_jp": "貨物の通関手続きを進めています。",
       "example_reading": "かもつのつうかんてつづきをすすめています。",
       "example_id": "Kami sedang memproses prosedur kepabeanan kargo.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Proses pemenuhan formalitas kepabeanan agar barang impor atau ekspor dapat dikeluarkan atau dimuat sesuai ketentuan."
     },
     {
       "id": "work-0039",
@@ -508,7 +546,8 @@
       "example_jp": "船荷証券の記載内容を確認します。",
       "example_reading": "ふなにしょうけんのきさいないようをかくにんします。",
       "example_id": "Kami memeriksa informasi yang tercantum pada bill of lading.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Dokumen pengangkutan laut yang berfungsi sebagai bukti penerimaan barang dan kontrak pengangkutan; dalam praktik disebut Bill of Lading."
     },
     {
       "id": "work-0040",
@@ -519,7 +558,8 @@
       "example_jp": "輸入品には関税が課される場合があります。",
       "example_reading": "ゆにゅうひんにはかんぜいがかされるばあいがあります。",
       "example_id": "Barang impor dapat dikenai bea masuk.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pungutan negara atas barang yang dikenai tarif pabean, terutama dalam kegiatan impor."
     },
     {
       "id": "work-0041",
@@ -530,7 +570,8 @@
       "example_jp": "午後二時から会議があります。",
       "example_reading": "ごごにじからかいぎがあります。",
       "example_id": "Ada rapat mulai pukul dua siang.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pertemuan beberapa orang untuk membahas informasi, mengambil keputusan, atau mengoordinasikan pekerjaan."
     },
     {
       "id": "work-0042",
@@ -541,7 +582,8 @@
       "example_jp": "会議の後で議事録を共有します。",
       "example_reading": "かいぎのあとでぎじろくをきょうゆうします。",
       "example_id": "Setelah rapat, kami membagikan notulen.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Catatan resmi atau ringkasan pembahasan, keputusan, dan tindak lanjut rapat."
     },
     {
       "id": "work-0043",
@@ -552,7 +594,8 @@
       "example_jp": "問題が発生したらすぐに報告してください。",
       "example_reading": "もんだいがはっせいしたらすぐにほうこくしてください。",
       "example_id": "Jika terjadi masalah, segera laporkan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Penyampaian informasi mengenai hasil, kondisi, atau perkembangan pekerjaan kepada pihak terkait."
     },
     {
       "id": "work-0044",
@@ -563,7 +606,8 @@
       "example_jp": "ご依頼の件、承知しました。",
       "example_reading": "ごいらいのけん、しょうちしました。",
       "example_id": "Baik, saya memahami permintaan tersebut.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Ungkapan sopan untuk menyatakan bahwa informasi atau permintaan telah dipahami. Lazim dalam komunikasi bisnis."
     },
     {
       "id": "work-0045",
@@ -574,7 +618,8 @@
       "example_jp": "内容を確認いたします。",
       "example_reading": "ないようをかくにんいたします。",
       "example_id": "Akan saya periksa isinya.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Bentuk sopan-rendah hati dari 確認します, digunakan ketika menyatakan akan memeriksa atau mengonfirmasi sesuatu."
     },
     {
       "id": "work-0046",
@@ -585,7 +630,8 @@
       "example_jp": "高所作業では安全帯を正しく使用してください。",
       "example_reading": "こうしょさぎょうではあんぜんたいをただしくしようしてください。",
       "example_id": "Gunakan sabuk pengaman kerja dengan benar saat bekerja di ketinggian.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Istilah yang umum dipakai untuk sabuk pengaman kerja. Untuk pekerjaan di ketinggian, perhatikan jenis full-harness dan standar keselamatan yang berlaku."
     },
     {
       "id": "work-0047",
@@ -596,7 +642,8 @@
       "example_jp": "作業に適した保護具を着用します。",
       "example_reading": "さぎょうにてきしたほごぐをちゃくようします。",
       "example_id": "Kenakan APD yang sesuai dengan pekerjaan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Perlengkapan pelindung yang digunakan pekerja sesuai bahaya pekerjaan, misalnya helm, sarung tangan, dan pelindung mata."
     },
     {
       "id": "work-0048",
@@ -607,7 +654,8 @@
       "example_jp": "作業前に危険予知活動を行います。",
       "example_reading": "さぎょうまえにきけんよちかつどうをおこないます。",
       "example_id": "Lakukan kegiatan identifikasi potensi bahaya sebelum bekerja.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Kegiatan mengenali potensi bahaya sebelum bekerja; sering disebut KY (危険予知活動) di tempat kerja Jepang."
     },
     {
       "id": "work-0049",
@@ -618,7 +666,8 @@
       "example_jp": "労働災害を防ぐために手順を守ります。",
       "example_reading": "ろうどうさいがいをふせぐためにてじゅんをまもります。",
       "example_id": "Patuhi prosedur untuk mencegah kecelakaan kerja.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Kecelakaan atau penyakit yang timbul akibat pekerjaan atau lingkungan kerja."
     },
     {
       "id": "work-0050",
@@ -629,7 +678,8 @@
       "example_jp": "研削作業では保護メガネを着用してください。",
       "example_reading": "けんさくさぎょうではほごめがねをちゃくようしてください。",
       "example_id": "Kenakan kacamata pelindung saat pekerjaan penggerindaan.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Kacamata pelindung untuk mengurangi risiko cedera mata akibat debu, serpihan, percikan, atau partikel."
     },
     {
       "id": "work-0051",
@@ -640,7 +690,8 @@
       "example_jp": "在庫数をシステムに入力します。",
       "example_reading": "ざいこすうをしすてむににゅうりょくします。",
       "example_id": "Kami memasukkan jumlah stok ke dalam sistem.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Barang atau bahan yang tersedia dan belum digunakan atau dijual; dapat berarti stok bahan baku, barang dalam proses, maupun produk."
     },
     {
       "id": "work-0052",
@@ -651,7 +702,8 @@
       "example_jp": "入庫した部品を棚に保管します。",
       "example_reading": "にゅうこしたぶひんをたなにほかんします。",
       "example_id": "Kami menyimpan suku cadang yang diterima ke rak.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Proses penerimaan dan pencatatan barang yang masuk ke gudang."
     },
     {
       "id": "work-0053",
@@ -662,7 +714,8 @@
       "example_jp": "製品を明日の朝に出荷します。",
       "example_reading": "せいひんをあしたのあさにしゅっかします。",
       "example_id": "Produk akan dikirim besok pagi.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Proses mengeluarkan dan mengirim barang dari gudang atau fasilitas produksi kepada penerima."
     },
     {
       "id": "work-0054",
@@ -673,7 +726,8 @@
       "example_jp": "出荷前に品質検査を実施します。",
       "example_reading": "しゅっかまえにひんしつけんさをじっしします。",
       "example_id": "Kami melakukan inspeksi kualitas sebelum pengiriman.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Pemeriksaan untuk memastikan produk atau komponen memenuhi spesifikasi dan persyaratan mutu."
     },
     {
       "id": "work-0055",
@@ -684,7 +738,8 @@
       "example_jp": "購買部に部品の発注を依頼します。",
       "example_reading": "こうばいぶにぶひんのはっちゅうをいらいします。",
       "example_id": "Kami meminta bagian pengadaan memesan suku cadang.",
-      "mastery_status": "unlearned"
+      "mastery_status": "unlearned",
+      "explanation_id": "Fungsi pembelian atau pengadaan barang dan jasa yang dibutuhkan perusahaan."
     }
   ]
 }
