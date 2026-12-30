@@ -2582,7 +2582,8 @@
       },
       {
         "ja": "「あなたのかさはどれですか。」「あれです。」",
-        "en": "'Yang mana payungmu?' 'Yang di sana.'"
+        "en": "'Yang mana payungmu?' 'Yang di sana.'",
+        "furigana": "「あなたのかさはどれですか。」「あれです。」"
       }
     ],
     "tags": [
@@ -7675,7 +7676,8 @@
     "examples": [
       {
         "ja": "「いつもありがとう。」「いえ、こちらこそ。」",
-        "en": "“Terima kasih selalu.” “Tidak, justru saya yang berterima kasih.”"
+        "en": "“Terima kasih selalu.” “Tidak, justru saya yang berterima kasih.”",
+        "furigana": "「いつもありがとう。」「いえ、こちらこそ。」"
       },
       {
         "ja": "今年こそ、たばこをやめるつもりだ。",
