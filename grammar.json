@@ -690,27 +690,27 @@
     "reading": "〜ね",
     "romaji": "ne",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: isn't it?; right? (seeking agreement or sharing a feeling)",
+    "meaning": "ya?; kan? (meminta persetujuan atau berbagi perasaan)",
     "meaningEn": "isn't it?; right? (seeking agreement or sharing a feeling)",
-    "form": "Sentence + ね",
-    "usage": "Used when the speaker expects the listener to share the same view or knowledge. Compare よ, which tells the listener something new.",
+    "form": "Kalimat + ね",
+    "usage": "Dipakai ketika pembicara mengharapkan lawan bicara memiliki pandangan atau pengetahuan yang sama. Bandingkan dengan よ, yang digunakan untuk menyampaikan informasi baru kepada lawan bicara.",
     "example": "今日は暑いですね。",
     "exampleReading": "{今日|きょう}は{暑|あつ}いですね。",
-    "translation": "It's hot today, isn't it?",
+    "translation": "Hari ini panas, ya?",
     "examples": [
       {
         "ja": "今日は暑いですね。",
         "furigana": "{今日|きょう}は{暑|あつ}いですね。",
-        "en": "It's hot today, isn't it?"
+        "en": "Hari ini panas, ya?"
       },
       {
         "ja": "このケーキ、おいしいですね。",
-        "en": "This cake is delicious, isn't it?"
+        "en": "Kue ini enak, ya?"
       },
       {
         "ja": "明日のテストは10時からですね。",
         "furigana": "{明日|あした}のテストは10{時|じ}からですね。",
-        "en": "Tomorrow's test starts at ten, right?"
+        "en": "Ujian besok dimulai pukul sepuluh, kan?"
       }
     ],
     "tags": [
@@ -723,27 +723,27 @@
     "reading": "〜よ",
     "romaji": "yo",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: you know; I tell you (giving new information or emphasis)",
+    "meaning": "lho; ya; (menyampaikan informasi baru atau memberi penegasan)",
     "meaningEn": "you know; I tell you (giving new information or emphasis)",
-    "form": "Sentence + よ",
-    "usage": "Tells the listener something they may not know. Overusing it with superiors can sound pushy.",
+    "form": "Kalimat + よ",
+    "usage": "Digunakan untuk memberi tahu sesuatu yang mungkin belum diketahui lawan bicara. Jika terlalu sering digunakan kepada orang yang lebih tinggi kedudukannya, nada bicara dapat terdengar memaksa.",
     "example": "このラーメンはとてもおいしいですよ。",
     "exampleReading": "",
-    "translation": "This ramen is really good, you know.",
+    "translation": "Ramen ini enak sekali, lho.",
     "examples": [
       {
         "ja": "このラーメンはとてもおいしいですよ。",
-        "en": "This ramen is really good, you know."
+        "en": "Ramen ini enak sekali, lho."
       },
       {
         "ja": "かさを忘れていますよ。",
         "furigana": "かさを{忘|わす}れていますよ。",
-        "en": "You're forgetting your umbrella."
+        "en": "Kamu lupa membawa payung."
       },
       {
         "ja": "明日はテストがありますよ。",
         "furigana": "{明日|あした}はテストがありますよ。",
-        "en": "There's a test tomorrow, you know."
+        "en": "Besok ada ujian, lho."
       }
     ],
     "tags": [
@@ -757,28 +757,28 @@
     "reading": "〜より",
     "romaji": "yori",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: than (the standard of comparison)",
+    "meaning": "daripada (patokan dalam perbandingan)",
     "meaningEn": "than (the standard of comparison)",
-    "form": "Noun + より",
-    "usage": "In X は Y より + adjective, Y is the standard. Japanese adjectives have no '-er' form; より does that job.",
+    "form": "Nomina + より",
+    "usage": "Dalam pola X は Y より + kata sifat, Y adalah hal yang dijadikan pembanding. Bahasa Jepang menggunakan より untuk menyatakan 'lebih ... daripada'.",
     "example": "今日はきのうより寒いです。",
     "exampleReading": "{今日|きょう}はきのうより{寒|さむ}いです。",
-    "translation": "Today is colder than yesterday.",
+    "translation": "Hari ini lebih dingin daripada kemarin.",
     "examples": [
       {
         "ja": "今日はきのうより寒いです。",
         "furigana": "{今日|きょう}はきのうより{寒|さむ}いです。",
-        "en": "Today is colder than yesterday."
+        "en": "Hari ini lebih dingin daripada kemarin."
       },
       {
         "ja": "電車はバスより速いです。",
         "furigana": "{電車|でんしゃ}はバスより{速|はや}いです。",
-        "en": "Trains are faster than buses."
+        "en": "Kereta lebih cepat daripada bus."
       },
       {
         "ja": "兄は父より背が高いです。",
         "furigana": "{兄|あに}は{父|ちち}より{背|せ}が{高|たか}いです。",
-        "en": "My older brother is taller than my father."
+        "en": "Kakak laki-laki saya lebih tinggi daripada ayah."
       }
     ],
     "tags": [
@@ -792,28 +792,28 @@
     "reading": "〜のほうが〜より",
     "romaji": "no hou ga ... yori",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: X is more ... than Y",
+    "meaning": "X lebih ... daripada Y",
     "meaningEn": "X is more ... than Y",
-    "form": "Noun + の方が + Noun + より",
-    "usage": "The two parts can come in either order. Often used to answer a どちら question.",
+    "form": "Nomina + の方が + Nomina + より",
+    "usage": "Kedua bagian pola ini dapat diletakkan dalam urutan yang berbeda. Pola ini sering digunakan untuk menjawab pertanyaan yang memakai どちら (yang mana).",
     "example": "犬の方が猫より好きです。",
     "exampleReading": "{犬|いぬ}の{方|ほう}が{猫|ねこ}より{好|す}きです。",
-    "translation": "I like dogs more than cats.",
+    "translation": "Saya lebih suka anjing daripada kucing.",
     "examples": [
       {
         "ja": "犬の方が猫より好きです。",
         "furigana": "{犬|いぬ}の{方|ほう}が{猫|ねこ}より{好|す}きです。",
-        "en": "I like dogs more than cats."
+        "en": "Saya lebih suka anjing daripada kucing."
       },
       {
         "ja": "東京の方が大阪より人が多いです。",
         "furigana": "{東京|とうきょう}の{方|ほう}が{大阪|おおさか}より{人|ひと}が{多|おお}いです。",
-        "en": "Tokyo has more people than Osaka."
+        "en": "Jumlah penduduk Tokyo lebih banyak daripada Osaka."
       },
       {
         "ja": "夏より冬の方が好きです。",
         "furigana": "{夏|なつ}より{冬|ふゆ}の{方|ほう}が{好|す}きです。",
-        "en": "I like winter better than summer."
+        "en": "Saya lebih suka musim dingin daripada musim panas."
       }
     ],
     "tags": [
@@ -826,28 +826,28 @@
     "reading": "〜と〜とどちらが",
     "romaji": "to ... to dochira ga",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: which is more ..., X or Y?",
+    "meaning": "antara X dan Y, mana yang lebih ...?",
     "meaningEn": "which is more ..., X or Y?",
-    "form": "Noun + と + Noun + とどちらが",
-    "usage": "Compares exactly two things. どっち is the casual form of どちら. Answer with 〜の方が.",
+    "form": "Nomina + と + Nomina + とどちらが",
+    "usage": "Digunakan untuk membandingkan tepat dua hal. どっち adalah bentuk percakapan santai dari どちら. Jawaban biasanya menggunakan pola 〜の方が.",
     "example": "コーヒーと紅茶とどちらが好きですか。",
     "exampleReading": "コーヒーと{紅茶|こうちゃ}とどちらが{好|す}きですか。",
-    "translation": "Which do you like better, coffee or tea?",
+    "translation": "Kamu lebih suka kopi atau teh?",
     "examples": [
       {
         "ja": "コーヒーと紅茶とどちらが好きですか。",
         "furigana": "コーヒーと{紅茶|こうちゃ}とどちらが{好|す}きですか。",
-        "en": "Which do you like better, coffee or tea?"
+        "en": "Kamu lebih suka kopi atau teh?"
       },
       {
         "ja": "電車とバスとどちらが安いですか。",
         "furigana": "{電車|でんしゃ}とバスとどちらが{安|やす}いですか。",
-        "en": "Which is cheaper, the train or the bus?"
+        "en": "Mana yang lebih murah, kereta atau bus?"
       },
       {
         "ja": "「山と海とどちらがいいですか。」「海の方がいいです。」",
         "furigana": "「{山|やま}と{海|うみ}とどちらがいいですか。」「{海|うみ}の{方|ほう}がいいです。」",
-        "en": "\"Which is better, the mountains or the sea?\" \"The sea is better.\""
+        "en": "'Mana yang lebih bagus, gunung atau laut?' 'Laut lebih bagus.'"
       }
     ],
     "tags": [
@@ -861,28 +861,28 @@
     "reading": "〜のなかで〜がいちばん",
     "romaji": "no naka de ... ga ichiban",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: ... is the most ... among/of",
+    "meaning": "paling ... di antara/dari ...",
     "meaningEn": "... is the most ... among/of",
-    "form": "Noun + の中で + Noun + が一番",
-    "usage": "Used for three or more items. In questions use 何, だれ, どこ or いつ before が一番.",
+    "form": "Nomina + の中で + Nomina + が一番",
+    "usage": "Digunakan untuk membandingkan tiga hal atau lebih. Dalam pertanyaan, kata seperti 何 (apa), だれ (siapa), どこ (di mana), atau いつ (kapan) diletakkan sebelum が一番.",
     "example": "果物の中でりんごが一番好きです。",
     "exampleReading": "{果物|くだもの}の{中|なか}でりんごが{一番|いちばん}{好|す}きです。",
-    "translation": "Of all fruits, I like apples the most.",
+    "translation": "Dari semua buah, saya paling suka apel.",
     "examples": [
       {
         "ja": "果物の中でりんごが一番好きです。",
         "furigana": "{果物|くだもの}の{中|なか}でりんごが{一番|いちばん}{好|す}きです。",
-        "en": "Of all fruits, I like apples the most."
+        "en": "Dari semua buah, saya paling suka apel."
       },
       {
         "ja": "クラスの中でだれが一番背が高いですか。",
         "furigana": "クラスの{中|なか}でだれが{一番|いちばん}{背|せ}が{高|たか}いですか。",
-        "en": "Who is the tallest in the class?"
+        "en": "Siapa yang paling tinggi di kelas?"
       },
       {
         "ja": "家族の中で父が一番早く起きます。",
         "furigana": "{家族|かぞく}の{中|なか}で{父|ちち}が{一番|いちばん}{早|はや}く{起|お}きます。",
-        "en": "In my family, my father gets up the earliest."
+        "en": "Di keluarga saya, ayah bangun paling pagi."
       }
     ],
     "tags": [
@@ -896,28 +896,28 @@
     "reading": "〜です",
     "romaji": "desu",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: is; am; are (polite copula)",
+    "meaning": "adalah; merupakan (kopula atau penghubung sopan)",
     "meaningEn": "is; am; are (polite copula)",
-    "form": "Noun + です / na-Adj + です / i-Adj + です",
-    "usage": "Forms: です, ではありません, でした, ではありませんでした. After an い-adjective, です only adds politeness: 高いです.",
+    "form": "Nomina + です / kata sifat-na + です / kata sifat-i + です",
+    "usage": "Bentuk perubahannya: です (sekarang/positif), ではありません (sekarang/negatif), でした (lampau/positif), dan ではありませんでした (lampau/negatif). Setelah kata sifat-i, です hanya menambahkan kesopanan, misalnya 高いです.",
     "example": "私はマリアです。",
     "exampleReading": "{私|わたし}はマリアです。",
-    "translation": "I'm Maria.",
+    "translation": "Saya Maria.",
     "examples": [
       {
         "ja": "私はマリアです。",
         "furigana": "{私|わたし}はマリアです。",
-        "en": "I'm Maria."
+        "en": "Saya Maria."
       },
       {
         "ja": "今日は月曜日です。",
         "furigana": "{今日|きょう}は{月曜日|げつようび}です。",
-        "en": "Today is Monday."
+        "en": "Hari ini hari Senin."
       },
       {
         "ja": "この部屋はとても静かです。",
         "furigana": "この{部屋|へや}はとても{静|しず}かです。",
-        "en": "This room is very quiet."
+        "en": "Ruangan ini sangat tenang."
       }
     ],
     "tags": [
@@ -931,28 +931,28 @@
     "reading": "〜だ",
     "romaji": "da",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: is; am; are (plain copula)",
+    "meaning": "adalah; merupakan (bentuk biasa/kasual)",
     "meaningEn": "is; am; are (plain copula)",
-    "form": "Noun + だ / na-Adj + だ",
-    "usage": "Forms: だ, じゃない, だった, じゃなかった. Never used right after an い-adjective (高いだ is wrong). Often dropped in casual questions: 学生？",
+    "form": "Nomina + だ / kata sifat-na + だ",
+    "usage": "Bentuknya meliputi だ, じゃない, だった, dan じゃなかった. Jangan gunakan だ langsung setelah kata sifat-i; 高いだ adalah bentuk yang salah. Dalam pertanyaan santai, だ sering dihilangkan, misalnya 学生？",
     "example": "今日は日曜日だ。",
     "exampleReading": "{今日|きょう}は{日曜日|にちようび}だ。",
-    "translation": "Today is Sunday.",
+    "translation": "Hari ini hari Minggu.",
     "examples": [
       {
         "ja": "今日は日曜日だ。",
         "furigana": "{今日|きょう}は{日曜日|にちようび}だ。",
-        "en": "Today is Sunday."
+        "en": "Hari ini hari Minggu."
       },
       {
         "ja": "あの人は私の兄だ。",
         "furigana": "あの{人|ひと}は{私|わたし}の{兄|あに}だ。",
-        "en": "That person is my older brother."
+        "en": "Orang itu kakak laki-laki saya."
       },
       {
         "ja": "明日は休みだから、ゆっくり寝る。",
         "furigana": "{明日|あした}は{休|やす}みだから、ゆっくり{寝|ね}る。",
-        "en": "Tomorrow is a day off, so I'll sleep in."
+        "en": "Besok libur, jadi saya akan bangun siang."
       }
     ],
     "tags": [
@@ -966,28 +966,28 @@
     "reading": "〜ではありません / 〜じゃない",
     "romaji": "de wa arimasen / ja nai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: is not; am not; are not",
+    "meaning": "bukan; tidak (bentuk negatif dari kopula)",
     "meaningEn": "is not; am not; are not",
-    "form": "Noun + ではありません / na-Adj + ではありません / Noun + じゃない / na-Adj + じゃない",
-    "usage": "じゃありません and じゃないです are more conversational polite forms. Past: ではありませんでした / じゃなかった. い-adjectives use 〜くない instead.",
+    "form": "Nomina + ではありません / kata sifat-na + ではありません / bentuk kasual: じゃない",
+    "usage": "じゃありません dan じゃないです merupakan bentuk sopan yang lebih sering digunakan dalam percakapan. Bentuk lampau negatifnya adalah ではありませんでした atau じゃなかった. Untuk kata sifat-i, gunakan 〜くない.",
     "example": "私は先生ではありません。学生です。",
     "exampleReading": "{私|わたし}は{先生|せんせい}ではありません。{学生|がくせい}です。",
-    "translation": "I'm not a teacher. I'm a student.",
+    "translation": "Saya bukan guru. Saya seorang pelajar.",
     "examples": [
       {
         "ja": "私は先生ではありません。学生です。",
         "furigana": "{私|わたし}は{先生|せんせい}ではありません。{学生|がくせい}です。",
-        "en": "I'm not a teacher. I'm a student."
+        "en": "Saya bukan guru. Saya seorang pelajar."
       },
       {
         "ja": "今日は休みじゃない。",
         "furigana": "{今日|きょう}は{休|やす}みじゃない。",
-        "en": "Today isn't a day off."
+        "en": "Hari ini bukan hari libur."
       },
       {
         "ja": "この町はあまりにぎやかではありません。",
         "furigana": "この{町|まち}はあまりにぎやかではありません。",
-        "en": "This town isn't very lively."
+        "en": "Kota ini tidak terlalu ramai."
       }
     ],
     "tags": [
@@ -1001,27 +1001,27 @@
     "reading": "〜でした",
     "romaji": "deshita",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: was; were (polite past copula)",
+    "meaning": "dulu adalah; dahulu merupakan (bentuk lampau sopan)",
     "meaningEn": "was; were (polite past copula)",
-    "form": "Noun + でした / na-Adj + でした",
-    "usage": "Past negative: ではありませんでした. い-adjectives do not take でした: say 高かったです, not 高いでした.",
+    "form": "Nomina + でした / kata sifat-na + でした",
+    "usage": "Bentuk lampau negatifnya adalah ではありませんでした. Kata sifat-i tidak langsung diikuti でした; gunakan bentuk 〜かったです, misalnya 高かったです, bukan 高いでした.",
     "example": "きのうは私の誕生日でした。",
     "exampleReading": "きのうは{私|わたし}の{誕生|たんじょう}{日|び}でした。",
-    "translation": "Yesterday was my birthday.",
+    "translation": "Kemarin adalah hari ulang tahun saya.",
     "examples": [
       {
         "ja": "きのうは私の誕生日でした。",
         "furigana": "きのうは{私|わたし}の{誕生|たんじょう}{日|び}でした。",
-        "en": "Yesterday was my birthday."
+        "en": "Kemarin adalah hari ulang tahun saya."
       },
       {
         "ja": "子どものころ、野菜がきらいでした。",
         "furigana": "{子|こ}どものころ、{野菜|やさい}がきらいでした。",
-        "en": "When I was a child, I didn't like vegetables."
+        "en": "Ketika masih kecil, saya tidak suka sayuran."
       },
       {
         "ja": "テストはかんたんでした。",
-        "en": "The test was easy."
+        "en": "Ujiannya mudah."
       }
     ],
     "tags": [
@@ -1036,28 +1036,28 @@
     "reading": "〜ます",
     "romaji": "masu",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: polite non-past verb ending (do; will do)",
+    "meaning": "akhiran kata kerja sopan untuk kegiatan sekarang, kebiasaan, atau masa depan",
     "meaningEn": "polite non-past verb ending (do; will do)",
-    "form": "Verb-stem + ます",
-    "usage": "Covers habits and future actions. 飲む→飲みます, 食べる→食べます, する→します, 来る→来ます.",
+    "form": "Bentuk dasar kata kerja (stem) + ます",
+    "usage": "Digunakan untuk kebiasaan maupun tindakan yang akan dilakukan. Contoh perubahan: 飲む menjadi 飲みます, 食べる menjadi 食べます, する menjadi します, dan 来る menjadi 来ます.",
     "example": "毎朝コーヒーを飲みます。",
     "exampleReading": "{毎朝|まいあさ}コーヒーを{飲|の}みます。",
-    "translation": "I drink coffee every morning.",
+    "translation": "Saya minum kopi setiap pagi.",
     "examples": [
       {
         "ja": "毎朝コーヒーを飲みます。",
         "furigana": "{毎朝|まいあさ}コーヒーを{飲|の}みます。",
-        "en": "I drink coffee every morning."
+        "en": "Saya minum kopi setiap pagi."
       },
       {
         "ja": "明日、京都へ行きます。",
         "furigana": "{明日|あした}、{京都|きょうと}へ{行|い}きます。",
-        "en": "I'm going to Kyoto tomorrow."
+        "en": "Besok saya akan pergi ke Kyoto."
       },
       {
         "ja": "弟は毎晩9時に寝ます。",
         "furigana": "{弟|おとうと}は{毎晩|まいばん}9{時|じ}に{寝|ね}ます。",
-        "en": "My younger brother goes to bed at nine every night."
+        "en": "Adik laki-laki saya tidur pukul sembilan setiap malam."
       }
     ],
     "tags": [
@@ -1071,28 +1071,28 @@
     "reading": "〜ません",
     "romaji": "masen",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: do not; will not (polite negative)",
+    "meaning": "tidak; tidak akan (bentuk negatif sopan)",
     "meaningEn": "do not; will not (polite negative)",
-    "form": "Verb-stem + ません",
-    "usage": "The plain equivalent is the ない-form: 飲みません = 飲まない.",
+    "form": "Bentuk dasar kata kerja (stem) + ません",
+    "usage": "Padanan bentuk biasanya adalah bentuk ない. Contoh: 飲みません memiliki arti yang sama dengan 飲まない, yaitu tidak minum.",
     "example": "私はお酒を飲みません。",
     "exampleReading": "{私|わたし}はお{酒|さけ}を{飲|の}みません。",
-    "translation": "I don't drink alcohol.",
+    "translation": "Saya tidak minum minuman beralkohol.",
     "examples": [
       {
         "ja": "私はお酒を飲みません。",
         "furigana": "{私|わたし}はお{酒|さけ}を{飲|の}みません。",
-        "en": "I don't drink alcohol."
+        "en": "Saya tidak minum minuman beralkohol."
       },
       {
         "ja": "日曜日は学校へ行きません。",
         "furigana": "{日曜日|にちようび}は{学校|がっこう}へ{行|い}きません。",
-        "en": "I don't go to school on Sundays."
+        "en": "Saya tidak pergi ke sekolah pada hari Minggu."
       },
       {
         "ja": "今晩はテレビを見ません。",
         "furigana": "{今晩|こんばん}はテレビを{見|み}ません。",
-        "en": "I won't watch TV tonight."
+        "en": "Malam ini saya tidak akan menonton televisi."
       }
     ],
     "tags": [
@@ -1107,28 +1107,28 @@
     "reading": "〜ました",
     "romaji": "mashita",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: did (polite past)",
+    "meaning": "telah; sudah melakukan (bentuk lampau sopan)",
     "meaningEn": "did (polite past)",
-    "form": "Verb-stem + ました",
-    "usage": "The plain equivalent is the た-form: 会いました = 会った.",
+    "form": "Bentuk dasar kata kerja (stem) + ました",
+    "usage": "Padanan bentuk biasanya adalah bentuk た. Contoh: 会いました memiliki arti yang sama dengan 会った, yaitu sudah bertemu.",
     "example": "きのう、友達に会いました。",
     "exampleReading": "きのう、{友達|ともだち}に{会|あ}いました。",
-    "translation": "I met a friend yesterday.",
+    "translation": "Kemarin saya bertemu teman.",
     "examples": [
       {
         "ja": "きのう、友達に会いました。",
         "furigana": "きのう、{友達|ともだち}に{会|あ}いました。",
-        "en": "I met a friend yesterday."
+        "en": "Kemarin saya bertemu teman."
       },
       {
         "ja": "先週、新しいくつを買いました。",
         "furigana": "{先週|せんしゅう}、{新|あたら}しいくつを{買|か}いました。",
-        "en": "I bought new shoes last week."
+        "en": "Minggu lalu saya membeli sepatu baru."
       },
       {
         "ja": "けさ、6時に起きました。",
         "furigana": "けさ、6{時|じ}に{起|お}きました。",
-        "en": "I got up at six this morning."
+        "en": "Pagi ini saya bangun pukul enam."
       }
     ],
     "tags": [
@@ -1143,28 +1143,28 @@
     "reading": "〜ませんでした",
     "romaji": "masen deshita",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: did not (polite past negative)",
+    "meaning": "tidak melakukan; belum melakukan (bentuk lampau negatif sopan)",
     "meaningEn": "did not (polite past negative)",
-    "form": "Verb-stem + ませんでした",
-    "usage": "The plain equivalent is 〜なかった: 食べませんでした = 食べなかった.",
+    "form": "Bentuk dasar kata kerja (stem) + ませんでした",
+    "usage": "Padanan bentuk biasanya adalah 〜なかった. Contoh: 食べませんでした memiliki arti yang sama dengan 食べなかった, yaitu tidak makan.",
     "example": "けさは朝ご飯を食べませんでした。",
     "exampleReading": "けさは{朝|あさ}ご{飯|はん}を{食|た}べませんでした。",
-    "translation": "I didn't eat breakfast this morning.",
+    "translation": "Pagi ini saya tidak sarapan.",
     "examples": [
       {
         "ja": "けさは朝ご飯を食べませんでした。",
         "furigana": "けさは{朝|あさ}ご{飯|はん}を{食|た}べませんでした。",
-        "en": "I didn't eat breakfast this morning."
+        "en": "Pagi ini saya tidak sarapan."
       },
       {
         "ja": "週末は宿題をしませんでした。",
         "furigana": "{週末|しゅうまつ}は{宿題|しゅくだい}をしませんでした。",
-        "en": "I didn't do my homework over the weekend."
+        "en": "Saya tidak mengerjakan PR selama akhir pekan."
       },
       {
         "ja": "きのうは雨でしたから、出かけませんでした。",
         "furigana": "きのうは{雨|あめ}でしたから、{出|で}かけませんでした。",
-        "en": "It rained yesterday, so I didn't go out."
+        "en": "Kemarin hujan, jadi saya tidak pergi keluar."
       }
     ],
     "tags": [
@@ -1179,28 +1179,28 @@
     "reading": "〜ない",
     "romaji": "nai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: do not; will not (plain negative of verbs)",
+    "meaning": "tidak; tidak akan (bentuk negatif biasa kata kerja)",
     "meaningEn": "do not; will not (plain negative of verbs)",
-    "form": "Verb-nai stem + ない",
-    "usage": "う-verbs change the last -u sound to -a: 書く→書かない, 買う→買わない. る-verbs drop る: 食べない. する→しない, 来る→こない, ある→ない. Past: 〜なかった.",
+    "form": "Kata kerja bentuk nai (ない-form)",
+    "usage": "Kata kerja golongan-u mengubah bunyi akhir -u menjadi -a: 書く menjadi 書かない dan 買う menjadi 買わない. Kata kerja golongan-ru menghilangkan る: 食べる menjadi 食べない. Bentuk khusus: する menjadi しない, 来る menjadi こない, dan ある menjadi ない. Bentuk lampau negatifnya 〜なかった.",
     "example": "今日は学校へ行かない。",
     "exampleReading": "{今日|きょう}は{学校|がっこう}へ{行|い}かない。",
-    "translation": "I'm not going to school today.",
+    "translation": "Hari ini saya tidak pergi ke sekolah.",
     "examples": [
       {
         "ja": "今日は学校へ行かない。",
         "furigana": "{今日|きょう}は{学校|がっこう}へ{行|い}かない。",
-        "en": "I'm not going to school today."
+        "en": "Hari ini saya tidak pergi ke sekolah."
       },
       {
         "ja": "兄は肉を食べない。",
         "furigana": "{兄|あに}は{肉|にく}を{食|た}べない。",
-        "en": "My older brother doesn't eat meat."
+        "en": "Kakak laki-laki saya tidak makan daging."
       },
       {
         "ja": "「コーヒー、飲む？」「ううん、飲まない。」",
         "furigana": "「コーヒー、{飲|の}む？」「ううん、{飲|の}まない。」",
-        "en": "\"Are you having coffee?\" \"No, I'm not.\""
+        "en": "'Kamu minum kopi?' 'Tidak.'"
       }
     ],
     "tags": [
@@ -1215,28 +1215,28 @@
     "reading": "〜た",
     "romaji": "ta",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: did (plain past of verbs)",
+    "meaning": "telah; sudah melakukan (bentuk lampau biasa kata kerja)",
     "meaningEn": "did (plain past of verbs)",
-    "form": "Verb-ta",
-    "usage": "Made exactly like the て-form, with て→た and で→だ: 書いて→書いた, 飲んで→飲んだ, 行って→行った. Polite equivalent: 〜ました.",
+    "form": "Kata kerja bentuk ta (た-form)",
+    "usage": "Dibentuk dengan aturan yang sama seperti bentuk て, tetapi akhiran て diubah menjadi た dan で menjadi だ. Contoh: 書いて menjadi 書いた, 飲んで menjadi 飲んだ, dan 行って menjadi 行った. Bentuk sopannya adalah 〜ました.",
     "example": "週末は家で映画を見た。",
     "exampleReading": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
-    "translation": "I watched a movie at home over the weekend.",
+    "translation": "Akhir pekan lalu saya menonton film di rumah.",
     "examples": [
       {
         "ja": "週末は家で映画を見た。",
         "furigana": "{週末|しゅうまつ}は{家|いえ}で{映画|えいが}を{見|み}た。",
-        "en": "I watched a movie at home over the weekend."
+        "en": "Akhir pekan lalu saya menonton film di rumah."
       },
       {
         "ja": "駅で先生に会った。",
         "furigana": "{駅|えき}で{先生|せんせい}に{会|あ}った。",
-        "en": "I ran into my teacher at the station."
+        "en": "Saya tidak sengaja bertemu guru di stasiun."
       },
       {
         "ja": "「昼ご飯、食べた？」「うん、もう食べた。」",
         "furigana": "「{昼|ひる}ご{飯|はん}、{食|た}べた？」「うん、もう{食|た}べた。」",
-        "en": "\"Did you eat lunch?\" \"Yeah, I already ate.\""
+        "en": "'Kamu sudah makan siang?' 'Ya, sudah.'"
       }
     ],
     "tags": [
@@ -1251,28 +1251,28 @@
     "reading": "〜ましょう",
     "romaji": "mashou",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: let's (do)",
+    "meaning": "mari (melakukan sesuatu)",
     "meaningEn": "let's (do)",
-    "form": "Verb-stem + ましょう",
-    "usage": "Used when the speaker expects the listener to agree. To invite more gently, use 〜ませんか.",
+    "form": "Bentuk dasar kata kerja (stem) + ましょう",
+    "usage": "Digunakan untuk mengajak melakukan sesuatu ketika pembicara memperkirakan lawan bicara akan setuju. Untuk mengundang dengan lebih halus, gunakan 〜ませんか.",
     "example": "いっしょに行きましょう。",
     "exampleReading": "いっしょに{行|い}きましょう。",
-    "translation": "Let's go together.",
+    "translation": "Mari kita pergi bersama.",
     "examples": [
       {
         "ja": "いっしょに行きましょう。",
         "furigana": "いっしょに{行|い}きましょう。",
-        "en": "Let's go together."
+        "en": "Mari kita pergi bersama."
       },
       {
         "ja": "少し休みましょう。",
         "furigana": "{少|すこ}し{休|やす}みましょう。",
-        "en": "Let's take a short break."
+        "en": "Mari kita istirahat sebentar."
       },
       {
         "ja": "駅の前で会いましょう。",
         "furigana": "{駅|えき}の{前|まえ}で{会|あ}いましょう。",
-        "en": "Let's meet in front of the station."
+        "en": "Mari bertemu di depan stasiun."
       }
     ],
     "tags": [
@@ -1286,28 +1286,28 @@
     "reading": "〜ましょうか",
     "romaji": "mashou ka",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: shall I ...?; shall we ...?",
+    "meaning": "bagaimana kalau saya ...?; mari kita ...?",
     "meaningEn": "shall I ...?; shall we ...?",
-    "form": "Verb-stem + ましょうか",
-    "usage": "Offers to do something for the listener (shall I?) or asks them to decide something together (shall we?).",
+    "form": "Bentuk dasar kata kerja (stem) + ましょうか",
+    "usage": "Digunakan untuk menawarkan bantuan kepada lawan bicara ('perlu saya ...?') atau mengajak menentukan sesuatu bersama ('bagaimana kalau kita ...?').",
     "example": "窓を開けましょうか。",
     "exampleReading": "{窓|まど}を{開|あ}けましょうか。",
-    "translation": "Shall I open the window?",
+    "translation": "Perlu saya buka jendelanya?",
     "examples": [
       {
         "ja": "窓を開けましょうか。",
         "furigana": "{窓|まど}を{開|あ}けましょうか。",
-        "en": "Shall I open the window?"
+        "en": "Perlu saya buka jendelanya?"
       },
       {
         "ja": "荷物を持ちましょうか。",
         "furigana": "{荷物|にもつ}を{持|も}ちましょうか。",
-        "en": "Shall I carry your bags?"
+        "en": "Perlu saya bawakan tas Anda?"
       },
       {
         "ja": "何時に会いましょうか。",
         "furigana": "{何|なん}{時|じ}に{会|あ}いましょうか。",
-        "en": "What time shall we meet?"
+        "en": "Kita bertemu pukul berapa?"
       }
     ],
     "tags": [
@@ -1321,28 +1321,28 @@
     "reading": "〜ませんか",
     "romaji": "masen ka",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: won't you ...?; would you like to ...? (polite invitation)",
+    "meaning": "maukah ...?; bagaimana kalau ...? (ajakan sopan)",
     "meaningEn": "won't you ...?; would you like to ...? (polite invitation)",
-    "form": "Verb-stem + ませんか",
-    "usage": "Gentler than 〜ましょう because it leaves the listener room to decline. Accept with ええ、〜ましょう.",
+    "form": "Bentuk dasar kata kerja (stem) + ませんか",
+    "usage": "Lebih halus daripada 〜ましょう karena memberi kesempatan kepada lawan bicara untuk menolak. Ajakan dapat diterima dengan ungkapan ええ、〜ましょう.",
     "example": "いっしょに昼ご飯を食べませんか。",
     "exampleReading": "いっしょに{昼|ひる}ご{飯|はん}を{食|た}べませんか。",
-    "translation": "Would you like to have lunch together?",
+    "translation": "Maukah kamu makan siang bersama?",
     "examples": [
       {
         "ja": "いっしょに昼ご飯を食べませんか。",
         "furigana": "いっしょに{昼|ひる}ご{飯|はん}を{食|た}べませんか。",
-        "en": "Would you like to have lunch together?"
+        "en": "Maukah kamu makan siang bersama?"
       },
       {
         "ja": "日曜日にテニスをしませんか。",
         "furigana": "{日曜日|にちようび}にテニスをしませんか。",
-        "en": "Would you like to play tennis on Sunday?"
+        "en": "Maukah kamu bermain tenis pada hari Minggu?"
       },
       {
         "ja": "明日、公園を散歩しませんか。",
         "furigana": "{明日|あした}、{公園|こうえん}を{散歩|さんぽ}しませんか。",
-        "en": "How about a walk in the park tomorrow?"
+        "en": "Bagaimana kalau besok kita berjalan-jalan di taman?"
       }
     ],
     "tags": [
@@ -1355,28 +1355,28 @@
     "reading": "〜たい",
     "romaji": "tai",
     "level": "N5",
-    "meaning": "Terjemahan ringkas: want to (do)",
+    "meaning": "ingin (melakukan sesuatu)",
     "meaningEn": "want to (do)",
-    "form": "Verb-stem + たい",
-    "usage": "Conjugates like an い-adjective: 〜たくない, 〜たかった. The object can take が or を. Not used to state another person's wishes directly.",
+    "form": "Bentuk dasar kata kerja (stem) + たい",
+    "usage": "Berubah seperti kata sifat-i: 〜たくない (tidak ingin) dan 〜たかった (dulu ingin). Objek dapat ditandai dengan が atau を. Pola ini umumnya tidak digunakan untuk menyatakan keinginan orang lain secara langsung.",
     "example": "夏休みに沖縄へ行きたいです。",
     "exampleReading": "{夏休|なつやす}みに{沖縄|おきなわ}へ{行|い}きたいです。",
-    "translation": "I want to go to Okinawa during summer vacation.",
+    "translation": "Saya ingin pergi ke Okinawa saat liburan musim panas.",
     "examples": [
       {
         "ja": "夏休みに沖縄へ行きたいです。",
         "furigana": "{夏休|なつやす}みに{沖縄|おきなわ}へ{行|い}きたいです。",
-        "en": "I want to go to Okinawa during summer vacation."
+        "en": "Saya ingin pergi ke Okinawa saat liburan musim panas."
       },
       {
         "ja": "冷たい水が飲みたいです。",
         "furigana": "{冷|つめ}たい{水|みず}が{飲|の}みたいです。",
-        "en": "I want to drink some cold water."
+        "en": "Saya ingin minum air dingin."
       },
       {
         "ja": "何が食べたいですか。",
         "furigana": "{何|なに}が{食|た}べたいですか。",
-        "en": "What do you want to eat?"
+        "en": "Kamu ingin makan apa?"
       }
     ],
     "tags": [
