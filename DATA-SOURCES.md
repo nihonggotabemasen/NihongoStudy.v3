@@ -19,3 +19,11 @@
 
 ## Batasan
 Level JLPT untuk daftar kanji/kosakata/grammar merupakan pemetaan belajar komunitas, bukan daftar resmi yang diterbitkan JLPT. Mohon tinjau ulang terjemahan dan contoh sebelum dipakai sebagai materi ujian formal.
+
+
+## Onomatope Jepang
+- `onomatope.json` berisi 124 entri ungkapan onomatope/mimetik Jepang yang dikurasi untuk pembelajaran, mencakup giongo, giseigo, gitaigo, giyougo, dan gijougo. Arti dan contoh kalimat bahasa Indonesia disusun untuk aplikasi ini.
+- Referensi klasifikasi dan contoh penggunaan: LBI FIB UI, “Onomatopoeia Jepang: Belajar Giongo dan Gitaigo lewat Makanan” (2026): https://lbifib.ui.ac.id/id/blog/artikel/onomatopoeia-jepang-belajar-giongo-dan-gitaigo-lewat-makanan-bagian-i
+- Nippon.com, “The Fascinating World of Japanese Onomatopoeia”: https://www.nippon.com/en/views/b05602/
+- Japan Society NYC, “Waku Waku Japanese - Language Lesson 44: Fun Onomatopoeia”: https://www.youtube.com/watch?v=eRKLDEbG_Ds
+- Catatan cakupan: onomatope Jepang merupakan kelompok kosakata terbuka dengan ratusan ungkapan, variasi bentuk, dan nuansa makna. Dataset ini adalah kumpulan awal ungkapan umum, bukan klaim bahwa seluruh ungkapan yang ada telah tercakup.
