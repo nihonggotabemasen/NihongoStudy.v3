@@ -6094,18 +6094,6 @@
       "explanation_id": "Pembicaraan pendahuluan untuk menyelaraskan pemahaman."
     },
     {
-      "id": "work-0502",
-      "kanji": "安全帯点検",
-      "reading": "あんぜんたいてんけん",
-      "meaning_id": "pemeriksaan sabuk keselamatan",
-      "category_id": "safety",
-      "example_jp": "使用前に安全帯点検を行い、損傷の有無を確認します。",
-      "example_reading": "しようまえにあんぜんたいてんけんをおこない、そんしょうのうむをかくにんします。",
-      "example_id": "Sebelum digunakan, periksa sabuk keselamatan dan pastikan tidak ada kerusakan.",
-      "mastery_status": "unlearned",
-      "explanation_id": "Pemeriksaan kondisi perlengkapan penahan jatuh sebelum dipakai."
-    },
-    {
       "id": "work-0503",
       "kanji": "立入禁止措置",
       "reading": "たちいりきんしそち",
