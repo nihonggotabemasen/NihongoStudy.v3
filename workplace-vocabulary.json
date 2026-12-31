@@ -4131,11 +4131,11 @@
       "reading": "にゅうかんしょう",
       "meaning_id": "kartu akses masuk gedung",
       "category_id": "office",
-      "example_jp": "入館証を受付で提示してください。",
-      "example_reading": "にゅうかんしょうをうけつけでていじしてください。",
-      "example_id": "Tunjukkan kartu akses gedung di resepsionis.",
+      "example_jp": "入館証を受付で提示してから、事務所に入ってください。",
+      "example_reading": "にゅうかんしょうをうけつけでていじしてから、じむしょにはいってください。",
+      "example_id": "Tunjukkan kartu akses di resepsionis sebelum masuk ke kantor.",
       "mastery_status": "unlearned",
-      "explanation_id": "kartu akses masuk gedung。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Kartu identitas atau akses yang digunakan untuk memasuki gedung atau area dengan akses terbatas."
     },
     {
       "id": "work-0339",
@@ -4143,11 +4143,11 @@
       "reading": "たいきんじこく",
       "meaning_id": "waktu selesai kerja",
       "category_id": "office",
-      "example_jp": "入館証を受付で提示してください。",
-      "example_reading": "にゅうかんしょうをうけつけでていじしてください。",
-      "example_id": "Tunjukkan kartu akses gedung di resepsionis.",
+      "example_jp": "本日の退勤時刻を勤怠システムに入力しました。",
+      "example_reading": "ほんじつのたいきんじこくをきんたいしすてむににゅうりょくしました。",
+      "example_id": "Saya memasukkan waktu selesai kerja hari ini ke sistem absensi.",
       "mastery_status": "unlearned",
-      "explanation_id": "waktu selesai kerja。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Waktu ketika karyawan mengakhiri pekerjaan dan meninggalkan tempat kerja."
     },
     {
       "id": "work-0340",
@@ -4155,11 +4155,11 @@
       "reading": "かいしゅうしょるい",
       "meaning_id": "dokumen yang dikumpulkan kembali",
       "category_id": "office",
-      "example_jp": "入館証を受付で提示してください。",
-      "example_reading": "にゅうかんしょうをうけつけでていじしてください。",
-      "example_id": "Tunjukkan kartu akses gedung di resepsionis.",
+      "example_jp": "記入が終わった回収書類を総務部へ提出してください。",
+      "example_reading": "きにゅうがおわったかいしゅうしょるいをそうむぶへていしゅつしてください。",
+      "example_id": "Serahkan dokumen yang telah selesai diisi dan harus dikumpulkan kembali ke bagian umum.",
       "mastery_status": "unlearned",
-      "explanation_id": "dokumen yang dikumpulkan kembali。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Dokumen yang diminta untuk dikembalikan kepada bagian atau petugas pengumpul setelah diisi atau diperiksa."
     },
     {
       "id": "work-0341",
@@ -4167,11 +4167,11 @@
       "reading": "らいほうしゃきろく",
       "meaning_id": "catatan pengunjung",
       "category_id": "office",
-      "example_jp": "入館証を受付で提示してください。",
-      "example_reading": "にゅうかんしょうをうけつけでていじしてください。",
-      "example_id": "Tunjukkan kartu akses gedung di resepsionis.",
+      "example_jp": "来訪者記録には会社名と入館時刻を記載します。",
+      "example_reading": "らいほうしゃきろくにはかいしゃめいとにゅうかんじこくをきさいします。",
+      "example_id": "Pada catatan pengunjung, tuliskan nama perusahaan dan waktu masuk.",
       "mastery_status": "unlearned",
-      "explanation_id": "catatan pengunjung。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Catatan yang memuat identitas pengunjung, tujuan kunjungan, dan waktu keluar-masuk."
     },
     {
       "id": "work-0342",
@@ -4179,11 +4179,11 @@
       "reading": "さぎょうゆか",
       "meaning_id": "lantai kerja atau platform kerja",
       "category_id": "site",
-      "example_jp": "資材搬入の時間を現場担当者に確認してください。",
-      "example_reading": "しざいはんにゅうのじかんをげんばたんとうしゃにかくにんしてください。",
-      "example_id": "Konfirmasikan waktu pemasukan material kepada petugas lapangan.",
+      "example_jp": "高所で作業する前に、作業床の固定状態を点検します。",
+      "example_reading": "こうしょでさぎょうするまえに、さぎょうゆかのこていじょうたいをてんけんします。",
+      "example_id": "Sebelum bekerja di tempat tinggi, periksa kondisi penguncian platform kerja.",
       "mastery_status": "unlearned",
-      "explanation_id": "lantai kerja atau platform kerja。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Permukaan atau platform yang disediakan sebagai tempat pekerja berdiri dan melakukan pekerjaan."
     },
     {
       "id": "work-0343",
@@ -4191,11 +4191,11 @@
       "reading": "じゅうきはいち",
       "meaning_id": "penempatan alat berat",
       "category_id": "site",
-      "example_jp": "資材搬入の時間を現場担当者に確認してください。",
-      "example_reading": "しざいはんにゅうのじかんをげんばたんとうしゃにかくにんしてください。",
-      "example_id": "Konfirmasikan waktu pemasukan material kepada petugas lapangan.",
+      "example_jp": "クレーンの旋回範囲を考慮して重機配置を決めます。",
+      "example_reading": "くれーんのせんかいはんいをこうりょしてじゅうきはいちをきめます。",
+      "example_id": "Tentukan penempatan alat berat dengan mempertimbangkan jangkauan putar crane.",
       "mastery_status": "unlearned",
-      "explanation_id": "penempatan alat berat。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Pengaturan posisi alat berat di lokasi proyek agar operasi, akses, dan keselamatan tetap terjaga."
     },
     {
       "id": "work-0344",
@@ -4203,11 +4203,11 @@
       "reading": "しざいはんにゅう",
       "meaning_id": "pemasukan material ke lokasi kerja",
       "category_id": "site",
-      "example_jp": "資材搬入の時間を現場担当者に確認してください。",
-      "example_reading": "しざいはんにゅうのじかんをげんばたんとうしゃにかくにんしてください。",
-      "example_id": "Konfirmasikan waktu pemasukan material kepada petugas lapangan.",
+      "example_jp": "搬入経路を確保してから、鉄筋などの資材搬入を始めます。",
+      "example_reading": "はんにゅうけいろをかくほしてから、てっきんなどのしざいはんにゅうをはじめます。",
+      "example_id": "Setelah jalur masuk dipastikan tersedia, mulailah memasukkan material seperti tulangan baja.",
       "mastery_status": "unlearned",
-      "explanation_id": "pemasukan material ke lokasi kerja。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Kegiatan membawa material dari luar ke dalam area proyek atau tempat kerja."
     },
     {
       "id": "work-0345",
@@ -4215,11 +4215,11 @@
       "reading": "かせつしょうめい",
       "meaning_id": "penerangan sementara",
       "category_id": "site",
-      "example_jp": "資材搬入の時間を現場担当者に確認してください。",
-      "example_reading": "しざいはんにゅうのじかんをげんばたんとうしゃにかくにんしてください。",
-      "example_id": "Konfirmasikan waktu pemasukan material kepada petugas lapangan.",
+      "example_jp": "夜間作業に備えて、通路全体に仮設照明を設置しました。",
+      "example_reading": "やかんさぎょうにそなえて、つうろぜんたいにかせつしょうめいをせっちしました。",
+      "example_id": "Untuk persiapan pekerjaan malam, kami memasang penerangan sementara di seluruh jalur.",
       "mastery_status": "unlearned",
-      "explanation_id": "penerangan sementara。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Lampu atau sistem penerangan sementara yang dipasang selama pekerjaan berlangsung."
     },
     {
       "id": "work-0346",
@@ -4227,11 +4227,11 @@
       "reading": "せこうはんい",
       "meaning_id": "cakupan area konstruksi",
       "category_id": "site",
-      "example_jp": "資材搬入の時間を現場担当者に確認してください。",
-      "example_reading": "しざいはんにゅうのじかんをげんばたんとうしゃにかくにんしてください。",
-      "example_id": "Konfirmasikan waktu pemasukan material kepada petugas lapangan.",
+      "example_jp": "契約図面で施工範囲を確認し、隣接工区との境界を明確にします。",
+      "example_reading": "けいやくずめんでせこうはんいをかくにんし、りんせつこうくとのきょうかいをめいかくにします。",
+      "example_id": "Periksa cakupan pekerjaan pada gambar kontrak dan perjelas batas dengan zona kerja yang bersebelahan.",
       "mastery_status": "unlearned",
-      "explanation_id": "cakupan area konstruksi。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Area atau batas pekerjaan konstruksi yang menjadi tanggung jawab kontraktor atau tim tertentu."
     },
     {
       "id": "work-0347",
@@ -4239,11 +4239,11 @@
       "reading": "ちたいりょく",
       "meaning_id": "daya dukung tanah",
       "category_id": "construction",
-      "example_jp": "地耐力を確認してから基礎工事を始めます。",
-      "example_reading": "ちたいりょくをかくにんしてからきそこうじをはじめます。",
-      "example_id": "Pekerjaan fondasi dimulai setelah daya dukung tanah diperiksa.",
+      "example_jp": "地盤調査の結果を使って、基礎の地耐力を検討します。",
+      "example_reading": "じばんちょうさのけっかをつかって、きそのちたいりょくをけんとうします。",
+      "example_id": "Gunakan hasil penyelidikan tanah untuk mengevaluasi daya dukung tanah bagi fondasi.",
       "mastery_status": "unlearned",
-      "explanation_id": "daya dukung tanah。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Kemampuan tanah menahan tekanan atau beban yang diteruskan oleh fondasi tanpa mengalami keruntuhan atau penurunan berlebihan."
     },
     {
       "id": "work-0348",
@@ -4251,11 +4251,11 @@
       "reading": "きそていめん",
       "meaning_id": "dasar atau bidang bawah fondasi",
       "category_id": "construction",
-      "example_jp": "地耐力を確認してから基礎工事を始めます。",
-      "example_reading": "ちたいりょくをかくにんしてからきそこうじをはじめます。",
-      "example_id": "Pekerjaan fondasi dimulai setelah daya dukung tanah diperiksa.",
+      "example_jp": "基礎底面の高さが設計図書と一致しているか測定します。",
+      "example_reading": "きそていめんのたかさがせっけいとしょといっちしているかそくていします。",
+      "example_id": "Ukur apakah elevasi dasar fondasi sesuai dengan dokumen desain.",
       "mastery_status": "unlearned",
-      "explanation_id": "dasar atau bidang bawah fondasi。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Bidang paling bawah fondasi yang bersentuhan dengan tanah atau lapisan pendukung."
     },
     {
       "id": "work-0349",
@@ -4263,11 +4263,11 @@
       "reading": "てっこつせつごうぶ",
       "meaning_id": "bagian sambungan struktur baja",
       "category_id": "construction",
-      "example_jp": "地耐力を確認してから基礎工事を始めます。",
-      "example_reading": "ちたいりょくをかくにんしてからきそこうじをはじめます。",
-      "example_id": "Pekerjaan fondasi dimulai setelah daya dukung tanah diperiksa.",
+      "example_jp": "鉄骨接合部のボルトに緩みがないか確認してください。",
+      "example_reading": "てっこつせつごうぶのぼるとにゆるみがないかかくにんしてください。",
+      "example_id": "Periksa apakah baut pada sambungan struktur baja mengalami kelonggaran.",
       "mastery_status": "unlearned",
-      "explanation_id": "bagian sambungan struktur baja。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Bagian tempat elemen struktur baja disatukan menggunakan baut, las, atau metode sambungan lainnya."
     },
     {
       "id": "work-0350",
@@ -4275,11 +4275,11 @@
       "reading": "こんくりーとようじょう",
       "meaning_id": "perawatan beton",
       "category_id": "construction",
-      "example_jp": "地耐力を確認してから基礎工事を始めます。",
-      "example_reading": "ちたいりょくをかくにんしてからきそこうじをはじめます。",
-      "example_id": "Pekerjaan fondasi dimulai setelah daya dukung tanah diperiksa.",
+      "example_jp": "打設後は散水して、コンクリート養生を適切に行います。",
+      "example_reading": "だせつごはさんすいして、こんくりーとようじょうをてきせつにおこないます。",
+      "example_id": "Setelah pengecoran, lakukan penyiraman untuk merawat beton dengan benar.",
       "mastery_status": "unlearned",
-      "explanation_id": "perawatan beton。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Perawatan beton setelah pengecoran untuk menjaga kelembapan dan kondisi yang mendukung proses pengerasan."
     },
     {
       "id": "work-0351",
@@ -4287,23 +4287,23 @@
       "reading": "ゆかしあげ",
       "meaning_id": "finishing lantai",
       "category_id": "construction",
-      "example_jp": "地耐力を確認してから基礎工事を始めます。",
-      "example_reading": "ちたいりょくをかくにんしてからきそこうじをはじめます。",
-      "example_id": "Pekerjaan fondasi dimulai setelah daya dukung tanah diperiksa.",
+      "example_jp": "床仕上げの色と平滑さを、引き渡し前に確認します。",
+      "example_reading": "ゆかしあげのいろとなめらかさを、ひきわたしまえにかくにんします。",
+      "example_id": "Periksa warna dan kerataan finishing lantai sebelum serah terima.",
       "mastery_status": "unlearned",
-      "explanation_id": "finishing lantai。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Pekerjaan lapisan akhir permukaan lantai, termasuk perataan, pelapisan, dan penyelesaian tampilan."
     },
     {
       "id": "work-0352",
-      "kanji": "漏電 ಪರೀಕ್ಷ器",
+      "kanji": "漏電検査器",
       "reading": "ろうでんけんさき",
       "meaning_id": "alat pemeriksa kebocoran listrik",
       "category_id": "electrical",
-      "example_jp": "負荷電流を測定して記録します。",
-      "example_reading": "ふかでんりゅうをそくていしてきろくします。",
-      "example_id": "Kami mengukur dan mencatat arus beban.",
+      "example_jp": "絶縁状態を確認するため、漏電検査器で回路を測定します。",
+      "example_reading": "ぜつえんじょうたいをかくにんするため、ろうでんけんさきでかいろをそくていします。",
+      "example_id": "Untuk memeriksa kondisi isolasi, ukur rangkaian menggunakan alat pemeriksa kebocoran listrik.",
       "mastery_status": "unlearned",
-      "explanation_id": "alat pemeriksa kebocoran listrik。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Alat untuk memeriksa indikasi kebocoran arus atau gangguan isolasi pada instalasi listrik."
     },
     {
       "id": "work-0353",
@@ -4311,11 +4311,11 @@
       "reading": "でんげんしゃだん",
       "meaning_id": "pemutusan sumber listrik",
       "category_id": "electrical",
-      "example_jp": "負荷電流を測定して記録します。",
-      "example_reading": "ふかでんりゅうをそくていしてきろくします。",
-      "example_id": "Kami mengukur dan mencatat arus beban.",
+      "example_jp": "点検を始める前に主電源を遮断し、誤投入を防止します。",
+      "example_reading": "てんけんをはじめるまえにしゅでんげんをしゃだんし、ごとうにゅうをぼうしします。",
+      "example_id": "Sebelum memulai pemeriksaan, putuskan sumber listrik utama dan cegah penyambungan kembali secara tidak sengaja.",
       "mastery_status": "unlearned",
-      "explanation_id": "pemutusan sumber listrik。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Tindakan memutus suplai listrik dari sumber sebelum pekerjaan pemeriksaan atau perawatan."
     },
     {
       "id": "work-0354",
@@ -4323,11 +4323,11 @@
       "reading": "ふかでんりゅう",
       "meaning_id": "arus beban",
       "category_id": "electrical",
-      "example_jp": "負荷電流を測定して記録します。",
-      "example_reading": "ふかでんりゅうをそくていしてきろくします。",
-      "example_id": "Kami mengukur dan mencatat arus beban.",
+      "example_jp": "モーターの負荷電流が定格値を超えていないか確認します。",
+      "example_reading": "もーたーのふかでんりゅうがていかくちをこえていないかかくにんします。",
+      "example_id": "Periksa apakah arus beban motor tidak melebihi nilai nominal.",
       "mastery_status": "unlearned",
-      "explanation_id": "arus beban。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Arus listrik yang ditarik peralatan ketika bekerja menanggung beban tertentu."
     },
     {
       "id": "work-0355",
@@ -4335,11 +4335,11 @@
       "reading": "さぎょうこうすう",
       "meaning_id": "jumlah jam-orang pekerjaan",
       "category_id": "professional",
-      "example_jp": "実施計画を関係部署に共有してください。",
-      "example_reading": "じっしけいかくをかんけいぶしょにきょうゆうしてください。",
-      "example_id": "Bagikan rencana pelaksanaan kepada departemen terkait.",
+      "example_jp": "作業工数を工程ごとに集計し、見積もりに反映します。",
+      "example_reading": "さぎょうこうすうをこうていごとにしゅうけいし、みつもりにはんえいします。",
+      "example_id": "Hitung jumlah jam-orang untuk setiap tahapan pekerjaan dan masukkan ke dalam estimasi.",
       "mastery_status": "unlearned",
-      "explanation_id": "jumlah jam-orang pekerjaan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Besaran tenaga kerja yang diperlukan untuk menyelesaikan pekerjaan, biasanya dinyatakan dalam jam-orang atau hari-orang."
     },
     {
       "id": "work-0356",
@@ -4347,11 +4347,11 @@
       "reading": "のうきちえん",
       "meaning_id": "keterlambatan tenggat penyerahan",
       "category_id": "professional",
-      "example_jp": "実施計画を関係部署に共有してください。",
-      "example_reading": "じっしけいかくをかんけいぶしょにきょうゆうしてください。",
-      "example_id": "Bagikan rencana pelaksanaan kepada departemen terkait.",
+      "example_jp": "部品の到着が遅れたため、納期遅延の可能性を顧客に連絡しました。",
+      "example_reading": "ぶひんのとうちゃくがおくれたため、のうきちえんのかのうせいをこきゃくにれんらくしました。",
+      "example_id": "Karena kedatangan suku cadang terlambat, kami memberi tahu pelanggan tentang kemungkinan keterlambatan penyerahan.",
       "mastery_status": "unlearned",
-      "explanation_id": "keterlambatan tenggat penyerahan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Kondisi ketika barang atau hasil pekerjaan tidak dapat diserahkan pada tenggat yang telah disepakati."
     },
     {
       "id": "work-0357",
@@ -4359,11 +4359,11 @@
       "reading": "ひんしつもくひょう",
       "meaning_id": "target mutu",
       "category_id": "professional",
-      "example_jp": "実施計画を関係部署に共有してください。",
-      "example_reading": "じっしけいかくをかんけいぶしょにきょうゆうしてください。",
-      "example_id": "Bagikan rencana pelaksanaan kepada departemen terkait.",
+      "example_jp": "不良率を下げるため、今期の品質目標を設定します。",
+      "example_reading": "ふりょうりつをさげるため、こんきのひんしつもくひょうをせっていします。",
+      "example_id": "Kami menetapkan target mutu periode ini untuk menurunkan tingkat produk cacat.",
       "mastery_status": "unlearned",
-      "explanation_id": "target mutu。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Standar atau hasil mutu yang ingin dicapai dalam proses produksi maupun pelaksanaan pekerjaan."
     },
     {
       "id": "work-0358",
@@ -4371,11 +4371,11 @@
       "reading": "じっしけいかく",
       "meaning_id": "rencana pelaksanaan",
       "category_id": "professional",
-      "example_jp": "実施計画を関係部署に共有してください。",
-      "example_reading": "じっしけいかくをかんけいぶしょにきょうゆうしてください。",
-      "example_id": "Bagikan rencana pelaksanaan kepada departemen terkait.",
+      "example_jp": "承認された実施計画に従って、各部署が作業を進めます。",
+      "example_reading": "しょうにんされたじっしけいかくにしたがって、かくぶしょがさぎょうをすすめます。",
+      "example_id": "Setiap departemen melanjutkan pekerjaan sesuai rencana pelaksanaan yang telah disetujui.",
       "mastery_status": "unlearned",
-      "explanation_id": "rencana pelaksanaan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Dokumen yang menjelaskan metode, urutan, jadwal, dan pembagian tanggung jawab untuk menjalankan suatu kegiatan."
     },
     {
       "id": "work-0359",
@@ -4383,11 +4383,11 @@
       "reading": "しんせいうけつけ",
       "meaning_id": "penerimaan permohonan",
       "category_id": "admin",
-      "example_jp": "署名欄に氏名を記入してください。",
-      "example_reading": "しょめいらんにしめいをきにゅうしてください。",
-      "example_id": "Tuliskan nama pada kolom tanda tangan.",
+      "example_jp": "申請受付が完了すると、受付番号が発行されます。",
+      "example_reading": "しんせいうけつけがかんりょうすると、うけつけばんごうがはっこうされます。",
+      "example_id": "Setelah penerimaan permohonan selesai, nomor tanda terima akan diterbitkan.",
       "mastery_status": "unlearned",
-      "explanation_id": "penerimaan permohonan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Proses menerima dan mencatat dokumen atau formulir permohonan yang diajukan."
     },
     {
       "id": "work-0360",
@@ -4395,11 +4395,11 @@
       "reading": "ぶんしょばんごうぼ",
       "meaning_id": "daftar nomor dokumen",
       "category_id": "admin",
-      "example_jp": "署名欄に氏名を記入してください。",
-      "example_reading": "しょめいらんにしめいをきにゅうしてください。",
-      "example_id": "Tuliskan nama pada kolom tanda tangan.",
+      "example_jp": "発行済みの文書番号簿を使って、管理番号の重複を防ぎます。",
+      "example_reading": "はっこうずみのぶんしょばんごうぼをつかって、かんりばんごうのちょうふくをふせぎます。",
+      "example_id": "Gunakan daftar nomor dokumen yang telah diterbitkan untuk mencegah duplikasi nomor pengendalian.",
       "mastery_status": "unlearned",
-      "explanation_id": "daftar nomor dokumen。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Daftar pencatatan nomor identifikasi dokumen agar penerbitan dan penelusurannya terkendali."
     },
     {
       "id": "work-0361",
@@ -4407,11 +4407,11 @@
       "reading": "しょめいらん",
       "meaning_id": "kolom tanda tangan",
       "category_id": "admin",
-      "example_jp": "署名欄に氏名を記入してください。",
-      "example_reading": "しょめいらんにしめいをきにゅうしてください。",
-      "example_id": "Tuliskan nama pada kolom tanda tangan.",
+      "example_jp": "契約書の署名欄に、権限のある代表者が署名してください。",
+      "example_reading": "けいやくしょのしょめいらんに、けんげんのあるだいひょうしゃがしょめいしてください。",
+      "example_id": "Mintalah perwakilan yang berwenang menandatangani kolom tanda tangan pada kontrak.",
       "mastery_status": "unlearned",
-      "explanation_id": "kolom tanda tangan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Bagian pada formulir atau dokumen yang disediakan untuk membubuhkan tanda tangan."
     },
     {
       "id": "work-0362",
@@ -4419,11 +4419,11 @@
       "reading": "てんぷもれ",
       "meaning_id": "lampiran yang terlewat",
       "category_id": "admin",
-      "example_jp": "署名欄に氏名を記入してください。",
-      "example_reading": "しょめいらんにしめいをきにゅうしてください。",
-      "example_id": "Tuliskan nama pada kolom tanda tangan.",
+      "example_jp": "提出前に添付漏れがないか、チェックリストで確認します。",
+      "example_reading": "ていしゅつまえにてんぷもれがないか、ちぇっくりすとでかくにんします。",
+      "example_id": "Sebelum menyerahkan dokumen, periksa dengan daftar periksa apakah ada lampiran yang terlewat.",
       "mastery_status": "unlearned",
-      "explanation_id": "lampiran yang terlewat。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Keadaan ketika dokumen pendukung yang diwajibkan tidak disertakan dalam pengajuan."
     },
     {
       "id": "work-0363",
@@ -4431,11 +4431,11 @@
       "reading": "ほかんせきにんしゃ",
       "meaning_id": "penanggung jawab penyimpanan",
       "category_id": "admin",
-      "example_jp": "署名欄に氏名を記入してください。",
-      "example_reading": "しょめいらんにしめいをきにゅうしてください。",
-      "example_id": "Tuliskan nama pada kolom tanda tangan.",
+      "example_jp": "原本の保管責任者を決め、貸出履歴も記録してください。",
+      "example_reading": "げんぽんのほかんせきにんしゃをきめ、かしだしりれきもきろくしてください。",
+      "example_id": "Tentukan penanggung jawab penyimpanan dokumen asli dan catat juga riwayat peminjamannya.",
       "mastery_status": "unlearned",
-      "explanation_id": "penanggung jawab penyimpanan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Orang yang bertanggung jawab menjaga, mengendalikan akses, dan memastikan dokumen atau barang tersimpan dengan benar."
     },
     {
       "id": "work-0364",
@@ -4443,11 +4443,11 @@
       "reading": "はねぐるまけい",
       "meaning_id": "diameter impeller",
       "category_id": "mechanical",
-      "example_jp": "ポンプ効率を運転記録から確認します。",
-      "example_reading": "ぽんぷこうりつをうんてんきろくからかくにんします。",
-      "example_id": "Kami memeriksa efisiensi pompa dari catatan operasi.",
+      "example_jp": "羽根車径を変更する場合は、ポンプ性能曲線も確認します。",
+      "example_reading": "はねぐるまけいをへんこうするばあいは、ぽんぷせいのうきょくせんもかくにんします。",
+      "example_id": "Jika diameter impeller diubah, periksa juga kurva performa pompa.",
       "mastery_status": "unlearned",
-      "explanation_id": "diameter impeller。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Ukuran diameter luar impeller yang memengaruhi karakteristik aliran dan kinerja pompa."
     },
     {
       "id": "work-0365",
@@ -4455,11 +4455,11 @@
       "reading": "ぽんぷこうりつ",
       "meaning_id": "efisiensi pompa",
       "category_id": "mechanical",
-      "example_jp": "ポンプ効率を運転記録から確認します。",
-      "example_reading": "ぽんぷこうりつをうんてんきろくからかくにんします。",
-      "example_id": "Kami memeriksa efisiensi pompa dari catatan operasi.",
+      "example_jp": "吐出量と全揚程を測定して、ポンプ効率を算出しました。",
+      "example_reading": "としゅつりょうとぜんようていをそくていして、ぽんぷこうりつをさんしゅつしました。",
+      "example_id": "Kami menghitung efisiensi pompa setelah mengukur debit keluaran dan tinggi tekan total.",
       "mastery_status": "unlearned",
-      "explanation_id": "efisiensi pompa。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Perbandingan antara daya hidraulis yang dihasilkan pompa dan daya yang masuk ke pompa."
     },
     {
       "id": "work-0366",
@@ -4467,11 +4467,11 @@
       "reading": "じくふうすい",
       "meaning_id": "air penyekat seal poros",
       "category_id": "mechanical",
-      "example_jp": "ポンプ効率を運転記録から確認します。",
-      "example_reading": "ぽんぷこうりつをうんてんきろくからかくにんします。",
-      "example_id": "Kami memeriksa efisiensi pompa dari catatan operasi.",
+      "example_jp": "軸封水の圧力が不足すると、シール部から漏れが発生することがあります。",
+      "example_reading": "じくふうすいのあつりょくがふそくすると、しーるぶからもれがはっせいすることがあります。",
+      "example_id": "Jika tekanan air penyekat poros tidak mencukupi, kebocoran dapat terjadi dari bagian seal.",
       "mastery_status": "unlearned",
-      "explanation_id": "air penyekat seal poros。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Air yang dialirkan ke area seal poros pada jenis pompa tertentu untuk membantu pendinginan, pelumasan, atau mencegah masuknya partikel."
     },
     {
       "id": "work-0367",
@@ -4479,11 +4479,11 @@
       "reading": "じゅんかつかしょ",
       "meaning_id": "titik pelumasan",
       "category_id": "mechanical",
-      "example_jp": "ポンプ効率を運転記録から確認します。",
-      "example_reading": "ぽんぷこうりつをうんてんきろくからかくにんします。",
-      "example_id": "Kami memeriksa efisiensi pompa dari catatan operasi.",
+      "example_jp": "点検表に記載された潤滑箇所へ、指定量のグリースを補給します。",
+      "example_reading": "てんけんひょうにきさいされたじゅんかつかしょへ、していりょうのぐりーすをほきゅうします。",
+      "example_id": "Tambahkan gemuk pelumas dalam jumlah yang ditentukan ke titik pelumasan yang tercantum pada lembar pemeriksaan.",
       "mastery_status": "unlearned",
-      "explanation_id": "titik pelumasan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Bagian mesin yang harus diberi pelumas sesuai interval dan jenis pelumas yang ditentukan."
     },
     {
       "id": "work-0368",
@@ -4491,11 +4491,11 @@
       "reading": "しんどうかそくど",
       "meaning_id": "percepatan getaran",
       "category_id": "mechanical",
-      "example_jp": "ポンプ効率を運転記録から確認します。",
-      "example_reading": "ぽんぷこうりつをうんてんきろくからかくにんします。",
-      "example_id": "Kami memeriksa efisiensi pompa dari catatan operasi.",
+      "example_jp": "振動加速度を測定し、軸受の異常がないか診断します。",
+      "example_reading": "しんどうかそくどをそくていし、じくうけのいじょうがないかしんだんします。",
+      "example_id": "Ukur percepatan getaran untuk mendiagnosis kemungkinan kelainan pada bantalan.",
       "mastery_status": "unlearned",
-      "explanation_id": "percepatan getaran。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Besaran percepatan gerak getar mesin yang digunakan dalam analisis kondisi dan diagnosis kerusakan."
     },
     {
       "id": "work-0369",
@@ -4503,11 +4503,11 @@
       "reading": "ゆしゅつしゃじょうほう",
       "meaning_id": "informasi eksportir",
       "category_id": "trade",
-      "example_jp": "運賃明細を請求書と照合してください。",
-      "example_reading": "うんちんめいさいをせいきゅうしょとしょうごうしてください。",
-      "example_id": "Cocokkan rincian biaya angkut dengan faktur.",
+      "example_jp": "輸出者情報に誤りがないか、インボイスと申告書を照合します。",
+      "example_reading": "ゆしゅつしゃじょうほうにあやまりがないか、いんぼいすとしんこくしょをしょうごうします。",
+      "example_id": "Cocokkan invoice dengan dokumen deklarasi untuk memastikan informasi eksportir tidak salah.",
       "mastery_status": "unlearned",
-      "explanation_id": "informasi eksportir。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Data pihak yang bertindak sebagai eksportir, seperti nama badan usaha, alamat, dan identitas terkait."
     },
     {
       "id": "work-0370",
@@ -4515,11 +4515,11 @@
       "reading": "ゆにゅうきょかしょ",
       "meaning_id": "dokumen izin impor",
       "category_id": "trade",
-      "example_jp": "運賃明細を請求書と照合してください。",
-      "example_reading": "うんちんめいさいをせいきゅうしょとしょうごうしてください。",
-      "example_id": "Cocokkan rincian biaya angkut dengan faktur.",
+      "example_jp": "通関手続きでは、税関が発行した輸入許可書を保管します。",
+      "example_reading": "つうかんてつづきでは、ぜいかんがはっこうしたゆにゅうきょかしょをほかんします。",
+      "example_id": "Dalam proses kepabeanan, simpan dokumen izin impor yang diterbitkan bea cukai.",
       "mastery_status": "unlearned",
-      "explanation_id": "dokumen izin impor。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Dokumen resmi yang menunjukkan bahwa impor telah memperoleh izin atau persetujuan sesuai prosedur yang berlaku."
     },
     {
       "id": "work-0371",
@@ -4527,11 +4527,11 @@
       "reading": "ふながいしゃしてい",
       "meaning_id": "penunjukan perusahaan pelayaran",
       "category_id": "trade",
-      "example_jp": "運賃明細を請求書と照合してください。",
-      "example_reading": "うんちんめいさいをせいきゅうしょとしょうごうしてください。",
-      "example_id": "Cocokkan rincian biaya angkut dengan faktur.",
+      "example_jp": "荷主の指定条件に従って、船会社指定の有無を確認します。",
+      "example_reading": "にぬしのしていじょうけんにしたがって、ふながいしゃしていのうむをかくにんします。",
+      "example_id": "Sesuai ketentuan yang ditetapkan pemilik barang, periksa apakah perusahaan pelayaran telah ditentukan.",
       "mastery_status": "unlearned",
-      "explanation_id": "penunjukan perusahaan pelayaran。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Penetapan perusahaan pelayaran yang akan mengangkut barang berdasarkan kontrak atau instruksi pengiriman."
     },
     {
       "id": "work-0372",
@@ -4539,11 +4539,11 @@
       "reading": "うんちんめいさい",
       "meaning_id": "rincian biaya angkut",
       "category_id": "trade",
-      "example_jp": "運賃明細を請求書と照合してください。",
-      "example_reading": "うんちんめいさいをせいきゅうしょとしょうごうしてください。",
-      "example_id": "Cocokkan rincian biaya angkut dengan faktur.",
+      "example_jp": "港湾費用を含む運賃明細を受け取り、見積書と比較しました。",
+      "example_reading": "こうわんひようをふくむうんちんめいさいをうけとり、みつもりしょとひかくしました。",
+      "example_id": "Kami menerima rincian biaya angkut yang mencakup biaya pelabuhan dan membandingkannya dengan penawaran.",
       "mastery_status": "unlearned",
-      "explanation_id": "rincian biaya angkut。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Rincian komponen biaya pengangkutan barang, yang dapat mencakup ongkos laut, biaya tambahan, dan biaya terkait."
     },
     {
       "id": "work-0373",
@@ -4551,11 +4551,11 @@
       "reading": "かもつひきわたし",
       "meaning_id": "serah terima kargo",
       "category_id": "trade",
-      "example_jp": "運賃明細を請求書と照合してください。",
-      "example_reading": "うんちんめいさいをせいきゅうしょとしょうごうしてください。",
-      "example_id": "Cocokkan rincian biaya angkut dengan faktur.",
+      "example_jp": "貨物引渡しの際は、受領者の署名を確認してください。",
+      "example_reading": "かもつひきわたしのさいは、じゅりょうしゃのしょめいをかくにんしてください。",
+      "example_id": "Saat serah terima kargo, pastikan tanda tangan pihak penerima telah diperoleh.",
       "mastery_status": "unlearned",
-      "explanation_id": "serah terima kargo。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Proses penyerahan barang dari pihak pengangkut atau penyimpan kepada pihak yang berhak menerimanya."
     },
     {
       "id": "work-0374",
@@ -4563,11 +4563,11 @@
       "reading": "ぎじろくしょめい",
       "meaning_id": "penandatanganan notulen rapat",
       "category_id": "meeting",
-      "example_jp": "協議事項を事前に参加者へ送付します。",
-      "example_reading": "きょうぎじこうをじぜんにさんかしゃへそうふします。",
-      "example_id": "Kami mengirimkan hal-hal yang akan dibahas kepada peserta sebelumnya.",
+      "example_jp": "出席者全員が内容を確認した後、議事録署名を行います。",
+      "example_reading": "しゅっせきしゃぜんいんがないようをかくにんしたあと、ぎじろくしょめいをおこないます。",
+      "example_id": "Setelah seluruh peserta memeriksa isinya, notulen rapat ditandatangani.",
       "mastery_status": "unlearned",
-      "explanation_id": "penandatanganan notulen rapat。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Tindakan membubuhkan tanda tangan pada notulen untuk mengesahkan atau mengonfirmasi catatan rapat."
     },
     {
       "id": "work-0375",
@@ -4575,11 +4575,11 @@
       "reading": "きょうぎじこう",
       "meaning_id": "hal yang perlu dimusyawarahkan",
       "category_id": "meeting",
-      "example_jp": "協議事項を事前に参加者へ送付します。",
-      "example_reading": "きょうぎじこうをじぜんにさんかしゃへそうふします。",
-      "example_id": "Kami mengirimkan hal-hal yang akan dibahas kepada peserta sebelumnya.",
+      "example_jp": "納期変更の影響について、次回の会議で協議事項として取り上げます。",
+      "example_reading": "のうきへんこうのえいきょうについて、じかいのかいぎできょうぎじこうとしてとりあげます。",
+      "example_id": "Dampak perubahan tenggat akan dibahas sebagai agenda musyawarah pada rapat berikutnya.",
       "mastery_status": "unlearned",
-      "explanation_id": "hal yang perlu dimusyawarahkan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Pokok atau masalah yang perlu dibahas dan dipertimbangkan bersama dalam rapat."
     },
     {
       "id": "work-0376",
@@ -4587,11 +4587,11 @@
       "reading": "かいさいつうち",
       "meaning_id": "pemberitahuan penyelenggaraan rapat",
       "category_id": "meeting",
-      "example_jp": "協議事項を事前に参加者へ送付します。",
-      "example_reading": "きょうぎじこうをじぜんにさんかしゃへそうふします。",
-      "example_id": "Kami mengirimkan hal-hal yang akan dibahas kepada peserta sebelumnya.",
+      "example_jp": "開催通知には、日時、場所、議題を明記してください。",
+      "example_reading": "かいさいつうちには、にちじ、ばしょ、ぎだいをめいきしてください。",
+      "example_id": "Cantumkan tanggal dan waktu, tempat, serta agenda dalam pemberitahuan rapat.",
       "mastery_status": "unlearned",
-      "explanation_id": "pemberitahuan penyelenggaraan rapat。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Informasi resmi yang memberitahukan waktu, tempat, dan agenda penyelenggaraan rapat atau acara."
     },
     {
       "id": "work-0377",
@@ -4599,11 +4599,11 @@
       "reading": "しんさたんとう",
       "meaning_id": "petugas penelaahan atau pemeriksaan",
       "category_id": "meeting",
-      "example_jp": "協議事項を事前に参加者へ送付します。",
-      "example_reading": "きょうぎじこうをじぜんにさんかしゃへそうふします。",
-      "example_id": "Kami mengirimkan hal-hal yang akan dibahas kepada peserta sebelumnya.",
+      "example_jp": "提出された見積書の審査担当は、購買部の田中さんです。",
+      "example_reading": "ていしゅつされたみつもりしょのしんさたんとうは、こうばいぶのたなかさんです。",
+      "example_id": "Petugas pemeriksa penawaran harga yang diajukan adalah Tanaka dari bagian pembelian.",
       "mastery_status": "unlearned",
-      "explanation_id": "petugas penelaahan atau pemeriksaan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Orang atau bagian yang diberi tanggung jawab menilai dokumen, permohonan, atau hasil pemeriksaan."
     },
     {
       "id": "work-0378",
@@ -4611,11 +4611,11 @@
       "reading": "けつぎないよう",
       "meaning_id": "isi keputusan rapat",
       "category_id": "meeting",
-      "example_jp": "協議事項を事前に参加者へ送付します。",
-      "example_reading": "きょうぎじこうをじぜんにさんかしゃへそうふします。",
-      "example_id": "Kami mengirimkan hal-hal yang akan dibahas kepada peserta sebelumnya.",
+      "example_jp": "会議終了後、決議内容を関係部署へ文書で通知します。",
+      "example_reading": "かいぎしゅうりょうご、けつぎないようをかんけいぶしょへぶんしょでつうちします。",
+      "example_id": "Setelah rapat selesai, isi keputusan diberitahukan secara tertulis kepada departemen terkait.",
       "mastery_status": "unlearned",
-      "explanation_id": "isi keputusan rapat。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Pokok keputusan yang telah disepakati atau ditetapkan melalui rapat atau proses pengambilan keputusan."
     },
     {
       "id": "work-0379",
@@ -4623,11 +4623,11 @@
       "reading": "きけんくいきひょうじ",
       "meaning_id": "penandaan area berbahaya",
       "category_id": "safety",
-      "example_jp": "保護手袋を着用して作業してください。",
-      "example_reading": "ほごてぶくろをちゃくようしてさぎょうしてください。",
-      "example_id": "Lakukan pekerjaan dengan mengenakan sarung tangan pelindung.",
+      "example_jp": "危険区域表示を見やすい位置に設置し、関係者以外の立入りを防ぎます。",
+      "example_reading": "きけんくいきひょうじをみやすいいちにせっちし、かんけいしゃいがいのたちいりをふせぎます。",
+      "example_id": "Pasang penanda area berbahaya di tempat yang mudah terlihat untuk mencegah orang yang tidak berkepentingan masuk.",
       "mastery_status": "unlearned",
-      "explanation_id": "penandaan area berbahaya。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Rambu atau penanda yang menunjukkan batas dan keberadaan area dengan potensi bahaya."
     },
     {
       "id": "work-0380",
@@ -4635,11 +4635,11 @@
       "reading": "さぎょうかんきょうそくてい",
       "meaning_id": "pengukuran lingkungan kerja",
       "category_id": "safety",
-      "example_jp": "保護手袋を着用して作業してください。",
-      "example_reading": "ほごてぶくろをちゃくようしてさぎょうしてください。",
-      "example_id": "Lakukan pekerjaan dengan mengenakan sarung tangan pelindung.",
+      "example_jp": "有機溶剤を使用する工程では、定期的に作業環境測定を実施します。",
+      "example_reading": "ゆうきようざいをしようするこうていでは、ていきてきにさぎょうかんきょうそくていをじっしします。",
+      "example_id": "Pada proses yang menggunakan pelarut organik, lakukan pengukuran lingkungan kerja secara berkala.",
       "mastery_status": "unlearned",
-      "explanation_id": "pengukuran lingkungan kerja。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Pengukuran faktor lingkungan di tempat kerja, seperti konsentrasi zat kimia, debu, atau kondisi fisik tertentu."
     },
     {
       "id": "work-0381",
@@ -4647,11 +4647,11 @@
       "reading": "ほごてぶくろ",
       "meaning_id": "sarung tangan pelindung",
       "category_id": "safety",
-      "example_jp": "保護手袋を着用して作業してください。",
-      "example_reading": "ほごてぶくろをちゃくようしてさぎょうしてください。",
-      "example_id": "Lakukan pekerjaan dengan mengenakan sarung tangan pelindung.",
+      "example_jp": "薬品を扱う作業では、材料に適した保護手袋を選んでください。",
+      "example_reading": "やくひんをあつかうさぎょうでは、ざいりょうにてきしたほごてぶくろをえらんでください。",
+      "example_id": "Untuk pekerjaan yang menangani bahan kimia, pilih sarung tangan pelindung yang sesuai dengan bahannya.",
       "mastery_status": "unlearned",
-      "explanation_id": "sarung tangan pelindung。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Sarung tangan yang dirancang untuk melindungi tangan dari risiko mekanis, kimia, panas, atau kontaminasi."
     },
     {
       "id": "work-0382",
@@ -4659,11 +4659,11 @@
       "reading": "にゅうこでんぴょう",
       "meaning_id": "slip penerimaan barang gudang",
       "category_id": "logistics",
-      "example_jp": "配送計画を毎週見直します。",
-      "example_reading": "はいそうけいかくをまいしゅうみなおします。",
-      "example_id": "Kami meninjau ulang rencana pengiriman setiap minggu.",
+      "example_jp": "納品された数量を確認し、入庫伝票に品番と数量を記録します。",
+      "example_reading": "のうひんされたすうりょうをかくにんし、にゅうこでんぴょうにひんばんとすうりょうをきろくします。",
+      "example_id": "Periksa jumlah barang yang dikirim dan catat nomor barang serta kuantitas pada slip penerimaan gudang.",
       "mastery_status": "unlearned",
-      "explanation_id": "slip penerimaan barang gudang。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Dokumen pencatatan barang yang masuk ke gudang, termasuk identitas, jumlah, dan tanggal penerimaan."
     },
     {
       "id": "work-0383",
@@ -4671,11 +4671,11 @@
       "reading": "しゅっこいらい",
       "meaning_id": "permintaan pengeluaran barang gudang",
       "category_id": "logistics",
-      "example_jp": "配送計画を毎週見直します。",
-      "example_reading": "はいそうけいかくをまいしゅうみなおします。",
-      "example_id": "Kami meninjau ulang rencana pengiriman setiap minggu.",
+      "example_jp": "現場へ部品を送るため、倉庫に出庫依頼を提出しました。",
+      "example_reading": "げんばへぶひんをおくるため、そうこにしゅっこいらいをていしゅつしました。",
+      "example_id": "Saya mengajukan permintaan pengeluaran barang ke gudang untuk mengirim suku cadang ke lokasi proyek.",
       "mastery_status": "unlearned",
-      "explanation_id": "permintaan pengeluaran barang gudang。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Permintaan resmi agar barang tertentu dikeluarkan dari persediaan gudang."
     },
     {
       "id": "work-0384",
@@ -4683,11 +4683,11 @@
       "reading": "にやくきかい",
       "meaning_id": "mesin penanganan muatan",
       "category_id": "logistics",
-      "example_jp": "配送計画を毎週見直します。",
-      "example_reading": "はいそうけいかくをまいしゅうみなおします。",
-      "example_id": "Kami meninjau ulang rencana pengiriman setiap minggu.",
+      "example_jp": "フォークリフトなどの荷役機械は、始業前に点検します。",
+      "example_reading": "ふぉーくりふとなどのにやくきかいは、しぎょうまえにてんけんします。",
+      "example_id": "Mesin penanganan muatan seperti forklift diperiksa sebelum mulai beroperasi.",
       "mastery_status": "unlearned",
-      "explanation_id": "mesin penanganan muatan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Mesin atau peralatan yang digunakan untuk memindahkan, mengangkat, atau memuat barang."
     },
     {
       "id": "work-0385",
@@ -4695,11 +4695,11 @@
       "reading": "ほかんおんど",
       "meaning_id": "suhu penyimpanan",
       "category_id": "logistics",
-      "example_jp": "配送計画を毎週見直します。",
-      "example_reading": "はいそうけいかくをまいしゅうみなおします。",
-      "example_id": "Kami meninjau ulang rencana pengiriman setiap minggu.",
+      "example_jp": "指定された保管温度を維持できるよう、倉庫の温度を記録します。",
+      "example_reading": "していされたほかんおんどをいじできるよう、そうこのおんどをきろくします。",
+      "example_id": "Catat suhu gudang agar suhu penyimpanan yang ditentukan dapat dipertahankan.",
       "mastery_status": "unlearned",
-      "explanation_id": "suhu penyimpanan。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Rentang suhu yang harus dijaga selama barang disimpan agar kualitas dan keamanannya tidak menurun."
     },
     {
       "id": "work-0386",
@@ -4707,11 +4707,11 @@
       "reading": "はいそうけいかく",
       "meaning_id": "rencana distribusi atau pengiriman",
       "category_id": "logistics",
-      "example_jp": "配送計画を毎週見直します。",
-      "example_reading": "はいそうけいかくをまいしゅうみなおします。",
-      "example_id": "Kami meninjau ulang rencana pengiriman setiap minggu.",
+      "example_jp": "輸送費を抑えるため、複数の配送計画を比較します。",
+      "example_reading": "ゆそうひをおさえるため、ふくすうのはいそうけいかくをひかくします。",
+      "example_id": "Untuk menekan biaya transportasi, kami membandingkan beberapa rencana pengiriman.",
       "mastery_status": "unlearned",
-      "explanation_id": "rencana distribusi atau pengiriman。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Rencana mengenai rute, jadwal, moda transportasi, dan pengaturan pengiriman barang."
     },
     {
       "id": "work-0387",
@@ -4719,11 +4719,11 @@
       "reading": "にうけたんとう",
       "meaning_id": "petugas penerimaan barang",
       "category_id": "logistics",
-      "example_jp": "配送計画を毎週見直します。",
-      "example_reading": "はいそうけいかくをまいしゅうみなおします。",
-      "example_id": "Kami meninjau ulang rencana pengiriman setiap minggu.",
+      "example_jp": "荷受担当は到着予定時刻を確認し、荷下ろし場所を準備します。",
+      "example_reading": "にうけたんとうはとうちゃくよていじこくをかくにんし、におろしばしょをじゅんびします。",
+      "example_id": "Petugas penerimaan barang memeriksa perkiraan waktu kedatangan dan menyiapkan tempat pembongkaran.",
       "mastery_status": "unlearned",
-      "explanation_id": "petugas penerimaan barang。職場の実務で使う用語です。前後の文脈と一緒に覚えましょう。"
+      "explanation_id": "Petugas yang bertanggung jawab menerima barang, memeriksa kondisi dan jumlah, serta mengatur proses pembongkaran."
     }
   ]
 }
