@@ -17621,13 +17621,13 @@
     {
       "id": "work-1350",
       "category_id": "trade",
-      "kanji": "通関 તારીખ",
+      "kanji": "通関日",
       "reading": "つうかんび",
       "meaning_id": "tanggal penyelesaian pabean",
-      "example_jp": "通関 તારીખを確認してから作業を進めます。",
-      "example_reading": "つうかんびをかくにんしてからさぎょうをすすめます。",
-      "example_id": "tanggal penyelesaian pabeanを確認してから作業を進めます。",
-      "explanation_id": "tanggal penyelesaian pabeanを表す業務用語です。現場の作業記録や社内資料で使われます。",
+      "example_jp": "通関日を船積書類に記載します。",
+      "example_reading": "つうかんびをふなづみしょるいにきさいします。",
+      "example_id": "Tanggal penyelesaian pabean dicantumkan pada dokumen pengapalan.",
+      "explanation_id": "Tanggal ketika proses formalitas pabean atas barang diselesaikan.",
       "mastery_status": "unlearned",
       "level_id": "N2"
     },
