@@ -6096,11 +6096,11 @@
     {
       "id": "work-0502",
       "kanji": "安全帯点検",
-      "reading": "あんぜんたいでんけん",
+      "reading": "あんぜんたいてんけん",
       "meaning_id": "pemeriksaan sabuk keselamatan",
       "category_id": "safety",
       "example_jp": "使用前に安全帯点検を行い、損傷の有無を確認します。",
-      "example_reading": "しようまえにあんぜんたいでんけんをおこない、そんしょうのうむをかくにんします。",
+      "example_reading": "しようまえにあんぜんたいてんけんをおこない、そんしょうのうむをかくにんします。",
       "example_id": "Sebelum digunakan, periksa sabuk keselamatan dan pastikan tidak ada kerusakan.",
       "mastery_status": "unlearned",
       "explanation_id": "Pemeriksaan kondisi perlengkapan penahan jatuh sebelum dipakai."
@@ -6200,6 +6200,90 @@
       "example_id": "Kami menerima konfirmasi tanggal penyerahan dari pemasok dan memperbarui jadwal kerja.",
       "mastery_status": "unlearned",
       "explanation_id": "Jawaban pemasok mengenai tanggal barang dapat diserahkan."
+    },
+    {
+      "id": "work-0511",
+      "category_id": "office",
+      "kanji": "稟議回付",
+      "reading": "りんぎかいふ",
+      "meaning_id": "peredaran dokumen persetujuan",
+      "example_jp": "稟議書を関係部署へ回付してください。",
+      "example_reading": "りんぎしょをかんけいぶしょへかいふしてください。",
+      "example_id": "Mohon edarkan dokumen permohonan persetujuan ke bagian terkait.",
+      "explanation_id": "稟議書を承認者や関係部署へ順番に回すこと。",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0512",
+      "category_id": "construction",
+      "kanji": "コンクリート打継ぎ",
+      "reading": "こんくりーとうちつぎ",
+      "meaning_id": "sambungan pengecoran beton",
+      "example_jp": "打継ぎ面のレイタンスを除去してから次のコンクリートを打設します。",
+      "example_reading": "うちつぎめんのれいたんすをじょきょしてからつぎのこんくりーとをだせつします。",
+      "example_id": "Hilangkan laitance pada permukaan sambungan sebelum pengecoran beton berikutnya.",
+      "explanation_id": "先に打設したコンクリートと後から打つ部分の接合部。",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0513",
+      "category_id": "professional",
+      "kanji": "工程調整",
+      "reading": "こうていちょうせい",
+      "meaning_id": "penyesuaian jadwal/tahapan kerja",
+      "example_jp": "資材の到着日に合わせて全体の工程調整を行います。",
+      "example_reading": "しざいのとうちゃくびにあわせてぜんたいのこうていちょうせいをおこないます。",
+      "example_id": "Sesuaikan keseluruhan jadwal pekerjaan dengan tanggal kedatangan material.",
+      "explanation_id": "作業の順序や日程が整合するように調整すること。",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0514",
+      "category_id": "admin",
+      "kanji": "添付書類一覧",
+      "reading": "てんぷしょるいいちらん",
+      "meaning_id": "daftar dokumen lampiran",
+      "example_jp": "申請書と一緒に添付書類一覧を提出してください。",
+      "example_reading": "しんせいしょといっしょにてんぷしょるいいちらんをていしゅつしてください。",
+      "example_id": "Serahkan daftar dokumen lampiran bersama formulir permohonan.",
+      "explanation_id": "申請や手続きに添える書類を列挙した一覧。",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0515",
+      "category_id": "trade",
+      "kanji": "輸出許可条件",
+      "reading": "ゆしゅつきょかじょうけん",
+      "meaning_id": "persyaratan izin ekspor",
+      "example_jp": "該当貨物の輸出許可条件を事前に確認してください。",
+      "example_reading": "がいとうかもつのゆしゅつきょかじょうけんをじぜんにかくにんしてください。",
+      "example_id": "Periksa terlebih dahulu persyaratan izin ekspor untuk barang terkait.",
+      "explanation_id": "貨物を輸出する際に許可を得るために満たすべき条件。",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0516",
+      "category_id": "safety",
+      "kanji": "立入許可",
+      "reading": "たちいりきょか",
+      "meaning_id": "izin masuk area terbatas",
+      "example_jp": "関係者以外は責任者の立入許可を得てください。",
+      "example_reading": "かんけいしゃいがいはせきにんしゃのたちいりきょかをえてください。",
+      "example_id": "Selain personel terkait, dapatkan izin masuk dari penanggung jawab.",
+      "explanation_id": "制限区域へ入ることを認める許可。",
+      "mastery_status": "unlearned"
+    },
+    {
+      "id": "work-0517",
+      "category_id": "logistics",
+      "kanji": "貨物追跡番号",
+      "reading": "かもつついせきばんごう",
+      "meaning_id": "nomor pelacakan kargo",
+      "example_jp": "貨物追跡番号を使って現在の輸送状況を確認します。",
+      "example_reading": "かもつついせきばんごうをつかってげんざいのゆそうじょうきょうをかくにんします。",
+      "example_id": "Gunakan nomor pelacakan kargo untuk memeriksa status pengiriman saat ini.",
+      "explanation_id": "輸送中の貨物の位置や状況を確認するための識別番号。",
+      "mastery_status": "unlearned"
     }
   ]
 }
