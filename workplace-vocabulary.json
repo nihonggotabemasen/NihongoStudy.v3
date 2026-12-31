@@ -3380,6 +3380,54 @@
       "example_id": "Harap periksa atau tangani status pengiriman sesuai prosedur kerja.",
       "mastery_status": "unlearned",
       "explanation_id": "Istilah yang digunakan dalam konteks pekerjaan untuk menyebut status pengiriman."
+    },
+    {
+      "id": "work-0276",
+      "kanji": "輸出梱包明細",
+      "reading": "ゆしゅつこんぽうめいさい",
+      "meaning_id": "rincian kemasan ekspor",
+      "category_id": "trade",
+      "example_jp": "輸出前に輸出梱包明細を確認してください。",
+      "example_reading": "ゆしゅつまえにゆしゅつこんぽうめいさいをかくにんしてください。",
+      "example_id": "Harap periksa rincian kemasan ekspor sebelum ekspor.",
+      "mastery_status": "unlearned",
+      "explanation_id": "Istilah kerja yang berarti rincian kemasan ekspor."
+    },
+    {
+      "id": "work-0277",
+      "kanji": "貨物到着案内",
+      "reading": "かもつとうちゃくあんない",
+      "meaning_id": "pemberitahuan kedatangan kargo",
+      "category_id": "trade",
+      "example_jp": "輸出前に貨物到着案内を確認してください。",
+      "example_reading": "ゆしゅつまえにかもつとうちゃくあんないをかくにんしてください。",
+      "example_id": "Harap periksa pemberitahuan kedatangan kargo sebelum ekspor.",
+      "mastery_status": "unlearned",
+      "explanation_id": "Istilah kerja yang berarti pemberitahuan kedatangan kargo."
+    },
+    {
+      "id": "work-0278",
+      "kanji": "保護面",
+      "reading": "ほごめん",
+      "meaning_id": "pelindung wajah",
+      "category_id": "safety",
+      "example_jp": "作業時は保護面を正しく使用してください。",
+      "example_reading": "さぎょうじはほごめんをただしくしようしてください。",
+      "example_id": "Gunakan pelindung wajah dengan benar saat bekerja.",
+      "mastery_status": "unlearned",
+      "explanation_id": "Istilah kerja yang berarti pelindung wajah."
+    },
+    {
+      "id": "work-0279",
+      "kanji": "荷札",
+      "reading": "にふだ",
+      "meaning_id": "label barang atau label kargo",
+      "category_id": "logistics",
+      "example_jp": "出荷前に荷札を貼付してください。",
+      "example_reading": "しゅっかまえににふだをちょうふしてください。",
+      "example_id": "Tempelkan atau periksa label barang atau label kargo sebelum pengiriman.",
+      "mastery_status": "unlearned",
+      "explanation_id": "Istilah kerja yang berarti label barang atau label kargo."
     }
   ]
 }
