@@ -3428,6 +3428,102 @@
       "example_id": "Tempelkan atau periksa label barang atau label kargo sebelum pengiriman.",
       "mastery_status": "unlearned",
       "explanation_id": "Istilah kerja yang berarti label barang atau label kargo."
+    },
+    {
+      "id": "work-0280",
+      "kanji": "社内便",
+      "reading": "しゃないびん",
+      "meaning_id": "Pengiriman internal perusahaan",
+      "category_id": "office",
+      "example_jp": "社内便で書類を本社に送ります。",
+      "example_reading": "しゃないびんでしょるいをほんしゃにおくります。",
+      "example_id": "Kirim dokumen ke kantor pusat melalui pengiriman internal.",
+      "mastery_status": "unlearned",
+      "explanation_id": "社内の部署や事業所間で書類・物品を運ぶ仕組みです。"
+    },
+    {
+      "id": "work-0281",
+      "kanji": "測量杭",
+      "reading": "そくりょうくい",
+      "meaning_id": "Patok ukur/survei",
+      "category_id": "site",
+      "example_jp": "測量杭の位置を図面と照合してください。",
+      "example_reading": "そくりょうくいのいちをずめんとしょうごうしてください。",
+      "example_id": "Cocokkan posisi patok survei dengan gambar.",
+      "mastery_status": "unlearned",
+      "explanation_id": "測量で位置や高さなどの基準を示すために設置する杭です。"
+    },
+    {
+      "id": "work-0282",
+      "kanji": "コンクリート養生",
+      "reading": "コンクリートようじょう",
+      "meaning_id": "Perawatan beton",
+      "category_id": "construction",
+      "example_jp": "打設後は十分なコンクリート養生を行います。",
+      "example_reading": "だせつごはじゅうぶんなコンクリートようじょうをおこないます。",
+      "example_id": "Lakukan perawatan beton yang memadai setelah pengecoran.",
+      "mastery_status": "unlearned",
+      "explanation_id": "硬化中のコンクリートを適切な温度・湿度に保ち、品質を確保することです。"
+    },
+    {
+      "id": "work-0283",
+      "kanji": "漏電電流",
+      "reading": "ろうでんでんりゅう",
+      "meaning_id": "Arus bocor listrik",
+      "category_id": "electrical",
+      "example_jp": "測定器で漏電電流を確認します。",
+      "example_reading": "そくていきでろうでんでんりゅうをかくにんします。",
+      "example_id": "Periksa arus bocor menggunakan alat ukur.",
+      "mastery_status": "unlearned",
+      "explanation_id": "絶縁不良などによって本来の回路外へ流れる電流です。"
+    },
+    {
+      "id": "work-0284",
+      "kanji": "是正処置",
+      "reading": "ぜせいしょち",
+      "meaning_id": "Tindakan korektif",
+      "category_id": "professional",
+      "example_jp": "監査で見つかった問題に対して是正処置を行います。",
+      "example_reading": "かんさでみつかったもんだいにたいしてぜせいしょちをおこないます。",
+      "example_id": "Lakukan tindakan korektif atas masalah yang ditemukan saat audit.",
+      "mastery_status": "unlearned",
+      "explanation_id": "発生した不適合や問題の原因を取り除き、再発を防ぐための処置です。"
+    },
+    {
+      "id": "work-0285",
+      "kanji": "次回議題",
+      "reading": "じかいぎだい",
+      "meaning_id": "Agenda rapat berikutnya",
+      "category_id": "meeting",
+      "example_jp": "未解決の項目は次回議題に追加します。",
+      "example_reading": "みかいけつのこうもくはじかいぎだいについかします。",
+      "example_id": "Tambahkan hal yang belum terselesaikan ke agenda rapat berikutnya.",
+      "mastery_status": "unlearned",
+      "explanation_id": "次の会議で話し合う予定のテーマです。"
+    },
+    {
+      "id": "work-0286",
+      "kanji": "火災報知器",
+      "reading": "かさいほうちき",
+      "meaning_id": "Alarm pendeteksi kebakaran",
+      "category_id": "safety",
+      "example_jp": "火災報知器の作動状態を定期的に確認します。",
+      "example_reading": "かさいほうちきのさどうじょうたいをていきてきにかくにんします。",
+      "example_id": "Periksa kondisi kerja alarm kebakaran secara berkala.",
+      "mastery_status": "unlearned",
+      "explanation_id": "火災の発生を検知して警報を出す設備です。"
+    },
+    {
+      "id": "work-0287",
+      "kanji": "コンテナ番号",
+      "reading": "コンテナばんごう",
+      "meaning_id": "Nomor kontainer",
+      "category_id": "logistics",
+      "example_jp": "出荷書類とコンテナ番号が一致しているか確認します。",
+      "example_reading": "しゅっかしょるいとコンテナばんごうがいっちしているかかくにんします。",
+      "example_id": "Pastikan nomor kontainer sesuai dengan dokumen pengiriman.",
+      "mastery_status": "unlearned",
+      "explanation_id": "コンテナを識別するために付けられた固有の番号です。"
     }
   ]
 }
